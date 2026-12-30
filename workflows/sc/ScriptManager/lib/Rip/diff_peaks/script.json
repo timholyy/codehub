@@ -1,0 +1,33 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "use mergePeaks of HOMER to find different peaks between samples.", 
+        "name": "diff_peaks", 
+        "package": {
+	    "r":["VennDiagram"]
+	}, 
+        "pathInEnv": {
+            "201": {
+		"mergePeaks":"mergePeaks"
+	    }, 
+            "240": {
+		"mergePeaks":"mergePeaks"
+	    }, 
+            "yz1": {
+		"mergePeaks":"mergePeaks"
+	    }, 
+            "yz2": {
+		"mergePeaks":"mergePeaks"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

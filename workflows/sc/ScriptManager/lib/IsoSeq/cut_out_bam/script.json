@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "cut out to retain specified number of bases in bam sequence.", 
+        "name": "cut_out_bam", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "IsoSeq pretreat", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

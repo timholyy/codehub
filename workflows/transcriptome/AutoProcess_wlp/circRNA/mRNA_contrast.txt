@@ -1,0 +1,8 @@
+shconS	shconO
+shconS	shconL
+shconO	shconL
+shconO	shg3bp2O
+shconL	shg3bp2L
+shconS	shg3bp2S
+shg3bp2S	shg3bp2O
+shg3bp2O	shg3bp2L

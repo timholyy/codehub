@@ -1,0 +1,8 @@
+Gene_Read_No.	260478
+Exon_Read_No.	212619
+Inter_Read_No.	4084
+mRNA_Read_No.	212619
+rRNA_Read_No.	39961
+tRNA_Read_No.	5330
+sRNA_Read_No.	0
+ncRNA_Read_No.	0

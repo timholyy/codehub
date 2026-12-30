@@ -1,0 +1,29 @@
+Header	表头	Description	描述
+Accession	蛋白登陆号	Identifier of the  protein in the FASTA. database	蛋白质序列数据库（FASTA database）中的蛋白质编号
+Protein name	蛋白名称	Shown annotation information of protein name in FASTA database.	显示Fasta header列中注释的蛋白质名称，如果数据库中的注释信息不完整或没有蛋白质名称，则不显示该内容。
+Gene name	基因名称	Shown annotation information of gene name in FASTA database.	显示Fasta header列中注释的基因名称，如果数据库中的注释信息不完整或没有基因名称，则不显示该内容。
+Function	蛋白功能描述	Protein function annotaion.	蛋白质功能描述。备注：仅使用uniprot数据库时，显示该描述。
+Description	蛋白质信息描述	Shown description of the protein in the database.	基于蛋白质序列的数据库中的蛋白质功能描述。搜库经常使用两类数据库：公共库（用的比较多的是UniProtKB）与自建库（由转录组数据库翻译而来的蛋白质数据库）。UniProtKB数据库（www.uniprot.org）的命名格式为：>db|UniqueIdentifier|EntryName ProteinName  OS=OrganismName [ GN=GeneName] PE=Protein Existence SV=SequenceVersion。自建库中若仅有蛋白质序列，没有功能注释，则查库结果的Description中没有蛋白质功能描述。
+Coverage	肽段覆盖率	The percentage of the protein sequence covered by identified peptides.	鉴定到的氨基酸数目占蛋白质总氨基酸数目的比例。
+Unique Peptides	唯一肽段数	The number of peptide sequences unique to a protein group.	用于定量的唯一肽段数目
+Peptides	肽段数	The number of distinct peptide sequences in the protein group. 	用于定性的肽段数目
+PSMs	匹配到肽段的质谱图谱总数	Peptide spectrum matches:The total number of identified peptide sequences for the protein, including those redundantly identified.	全称是peptide spectrum matches，为该蛋白质组的所有肽段匹配到全部质谱图的数量。
+AAs	氨基酸个数	The number of amino acids in the protein.	蛋白质的氨基酸总数。
+MW [kDa]	蛋白质的理论分子质量	Calculated  molecular weight of the  protein. 	蛋白质的理论分子量, 该分子量是软件根据数据库中的蛋白质序列计算得到的。
+calc. pl	等电点	Calculated protein isoelectric point.	蛋白质的理论等电点
+Ratio (XXX/REF)	样品组相对于内参的蛋白质相对表达量	Corrected ratio of the signal intensity of the labeled channel of the sample to the reported ion peak signal value of the internal reference (REF).	样品标记通道与内参（REF）的报告离子峰信号强度值矫正后的比值。内参可以是实验中设计的内标样品，也可以是指定的对照样品或者各样品标记标签的平均值。
+Ratio Count	参与计算蛋白质相对表达量的肽段比值数目	The number of peptide ratios that were actually used to calculate a particular protein ratio.	参与计算蛋白质相对表达量的肽段比值数目
+Ratio Variability [%]	用于计算蛋白质相对表达量的肽段比值的变异系数	The variability of peptide ratios that were actually used to calculate a particular protein ratio.	用于计算蛋白质相对表达量的肽段比值的变异系数
+Average Ratio (XXX/REF)	组内样品蛋白质相对表达量的平均值	Average value of multiple ratios in the group	组内多个Ratio (XXX/REF)的平均值
+Ratio (XXX/YYY)	两组样品间的蛋白质表达丰度的比值	Ratio of peptide abundance between two groups.	蛋白质在XXX组样品中相对表达量的平均值与在YYY组样品中相对表达量的平均值的比值
+P value （t-test ）	两组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (t-test) : each group of samples includes at least three or more biological repeats. 	基于t-test 的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+Significance A	两组样品间的蛋白质表达丰度相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (Significance A) : each group of samples has less than three biological repeats.	基于Significance A的p value适用情况：适用于每组样品少于三次生物学重复的实验设计。
+One-way ANOVA	多组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins among mutiple groups. P value (One-way ANOVA) : each group of samples includes at least three or more biological repeats. 	基于One-way ANOVA的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+post-hoc	事后检验	post hoc analysis or post hoc test:statistical analyses that were not specified before the data was seen.	事后检验：获得数据之后才确认的统计学分析。注：比较对数越多, 越易出现实际不存在的差异，故需对ANOVA得到的显著差异结果进行事后检验。采用Tukey's HSD 事后检验，计算出单一值确定处理均值间的最小差异，考查此差异在统计上是否显著。
+Identified or Quantified 	鉴定或可定量蛋白质	Quantified :Proteins have intensities in more than half of the biological repeats in at least one group	可定量蛋白指：蛋白在至少一个组别中，有超过一半以上生物学重复中有定量值。
+GO annotations	GO功能注释	GO function annotation for the protein	蛋白GO功能注释（类别：GO条目）。
+KO(Name)	KO号（名称）	KO, KEGG Orthology identifier, also called K number. Name,protein name  this peptide is associated with. 	KO,  KEGG通路中该蛋白对应的K number。Name, KEGG通路中K number对应的名称。
+Pathways	KEGG通路	KEGG pathway maps	该蛋白所注释到的KEGG通路编号及通路名称。
+Subcellular localization	亚细胞定位	Subcellular localization prediction for the protein	蛋白的亚细胞定位预测。
+Domain	结构域	Domain annotation for the protein	蛋白的结构域注释。
+备注：差异分析表中，采用红色标识上调差异表达蛋白，绿色标识下调差异表达蛋白。			

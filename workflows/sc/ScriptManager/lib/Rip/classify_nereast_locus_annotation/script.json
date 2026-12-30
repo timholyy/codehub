@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "classify the nearest gene and the locus gene of peak from peakAnno.txt.", 
+        "name": "classify_nereast_locus_annotation", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

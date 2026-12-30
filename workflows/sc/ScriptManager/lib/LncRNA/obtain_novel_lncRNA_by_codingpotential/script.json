@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {}, 
+        "description": "summarize coding potential result from CNCI, cpc, PLEK, pfam.", 
+        "name": "obtain_novel_lncRNA_by_codingpotential", 
+        "package": {
+            "r": [
+                "optparse",
+                "VennDiagram"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "lncRNA", 
+            "NGS",
+	    "plot"
+        ], 
+        "updateDescription": "add PLEK support.", 
+        "version": "v1.2.0"
+    }
+}

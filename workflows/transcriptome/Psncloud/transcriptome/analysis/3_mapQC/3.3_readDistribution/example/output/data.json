@@ -1,0 +1,508 @@
+{
+  "plot_data": {
+    "Col-0AB_1": {
+      "3'UTR_Exons": {
+        "num": 1640342, 
+        "percent": "2.62%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 2149732, 
+        "percent": "3.44%"
+      }, 
+      "CDS_Exons": {
+        "num": 57776521, 
+        "percent": "92.34%"
+      }, 
+      "Introns": {
+        "num": 363990, 
+        "percent": "0.58%"
+      }, 
+      "TES_down_10kb": {
+        "num": 32047, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_1kb": {
+        "num": 20053, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 31444, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 11088, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1566, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6900, 
+        "percent": "0.01%"
+      }
+    }, 
+    "Col-0AB_2": {
+      "3'UTR_Exons": {
+        "num": 1565203, 
+        "percent": "2.43%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 2023118, 
+        "percent": "3.15%"
+      }, 
+      "CDS_Exons": {
+        "num": 59751645, 
+        "percent": "92.89%"
+      }, 
+      "Introns": {
+        "num": 350675, 
+        "percent": "0.55%"
+      }, 
+      "TES_down_10kb": {
+        "num": 31324, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_1kb": {
+        "num": 19945, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 30901, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 10099, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1647, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6542, 
+        "percent": "0.01%"
+      }
+    }, 
+    "Col-0AB_3": {
+      "3'UTR_Exons": {
+        "num": 1467108, 
+        "percent": "2.49%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1904685, 
+        "percent": "3.23%"
+      }, 
+      "CDS_Exons": {
+        "num": 54599837, 
+        "percent": "92.67%"
+      }, 
+      "Introns": {
+        "num": 331416, 
+        "percent": "0.56%"
+      }, 
+      "TES_down_10kb": {
+        "num": 32903, 
+        "percent": "0.06%"
+      }, 
+      "TES_down_1kb": {
+        "num": 20804, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_5kb": {
+        "num": 32367, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 9640, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1378, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6289, 
+        "percent": "0.01%"
+      }
+    }, 
+    "Col-0Mock_1": {
+      "3'UTR_Exons": {
+        "num": 1407172, 
+        "percent": "2.57%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1960036, 
+        "percent": "3.58%"
+      }, 
+      "CDS_Exons": {
+        "num": 50489452, 
+        "percent": "92.34%"
+      }, 
+      "Introns": {
+        "num": 280789, 
+        "percent": "0.51%"
+      }, 
+      "TES_down_10kb": {
+        "num": 31467, 
+        "percent": "0.06%"
+      }, 
+      "TES_down_1kb": {
+        "num": 20180, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_5kb": {
+        "num": 30794, 
+        "percent": "0.06%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 10065, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1217, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6310, 
+        "percent": "0.01%"
+      }
+    }, 
+    "Col-0Mock_2": {
+      "3'UTR_Exons": {
+        "num": 1473669, 
+        "percent": "2.59%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1977263, 
+        "percent": "3.48%"
+      }, 
+      "CDS_Exons": {
+        "num": 52604760, 
+        "percent": "92.54%"
+      }, 
+      "Introns": {
+        "num": 290734, 
+        "percent": "0.51%"
+      }, 
+      "TES_down_10kb": {
+        "num": 24762, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_1kb": {
+        "num": 15195, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 24248, 
+        "percent": "0.04%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 10617, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1506, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6802, 
+        "percent": "0.01%"
+      }
+    }, 
+    "Col-0Mock_3": {
+      "3'UTR_Exons": {
+        "num": 1608139, 
+        "percent": "2.57%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 2222593, 
+        "percent": "3.55%"
+      }, 
+      "CDS_Exons": {
+        "num": 57988451, 
+        "percent": "92.51%"
+      }, 
+      "Introns": {
+        "num": 318798, 
+        "percent": "0.51%"
+      }, 
+      "TES_down_10kb": {
+        "num": 26343, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_1kb": {
+        "num": 16114, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 25621, 
+        "percent": "0.04%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 11318, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1476, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6984, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33AB_1": {
+      "3'UTR_Exons": {
+        "num": 1424001, 
+        "percent": "2.63%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1923618, 
+        "percent": "3.56%"
+      }, 
+      "CDS_Exons": {
+        "num": 49849600, 
+        "percent": "92.2%"
+      }, 
+      "Introns": {
+        "num": 294597, 
+        "percent": "0.54%"
+      }, 
+      "TES_down_10kb": {
+        "num": 27296, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_1kb": {
+        "num": 17380, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 26897, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 9453, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1733, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 5720, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33AB_2": {
+      "3'UTR_Exons": {
+        "num": 1379730, 
+        "percent": "2.58%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1838698, 
+        "percent": "3.44%"
+      }, 
+      "CDS_Exons": {
+        "num": 49489371, 
+        "percent": "92.47%"
+      }, 
+      "Introns": {
+        "num": 281433, 
+        "percent": "0.53%"
+      }, 
+      "TES_down_10kb": {
+        "num": 23934, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_1kb": {
+        "num": 14988, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 23446, 
+        "percent": "0.04%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 8405, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1458, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 5027, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33AB_3": {
+      "3'UTR_Exons": {
+        "num": 1405370, 
+        "percent": "2.52%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1965201, 
+        "percent": "3.52%"
+      }, 
+      "CDS_Exons": {
+        "num": 51565472, 
+        "percent": "92.29%"
+      }, 
+      "Introns": {
+        "num": 291954, 
+        "percent": "0.52%"
+      }, 
+      "TES_down_10kb": {
+        "num": 39459, 
+        "percent": "0.07%"
+      }, 
+      "TES_down_1kb": {
+        "num": 25946, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_5kb": {
+        "num": 39077, 
+        "percent": "0.07%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 9311, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1746, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 5502, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33Mock_1": {
+      "3'UTR_Exons": {
+        "num": 1623392, 
+        "percent": "2.51%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 2212193, 
+        "percent": "3.42%"
+      }, 
+      "CDS_Exons": {
+        "num": 59887671, 
+        "percent": "92.62%"
+      }, 
+      "Introns": {
+        "num": 300330, 
+        "percent": "0.46%"
+      }, 
+      "TES_down_10kb": {
+        "num": 34684, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_1kb": {
+        "num": 22184, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 34030, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 11210, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1387, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 6469, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33Mock_2": {
+      "3'UTR_Exons": {
+        "num": 1363397, 
+        "percent": "2.54%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1908322, 
+        "percent": "3.56%"
+      }, 
+      "CDS_Exons": {
+        "num": 49567456, 
+        "percent": "92.43%"
+      }, 
+      "Introns": {
+        "num": 257570, 
+        "percent": "0.48%"
+      }, 
+      "TES_down_10kb": {
+        "num": 29196, 
+        "percent": "0.05%"
+      }, 
+      "TES_down_1kb": {
+        "num": 18508, 
+        "percent": "0.03%"
+      }, 
+      "TES_down_5kb": {
+        "num": 28704, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 9070, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1418, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 5530, 
+        "percent": "0.01%"
+      }
+    }, 
+    "wrky33Mock_3": {
+      "3'UTR_Exons": {
+        "num": 1441799, 
+        "percent": "2.59%"
+      }, 
+      "5'UTR_Exons": {
+        "num": 1875918, 
+        "percent": "3.37%"
+      }, 
+      "CDS_Exons": {
+        "num": 51517053, 
+        "percent": "92.57%"
+      }, 
+      "Introns": {
+        "num": 258688, 
+        "percent": "0.46%"
+      }, 
+      "TES_down_10kb": {
+        "num": 30694, 
+        "percent": "0.06%"
+      }, 
+      "TES_down_1kb": {
+        "num": 19809, 
+        "percent": "0.04%"
+      }, 
+      "TES_down_5kb": {
+        "num": 30130, 
+        "percent": "0.05%"
+      }, 
+      "TSS_up_10kb": {
+        "num": 9310, 
+        "percent": "0.02%"
+      }, 
+      "TSS_up_1kb": {
+        "num": 1445, 
+        "percent": "0.0%"
+      }, 
+      "TSS_up_5kb": {
+        "num": 5603, 
+        "percent": "0.01%"
+      }
+    }
+  }
+}

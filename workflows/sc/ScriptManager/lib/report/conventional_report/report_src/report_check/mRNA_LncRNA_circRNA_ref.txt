@@ -1,0 +1,1091 @@
+##look out 
+./report/Ref_mRNA_readme.pdf   
+./result/Ref_Genome/Annotation.xlsx  ##基因组注释文件
+./report/LncRNA_readme.pdf
+./report/CircRNA_readme.pdf
+./result/LncRNA/5_Enrichment/Cis/比较组/gene.xlsx  ###顺式靶基因组和反式靶基因文件
+./result/LncRNA/5_Enrichment/Trans/比较组/gene.xlsx
+./result/CircRNA/4_Enrichment/比较组/gene.xlsx
+
+
+./
+├── CircRNA_readme.pdf
+├── images
+│   ├── CircRNA
+│   │   ├── 1_CircRNA_Prediction
+│   │   │   ├── CircRNA_Distribution.png
+│   │   │   ├── circRNA.Length.png
+│   │   │   └── CircRNA_type.png
+│   │   ├── 2_Expression
+│   │   │   ├── A13.TPM_distribution.png
+│   │   │   ├── A16.TPM_distribution.png
+│   │   │   ├── A26.TPM_distribution.png
+│   │   │   ├── A27.TPM_distribution.png
+│   │   │   ├── A30.TPM_distribution.png
+│   │   │   ├── A39.TPM_distribution.png
+│   │   │   ├── A47.TPM_distribution.png
+│   │   │   ├── A48.TPM_distribution.png
+│   │   │   ├── A49.TPM_distribution.png
+│   │   │   ├── A52.TPM_distribution.png
+│   │   │   ├── A55.TPM_distribution.png
+│   │   │   ├── A56.TPM_distribution.png
+│   │   │   ├── A67.TPM_distribution.png
+│   │   │   ├── A6.TPM_distribution.png
+│   │   │   ├── AC1.TPM_distribution.png
+│   │   │   ├── AC2.TPM_distribution.png
+│   │   │   ├── AC3.TPM_distribution.png
+│   │   │   ├── AC4.TPM_distribution.png
+│   │   │   ├── AC5.TPM_distribution.png
+│   │   │   ├── AC6.TPM_distribution.png
+│   │   │   ├── allsample.UpSet.png
+│   │   │   ├── density.png
+│   │   │   ├── PCA.png
+│   │   │   ├── samples_correlation.png
+│   │   │   └── violin_plot.png
+│   │   ├── 3_DEG
+│   │   │   ├── ALL_cluster_plots.png
+│   │   │   ├── ALL.png
+│   │   │   ├── B_vs_AC_MA.png
+│   │   │   ├── B_vs_AC_Volcano.png
+│   │   │   ├── B_vs_C_MA.png
+│   │   │   ├── B_vs_C_Volcano.png
+│   │   │   ├── C_vs_AC_MA.png
+│   │   │   ├── C_vs_AC_Volcano.png
+│   │   │   ├── DEG_stat.png
+│   │   │   ├── DEG_UpSet.png
+│   │   │   └── genomeCircos.png
+│   │   └── 4_Enrichment
+│   │       ├── B_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │       ├── B_vs_AC_GO_richfactor.png
+│   │       ├── B_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │       ├── B_vs_AC_KEGG_richfactor.png
+│   │       ├── B_vs_C_GO_enrichment_pvalue_barplot.png
+│   │       ├── B_vs_C_GO_richfactor.png
+│   │       ├── B_vs_C_KEGG_enrichment_pvalue_barplot.png
+│   │       ├── B_vs_C_KEGG_richfactor.png
+│   │       ├── C_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │       ├── C_vs_AC_GO_richfactor.png
+│   │       ├── C_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │       └── C_vs_AC_KEGG_richfactor.png
+│   ├── Gene_Body_Coverage
+│   │   ├── A13.geneBodyCoverage.curves.png
+│   │   ├── A16.geneBodyCoverage.curves.png
+│   │   ├── A26.geneBodyCoverage.curves.png
+│   │   ├── A27.geneBodyCoverage.curves.png
+│   │   ├── A30.geneBodyCoverage.curves.png
+│   │   ├── A39.geneBodyCoverage.curves.png
+│   │   ├── A47.geneBodyCoverage.curves.png
+│   │   ├── A48.geneBodyCoverage.curves.png
+│   │   ├── A49.geneBodyCoverage.curves.png
+│   │   ├── A52.geneBodyCoverage.curves.png
+│   │   ├── A55.geneBodyCoverage.curves.png
+│   │   ├── A56.geneBodyCoverage.curves.png
+│   │   ├── A67.geneBodyCoverage.curves.png
+│   │   ├── A6.geneBodyCoverage.curves.png
+│   │   ├── AC1.geneBodyCoverage.curves.png
+│   │   ├── AC2.geneBodyCoverage.curves.png
+│   │   ├── AC3.geneBodyCoverage.curves.png
+│   │   ├── AC4.geneBodyCoverage.curves.png
+│   │   ├── AC5.geneBodyCoverage.curves.png
+│   │   └── AC6.geneBodyCoverage.curves.png
+│   ├── LncRNA
+│   │   ├── 1_Novel_LncRNA
+│   │   │   ├── LncRNA_mRNA_compare
+│   │   │   │   ├── exonNum.png
+│   │   │   │   ├── transLen.png
+│   │   │   │   └── transNum.png
+│   │   │   └── venn.png
+│   │   ├── 2_Expression
+│   │   │   ├── A13.fpkm_distribution.png
+│   │   │   ├── A16.fpkm_distribution.png
+│   │   │   ├── A26.fpkm_distribution.png
+│   │   │   ├── A27.fpkm_distribution.png
+│   │   │   ├── A30.fpkm_distribution.png
+│   │   │   ├── A39.fpkm_distribution.png
+│   │   │   ├── A47.fpkm_distribution.png
+│   │   │   ├── A48.fpkm_distribution.png
+│   │   │   ├── A49.fpkm_distribution.png
+│   │   │   ├── A52.fpkm_distribution.png
+│   │   │   ├── A55.fpkm_distribution.png
+│   │   │   ├── A56.fpkm_distribution.png
+│   │   │   ├── A67.fpkm_distribution.png
+│   │   │   ├── A6.fpkm_distribution.png
+│   │   │   ├── AC1.fpkm_distribution.png
+│   │   │   ├── AC2.fpkm_distribution.png
+│   │   │   ├── AC3.fpkm_distribution.png
+│   │   │   ├── AC4.fpkm_distribution.png
+│   │   │   ├── AC5.fpkm_distribution.png
+│   │   │   ├── AC6.fpkm_distribution.png
+│   │   │   ├── allsample.Upset.png
+│   │   │   ├── density.png
+│   │   │   ├── PCA.png
+│   │   │   ├── samples_correlation.png
+│   │   │   └── violin_plot.png
+│   │   ├── 3_DEG
+│   │   │   ├── all_cluster_plots.png
+│   │   │   ├── all.png
+│   │   │   ├── B_vs_AC_MA.png
+│   │   │   ├── B_vs_AC_Volcano.png
+│   │   │   ├── B_vs_C_MA.png
+│   │   │   ├── B_vs_C_Volcano.png
+│   │   │   ├── C_vs_AC_MA.png
+│   │   │   ├── C_vs_AC_Volcano.png
+│   │   │   ├── DEG_stat.png
+│   │   │   ├── DEG_UpSet.png
+│   │   │   ├── genomeCircos.png
+│   │   │   └── venn.png
+│   │   ├── 4_Target
+│   │   │   └── out.network.png
+│   │   └── 5_Enrichment
+│   │       └── Cis
+│   │           ├── B_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │           ├── B_vs_AC_GO_richfactor.png
+│   │           ├── B_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │           ├── B_vs_AC_KEGG_richfactor.png
+│   │           ├── B_vs_C_GO_enrichment_pvalue_barplot.png
+│   │           ├── B_vs_C_GO_richfactor.png
+│   │           ├── B_vs_C_KEGG_enrichment_pvalue_barplot.png
+│   │           ├── B_vs_C_KEGG_richfactor.png
+│   │           ├── C_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │           ├── C_vs_AC_GO_richfactor.png
+│   │           ├── C_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │           └── C_vs_AC_KEGG_richfactor.png
+│   ├── Mapped_Reads_Depth
+│   │   ├── A13.mapped_reads_depth.png
+│   │   ├── A16.mapped_reads_depth.png
+│   │   ├── A26.mapped_reads_depth.png
+│   │   ├── A27.mapped_reads_depth.png
+│   │   ├── A30.mapped_reads_depth.png
+│   │   ├── A39.mapped_reads_depth.png
+│   │   ├── A47.mapped_reads_depth.png
+│   │   ├── A48.mapped_reads_depth.png
+│   │   ├── A49.mapped_reads_depth.png
+│   │   ├── A52.mapped_reads_depth.png
+│   │   ├── A55.mapped_reads_depth.png
+│   │   ├── A56.mapped_reads_depth.png
+│   │   ├── A67.mapped_reads_depth.png
+│   │   ├── A6.mapped_reads_depth.png
+│   │   ├── AC1.mapped_reads_depth.png
+│   │   ├── AC2.mapped_reads_depth.png
+│   │   ├── AC3.mapped_reads_depth.png
+│   │   ├── AC4.mapped_reads_depth.png
+│   │   ├── AC5.mapped_reads_depth.png
+│   │   └── AC6.mapped_reads_depth.png
+│   ├── mRNA
+│   │   ├── 1_Expression
+│   │   │   ├── A13.fpkm_distribution.png
+│   │   │   ├── A16.fpkm_distribution.png
+│   │   │   ├── A26.fpkm_distribution.png
+│   │   │   ├── A27.fpkm_distribution.png
+│   │   │   ├── A30.fpkm_distribution.png
+│   │   │   ├── A39.fpkm_distribution.png
+│   │   │   ├── A47.fpkm_distribution.png
+│   │   │   ├── A48.fpkm_distribution.png
+│   │   │   ├── A49.fpkm_distribution.png
+│   │   │   ├── A52.fpkm_distribution.png
+│   │   │   ├── A55.fpkm_distribution.png
+│   │   │   ├── A56.fpkm_distribution.png
+│   │   │   ├── A67.fpkm_distribution.png
+│   │   │   ├── A6.fpkm_distribution.png
+│   │   │   ├── AC1.fpkm_distribution.png
+│   │   │   ├── AC2.fpkm_distribution.png
+│   │   │   ├── AC3.fpkm_distribution.png
+│   │   │   ├── AC4.fpkm_distribution.png
+│   │   │   ├── AC5.fpkm_distribution.png
+│   │   │   ├── AC6.fpkm_distribution.png
+│   │   │   ├── allsample.UpSet.png
+│   │   │   ├── Density.png
+│   │   │   ├── PCA.png
+│   │   │   ├── samples_correlation.png
+│   │   │   └── violin_plot.png
+│   │   ├── 2_DEG
+│   │   │   ├── all_cluster_plots.png
+│   │   │   ├── all.png
+│   │   │   ├── B_vs_AC_MA.png
+│   │   │   ├── B_vs_AC_Volcano.png
+│   │   │   ├── B_vs_C_MA.png
+│   │   │   ├── B_vs_C_Volcano.png
+│   │   │   ├── C_vs_AC_MA.png
+│   │   │   ├── C_vs_AC_Volcano.png
+│   │   │   ├── DEG_stat.png
+│   │   │   ├── DEG_UpSet.png
+│   │   │   ├── genomeCircos.png
+│   │   │   └── venn.png
+│   │   ├── 3_Enrichment
+│   │   │   ├── B_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── B_vs_AC_GO_richfactor.png
+│   │   │   ├── B_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── B_vs_AC_KEGG_richfactor.png
+│   │   │   ├── B_vs_C_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── B_vs_C_GO_richfactor.png
+│   │   │   ├── B_vs_C_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── B_vs_C_KEGG_richfactor.png
+│   │   │   ├── C_vs_AC_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── C_vs_AC_GO_richfactor.png
+│   │   │   ├── C_vs_AC_KEGG_enrichment_pvalue_barplot.png
+│   │   │   └── C_vs_AC_KEGG_richfactor.png
+│   │   ├── 4_Structure
+│   │   │   ├── A13_mutation.png
+│   │   │   ├── A16_mutation.png
+│   │   │   ├── A26_mutation.png
+│   │   │   ├── A27_mutation.png
+│   │   │   ├── A30_mutation.png
+│   │   │   ├── A39_mutation.png
+│   │   │   ├── A47_mutation.png
+│   │   │   ├── A48_mutation.png
+│   │   │   ├── A49_mutation.png
+│   │   │   ├── A52_mutation.png
+│   │   │   ├── A55_mutation.png
+│   │   │   ├── A56_mutation.png
+│   │   │   ├── A67_mutation.png
+│   │   │   ├── A6_mutation.png
+│   │   │   ├── AC1_mutation.png
+│   │   │   ├── AC2_mutation.png
+│   │   │   ├── AC3_mutation.png
+│   │   │   ├── AC4_mutation.png
+│   │   │   ├── AC5_mutation.png
+│   │   │   ├── AC6_mutation.png
+│   │   │   ├── Annotation.distribution.png
+│   │   │   ├── B_vs_AC.diffAsSummary.png
+│   │   │   ├── B_vs_C.diffAsSummary.png
+│   │   │   ├── C_vs_AC.diffAsSummary.png
+│   │   │   ├── funcElement.stat.png
+│   │   │   ├── Indel_Stat.png
+│   │   │   ├── newTranscriptClassCodeDistribution.png
+│   │   │   ├── Snp_Stat.png
+│   │   │   └── Ts_Tv_Stat.png
+│   │   ├── 5_TFs_family
+│   │   │   └── TF.count.png
+│   │   └── 7_PPI
+│   │       ├── B_vs_AC.PPI.png
+│   │       ├── B_vs_C.PPI.png
+│   │       └── C_vs_AC.PPI.png
+│   ├── Read_Distribution
+│   │   ├── A13.read_distribution.png
+│   │   ├── A16.read_distribution.png
+│   │   ├── A26.read_distribution.png
+│   │   ├── A27.read_distribution.png
+│   │   ├── A30.read_distribution.png
+│   │   ├── A39.read_distribution.png
+│   │   ├── A47.read_distribution.png
+│   │   ├── A48.read_distribution.png
+│   │   ├── A49.read_distribution.png
+│   │   ├── A52.read_distribution.png
+│   │   ├── A55.read_distribution.png
+│   │   ├── A56.read_distribution.png
+│   │   ├── A67.read_distribution.png
+│   │   ├── A6.read_distribution.png
+│   │   ├── AC1.read_distribution.png
+│   │   ├── AC2.read_distribution.png
+│   │   ├── AC3.read_distribution.png
+│   │   ├── AC4.read_distribution.png
+│   │   ├── AC5.read_distribution.png
+│   │   └── AC6.read_distribution.png
+│   └── Saturation
+│       ├── A13.saturation.png
+│       ├── A16.saturation.png
+│       ├── A26.saturation.png
+│       ├── A27.saturation.png
+│       ├── A30.saturation.png
+│       ├── A39.saturation.png
+│       ├── A47.saturation.png
+│       ├── A48.saturation.png
+│       ├── A49.saturation.png
+│       ├── A52.saturation.png
+│       ├── A55.saturation.png
+│       ├── A56.saturation.png
+│       ├── A67.saturation.png
+│       ├── A6.saturation.png
+│       ├── AC1.saturation.png
+│       ├── AC2.saturation.png
+│       ├── AC3.saturation.png
+│       ├── AC4.saturation.png
+│       ├── AC5.saturation.png
+│       └── AC6.saturation.png
+├── LncRNA_readme.pdf
+├── Ref_mRNA_readme.pdf
+├── report.html
+├── result
+│   ├── 02_FastQC
+│   │   ├── A13_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A13_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A16_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A16_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A26_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A26_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A27_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A27_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A30_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A30_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A39_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A39_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A47_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A47_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A48_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A48_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A49_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A49_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A52_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A52_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A55_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A55_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A56_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A56_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A67_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A67_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A6_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── A6_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC4_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC4_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC5_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC5_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── AC6_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   └── AC6_R2_fastqc
+│   │       ├── per_base_quality.png
+│   │       ├── per_base_sequence_content.png
+│   │       └── per_sequence_quality.png
+│   ├── 04_MapQC
+│   │   ├── genebody_coverage
+│   │   │   ├── A13.geneBodyCoverage.curves.pdf
+│   │   │   ├── A16.geneBodyCoverage.curves.pdf
+│   │   │   ├── A26.geneBodyCoverage.curves.pdf
+│   │   │   ├── A27.geneBodyCoverage.curves.pdf
+│   │   │   ├── A30.geneBodyCoverage.curves.pdf
+│   │   │   ├── A39.geneBodyCoverage.curves.pdf
+│   │   │   ├── A47.geneBodyCoverage.curves.pdf
+│   │   │   ├── A48.geneBodyCoverage.curves.pdf
+│   │   │   ├── A49.geneBodyCoverage.curves.pdf
+│   │   │   ├── A52.geneBodyCoverage.curves.pdf
+│   │   │   ├── A55.geneBodyCoverage.curves.pdf
+│   │   │   ├── A56.geneBodyCoverage.curves.pdf
+│   │   │   ├── A67.geneBodyCoverage.curves.pdf
+│   │   │   ├── A6.geneBodyCoverage.curves.pdf
+│   │   │   ├── AC1.geneBodyCoverage.curves.pdf
+│   │   │   ├── AC2.geneBodyCoverage.curves.pdf
+│   │   │   ├── AC3.geneBodyCoverage.curves.pdf
+│   │   │   ├── AC4.geneBodyCoverage.curves.pdf
+│   │   │   ├── AC5.geneBodyCoverage.curves.pdf
+│   │   │   └── AC6.geneBodyCoverage.curves.pdf
+│   │   ├── mappedReadsDepth
+│   │   │   ├── A13.mapped_reads_depth.pdf
+│   │   │   ├── A16.mapped_reads_depth.pdf
+│   │   │   ├── A26.mapped_reads_depth.pdf
+│   │   │   ├── A27.mapped_reads_depth.pdf
+│   │   │   ├── A30.mapped_reads_depth.pdf
+│   │   │   ├── A39.mapped_reads_depth.pdf
+│   │   │   ├── A47.mapped_reads_depth.pdf
+│   │   │   ├── A48.mapped_reads_depth.pdf
+│   │   │   ├── A49.mapped_reads_depth.pdf
+│   │   │   ├── A52.mapped_reads_depth.pdf
+│   │   │   ├── A55.mapped_reads_depth.pdf
+│   │   │   ├── A56.mapped_reads_depth.pdf
+│   │   │   ├── A67.mapped_reads_depth.pdf
+│   │   │   ├── A6.mapped_reads_depth.pdf
+│   │   │   ├── AC1.mapped_reads_depth.pdf
+│   │   │   ├── AC2.mapped_reads_depth.pdf
+│   │   │   ├── AC3.mapped_reads_depth.pdf
+│   │   │   ├── AC4.mapped_reads_depth.pdf
+│   │   │   ├── AC5.mapped_reads_depth.pdf
+│   │   │   └── AC6.mapped_reads_depth.pdf
+│   │   ├── read_distribution
+│   │   │   ├── A13.read_distribution.pdf
+│   │   │   ├── A16.read_distribution.pdf
+│   │   │   ├── A26.read_distribution.pdf
+│   │   │   ├── A27.read_distribution.pdf
+│   │   │   ├── A30.read_distribution.pdf
+│   │   │   ├── A39.read_distribution.pdf
+│   │   │   ├── A47.read_distribution.pdf
+│   │   │   ├── A48.read_distribution.pdf
+│   │   │   ├── A49.read_distribution.pdf
+│   │   │   ├── A52.read_distribution.pdf
+│   │   │   ├── A55.read_distribution.pdf
+│   │   │   ├── A56.read_distribution.pdf
+│   │   │   ├── A67.read_distribution.pdf
+│   │   │   ├── A6.read_distribution.pdf
+│   │   │   ├── AC1.read_distribution.pdf
+│   │   │   ├── AC2.read_distribution.pdf
+│   │   │   ├── AC3.read_distribution.pdf
+│   │   │   ├── AC4.read_distribution.pdf
+│   │   │   ├── AC5.read_distribution.pdf
+│   │   │   └── AC6.read_distribution.pdf
+│   │   └── RPKM_saturation
+│   │       ├── A13.saturation.pdf
+│   │       ├── A16.saturation.pdf
+│   │       ├── A26.saturation.pdf
+│   │       ├── A27.saturation.pdf
+│   │       ├── A30.saturation.pdf
+│   │       ├── A39.saturation.pdf
+│   │       ├── A47.saturation.pdf
+│   │       ├── A48.saturation.pdf
+│   │       ├── A49.saturation.pdf
+│   │       ├── A52.saturation.pdf
+│   │       ├── A55.saturation.pdf
+│   │       ├── A56.saturation.pdf
+│   │       ├── A67.saturation.pdf
+│   │       ├── A6.saturation.pdf
+│   │       ├── AC1.saturation.pdf
+│   │       ├── AC2.saturation.pdf
+│   │       ├── AC3.saturation.pdf
+│   │       ├── AC4.saturation.pdf
+│   │       ├── AC5.saturation.pdf
+│   │       └── AC6.saturation.pdf
+│   ├── CircRNA
+│   │   ├── 1_CircRNA_Prediction
+│   │   │   ├── circ_candidates.bed
+│   │   │   ├── circRNA.bed
+│   │   │   ├── circRNA_chromosome.pdf
+│   │   │   ├── circRNA.fa
+│   │   │   ├── circRNA.gtf
+│   │   │   ├── circRNA.info
+│   │   │   ├── circRNA.Length.pdf
+│   │   │   └── circRNA_type.pdf
+│   │   ├── 2_Expression
+│   │   │   ├── A13.TPM_distribution.pdf
+│   │   │   ├── A16.TPM_distribution.pdf
+│   │   │   ├── A26.TPM_distribution.pdf
+│   │   │   ├── A27.TPM_distribution.pdf
+│   │   │   ├── A30.TPM_distribution.pdf
+│   │   │   ├── A39.TPM_distribution.pdf
+│   │   │   ├── A47.TPM_distribution.pdf
+│   │   │   ├── A48.TPM_distribution.pdf
+│   │   │   ├── A49.TPM_distribution.pdf
+│   │   │   ├── A52.TPM_distribution.pdf
+│   │   │   ├── A55.TPM_distribution.pdf
+│   │   │   ├── A56.TPM_distribution.pdf
+│   │   │   ├── A67.TPM_distribution.pdf
+│   │   │   ├── A6.TPM_distribution.pdf
+│   │   │   ├── AC1.TPM_distribution.pdf
+│   │   │   ├── AC2.TPM_distribution.pdf
+│   │   │   ├── AC3.TPM_distribution.pdf
+│   │   │   ├── AC4.TPM_distribution.pdf
+│   │   │   ├── AC5.TPM_distribution.pdf
+│   │   │   ├── AC6.TPM_distribution.pdf
+│   │   │   ├── allsample.UpSet.pdf
+│   │   │   ├── density.pdf
+│   │   │   ├── Expression.xlsx
+│   │   │   ├── PCA.pdf
+│   │   │   ├── PCA.xlsx
+│   │   │   ├── samples_correlation.pdf
+│   │   │   ├── samples_correlation.xlsx
+│   │   │   └── violin_plot.pdf
+│   │   ├── 3_DEG
+│   │   │   ├── DESeq
+│   │   │   │   ├── B_vs_AC
+│   │   │   │   │   ├── B_vs_AC.CircRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── B_vs_AC.CircRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── B_vs_AC.CircRNA.DESeq.xlsx
+│   │   │   │   ├── B_vs_C
+│   │   │   │   │   ├── B_vs_C.CircRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── B_vs_C.CircRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── B_vs_C.CircRNA.DESeq.xlsx
+│   │   │   │   ├── C_vs_AC
+│   │   │   │   │   ├── C_vs_AC.CircRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── C_vs_AC.CircRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── C_vs_AC.CircRNA.DESeq.xlsx
+│   │   │   │   ├── DEG_stat.pdf
+│   │   │   │   └── DEG_stat.xlsx
+│   │   │   ├── genomeCircos
+│   │   │   │   └── genomeCircos.pdf
+│   │   │   ├── Heatmap
+│   │   │   │   ├── ALL.heatmap.xlsx
+│   │   │   │   ├── ALL.pdf
+│   │   │   │   ├── B_vs_AC.heatmap.xlsx
+│   │   │   │   ├── B_vs_AC.pdf
+│   │   │   │   ├── B_vs_C.heatmap.xlsx
+│   │   │   │   ├── B_vs_C.pdf
+│   │   │   │   ├── C_vs_AC.heatmap.xlsx
+│   │   │   │   └── C_vs_AC.pdf
+│   │   │   ├── trend
+│   │   │   │   ├── ALL_cluster_plots.pdf
+│   │   │   │   └── ALL_cluster.xlsx
+│   │   │   ├── Venn
+│   │   │   │   ├── DEG_UpSet.pdf
+│   │   │   │   └── diff_gene_of_all_groups.xlsx
+│   │   │   └── V_MA
+│   │   │       ├── B_vs_AC.MA.pdf
+│   │   │       ├── B_vs_AC.Volcano.pdf
+│   │   │       ├── B_vs_C.MA.pdf
+│   │   │       ├── B_vs_C.Volcano.pdf
+│   │   │       ├── C_vs_AC.MA.pdf
+│   │   │       └── C_vs_AC.Volcano.pdf
+│   │   ├── 4_Enrichment
+│   │   │   ├── B_vs_AC
+│   │   │   │   ├── gene.xlsx
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── B_vs_C
+│   │   │   │   ├── gene.xlsx
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   └── C_vs_AC
+│   │   │       ├── gene.xlsx
+│   │   │       ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │       ├── GO_enrichment.xlsx
+│   │   │       ├── GO.richfactor.pdf
+│   │   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │       ├── KEGG_enrichment.xlsx
+│   │   │       ├── KEGG.richfactor.pdf
+│   │   │       ├── topGO_BP_top10.pdf
+│   │   │       ├── topGO_CC_top10.pdf
+│   │   │       └── topGO_MF_top10.pdf
+│   │   ├── 5_miRNA_CircRNA
+│   │   │   └── miRNA_target.txt.gz
+│   │   └── Anchors_Map
+│   │       └── Bowtie2_RNASeq_Map.xlsx
+│   ├── LncRNA
+│   │   ├── 1_Novel_LncRNA
+│   │   │   ├── CNCI.xlsx
+│   │   │   ├── coding_potential.summary.xlsx
+│   │   │   ├── lncRNA.fasta
+│   │   │   ├── lncRNA.gtf
+│   │   │   ├── LncRNA_mRNA_compare
+│   │   │   │   ├── exonNum.pdf
+│   │   │   │   ├── transLen.pdf
+│   │   │   │   └── transNum.pdf
+│   │   │   ├── novel_lncRNA.gtf
+│   │   │   ├── pfam.xlsx
+│   │   │   ├── PLEK.xlsx
+│   │   │   ├── potential_lncRNA.filter_stat.xlsx
+│   │   │   └── venn.pdf
+│   │   ├── 2_Expression
+│   │   │   ├── A13.fpkm_distribution.pdf
+│   │   │   ├── A16.fpkm_distribution.pdf
+│   │   │   ├── A26.fpkm_distribution.pdf
+│   │   │   ├── A27.fpkm_distribution.pdf
+│   │   │   ├── A30.fpkm_distribution.pdf
+│   │   │   ├── A39.fpkm_distribution.pdf
+│   │   │   ├── A47.fpkm_distribution.pdf
+│   │   │   ├── A48.fpkm_distribution.pdf
+│   │   │   ├── A49.fpkm_distribution.pdf
+│   │   │   ├── A52.fpkm_distribution.pdf
+│   │   │   ├── A55.fpkm_distribution.pdf
+│   │   │   ├── A56.fpkm_distribution.pdf
+│   │   │   ├── A67.fpkm_distribution.pdf
+│   │   │   ├── A6.fpkm_distribution.pdf
+│   │   │   ├── AC1.fpkm_distribution.pdf
+│   │   │   ├── AC2.fpkm_distribution.pdf
+│   │   │   ├── AC3.fpkm_distribution.pdf
+│   │   │   ├── AC4.fpkm_distribution.pdf
+│   │   │   ├── AC5.fpkm_distribution.pdf
+│   │   │   ├── AC6.fpkm_distribution.pdf
+│   │   │   ├── allsample.UpSet.pdf
+│   │   │   ├── density.pdf
+│   │   │   ├── PCA.pdf
+│   │   │   ├── PCA.xlsx
+│   │   │   ├── samples_correlation.pdf
+│   │   │   ├── samples_correlation.xlsx
+│   │   │   └── violin_plot.pdf
+│   │   ├── 3_DEG
+│   │   │   ├── DESeq
+│   │   │   │   ├── B_vs_AC
+│   │   │   │   │   ├── B_vs_AC.lncRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── B_vs_AC.lncRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── B_vs_AC.lncRNA.DESeq.xlsx
+│   │   │   │   ├── B_vs_C
+│   │   │   │   │   ├── B_vs_C.lncRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── B_vs_C.lncRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── B_vs_C.lncRNA.DESeq.xlsx
+│   │   │   │   ├── C_vs_AC
+│   │   │   │   │   ├── C_vs_AC.lncRNA.DESeq.Down.xlsx
+│   │   │   │   │   ├── C_vs_AC.lncRNA.DESeq.Up.xlsx
+│   │   │   │   │   └── C_vs_AC.lncRNA.DESeq.xlsx
+│   │   │   │   ├── DEG_stat.pdf
+│   │   │   │   └── DEG_stat.xlsx
+│   │   │   ├── genomeCircos
+│   │   │   │   └── genomeCircos.pdf
+│   │   │   ├── Heatmap
+│   │   │   │   ├── all.heatmap.xlsx
+│   │   │   │   ├── all.pdf
+│   │   │   │   ├── B_vs_AC.heatmap.xlsx
+│   │   │   │   ├── B_vs_AC.pdf
+│   │   │   │   ├── B_vs_C.heatmap.xlsx
+│   │   │   │   ├── B_vs_C.pdf
+│   │   │   │   ├── C_vs_AC.heatmap.xlsx
+│   │   │   │   └── C_vs_AC.pdf
+│   │   │   ├── trend
+│   │   │   │   ├── all_cluster_plots.pdf
+│   │   │   │   └── all_cluster.xlsx
+│   │   │   ├── Venn
+│   │   │   │   ├── DEG_UpSet.pdf
+│   │   │   │   ├── diff_gene_of_all_groups.xlsx
+│   │   │   │   └── venn.pdf
+│   │   │   └── V_MA
+│   │   │       ├── B_vs_AC.MA.pdf
+│   │   │       ├── B_vs_AC.Volcano.pdf
+│   │   │       ├── B_vs_C.MA.pdf
+│   │   │       ├── B_vs_C.Volcano.pdf
+│   │   │       ├── C_vs_AC.MA.pdf
+│   │   │       └── C_vs_AC.Volcano.pdf
+│   │   ├── 4_LncRNA_mRNA_Target_Prediction
+│   │   │   ├── Cis
+│   │   │   │   ├── B_vs_AC.attributes.txt
+│   │   │   │   ├── B_vs_AC.attributes.xlsx
+│   │   │   │   ├── B_vs_AC.network.pdf
+│   │   │   │   ├── B_vs_AC.network.txt
+│   │   │   │   ├── B_vs_AC.network.xlsx
+│   │   │   │   ├── B_vs_C.attributes.txt
+│   │   │   │   ├── B_vs_C.attributes.xlsx
+│   │   │   │   ├── B_vs_C.network.pdf
+│   │   │   │   ├── B_vs_C.network.txt
+│   │   │   │   ├── B_vs_C.network.xlsx
+│   │   │   │   ├── cis_target.xlsx
+│   │   │   │   ├── C_vs_AC.attributes.txt
+│   │   │   │   ├── C_vs_AC.attributes.xlsx
+│   │   │   │   ├── C_vs_AC.network.pdf
+│   │   │   │   ├── C_vs_AC.network.txt
+│   │   │   │   └── C_vs_AC.network.xlsx
+│   │   │   └── Trans
+│   │   │       ├── B_vs_AC.attributes.txt
+│   │   │       ├── B_vs_AC.attributes.xlsx
+│   │   │       ├── B_vs_AC.network.txt
+│   │   │       ├── B_vs_AC.network.xlsx
+│   │   │       ├── B_vs_C.attributes.txt
+│   │   │       ├── B_vs_C.attributes.xlsx
+│   │   │       ├── B_vs_C.network.txt
+│   │   │       ├── B_vs_C.network.xlsx
+│   │   │       ├── C_vs_AC.attributes.txt
+│   │   │       ├── C_vs_AC.attributes.xlsx
+│   │   │       ├── C_vs_AC.network.txt
+│   │   │       ├── C_vs_AC.network.xlsx
+│   │   │       └── trans_target.xlsx
+│   │   ├── 5_Enrichment
+│   │   │   ├── Cis
+│   │   │   │   ├── B_vs_AC
+│   │   │   │   │   ├── gene.xlsx
+│   │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   │   ├── B_vs_C
+│   │   │   │   │   ├── gene.xlsx
+│   │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   │   └── C_vs_AC
+│   │   │   │       ├── gene.xlsx
+│   │   │   │       ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │       ├── GO_enrichment.xlsx
+│   │   │   │       ├── GO.richfactor.pdf
+│   │   │   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │       ├── KEGG_enrichment.xlsx
+│   │   │   │       ├── KEGG.richfactor.pdf
+│   │   │   │       ├── topGO_BP_top10.pdf
+│   │   │   │       ├── topGO_CC_top10.pdf
+│   │   │   │       └── topGO_MF_top10.pdf
+│   │   │   └── Trans
+│   │   │       ├── B_vs_AC
+│   │   │       │   └── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │       ├── B_vs_C
+│   │   │       │   └── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │       └── C_vs_AC
+│   │   │           └── KEGG_enrichment_pvalue_barplot.pdf
+│   │   └── 6_miRNA_LncRNA
+│   │       └── mirna_target.xlsx
+│   └── mRNA
+│       ├── 1_Expression
+│       │   ├── A13.fpkm_distribution.pdf
+│       │   ├── A16.fpkm_distribution.pdf
+│       │   ├── A26.fpkm_distribution.pdf
+│       │   ├── A27.fpkm_distribution.pdf
+│       │   ├── A30.fpkm_distribution.pdf
+│       │   ├── A39.fpkm_distribution.pdf
+│       │   ├── A47.fpkm_distribution.pdf
+│       │   ├── A48.fpkm_distribution.pdf
+│       │   ├── A49.fpkm_distribution.pdf
+│       │   ├── A52.fpkm_distribution.pdf
+│       │   ├── A55.fpkm_distribution.pdf
+│       │   ├── A56.fpkm_distribution.pdf
+│       │   ├── A67.fpkm_distribution.pdf
+│       │   ├── A6.fpkm_distribution.pdf
+│       │   ├── AC1.fpkm_distribution.pdf
+│       │   ├── AC2.fpkm_distribution.pdf
+│       │   ├── AC3.fpkm_distribution.pdf
+│       │   ├── AC4.fpkm_distribution.pdf
+│       │   ├── AC5.fpkm_distribution.pdf
+│       │   ├── AC6.fpkm_distribution.pdf
+│       │   ├── allsample.UpSet.pdf
+│       │   ├── density.pdf
+│       │   ├── expression.rangecount.xlsx
+│       │   ├── Expression.xlsx
+│       │   ├── geneBiotype.stat.xlsx
+│       │   ├── PCA.pdf
+│       │   ├── PCA.xlsx
+│       │   ├── samples_correlation.pdf
+│       │   ├── samples_correlation.xlsx
+│       │   └── violin_plot.pdf
+│       ├── 2_DEG
+│       │   ├── DESeq
+│       │   │   ├── B_vs_AC
+│       │   │   │   ├── B_vs_AC.DESeq.Down.xlsx
+│       │   │   │   ├── B_vs_AC.DESeq.Up.xlsx
+│       │   │   │   └── B_vs_AC.DESeq.xlsx
+│       │   │   ├── B_vs_C
+│       │   │   │   ├── B_vs_C.DESeq.Down.xlsx
+│       │   │   │   ├── B_vs_C.DESeq.Up.xlsx
+│       │   │   │   └── B_vs_C.DESeq.xlsx
+│       │   │   ├── C_vs_AC
+│       │   │   │   ├── C_vs_AC.DESeq.Down.xlsx
+│       │   │   │   ├── C_vs_AC.DESeq.Up.xlsx
+│       │   │   │   └── C_vs_AC.DESeq.xlsx
+│       │   │   ├── DEG_stat.pdf
+│       │   │   └── DEG_stat.xlsx
+│       │   ├── genomeCircos
+│       │   │   └── genomeCircos.pdf
+│       │   ├── Heatmap
+│       │   │   ├── all.heatmap.xlsx
+│       │   │   ├── all.pdf
+│       │   │   ├── B_vs_AC.heatmap.xlsx
+│       │   │   ├── B_vs_AC.pdf
+│       │   │   ├── B_vs_C.heatmap.xlsx
+│       │   │   ├── B_vs_C.pdf
+│       │   │   ├── C_vs_AC.heatmap.xlsx
+│       │   │   └── C_vs_AC.pdf
+│       │   ├── trend
+│       │   │   ├── all_cluster_plots.pdf
+│       │   │   └── all_cluster.xlsx
+│       │   ├── Venn
+│       │   │   ├── DEG_UpSet.pdf
+│       │   │   ├── diff_gene_of_all_groups.xlsx
+│       │   │   └── venn.pdf
+│       │   └── V_MA
+│       │       ├── B_vs_AC.MA.pdf
+│       │       ├── B_vs_AC.Volcano.pdf
+│       │       ├── B_vs_C.MA.pdf
+│       │       ├── B_vs_C.Volcano.pdf
+│       │       ├── C_vs_AC.MA.pdf
+│       │       └── C_vs_AC.Volcano.pdf
+│       ├── 3_Enrichment
+│       │   ├── B_vs_AC
+│       │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│       │   │   ├── GO_enrichment.xlsx
+│       │   │   ├── GO.richfactor.pdf
+│       │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│       │   │   ├── KEGG_enrichment.xlsx
+│       │   │   ├── KEGG.richfactor.pdf
+│       │   │   ├── topGO_BP_top10.pdf
+│       │   │   ├── topGO_CC_top10.pdf
+│       │   │   └── topGO_MF_top10.pdf
+│       │   ├── B_vs_C
+│       │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│       │   │   ├── GO_enrichment.xlsx
+│       │   │   ├── GO.richfactor.pdf
+│       │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│       │   │   ├── KEGG_enrichment.xlsx
+│       │   │   ├── KEGG.richfactor.pdf
+│       │   │   ├── topGO_BP_top10.pdf
+│       │   │   ├── topGO_CC_top10.pdf
+│       │   │   └── topGO_MF_top10.pdf
+│       │   └── C_vs_AC
+│       │       ├── GO_enrichment_pvalue_barplot.pdf
+│       │       ├── GO_enrichment.xlsx
+│       │       ├── GO.richfactor.pdf
+│       │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│       │       ├── KEGG_enrichment.xlsx
+│       │       ├── KEGG.richfactor.pdf
+│       │       ├── topGO_BP_top10.pdf
+│       │       ├── topGO_CC_top10.pdf
+│       │       └── topGO_MF_top10.pdf
+│       ├── 4_Structure
+│       │   ├── diffAS
+│       │   │   ├── B_vs_AC
+│       │   │   │   ├── A3SS.xlsx
+│       │   │   │   ├── A5SS.xlsx
+│       │   │   │   ├── diffAsSummary.pdf
+│       │   │   │   ├── MXE.xlsx
+│       │   │   │   ├── RI.xlsx
+│       │   │   │   └── SE.xlsx
+│       │   │   ├── B_vs_C
+│       │   │   │   ├── A3SS.xlsx
+│       │   │   │   ├── A5SS.xlsx
+│       │   │   │   ├── diffAsSummary.pdf
+│       │   │   │   ├── MXE.xlsx
+│       │   │   │   ├── RI.xlsx
+│       │   │   │   └── SE.xlsx
+│       │   │   └── C_vs_AC
+│       │   │       ├── A3SS.xlsx
+│       │   │       ├── A5SS.xlsx
+│       │   │       ├── diffAsSummary.pdf
+│       │   │       ├── MXE.xlsx
+│       │   │       ├── RI.xlsx
+│       │   │       └── SE.xlsx
+│       │   ├── New_Transcript
+│       │   │   ├── annotation.summary.xlsx
+│       │   │   ├── newTranscript.Annotation.xlsx
+│       │   │   ├── newTranscriptClassCodeDistribution.pdf
+│       │   │   ├── newTranscript.fasta
+│       │   │   └── newTranscript.gtf
+│       │   ├── SNP
+│       │   │   ├── A13_mutation.pdf
+│       │   │   ├── A16_mutation.pdf
+│       │   │   ├── A26_mutation.pdf
+│       │   │   ├── A27_mutation.pdf
+│       │   │   ├── A30_mutation.pdf
+│       │   │   ├── A39_mutation.pdf
+│       │   │   ├── A47_mutation.pdf
+│       │   │   ├── A48_mutation.pdf
+│       │   │   ├── A49_mutation.pdf
+│       │   │   ├── A52_mutation.pdf
+│       │   │   ├── A55_mutation.pdf
+│       │   │   ├── A56_mutation.pdf
+│       │   │   ├── A67_mutation.pdf
+│       │   │   ├── A6_mutation.pdf
+│       │   │   ├── AC1_mutation.pdf
+│       │   │   ├── AC2_mutation.pdf
+│       │   │   ├── AC3_mutation.pdf
+│       │   │   ├── AC4_mutation.pdf
+│       │   │   ├── AC5_mutation.pdf
+│       │   │   ├── AC6_mutation.pdf
+│       │   │   ├── funcElement.stat.pdf
+│       │   │   ├── Indel_Stat.pdf
+│       │   │   ├── indel.xlsx
+│       │   │   ├── result.stat.xlsx
+│       │   │   ├── Snp_Stat.pdf
+│       │   │   ├── snp.xlsx
+│       │   │   └── Ts_Tv_Stat.pdf
+│       │   ├── Transcript
+│       │   │   ├── A13.gtf
+│       │   │   ├── A16.gtf
+│       │   │   ├── A26.gtf
+│       │   │   ├── A27.gtf
+│       │   │   ├── A30.gtf
+│       │   │   ├── A39.gtf
+│       │   │   ├── A47.gtf
+│       │   │   ├── A48.gtf
+│       │   │   ├── A49.gtf
+│       │   │   ├── A52.gtf
+│       │   │   ├── A55.gtf
+│       │   │   ├── A56.gtf
+│       │   │   ├── A67.gtf
+│       │   │   ├── A6.gtf
+│       │   │   ├── AC1.gtf
+│       │   │   ├── AC2.gtf
+│       │   │   ├── AC3.gtf
+│       │   │   ├── AC4.gtf
+│       │   │   ├── AC5.gtf
+│       │   │   └── AC6.gtf
+│       │   └── UTR
+│       │       └── UTR_result.xlsx
+│       ├── 5_TFs_family
+│       │   ├── TF.count.pdf
+│       │   ├── TF.detail.xlsx
+│       │   └── TF.family.count.xlsx
+│       ├── 6_Exon_diff
+│       │   ├── B_vs_AC
+│       │   │   ├── B_vs_AC.DEXSeq.padj_0.05.txt
+│       │   │   ├── B_vs_AC.DEXSeqResults.txt
+│       │   │   └── plot.tar
+│       │   ├── B_vs_C
+│       │   │   ├── B_vs_C.DEXSeq.padj_0.05.txt
+│       │   │   ├── B_vs_C.DEXSeqResults.txt
+│       │   │   └── plot.tar
+│       │   └── C_vs_AC
+│       │       ├── C_vs_AC.DEXSeq.padj_0.05.txt
+│       │       ├── C_vs_AC.DEXSeqResults.txt
+│       │       └── plot.tar
+│       └── 7_PPI
+│           ├── B_vs_AC.attributes.txt
+│           ├── B_vs_AC.attributes.xlsx
+│           ├── B_vs_AC.network.txt
+│           ├── B_vs_AC.network.xlsx
+│           ├── B_vs_AC.PPI.pdf
+│           ├── B_vs_C.attributes.txt
+│           ├── B_vs_C.attributes.xlsx
+│           ├── B_vs_C.network.txt
+│           ├── B_vs_C.network.xlsx
+│           ├── B_vs_C.PPI.pdf
+│           ├── C_vs_AC.attributes.txt
+│           ├── C_vs_AC.attributes.xlsx
+│           ├── C_vs_AC.network.txt
+│           ├── C_vs_AC.network.xlsx
+│           └── C_vs_AC.PPI.pdf
+├── static
+│   ├── css
+│   │   ├── bootstrap.min.css
+│   │   └── report.css
+│   ├── fonts
+│   │   ├── glyphicons-halflings-regular.eot
+│   │   ├── glyphicons-halflings-regular.svg
+│   │   ├── glyphicons-halflings-regular.ttf
+│   │   ├── glyphicons-halflings-regular.woff
+│   │   └── glyphicons-halflings-regular.woff2
+│   ├── icon
+│   │   ├── 2Dplot_1.jpg
+│   │   ├── 2Dplot_2.png
+│   │   ├── AS_type.jpg
+│   │   ├── boxplot_exam.png
+│   │   ├── CircRNA_library.png
+│   │   ├── circRNA.png
+│   │   ├── DAG_exam.png
+│   │   ├── diffExon.png
+│   │   ├── Exon_MA.PNG
+│   │   ├── htseq.png
+│   │   ├── KO_exam.png
+│   │   ├── LncRNA_library.png
+│   │   ├── logo.png
+│   │   ├── mRNA_library.png
+│   │   ├── page_bg.jpg
+│   │   ├── phred_range.png
+│   │   ├── sam_format.jpg
+│   │   ├── total_analysisflow.png
+│   │   ├── 图片1.png
+│   │   ├── 图片20.png
+│   │   ├── 图片2.png
+│   │   ├── 图片5.png
+│   │   └── 未标题-1.png
+│   └── js
+│       ├── base.js
+│       ├── bootstrap.min.js
+│       ├── jquery-3.1.0.min.js
+│       ├── tables.js
+│       └── tables.js.bak
+└── 全转录组报告.pdf
+
+154 directories, 924 files

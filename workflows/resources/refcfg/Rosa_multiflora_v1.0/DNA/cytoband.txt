@@ -1,0 +1,16 @@
+Chr01	0	3238542	start	gpos25
+Chr01	3238542	64770848	end	stalk
+Chr00	0	2620242	start	gpos25
+Chr00	2620242	52404850	end	stalk
+Chr03	0	2342181	start	gpos25
+Chr03	2342181	46843630	end	stalk
+Chr02	0	3756465	start	gpos25
+Chr02	3756465	75129302	end	stalk
+Chr05	0	4294283	start	gpos25
+Chr05	4294283	85885663	end	stalk
+Chr04	0	2950236	start	gpos25
+Chr04	2950236	59004735	end	stalk
+Chr07	0	3354086	start	gpos25
+Chr07	3354086	67081725	end	stalk
+Chr06	0	3369760	start	gpos25
+Chr06	3369760	67395200	end	stalk

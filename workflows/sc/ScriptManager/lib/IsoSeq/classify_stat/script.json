@@ -1,0 +1,28 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "plot percent of flnc, flc, nfl, filtered reads in classify step of IsoSeq pretreat.", 
+        "name": "classify_stat", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+            "IsoSeq pretreat", 
+            "plot", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

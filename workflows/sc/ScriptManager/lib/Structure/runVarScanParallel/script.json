@@ -1,0 +1,43 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {
+	    "Tools-splitBam":"*"
+	}, 
+        "description": "split bam into sereral files and run varscan in parallel.", 
+        "name": "runVarScanParallel", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"VarScan": "/PERSONALBIO/Work/Transcriptome/Datum/local/bin/VarScan.v2.3.7.jar",
+		"samtools":"samtools"
+	    }, 
+            "240": {
+		"VarScan": "",
+		"samtools":"samtools"
+	    }, 
+            "yz1": {
+                "VarScan": "/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+                "samtools":"samtools"
+	    }, 
+            "yz2": {
+		"VarScan": "/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+		"samtools":"samtools"
+	    },
+            "yz3": {
+                "VarScan": "/Business/psn_company/t01/public/software//VarScan.v2.3.7.jar",
+                "samtools":"samtools"
+            }
+
+        }, 
+        "provider": "lixl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "NGS",
+	    "TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

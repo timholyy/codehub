@@ -1,0 +1,4 @@
+Control_vs_Treat	Up_regulated	Down_regulated	Total
+con_sal_vs_con_ful	18	24	42
+con_sal_vs_SD_sal	31	27	58
+SD_sal_vs_SD_ful	15	31	46

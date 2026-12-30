@@ -1,0 +1,189 @@
+// BLAST2GO Properties File Version 2.7.1 - 04.03.2014 - Valencia
+Blast2go.version=2.7.1
+Blast2go.TempFolder=
+
+// General Settings
+MainGui.consoleBuffer=50000
+MainGui.autosave=false
+MainGui.autosave.minutes=60
+InterProScan.secondstowait=60
+InterProScan.paralleljobs=10
+Blast2go.textes=blast2go.text
+User.Information.Request=true
+User.Email=
+
+// Http Proxy Settings
+Http.Proxy.direct=false
+Socks.Proxy.usage=false
+Socks.Proxy.host=
+Socks.Proxy.port=
+Socks.Proxy.user=
+Socks.Proxy.passwd=
+Non.Proxy.hosts=localhost
+
+// GO and B2G Data Access Basic
+Dbacces.dbname=b2gdb
+Dbacces.dbhost=192.168.1.196
+Dbacces.dbuser=guest
+Dbacces.dbpasswd=guest
+Dbacces.public.dbname=b2gdb
+// Access Type: 1=public, 2=own, 3=pro
+Dbacces.type=1
+Dbacces.chooseServerAutomatically=true
+
+// B2G Data Access Pro
+Webservice.active=false
+Webservice.url=http://ws2.biobam.com/b2gws_axis2
+Dbacces.active.profile=
+
+// User Pathes
+MainGui.Workspace=/home/gaoxp/Shengli/bin/bin/tools/tmp/Blast_nr/tp.txt
+MainGui.Favorites=/home/gaoxp/Shengli/RNASeq_RNASeq_Megalobrama_amblycephala_201311018/Annotation/NR/blast2go_20140131_1309.dat,/home/gaoxp/Shengli/RNASeq_Carassius_auratus_201311013/Annotation/NR/blast2go_20140210_1401.dat,/home/gaoxp/Shengli/RNASeq_Plant_201311024/lvzao/Annotation/NR/blast2go_20140214_0901.dat,/home/gaoxp/Shengli/RNASeq_Duck_201308012/Annotation/NR/blast2go_20140225_1140.dat,/storage/Working_dir/temp/geng_tmp/Eriocheir_201306008/Project_MB_MA/Blast/blast2go_20140310_1232.dat,/storage/Working_dir/temp/geng_tmp/Eriocheir_201306008/Project_Z5_MB/Blast/blast2go_20140310_1518.dat,/home/gaoxp/Shengli/RNASeq_Fish_201311004/Annotation/NR/blast2go_20140402_0935.dat,/home/gaoxp/Shengli/RNASeq_Kappaphycus_Eucheuma_201306001/Kappaphycus/Assembly/blast2go_20140411_1604.dat,
+
+// Additional data files
+EC.mapping.file=
+EC.mapping.file.url=http://www.geneontology.org/external2go/ec2go
+EnzClass.mapping.file.url=ftp://ftp.expasy.org/databases/enzyme/release/enzclass.txt
+BioMart.URL=http://www.ensembl.org/biomart/martservice
+GO.taxa.triggers.file.url=ftp://ftp.geneontology.org/pub/go/quality_control/annotation_checks/taxon_checks/taxon_go_triggers.obo
+GO.taxa.union.file.url=ftp://ftp.geneontology.org/pub/go/quality_control/annotation_checks/taxon_checks/taxon_union_terms.obo
+
+// Blast Configuration
+Blast.url=http://www.ncbi.nlm.nih.gov/blast/Blast.cgi
+Blast.urls=http://www.ncbi.nlm.nih.gov/blast/Blast.cgi,http://www.yourDomain.edu/PathToYour/wwwBlast/Blast.cgi
+Blast.blastdb=nr
+Blast.blastdbs=nr,swissprot,refseq_protein,pdb,mito,ecoli.aa,yeast.aa,drosoph,nt,est,est_human,est_mouse,est_others,GPIPE/9606/37.3/protein,GP/9606.9558/RefSeq_protein,Plants/Arabidopsis_thaliana_protein_sequences,Plants/Oryza_sativa_protein_sequences
+Blast.hitlist=20
+Blast.blastn_wordsize=28
+Blast.blast_wordsize=3
+Blast.expect=1.0E-6
+Blast.expects=10,5,1,0.1,1.0E-3,1.0E-6,1.0E-10,1.0E-15,1.0E-25,1.0E-50,1.0E-75,1.0E-100
+Blast.program=blastx
+Blast.programs=blastx,blastp,blastn,tblastx
+Blast.modo=QBlast-NCBI
+// Possible modes: QBlast-NCBI,WWW-Blast
+Blast.modos=QBlast-NCBI,WWW-Blast,Remote NCBI Blast
+Blast.xmlsave=true
+// minimum length of a hsp to be included
+// used to remove the transfer of annotations from hits with very short HSPs (High-scoring Segment Pair)
+Blast.minhsplenght=1
+// Maximum string length of a query sequence
+Blast.maxSeqLength=8000
+// filter out blast hits that contain the above string
+Blast.hitDescFilter=
+// position of sequence description by "|" in blast (default=5)
+Blast.hitDescPosition=5
+// merge id and def blast xml tag to one (default=true)
+Blast.addIdtoDef=true
+// Blast Description Annotator
+Blast.bda=true
+Blast.lowCompFilter=true
+// Blast word size ((default: blastx/p = 3; blastn: 2-256)
+Blast.wordSize=3
+//Blast Description separator (default: |)
+Blast.separator=|
+
+// Annotation
+Annotation.goweight=5
+Annotation.cutoff=55
+Annotation.hsphitcoverage=0
+
+// Graph drawing settings
+MakeGraph.cutoffEvalue=1.0E-6
+MakeGraph.cutoffSim=15
+MakeGraph.cutoffHits=0
+MakeGraph.cutoffSeqs=0
+MakeGraph.singleColourMode=byAnnotScore
+MakeGraph.singleColourModes=byAnnotScore,byHitCount
+MakeGraph.combinedColourMode=byScore
+MakeGraph.combinedColourModes=byScore,bySeqCount,byDesc,nothing
+MakeGraph.nodeLimit=100000
+MakeGraph.score=0.6
+MakeGraph.nodescorefilter=0
+MakeGraph.nodepvaluefilter=0
+
+// Decides whether to use min or max distances between graph nodes
+Graph.distance.hash=max
+
+// Graph Chart Parameters
+Chart.nivel=4
+Chart.termnr=50
+
+// Various Fisher/GoSlim/View
+Fisher.maxresultnr=100
+GoSlim.goslimfiles=goslim_generic.obo,goslim_plant.obo,goslim_pir.obo,goslim_yeast.obo,goslim_goa.obo,goslim_tair.obo,goslim_candida.obo,goslim_pombe.obo
+View.goNames=true
+View.interproAcc=true
+View.goCategoriesColor=true
+View.showEnzDesc=false
+View.showSelected=false
+
+// GO Variables
+Ontology.root=all
+Ontology.biological_process=biological_process
+Ontology.molecular_function=molecular_function
+Ontology.cellular_component=cellular_component
+Ontology.obsoleteFunction=obsolete_function
+
+// Evidence Code Weights
+
+// Experimental Evidence Codes
+// Inferred from Direct Assay
+IDA=1.0
+// Inferred from Physical Interaction
+IPI=1.0
+// Inferred from Mutant Phenotype
+IMP=1.0
+// Inferred from Genetic Interaction
+IGI=1.0
+// Inferred from Expression Pattern
+IEP=1.0
+// Inferred from Experiment
+EXP=1.0
+
+
+// Computational Analysis Evidence Codes
+// Inferred from Sequence or Structural Similarity
+ISS=0.8
+// Inferred from Sequence Orthology
+ISO=0.8
+// Inferred from Sequence Alignment
+ISA=0.8
+// Inferred from Sequence Model
+ISM=0.8
+// Inferred from Genomic Context
+IGC=0.7
+
+// Inferred from Biological aspect of Ancestor
+IBA=0.8
+// Inferred from Biological aspect of Descendant
+IBD=0.8
+// Inferred from Key Residues
+IKR=0.8
+// Inferred from Rapid Divergence
+IRD=0.7
+// inferred from Reviewed Computational Analysis
+RCA=0.8
+
+//Author Statement Evidence Codes
+//Traceable Author Statement
+TAS=0.9
+// Non-traceable Author Statement
+NAS=0.8
+
+// Curator Statement Evidence Codes
+// Inferred by Curator
+IC=0.9
+// No biological Data available
+ND=0.5
+
+// Automatically-assigned Evidence Codes
+// Inferred from Electronic Annotation
+IEA=0.7
+
+// Obsolete Evidence Codes
+// Not Recorded
+NR=0.0
+
+// LookAndFeels: default, native, javax.swing.plaf.metal.MetalLookAndFeel, com.sun.java.swing.plaf.motif.MotifLookAndFeel, com.sun.java.swing.plaf.windows.WindowsLookAndFeel, com.sun.java.swing.plaf.gtk.GTKLookAndFeel
+Blast2go.lookandfeel=default

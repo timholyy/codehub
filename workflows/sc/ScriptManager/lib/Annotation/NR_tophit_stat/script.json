@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {}, 
+        "description": "stat evalue, identity and top 8 species of NR blast result, and plot", 
+        "name": "NR_tophit_stat", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "RNASeq", 
+            "IsoSeq", 
+            "De novo", 
+            "plot"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

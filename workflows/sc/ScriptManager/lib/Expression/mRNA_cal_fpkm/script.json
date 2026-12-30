@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "calculate mRNA fpkm.", 
+        "name": "mRNA_cal_fpkm", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

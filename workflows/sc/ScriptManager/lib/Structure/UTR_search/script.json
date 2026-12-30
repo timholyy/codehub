@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "search UTR region of transcripts from stringtie.", 
+        "name": "UTR_search", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

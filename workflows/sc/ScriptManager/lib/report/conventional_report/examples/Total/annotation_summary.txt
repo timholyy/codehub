@@ -1,0 +1,7 @@
+Database	Number	Percentage
+GO	18499	92.56
+KEGG	12587	62.98
+eggNOG	3428	17.15
+Gene ID	19888	99.51
+UniProtKB	19087	95.50
+Ensembl	19986	100.00

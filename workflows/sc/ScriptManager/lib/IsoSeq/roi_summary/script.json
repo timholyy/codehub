@@ -1,0 +1,39 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "summarize length, quality and number of passes of roi.", 
+        "name": "roi_summary", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "samtools": "samtools"
+            },
+            "yz3": {
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "IsoSeq pretreat", 
+            "plot", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

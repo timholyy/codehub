@@ -1,0 +1,22 @@
+#“=”前的勿动，“=”后的自定义修改，“=”前后的空格不影响
+#illumina 可选 Hiseq_PE150 / Miseq_PE250 / Miseq_PE300 / NovaSeq_PE150 / NovaSeq_PE250 等，仿着来
+#组装软件，最终使用的组装结果，SPAdes / A5-MiSeq 等，不想填就空着，单样本的时候最好填一下，多样本的时候各种组装软件都用过的时候可以空着
+#没有的项可不填
+
+#样本信息
+illumina = NovaSeq_PE150
+样品个数 = num
+linear = 
+组装软件 = 
+
+#项目信息
+项目编号 = MGid
+开题单号 = orderID 
+项目类型 = 病毒基因组
+分析类型 = 标准分析
+单位名称 = organization
+单位地址 = 
+课题组负责人 = 
+项目联系人 = contacts
+技术支持 = 王维洁
+制定日期 = date

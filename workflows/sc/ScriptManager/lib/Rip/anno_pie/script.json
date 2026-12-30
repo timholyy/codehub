@@ -1,0 +1,25 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "plot pie about peak locus element distribution.", 
+        "name": "anno_pie", 
+        "package": {
+	    "r":["ggplot2"]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+	    "NGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

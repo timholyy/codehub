@@ -1,0 +1,39 @@
+{
+  "plot_data": {
+    // 饼图部分 返回实际数值就行 不用计算百分比
+    "pie_plot": [
+      {
+        "name": "downstream",
+        "y": 20
+      },
+      {
+        "name": "exonic",
+        "y": 942
+      },
+      {
+        "name": "intergenic",
+        "y": 943
+      },
+      {
+        "name": "splicing",
+        "y": 944
+      }
+    ],
+    // 柱形图部分数据
+    "bar_plot": [
+      ["downstream", 20],
+      ["exonic", 942],
+      ["intergenic", 943],
+      ["splicing", 944]
+    ]
+  },
+  // 表格数据 来自funcElement.xls, 表格文件就不用生成了
+  "table_data": [
+    ["Type","Count","Percent(%)"],
+    ["downstream",1,0.03],
+    ["exonic",90,2.5],
+    ["intergenic",86,2.82],
+    ["splicing",20,3.82]
+  ]
+  
+}

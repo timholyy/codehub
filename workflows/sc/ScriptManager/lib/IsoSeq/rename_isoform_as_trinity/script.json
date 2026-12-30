@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "rename isoform id as gene id in trinity result.", 
+        "name": "rename_isoform_as_trinity", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

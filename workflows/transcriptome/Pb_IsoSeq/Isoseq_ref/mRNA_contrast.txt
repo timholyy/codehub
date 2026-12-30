@@ -1,0 +1,11 @@
+FE	MC
+FE	GS
+FE	TS
+FE	BS
+FE	SS
+Gill	Siphon
+Gill	Gland
+Gill	Foot
+Gill	Mant
+Gill	Blood
+Gill	Gonad

@@ -1,0 +1,25 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "use ChIPseeker to plot average profile on promoter.", 
+        "name": "peaks_AvgProf", 
+        "package": {
+	    "r":["optparse", "ChIPseeker", "GenomicFeatures", "ggplot2"]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+	    "NGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "change rpkm/fpkm to the format that upset plot accepts.", 
+        "name": "change_expression_matrix_to_upset", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS" 
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

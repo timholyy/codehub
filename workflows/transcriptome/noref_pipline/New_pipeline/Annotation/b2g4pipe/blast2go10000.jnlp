@@ -1,0 +1,139 @@
+<jnlp spec="1.0+" codebase="http://www.blast2go.com/webstart/" href="blast2go10000.jnlp">
+<information>
+<title>Blast2GO 10000M</title>
+<vendor>BioBam Bioinformatics S.L.</vendor>
+<homepage href="http://www.blast2go.com"/>
+<description>Blast2GO 10000M</description>
+<description kind="short">Blast2GO 10000M</description>
+<icon href="splash.gif"/>
+<offline-allowed/>
+</information>
+<security>
+<all-permissions/>
+</security>
+<resources>
+<j2se version="1.6+" java-vm-args="-XX:+UseConcMarkSweepGC -XX:SoftRefLRUPolicyMSPerMB=100 -XX:+DisableExplicitGC" initial-heap-size="64m" max-heap-size="10000m"/>
+<jar href="blast2go10000.jar" size="6794085" main="true"/>
+<jar href="ext_v2.7/b2g/biojava-1.3.1.jar" size="2635837"/>
+<jar href="ext_v2.7/b2g/jfreechart-1.0.14.jar" size="1548984"/>
+<jar href="ext_v2.7/b2g/mysql-connector-java-5.0.8-bin.jar" size="566318"/>
+<jar href="ext_v2.7/b2g/zvtm.jar" size="484023"/>
+<jar href="ext_v2.7/b2g/jakarta-regexp-1.4.jar" size="33546"/>
+<jar href="ext_v2.7/b2g/jcommon-1.0.13.jar" size="339087"/>
+<jar href="ext_v2.7/b2g/iText-2.1.1.jar" size="1110944"/>
+<jar href="ext_v2.7/b2g/bioinfo-commons-0.10.0.jar" size="84999"/>
+<jar href="ext_v2.7/b2g/bioinfo-math-0.3.0.jar" size="59976"/>
+<jar href="ext_v2.7/b2g/bioinfo-tool-0.8.0.jar" size="29370"/>
+<jar href="ext_v2.7/b2g/org.apache.httpcomponents.httpclient_4.2.2.jar" size="890090"/>
+<jar href="ext_v2.7/b2g/jersey-client-1.7.jar" size="142970"/>
+<jar href="ext_v2.7/b2g/jersey-core-1.7.jar" size="502434"/>
+<jar href="ext_v2.7/b2g/kryo-2.21-all.jar" size="262143"/>
+<jar href="ext_v2.7/b2g/log4j-1.2.16.jar" size="520355"/>
+<jar href="ext_v2.7/b2g/iText-2.1.1.jar" size="1110944"/>
+<jar href="ext_v2.7/b2g/commons-net-3.3.jar" size="307739"/>
+<jar href="ext_v2.7/b2g/commons-cli-1.2.jar" size="47480"/>
+<jar href="ext_v2.7/b2g/rename.jar" size="5360"/>
+<jar href="ext_v2.7/jdom/ant.jar" size="782247"/>
+<jar href="ext_v2.7/jdom/jaxen-core.jar" size="181931"/>
+<jar href="ext_v2.7/jdom/jaxen-jdom.jar" size="9170"/>
+<jar href="ext_v2.7/jdom/jdom.jar" size="164674"/>
+<jar href="ext_v2.7/jdom/mail.jar" size="301270"/>
+<jar href="ext_v2.7/jdom/saxpath.jar" size="28368"/>
+<jar href="ext_v2.7/jdom/xalan.jar" size="1362377"/>
+<jar href="ext_v2.7/jdom/xerces.jar" size="1045628"/>
+<jar href="ext_v2.7/jdom/xml-apis.jar" size="151226"/>
+<jar href="ext_v2.7/interpro/commons-cli-1.1.jar" size="41715"/>
+<jar href="ext_v2.7/interpro/IPRScan_Axis1.jar" size="35158"/>
+<jar href="ext_v2.7/axis_1_4/axis-ant.jar" size="38615"/>
+<jar href="ext_v2.7/axis_1_4/axis.jar" size="1704890"/>
+<jar href="ext_v2.7/axis_1_4/commons-discovery-0.2.jar" size="81751"/>
+<jar href="ext_v2.7/axis_1_4/commons-logging-1.0.4.jar" size="43351"/>
+<jar href="ext_v2.7/axis_1_4/jaxrpc.jar" size="41184"/>
+<jar href="ext_v2.7/axis_1_4/keggapi.jar" size="65936"/>
+<jar href="ext_v2.7/axis_1_4/saaj.jar" size="25083"/>
+<jar href="ext_v2.7/axis_1_4/wsdl4j-1.5.1.jar" size="145079"/>
+<jar href="ext_v2.7/axis2/activation-1.1.jar" size="71206"/>
+<jar href="ext_v2.7/axis2/annogen-0.1.0.jar" size="277414"/>
+<jar href="ext_v2.7/axis2/axiom-api-1.2.2.jar" size="142325"/>
+<jar href="ext_v2.7/axis2/axiom-dom-1.2.2.jar" size="145543"/>
+<jar href="ext_v2.7/axis2/axiom-impl-1.2.2.jar" size="122221"/>
+<jar href="ext_v2.7/axis2/axis2-adb-1.1.1.jar" size="153157"/>
+<jar href="ext_v2.7/axis2/axis2-adb-codegen-1.1.1.jar" size="115698"/>
+<jar href="ext_v2.7/axis2/axis2-codegen-1.1.1.jar" size="204235"/>
+<jar href="ext_v2.7/axis2/axis2-java2wsdl-1.1.1.jar" size="62841"/>
+<jar href="ext_v2.7/axis2/axis2-jaxbri-1.1.1.jar" size="8852"/>
+<jar href="ext_v2.7/axis2/axis2-jibx-1.1.1.jar" size="34853"/>
+<jar href="ext_v2.7/axis2/axis2-kernel-1.1.1.jar" size="727590"/>
+<jar href="ext_v2.7/axis2/axis2-saaj-1.1.1.jar" size="92080"/>
+<jar href="ext_v2.7/axis2/axis2-soapmonitor-1.1.1.jar" size="30617"/>
+<jar href="ext_v2.7/axis2/axis2-spring-1.1.1.jar" size="13230"/>
+<jar href="ext_v2.7/axis2/axis2-tools-1.1.1.jar" size="13272"/>
+<jar href="ext_v2.7/axis2/axis2-xmlbeans-1.1.1.jar" size="23387"/>
+<jar href="ext_v2.7/axis2/backport-util-concurrent-2.2.jar" size="360206"/>
+<jar href="ext_v2.7/axis2/commons-codec-1.3.jar" size="53834"/>
+<jar href="ext_v2.7/axis2/commons-fileupload-1.1.1.jar" size="37743"/>
+<jar href="ext_v2.7/axis2/commons-httpclient-3.0.1.jar" size="299878"/>
+<jar href="ext_v2.7/axis2/commons-io-1.2.jar" size="74509"/>
+<jar href="ext_v2.7/axis2/commons-logging-1.1.jar" size="59270"/>
+<jar href="ext_v2.7/axis2/geronimo-spec-jms-1.1-rc4.jar" size="39985"/>
+<jar href="ext_v2.7/axis2/jakarta-httpcore-4.0-alpha2.jar" size="147932"/>
+<jar href="ext_v2.7/axis2/jaxb-api-2.0.2.jar" size="87978"/>
+<jar href="ext_v2.7/axis2/jaxb-impl-2.0.2.jar" size="864538"/>
+<jar href="ext_v2.7/axis2/jaxb-xjc-2.0.2.jar" size="3278045"/>
+<jar href="ext_v2.7/axis2/jaxen-1.1-beta-10.jar" size="266878"/>
+<jar href="ext_v2.7/axis2/jibx-bind-1.1.3.jar" size="337103"/>
+<jar href="ext_v2.7/axis2/jibx-run-1.1.3.jar" size="114653"/>
+<jar href="ext_v2.7/axis2/mail-1.4.jar" size="424272"/>
+<jar href="ext_v2.7/axis2/neethi-2.0.jar" size="54272"/>
+<jar href="ext_v2.7/axis2/servletapi-2.3.jar" size="89131"/>
+<jar href="ext_v2.7/axis2/stax-api-1.0.1.jar" size="33943"/>
+<jar href="ext_v2.7/axis2/woden-1.0.0M6.jar" size="242637"/>
+<jar href="ext_v2.7/axis2/wsdl4j-1.6.2.jar" size="169728"/>
+<jar href="ext_v2.7/axis2/wstx-asl-3.2.0.jar" size="543934"/>
+<jar href="ext_v2.7/axis2/xalan-2.7.0.jar" size="2889732"/>
+<jar href="ext_v2.7/axis2/xbean-2.2.0.jar" size="2938807"/>
+<jar href="ext_v2.7/axis2/xercesImpl-2.8.1.jar" size="1332527"/>
+<jar href="ext_v2.7/axis2/xml-apis-1.3.03.jar" size="237320"/>
+<jar href="ext_v2.7/axis2/XmlSchema-1.2.jar" size="142409"/>
+<jar href="ext_v2.7/batik/batik-anim.jar" size="760691"/>
+<jar href="ext_v2.7/batik/batik-awt-util.jar" size="435959"/>
+<jar href="ext_v2.7/batik/batik-bridge.jar" size="608252"/>
+<jar href="ext_v2.7/batik/batik-codec.jar" size="177224"/>
+<jar href="ext_v2.7/batik/batik-css.jar" size="345634"/>
+<jar href="ext_v2.7/batik/batik-dom.jar" size="192436"/>
+<jar href="ext_v2.7/batik/batik-extension.jar" size="77673"/>
+<jar href="ext_v2.7/batik/batik-ext.jar" size="15056"/>
+<jar href="ext_v2.7/batik/batik-gui-util.jar" size="200052"/>
+<jar href="ext_v2.7/batik/batik-gvt.jar" size="262483"/>
+<jar href="ext_v2.7/batik/batik-parser.jar" size="84074"/>
+<jar href="ext_v2.7/batik/batik-script.jar" size="71911"/>
+<jar href="ext_v2.7/batik/batik-svg-dom.jar" size="665256"/>
+<jar href="ext_v2.7/batik/batik-svggen.jar" size="238870"/>
+<jar href="ext_v2.7/batik/batik-swing.jar" size="209362"/>
+<jar href="ext_v2.7/batik/batik-transcoder.jar" size="133809"/>
+<jar href="ext_v2.7/batik/batik-util.jar" size="142963"/>
+<jar href="ext_v2.7/batik/batik-xml.jar" size="35045"/>
+<jar href="ext_v2.7/batik/js.jar" size="543016"/>
+<jar href="ext_v2.7/batik/pdf-transcoder.jar" size="802001"/>
+<jar href="ext_v2.7/batik/xalan-2.6.0.jar" size="1873276"/>
+<jar href="ext_v2.7/batik/xerces_2_5_0.jar" size="1020275"/>
+<jar href="ext_v2.7/batik/xml-apis-ext.jar" size="113167"/>
+<jar href="ext_v2.7/batik/xml-apis.jar" size="236741"/>
+<jar href="ext_v2.7/batik/batik-transcoder.jar" size="133809"/>
+<jar href="ext_v2.7/batik/batik-rasterizer.jar" size="65101"/>
+<jar href="ext_v2.7/hibernate/antlr-2.7.7.jar" size="472891"/>
+<jar href="ext_v2.7/hibernate/c3p0-0.9.2.1.jar" size="455668"/>
+<jar href="ext_v2.7/hibernate/dom4j-1.6.1.jar" size="338107"/>
+<jar href="ext_v2.7/hibernate/h2-1.3.172.jar" size="1621931"/>
+<jar href="ext_v2.7/hibernate/hibernate-c3p0-4.1.10.Final.jar" size="45676"/>
+<jar href="ext_v2.7/hibernate/hibernate-commons-annotations-4.0.2.Final.jar" size="93854"/>
+<jar href="ext_v2.7/hibernate/hibernate-core-4.2.2.Final.jar" size="5033143"/>
+<jar href="ext_v2.7/hibernate/hibernate-jpa-2.0-api-1.0.1.Final.jar" size="128386"/>
+<jar href="ext_v2.7/hibernate/javassist-3.15.0-GA.jar" size="698396"/>
+<jar href="ext_v2.7/hibernate/jboss-logging-3.1.0.GA.jar" size="69510"/>
+<jar href="ext_v2.7/hibernate/jboss-transaction-api_1.1_spec-1.0.1.Final.jar" size="31195"/>
+<jar href="ext_v2.7/hibernate/junit-4.10.jar" size="289911"/>
+<jar href="ext_v2.7/hibernate/mchange-commons-java-0.2.3.4.jar" size="659015"/>
+</resources>
+<application-desc main-class="es.blast2go.Blast2GO"/>
+</jnlp>

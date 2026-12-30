@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>无参转录组分析报告</title>
+    <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="static/css/report.css">
+    <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="static/js/tables.js" type="text/javascript"></script>
+    <script src="static/js/base.js" type="text/javascript"></script>
+</head>
+
+<body data-spy="scroll" data-target=".scrollspy">
+    <div id="sidebar" class="fixed-column bg-blue d-print-none">
+        <ul class="nav justify-content-center">
+            <li class="mb-3"><a class="active" data-toggle="pill" href="#part0_tab_pane">项目概况</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partR_tab_pane">RNASeq 初步处理</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partD_tab_pane">深度分析</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partA_tab_pane">附录</a></li></ul>
+    </div>
+        
+    <div id="frontpage" class="d-none d-print-block">
+        <img src="static/icon/page_bg.jpg">
+        <div id="pageTitle">
+            <p id="project_name"></p>
+            <p id="client"></p>
+            <p id="date"></p>
+        </div>
+    </div>
+
+    <div id="print-catalog" class="d-none d-print-block">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h1 class="text-center"><b>目录</b></h1>
+        <ul>
+                <li><a href="#part0_tab_pane">项目概况</a></li>
+                <ul>
+                        <li><a href="#part0_ch1">1&nbsp;项目概况</a></li>
+                        <li><a href="#part0_ch3">1&nbsp;RNASeq 实验流程</a></li>
+                        <li><a href="#part0_ch4">1&nbsp;无参转录组分析流程</a></li>
+                </ul>
+                <li><a href="#partR_tab_pane">RNASeq 初步处理</a></li>
+                <ul>
+                        <li><a href="#partR_ch1">2&nbsp;原始数据整理、过滤及质量评估</a></li>
+                        <ul>
+                                <li><a href="#partR_ch1_1">2.1&nbsp;文库基本情况</a></li>
+                                <li><a href="#partR_ch1_2">2.2&nbsp;数据整理</a></li>
+                                <li><a href="#partR_ch1_3">2.3&nbsp;数据过滤</a></li>
+                                <li><a href="#partR_ch1_4">2.4&nbsp;碱基质量分布</a></li>
+                                <li><a href="#partR_ch1_5">2.5&nbsp;碱基含量分布</a></li>
+                                <li><a href="#partR_ch1_6">2.6&nbsp;Reads 平均质量分布</a></li>
+                        </ul>
+                        <li><a href="#partR_ch4">2&nbsp;转录本拼接</a></li>
+                        <ul>
+                                <li><a href="#partR_ch4_1">2.1&nbsp;Trinity 原理</a></li>
+                                <li><a href="#partR_ch4_2">2.2&nbsp;拼接结果评估</a></li>
+                        </ul>
+                </ul>
+                <li><a href="#partD_tab_pane">深度分析</a></li>
+                <ul>
+                        <li><a href="#partD_ch2">3&nbsp;功能注释</a></li>
+                        <ul>
+                                <li><a href="#partD_ch2_1">3.1&nbsp;注释结果汇总</a></li>
+                                <li><a href="#partD_ch2_2">3.2&nbsp;NR 注释统计</a></li>
+                                <li><a href="#partD_ch2_3">3.3&nbsp;GO 注释统计</a></li>
+                                <li><a href="#partD_ch2_4">3.4&nbsp;KEGG 注释统计</a></li>
+                                <li><a href="#partD_ch2_5">3.5&nbsp;eggNOG 注释统计</a></li>
+                        </ul>
+                        <li><a href="#partD_ch3">3&nbsp;表达量分析</a></li>
+                        <ul>
+                                <li><a href="#partD_ch3_1">3.1&nbsp;表达量分析</a></li>
+                                <li><a href="#partD_ch3_2">3.2&nbsp;FPKM密度分布</a></li>
+                                <li><a href="#partD_ch3_3">3.3&nbsp;测序饱和度分析</a></li>
+                                <li><a href="#partD_ch3_4">3.4&nbsp;基因覆盖均一度</a></li>
+                                <li><a href="#partD_ch3_5">3.5&nbsp;样品相关性分析</a></li>
+                                <li><a href="#partD_ch3_6">3.6&nbsp;PCA分析</a></li>
+                        </ul>
+                        <li><a href="#partD_ch4">3&nbsp;差异分析</a></li>
+                        <ul>
+                                <li><a href="#partD_ch4_1">3.1&nbsp;表达差异分析</a></li>
+                                <li><a href="#partD_ch4_2">3.2&nbsp;表达差异分析比较</a></li>
+                                <li><a href="#partD_ch4_3">3.3&nbsp;聚类分析</a></li>
+                                <li><a href="#partD_ch4_4">3.4&nbsp;趋势分析</a></li>
+                        </ul>
+                        <li><a href="#partD_ch5">3&nbsp;差异基因富集分析</a></li>
+                        <ul>
+                                <li><a href="#partD_ch5_1">3.1&nbsp;GO富集分析</a></li>
+                                <li><a href="#partD_ch5_2">3.2&nbsp;GO有向无环图</a></li>
+                                <li><a href="#partD_ch5_3">3.3&nbsp;KEGG富集分析</a></li>
+                                <li><a href="#partD_ch5_4">3.4&nbsp;KO 分析</a></li>
+                        </ul>
+                        <li><a href="#partD_ch6">3&nbsp;结构分析</a></li>
+                        <ul>
+                                <li><a href="#partD_ch6_1">3.1&nbsp;cSNP 和 InDel 分析</a></li>
+                                <li><a href="#partD_ch6_2">3.2&nbsp;SSR 预测</a></li>
+                                <li><a href="#partD_ch6_3">3.3&nbsp;ORF预测</a></li>
+                        </ul>
+                        <li><a href="#partP">3&nbsp;蛋白网络互作分析</a></li>
+                        <ul>
+                                <li><a href="#partP_ch1">3.1&nbsp;蛋白网络互作分析</a></li>
+                        </ul>
+                        <li><a href="#partT">3&nbsp;转录因子分析</a></li>
+                        <ul>
+                                <li><a href="#partT_ch1">3.1&nbsp;转录因子分析</a></li>
+                                <li><a href="#partT_ch2">3.2&nbsp;差异转录因子分析</a></li>
+                        </ul>
+                </ul>
+                <li><a href="#partA_tab_pane">附录</a></li>
+                <ul>
+                        <li><a href="#partA_ch1">4&nbsp;数据库介绍</a></li>
+                        <ul>
+                                <li><a href="#partA_ch1_1">4.1&nbsp;GO</a></li>
+                                <li><a href="#partA_ch1_2">4.2&nbsp;KEGG</a></li>
+                                <li><a href="#partA_ch1_3">4.3&nbsp;UniProt</a></li>
+                                <li><a href="#partA_ch1_4">4.4&nbsp;eggNOG</a></li>
+                        </ul>
+                        <li><a href="#partA_ch2">4&nbsp;所用软件介绍</a></li>
+                        <li><a href="#partA_ch3">4&nbsp;参考文献</a></li>
+                        <li><a href="#partA_ch4">4&nbsp;名词解释</a></li>
+                        <li><a href="#partA_ch5">4&nbsp;常用术语</a></li>
+                        <ul>
+                                <li><a href="#partA_ch5_1">4.1&nbsp;FASTQ 格式</a></li>
+                                <li><a href="#partA_ch5_2">4.2&nbsp;质量值</a></li>
+                                <li><a href="#partA_ch5_3">4.3&nbsp;四分位数</a></li>
+                                <li><a href="#partA_ch5_4">4.4&nbsp;Sam / Bam 格式</a></li>
+                                <li><a href="#partA_ch5_5">4.5&nbsp;RPKM / FPKM</a></li>
+                                <li><a href="#partA_ch5_6">4.6&nbsp;GFF /GTF 格式</a></li>
+                                <li><a href="#partA_ch5_7">4.7&nbsp;FASTA 格式</a></li>
+                        </ul>
+                        <li><a href="#partA_ch6">4&nbsp;常见问题</a></li>
+                </ul>
+        </ul>
+</div>
+
+        <div id="report_title" class="d-print-none">
+            <h1>无参转录组分析报告</h1>
+            <a href="无参转录组分析报告.pdf">pdf 报告</a>
+        </div>
+
+
+        <div id="floatbar" class="d-print-none">
+                <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-earphone"></span><p>联系方式</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p><a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">售后满意度<br>反馈</a></p></div>
+                <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div>
+        </div>
+
+        <div class="float_tips" class="d-print-none">
+                <p><b>联系电话：</b><br>021-64502808</p>
+                <p><b>邮箱：</b><br>market@personalbio.cn</p>
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+
+        <div class="tab-content">
+            <div id="part0_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#part0_ch1">1&nbsp;项目概况</a>
+                            <a class="nav-link " href="#part0_ch3">2&nbsp;RNASeq 实验流程</a>
+                            <a class="nav-link " href="#part0_ch4">3&nbsp;无参转录组分析流程</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">项目概况</h1>
+                        </div>
+                        <div id="part0_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;项目概况</h2>
+                                
+                                        
+                                        
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><table class="nohead_table three-line-table table-sm" id="project_info"></table></div></div>
+
+                                        
+                                        </div>
+                        <div id="part0_ch3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;RNASeq 实验流程</h2>
+                                
+                                        
+                                        
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">我们从样本提取到上机测序，有严格的样本检测、质控流程，通过各环节对样本质量控制，确保数据的真实可信。操作流程如下：</p>
+<div component_type="sourcehtml"><div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/mRNA_library.png"></div></div></div></div>
+<p class="paragraph"><span varpoint="library_method">本项目通过 Oligo(dT) 磁珠富集总 RNA 中带有 polyA 结构的 mRNA</span>，采用离子打断的方式，将 RNA 打断到长度300bp左右的片段。选择长度为300bp的片段，这是因为接头长度是固定的，如被打断的片段长度较短，将导致接头序列的比例偏高，从而降低了有效数据的比例；如被打断的片段长度较长，则不利于上机测序过程中簇的生成。以 RNA 为模板，用6碱基随机引物和逆转录酶合成 cDNA 第一链，并以第一链 cDNA 为模板进行第二链 cDNA 的合成。</p>
+<p class="paragraph">文库构建完成后，采用PCR扩增进行文库片段富集，之后根据片段大小进行文库选择，文库大小在450bp。接着，通过 Agilent 2100 Bioanalyzer 对文库进行质检，再对文库总浓度及文库有效浓度进行检测。然后根据文库的有效浓度以及文库所需数据量，将含有不同 Index 序列（各样本加上不同的 Index，最后根据 Index 区分各样本的下机数据）的文库按比例进行混合。混合文库统一稀释到2nM，通过碱变性，形成单链文库。</p>
+<p class="paragraph">样品经过 RNA 抽提、纯化、建库之后，采用第二代测序技术（Next-Generation Sequencing，NGS），基于 Illumina 测序平台，对这些文库进行双末端 （Paired-end，PE）测序。</p>
+
+                                        
+                                        </div>
+                        <div id="part0_ch4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;无参转录组分析流程</h2>
+                                
+                                        
+                                        
+<p class="paragraph">原始下机数据为 FASTQ 文件，首先对原始下机数据进行过滤，将带接头、长度小于 50bp 、序列平均质量在 Q20 以下的 Reads 进行去除， 对得到的高质量序列进行从头拼接得到转录本序列，对转录本进行聚类，挑选最长的转录本作为 Unigene ，最后用 Unigene 进行后续 GO、KEGG、eggNOG、SwissProt、Pfam 注释和 ORF 预测、 SSR 预测等；同时将过滤后的序列比对到 Unigene ，得到每个 Unigene 的 Reads Count 数，在此基础上，进一步对样品进行表达差异分析、富集分析、 cSNP 及 InDel 分析。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="static/icon/RNASeq_noref.png"></div></div></div>
+
+                                        
+                                        </div>
+                </div>                
+            </div>
+            <div id="partR_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partR_ch1">1&nbsp;原始数据整理、过滤及质量评估</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partR_ch1_1">1.1&nbsp;文库基本情况</a>
+                                    <a class="nav-link" href="#partR_ch1_2">1.2&nbsp;数据整理</a>
+                                    <a class="nav-link" href="#partR_ch1_3">1.3&nbsp;数据过滤</a>
+                                    <a class="nav-link" href="#partR_ch1_4">1.4&nbsp;碱基质量分布</a>
+                                    <a class="nav-link" href="#partR_ch1_5">1.5&nbsp;碱基含量分布</a>
+                                    <a class="nav-link" href="#partR_ch1_6">1.6&nbsp;Reads 平均质量分布</a>
+                            </nav>
+                            <a class="nav-link " href="#partR_ch4">2&nbsp;转录本拼接</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partR_ch4_1">2.1&nbsp;Trinity 原理</a>
+                                    <a class="nav-link" href="#partR_ch4_2">2.2&nbsp;拼接结果评估</a>
+                            </nav>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">RNASeq 初步处理</h1>
+                        </div>
+                        <div id="partR_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;原始数据整理、过滤及质量评估</h2>
+                                
+                            <div id="partR_ch1_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;文库基本情况</h3>
+<p class="paragraph">每一个文库的基本情况见<b>表1</b>。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1"><b class="tablename col-12">表1 文库基本情况</b><table class="onehead_table three-line-table table-sm" id="RNASeq_library_info"></table><p class="tablenote col-12">注：Sample：样品名称；<br>Lib. Name：文库名；<br>Lib. Insert Size：文库插入片段长度；<br>Sequencing platform：测序平台；<br>Sequencing Mode：测序模式。</p></div></div>
+</div>
+                                            
+                            <div id="partR_ch1_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;数据整理</h3>
+<p class="paragraph">样品经过上机测序，得到图像文件，由测序平台自带软件进行转化，生成 <a data-toggle="tooltip" href="#" title="FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值，以四行为一个单位展示一条read的信息。第一行为序列名称，以@开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。
+查看详细信息请点击该词跳转至附录-常用术语-FASTQ格式。" data-template-id="Appendix_template_4" data-macro-id="8">FASTQ</a> 的原始数据（Raw Data），即下机数据。我们对每个样品的下机数据（Raw Data）分别进行统计，包括样品名、 <a data-toggle="tooltip" href="#" title="即碱基错误率为0.1%以下的碱基总数。
+查看详细信息请点击该词跳转至附录-常用术语-质量值。" data-template-id="Appendix_template_4" data-macro-id="9">Q30</a> 、<a data-toggle="tooltip" href="#" title="测序中不能确定的碱基，以N表示。一条序列中 N 越多说明该序列质量越低，一般该种序列需要剔除掉。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="6">模糊碱基</a>所占百分比、以及 Q20(%) 和 Q30(%) 。统计结果见<b>表2</b>。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1"><b class="tablename col-12">表2 下机数据统计</b><table class="onehead_table three-line-table table-sm" id="rawdata_info"></table><p class="tablenote col-12">注：Sample：样品名；<br>Reads No.：Reads总数；<br>Bases(bp)： 碱基总数；<br>Q30 (bp)：碱基识别准确率在99.9%以上的碱基总数；<br>N(%)：模糊碱基所占百分比；<br>Q20(%)：碱基识别准确率在99%以上的碱基所占百分比；<br>Q30(%)：碱基识别准确率在99.9%以上的碱基所占百分比。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partR_ch1_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partR_ch1_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read2 FASTQ文件：<a target='_blank' href='./result/1_RNASeq_Pretreat/Rawdata'>./result/1_RNASeq_Pretreat/Rawdata/RNASeq_samples_R2.fastq.gz</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read1 FASTQ文件：<a target='_blank' href='./result/1_RNASeq_Pretreat/Rawdata'>./result/1_RNASeq_Pretreat/Rawdata/RNASeq_samples_R1.fastq.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partR_ch1_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.3&nbsp;数据过滤</h3>
+<p class="paragraph">测序数据包含一些带<a data-toggle="tooltip" href="#" title="接头是测序时在序列两端分别加上的一段人工序列，接头上含有与测序引物互补结合的序列，通过和测序引物结合来对目的片段进行测序。当加上接头后的序列片段比实际测序读长短时， 3’端会测到接头序列，接头序列在分析之前需要去除掉。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="5">接头</a> 、低质量的 Reads，这些序列会对后续的信息分析造成很大的干扰，因此需要对测序数据进行进一步过滤。数据过滤的基本情况见<b>表3</b>。数据过滤的标准主要包括：</p>
+<ul>
+	<li class="text-li">1）采用 Cutadapt 去除 3' 端带接头的序列；</li>
+	<li class="text-li">2）去除平均质量分数低于 Q20 的 Reads。</li>
+</ul>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表3 数据过滤统计</b><table class="onehead_table three-line-table table-sm" id="cleandata_info"></table><p class="tablenote col-12">注：Sample：样品名；<br>Clean Reads No：高质量序列read数；<br>Clean Data (bp)：高质量序列碱基数；<br>Clean Reads %： 高质量序列 reads 占测序 reads 的百分比；<br>Clean Data %：  高质量序列碱基占测序碱基的百分比。</p></div></div>
+</div>
+                                            
+                            <div id="partR_ch1_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.4&nbsp;碱基质量分布</h3>
+<p class="paragraph">测序错误率受测序仪本身、测序试剂、样品等多个因素共同影响。 对于 RNASeq 技术，测序错误率分布具有两个特点：</p>
+<ul>
+	<li class="text-li">1）测序错误率会随着测序序列的长度增加而升高，这是由测序过程中化学试剂的消耗导致的，是 Illumina 高通量测序平台都具有的特征；</li>
+	<li class="text-li">2）前6个碱基的位置（即建库过程中反转录所需要的随机引物的长度）也会发生较高的测序错误率，这种错误是由随机引物和 RNA 模板的不完全结合引起的。</li>
+</ul>
+<p class="paragraph">我们用测序数据的单碱基质量分布图评价单个位置的碱基质量。一般而言，Reads 的 5’端和 3’端的碱基质量较低，中间部分的碱基质量较高。大部分序列的碱基质量在20以上，代表测序质量较好。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partR_ch1_4_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples_R1</a><a data-toggle="pill" href="#partR_ch1_4_img0_1_RNASeq_samples" replace="RNASeq_samples">RNASeq_samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partR_ch1_4_img0_0_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_base_quality.png" replace="RNASeq_samples"><img class="img-fluid tab-pane" alt="" id="partR_ch1_4_img0_1_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_base_quality.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图1 单碱基质量分布图</b><p class="imgnote col-12">注：横坐标是 Reads 中碱基位置（5’-&gt;3’），纵坐标是对应位点碱基 Q 值。红线代表中位数，蓝线代表平均数，黄色区域代表 25%-75%区间（按照<a data-toggle="tooltip" class="noneditable" href="#Appendix_template_4/10" title="四分位数是指把所有数值由小到大排列并分成四等份，处于第一和第三个分割点位置的数值就是四分位数。<br>查看详细信息请点击该词跳转至附录-常见术语-四分位数。">四分位数</a>划分），触须表示 10%-90% 区间。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partR_ch1_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partR_ch1_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read1 单碱基质量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_base_quality.png</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read2 单碱基质量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_base_quality.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partR_ch1_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.5&nbsp;碱基含量分布</h3>
+<p class="paragraph">碱基含量分布一般用于检测有无AT、GC分离现象。对于RNASeq来说，鉴于序列打断的随机性和G/C、A/T含量分别相等的原则，理论上每个测序循环中的GC含量相等、AT含量相等（如果是链特异性建库，可能会出现AT分离和/或GC分离），且在整个测序过程基本稳定不变，呈水平线。但在现有的高通量测序技术中，反转录合成 cDNA 时所用的6bp的随机引物会引起前几个位置的核苷酸组成存在一定的偏好性，这种波动属于正常情况。碱基含量分布结果见<b>图2</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partR_ch1_5_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples_R1</a><a data-toggle="pill" href="#partR_ch1_5_img0_1_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partR_ch1_5_img0_0_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_base_sequence_content.png" replace="RNASeq_samples"><img class="img-fluid tab-pane" alt="" id="partR_ch1_5_img0_1_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_base_sequence_content.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图2 碱基含量分布图</b><p class="imgnote col-12">注：横坐标是 Reads 中碱基位置(5’-&gt;3’)，纵坐标是该位点某碱基所占的比例统计。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partR_ch1_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partR_ch1_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read1 碱基含量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_base_sequence_content.png</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read2 碱基含量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_base_sequence_content.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partR_ch1_6" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.6&nbsp;Reads 平均质量分布</h3>
+<p class="paragraph">Reads 平均质量分布主要用来检测测序数据的平均质量分布情况。峰尖代表主体 Reads 测序质量，峰宽表示整体测序质量分布，较大峰宽或者前拖尾峰表示测序数据的部分数据质量偏低，峰尖对应值较低表明整体测序结果较差，如果没有峰尖，则表示 Reads 整体质量很好。Reads 平均质量分布结果见<b>图3</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partR_ch1_6_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples_R1</a><a data-toggle="pill" href="#partR_ch1_6_img0_1_RNASeq_samples" replace="RNASeq_samples">RNASeq_samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partR_ch1_6_img0_0_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_sequence_quality.png" replace="RNASeq_samples"><img class="img-fluid tab-pane" alt="" id="partR_ch1_6_img0_1_RNASeq_samples" src="./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_sequence_quality.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图3 Reads 平均质量分布图</b><p class="imgnote col-12">注：Reads质量分布图，横坐标表示 Reads 的平均质量，纵坐标为对应平均质量值的 Reads 数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partR_ch1_6_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partR_ch1_6_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read1 平均质量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R1_fastqc/per_sequence_quality.png</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples Read2 平均质量分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc'>./result/1_RNASeq_Pretreat/FastQC/RNASeq_samples_R2_fastqc/per_sequence_quality.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partR_ch4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;转录本拼接</h2>
+                                
+                            <div id="partR_ch4_1" class="mar-bot-80">
+                                            <h3 class="section-title">2.1&nbsp;Trinity 原理</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph"><span varpoint="description">对于无参考基因组的转录组测序项目，我们使用 Trinity 软件对 Clean Reads 进行拼接得到转录本后再进行后续分析。</span>Trinity 为针对转录组拼接的 De Novo 组装软件，基于 DBG（De Bruijn Graph）拼接原理对高质量序列进行拼接。该软件由三个独立的软件模块组成，这三个模块工作流程如下：</p>
+<ul>
+	<li class="text-li">1）Inchworm: 利用高质量序列构建 <a data-toggle="tooltip" href="#" title="K-mer 指一条 Read 被连续切割，逐个碱基划动得到的一序列长度为 K 的核苷酸序列。K-mer 频次统计信息用以揭示生物序列中各种子序列的分布规律，是衡量序列相似性的重要工具。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="18">K-mer</a> 长度的短序列库，然后通过短序列间 K-mer-1 长度的 Overlap 将短序列进行延伸，得到初步拼接的 <a data-toggle="tooltip" href="#" title="Reads 通过片段重叠，能够组装成一个更大的片段，称为 Contig。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="19">Contig</a> 序列；</li>
+	<li class="text-li">2）Chrysalis: 通过 Contig 序列间的 Overlap 将其聚类，然后对每个类构建 Bruijn 图；</li>
+	<li class="text-li">3）Butterfly: 处理这些 Bruijn 图，依据图中 Reads 和成对的 Reads 来寻找路径，得到转录本。</li>
+</ul>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="static/icon/trinity_theory.jpg"></div></div></div>
+<p class="paragraph">对于链特异性建库的数据，Trinity 可通过 --SS_lib_type 参数来判断 Reads 的正负链信息，从而使后续基因功能注释和基因表达量等分析结果更为精确。双端链特异性建库参数：RF（Reverse Forward，第一条链为 Reverse 链，第二条链为 Forward 链），FR（Forward Reverse，第一条链为 Forward 链，第二条链为 Reverse 链）。</p>
+</div>
+                                            
+                            <div id="partR_ch4_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.2&nbsp;拼接结果评估</h3>
+<p class="paragraph">拼接完成后，可获得 FASTA 格式的 Transcript 序列文件。提取每个基因下最长的转录本作为该基因的代表序列，称为 Unigene 。对 Transcript 和 Unigene 序列进行统计，结果见<b>表4</b>，长度分布图见<b>图4</b>。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表4 序列总体统计</b><table class="onehead_table three-line-table table-sm" id="trinity_summary"></table><p class="tablenote col-12">注：Total Length (bp)：序列总长度；<br>Sequence Number：序列总数；<br>Max. Length (bp)：序列最大长度；<br>Mean Length：    序列平均长度；<br>N50 (bp)：   将所有序列从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 50% 时，最后一条序列的长度；<br>N90 (bp)：   将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 90% 时，最后一条序列的长度；<br>N50 Sequence No.：长度大于 N50 的序列总数；<br>N90 Sequence No.：长度大于 N90 的序列总数；<br>GC%：序列的 GC 含量。</p></div></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partR_ch4_2_img0_0" class="active">Transcript</a><a data-toggle="pill" href="#partR_ch4_2_img0_1" class="">Unigene</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partR_ch4_2_img0_0" src="./images/RNASeq_Pretreat/Assembly/Transcript.distribution.png"><img class="img-fluid tab-pane" alt="" id="partR_ch4_2_img0_1" src="./images/RNASeq_Pretreat/Assembly/Unigene.distribution.png"></div></div></div><b class="imgname col-12">图4 Transcript 和 Unigene 的长度分布图</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partR_ch4_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partR_ch4_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >Transcript 长度分布图（png格式）：<a target='_blank' href='./images/RNASeq_Pretreat/Assembly'>./images/RNASeq_Pretreat/Assembly/Transcript.distribution.png</a></p>
+                    <p class="result-file" >Unigene 长度分布图（png格式）：<a target='_blank' href='./images/RNASeq_Pretreat/Assembly'>./images/RNASeq_Pretreat/Assembly/Unigene.distribution.png</a></p>
+                    <p class="result-file" >Unigene 序列文件：<a target='_blank' href='./result/1_RNASeq_Pretreat/Assembly'>./result/1_RNASeq_Pretreat/Assembly/Unigene.fasta.gz</a></p>
+                    <p class="result-file" >Transcript 序列文件：<a target='_blank' href='./result/1_RNASeq_Pretreat/Assembly'>./result/1_RNASeq_Pretreat/Assembly/Transcript.fasta.gz</a></p>
+                    <p class="result-file" >Unigene 长度分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/Assembly'>./result/1_RNASeq_Pretreat/Assembly/Unigene.distribution.pdf</a></p>
+                    <p class="result-file" >Transcript 长度分布图：<a target='_blank' href='./result/1_RNASeq_Pretreat/Assembly'>./result/1_RNASeq_Pretreat/Assembly/Transcript.distribution.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                </div>                
+            </div>
+            <div id="partD_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partD_ch2">1&nbsp;功能注释</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partD_ch2_1">1.1&nbsp;注释结果汇总</a>
+                                    <a class="nav-link" href="#partD_ch2_2">1.2&nbsp;NR 注释统计</a>
+                                    <a class="nav-link" href="#partD_ch2_3">1.3&nbsp;GO 注释统计</a>
+                                    <a class="nav-link" href="#partD_ch2_4">1.4&nbsp;KEGG 注释统计</a>
+                                    <a class="nav-link" href="#partD_ch2_5">1.5&nbsp;eggNOG 注释统计</a>
+                            </nav>
+                            <a class="nav-link " href="#partD_ch3">2&nbsp;表达量分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partD_ch3_1">2.1&nbsp;表达量分析</a>
+                                    <a class="nav-link" href="#partD_ch3_2">2.2&nbsp;FPKM密度分布</a>
+                                    <a class="nav-link" href="#partD_ch3_3">2.3&nbsp;测序饱和度分析</a>
+                                    <a class="nav-link" href="#partD_ch3_4">2.4&nbsp;基因覆盖均一度</a>
+                                    <a class="nav-link" href="#partD_ch3_5">2.5&nbsp;样品相关性分析</a>
+                                    <a class="nav-link" href="#partD_ch3_6">2.6&nbsp;PCA分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partD_ch4">3&nbsp;差异分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partD_ch4_1">3.1&nbsp;表达差异分析</a>
+                                    <a class="nav-link" href="#partD_ch4_2">3.2&nbsp;表达差异分析比较</a>
+                                    <a class="nav-link" href="#partD_ch4_3">3.3&nbsp;聚类分析</a>
+                                    <a class="nav-link" href="#partD_ch4_4">3.4&nbsp;趋势分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partD_ch5">4&nbsp;差异基因富集分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partD_ch5_1">4.1&nbsp;GO富集分析</a>
+                                    <a class="nav-link" href="#partD_ch5_2">4.2&nbsp;GO有向无环图</a>
+                                    <a class="nav-link" href="#partD_ch5_3">4.3&nbsp;KEGG富集分析</a>
+                                    <a class="nav-link" href="#partD_ch5_4">4.4&nbsp;KO 分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partD_ch6">5&nbsp;结构分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partD_ch6_1">5.1&nbsp;cSNP 和 InDel 分析</a>
+                                    <a class="nav-link" href="#partD_ch6_2">5.2&nbsp;SSR 预测</a>
+                                    <a class="nav-link" href="#partD_ch6_3">5.3&nbsp;ORF预测</a>
+                            </nav>
+                            <a class="nav-link " href="#partP">6&nbsp;蛋白网络互作分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partP_ch1">6.1&nbsp;蛋白网络互作分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partT">7&nbsp;转录因子分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partT_ch1">7.1&nbsp;转录因子分析</a>
+                                    <a class="nav-link" href="#partT_ch2">7.2&nbsp;差异转录因子分析</a>
+                            </nav>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">深度分析</h1>
+                        </div>
+                        <div id="partD_ch2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;功能注释</h2>
+                                
+                            <div id="partD_ch2_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;注释结果汇总</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph"><span varpoint="description">对 Unigene 进行基因功能注释。基因功能注释所用到的数据库包括 NR（NCBI non-redundant protein sequences）、GO （Gene Ontology）、KEGG（Kyoto Encyclopedia of Genes and Genome）、eggNOG（evolutionary genealogy of genes: Non-supervised Orthologous Groups）、Swiss-Prot、Pfam。</span></p>
+<div class="row" component_type="table"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><b class="tablename col-12">表1 注释结果汇总</b><table class="onehead_table three-line-table table-sm" id="annotaion_summary"></table><p class="tablenote col-12">注：Database：数据库的类型；<br>Number.：代表在该数据库中注释成功的<span varpoint="seq_type">Unigene</span>数量；<br>Percentage (%)：代表在该数据库中注释成功的<span varpoint="seq_type">Unigene</span>数量占总<span varpoint="seq_type">Unigene</span>的比例；<br>In all database：在所有数据库中都被注释到的<span varpoint="seq_type">Unigene</span>数目。<br>		</p></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/Annotation/Annotation.upset.png"><b class="imgname col-12">图1 <span varpoint="seq_type">Unigene</span>注释统计结果Upset图</b></div></div><p class="imgnote col-12">注：number in each set 表示每个数据库注释到的全部<span varpoint="seq_type">Unigene</span>的数目；number of each intersection表示多个数据库注释到的共有<span varpoint="seq_type">Unigene</span>的数目；<br>横坐标一个点表示该数据库注释到的特有<span varpoint="seq_type">Unigene</span>的数目；横坐标多个点连线表示连线的多个数据库注释到的共有<span varpoint="seq_type">Unigene</span>的数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch2_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch2_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >注释统计结果upset图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/Annotation.upset.png</a></p>
+                    <p class="result-file" >注释汇总表：<a target='_blank' href='./result/2_Annotation'>./result/2_Annotation/Annotation.xlsx</a></p>
+                    <p class="result-file" >注释统计结果upset图：<a target='_blank' href='./result/2_Annotation'>./result/2_Annotation/Annotation.upset.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch2_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;NR 注释统计</h3>
+<p class="paragraph">通过与 NR 库进行比对注释，可以获取本物种基因序列与近缘物种基因序列的相似性以及本物种基因的功能信息。对比对结果进行统计并绘制比对上的物种分布图、比对的 E-value 分布图和序列相似度分布图，见<b>图2</b> 。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch2_2_img0_0" class="active">Species</a><a data-toggle="pill" href="#partD_ch2_2_img0_1" class="">Evalue</a><a data-toggle="pill" href="#partD_ch2_2_img0_2" class="">Identity</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partD_ch2_2_img0_0" src="./images/Annotation/NR_Species.png"><img class="img-fluid tab-pane" alt="" id="partD_ch2_2_img0_1" src="./images/Annotation/NR_Evalue.png"><img class="img-fluid tab-pane" alt="" id="partD_ch2_2_img0_2" src="./images/Annotation/NR_Identity.png"></div></div></div><b class="imgname col-12">图2 NR注释统计</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch2_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch2_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >NR 注释结果 Species 统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/NR_Species.png</a></p>
+                    <p class="result-file" >NR 注释结果 Evalue 统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/NR_Evalue.png</a></p>
+                    <p class="result-file" >NR 注释结果 Identity 统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/NR_Identity.png</a></p>
+                    <p class="result-file" >NR 注释结果：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/NR.xlsx</a></p>
+                    <p class="result-file" >NR 注释结果 Evalue 和 Identity 统计表：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/evalue_identity.stat.xlsx</a></p>
+                    <p class="result-file" >NR 注释结果 Species 统计表：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/species.stat.xlsx</a></p>
+                    <p class="result-file" > NR 注释结果 Evalue 统计图：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/NR_evalue_distribution.pdf</a></p>
+                    <p class="result-file" >NR 注释结果 Identity 统计图：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/NR_identity_distribution.pdf</a></p>
+                    <p class="result-file" >NR 注释结果 Species 统计图：<a target='_blank' href='./result/2_Annotation/NR'>./result/2_Annotation/NR/NR_species_distribution.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch2_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.3&nbsp;GO 注释统计</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph"><span varpoint="description">GO 注释采用 BLAST2GO 软件来完成，注释采用 BLAST2GO 的默认参数。将 GO 注释结果对应到 GOTerm 上，并统计第二级分类上注释到基因的数目，结果见<b>图3</b>。</span></p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/Annotation/GO_level2.png"><b class="imgname col-12">图3 GO 注释统计</b></div></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch2_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch2_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >GO 分类注释统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/GO_level2.png</a></p>
+                    <p class="result-file" >GO 分类注释统计图：<a target='_blank' href='./result/2_Annotation/GO'>./result/2_Annotation/GO/GO_level2.pdf</a></p>
+                    <p class="result-file" >GO 分类注释统计表：<a target='_blank' href='./result/2_Annotation/GO'>./result/2_Annotation/GO/GO_level2.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch2_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.4&nbsp;KEGG 注释统计</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph"><span varpoint="description">KO 及 Pathway 注释主要采用 KOBAS 注释系统完成，KOBAS 地址为 <a href="http://kobas.cbi.pku.edu.cn/" target="_blank">http://kobas.cbi.pku.edu.cn/</a>。基因集选择物种大类（动物、植物等）。KO 注释完成后，将 KO 映射到相应的 KEGG Pathway 通路上，KEGG Pathway 的统计结果见<b>图4</b>。</span></p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/Annotation/KEGG.png"><b class="imgname col-12">图4 KEGG 注释统计</b></div></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch2_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch2_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >KEGG 分类注释统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/KEGG.png</a></p>
+                    <p class="result-file" >KEGG 分类注释统计图：<a target='_blank' href='./result/2_Annotation/KEGG'>./result/2_Annotation/KEGG/KEGG.pdf</a></p>
+                    <p class="result-file" >KEGG 分类注释统计表：<a target='_blank' href='./result/2_Annotation/KEGG'>./result/2_Annotation/KEGG/KEGG_level2.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch2_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.5&nbsp;eggNOG 注释统计</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph"><span varpoint="description">对基因进行 eggNOG 比对注释，将最佳比对结果的 eggNOG 编号赋值给相应的基因。进一步利用 eggNOG 编号与 eggNOG 分类目录之间的对应关系，将每一个基因归类到 eggNOG 分类目录上，eggNOG 分类注释的数据统计结果见<b>图5</b>。</span></p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-8 offset-xl-3 offset-lg-3 offset-2"><img class="img-fluid" alt="" src="./images/Annotation/eggNOG.catogery.png"><b class="imgname col-12">图5 eggNOG 注释统计	</b></div></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch2_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch2_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >eggNOG 分类注释统计图（png格式）：<a target='_blank' href='./images/Annotation'>./images/Annotation/eggNOG.catogery.png</a></p>
+                    <p class="result-file" >eggNOG 分类注释统计图：<a target='_blank' href='./result/2_Annotation/eggNOG'>./result/2_Annotation/eggNOG/eggNOG.catogery.pdf</a></p>
+                    <p class="result-file" >eggNOG 分类注释统计表：<a target='_blank' href='./result/2_Annotation/eggNOG'>./result/2_Annotation/eggNOG/eggNOG.catogery.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partD_ch3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;表达量分析</h2>
+                                
+                            <div id="partD_ch3_1" class="mar-bot-80">
+                                            <h3 class="section-title">2.1&nbsp;表达量分析</h3>
+<p class="paragraph">使用转录组表达定量软件 RSEM  ，以转录本序列为参考，分别将每个样品的 Clean Reads 比对到参考序列上。然后统计每个样品比对到每一个基因上的 Reads 数，并计算每个基因的<a data-toggle="tooltip" href="#" title="FPKM（expected number of Fragments Per Kilobase of transcript sequence per Millions base pairs sequenced）是每百万 Fragments 中来自某一基因每千碱基长度的 Fragments 数目，其同时考虑了测序深度和基因长度对 Fragments 计数的影响，是一种普遍采用的基因表达量标准化方法，可用于在样品内（不同基因）以及样品间（不同分组）比较基因的表达量。
+查看详细信息请点击该词跳转至附录-常用术语-RPKM / FPKM格式。" data-template-id="Appendix_template_4" data-macro-id="13">FPKM</a>值。</p>
+<div class="" component_type="table"><b class="tablename col-12">表2 表达量结果列表（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="expression_exam"></table></div></div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">根据表达量的计算结果表格，将表达量分为不同的区间，对各样本在不同表达量区间内的基因的数目进行统计，结果见<b>图6</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch3_1_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partD_ch3_1_img0_0_RNASeq_samples" src="./images/Expression/RNASeq_samples.fpkm_distribution.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图6 <span varpoint="xxRNA">mRNA</span>表达量区间统计图</b><p class="imgnote col-12">注：横坐标表示表达量<span varpoint="normalize_method">FPKM</span>值范围，纵坐标表示该表达量区间基因的个数。</p></div>
+<p class="paragraph">根据表达量的计算结果表格，对各样本中鉴定到的<span varpoint="xxRNA">mRNA</span>进行统计，并对各样本间共有特有的<span varpoint="xxRNA">mRNA</span>统计结果进行Upset图展示，结果见<b>图7</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/Expression/allsample.UpSet.png"><b class="imgname col-12">图7 每个样本鉴定得到的<span varpoint="xxRNA">mRNA</span> Upset图</b></div></div><p class="imgnote col-12">注：number in each set 表示每个样本鉴定到的全部<span varpoint="xxRNA">mRNA</span>的数目；number of each intersection表示多个样本鉴定到的<span varpoint="xxRNA">mRNA</span>的数目；<br>横坐标所有点的连线表示所有样本鉴定到的共有<span varpoint="xxRNA">mRNA</span>的数目，其余的单点或者多个点连线，均表示相关样本中鉴定到的特有<span varpoint="xxRNA">mRNA</span>的数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples表达量区间统计图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/RNASeq_samples.fpkm_distribution.png</a></p>
+                    <p class="result-file" >样本间UpSet图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/allsample.UpSet.png</a></p>
+                    <p class="result-file" >所有样品的Reads count 和 FPKM：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/Expression.xlsx</a></p>
+                    <p class="result-file" replace=RNASeq_samples>@RNASeq_samples表达量区间统计图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/RNASeq_samples.fpkm_distribution.pdf</a></p>
+                    <p class="result-file" >样本间UpSet图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/allsample.UpSet.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch3_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.2&nbsp;FPKM密度分布</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">一般认为转录组的表达分析包括三个水平层面，即基因表达水平，转录本表达水平，外显子表达水平。同一个基因不同剪切形式的表达，可能引起截然不同的生物学效应。<span varpoint="normalize_method">FPKM</span>密度分布能整体地考察样品所有<span varpoint="description">基因</span>的表达量模式，一般来说中等表达的<span varpoint="description">基因</span>占绝大多数，低表达和高表达的<span varpoint="description">基因</span>占一小部分。<span varpoint="expr_level"></span><span varpoint="description">基因</span>在各个样品中的表达量特征统计结果见<b>图8</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch3_2_img0_0" class="active">密度图</a><a data-toggle="pill" href="#partD_ch3_2_img0_1">小提琴图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partD_ch3_2_img0_0" src="./images/Expression/Density.png"><img class="img-fluid tab-pane" alt="" id="partD_ch3_2_img0_1" src="./images/Expression/violin_plot.png"></div></div></div><b class="imgname col-12">图8 <span varpoint="normalize_method">FPKM</span> 密度分布</b><p class="imgnote col-12">注：密度图：横坐标为基因的log10( <span varpoint="normalize_method">FPKM</span> )值，纵坐标为对应表达量的<span varpoint="description">基因</span>分布密度；小提琴图：盒型中间的横线是中位数，盒型的上下边缘为75%，上下限为90%。外部形状为核密度估计。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >FPKM 密度分布图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/Density.png</a></p>
+                    <p class="result-file" >FPKM 密度分布小提琴图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/violin_plot.png</a></p>
+                    <p class="result-file" >FPKM 密度分布图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/density.pdf</a></p>
+                    <p class="result-file" >FPKM 密度分布小提琴图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/violin_plot.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch3_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.3&nbsp;测序饱和度分析</h3>
+<p class="paragraph">表达水平的饱和曲线图是对定量饱和水平的检查，反映了基因表达水平定量对数据量的要求。表达量越高的基因，就越容易被准确定量；反之，表达量低的基因，需要较大的测序数据量才能被准确定量。当曲线达到饱和，说明测序数据量已满足定量要求。结果见<b>图9</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch3_3_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partD_ch3_3_img0_0_RNASeq_samples" src="./images/Expression/RNASeq_samples.saturation.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图9 定量饱和曲线分布图</b><p class="imgnote col-12">注：横坐标代表定位到 Unigene 上的 Reads 数占总 Mapped Reads 数的百分比， 纵坐标代表定量达到最终表达值15%的基因占总基因数的比例。不同颜色的线条代表不同 FPKM 区间。图例方框中为不同颜色对应的 100% Mapped Reads 时的 FPKM 区间。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples 饱和曲线分布图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/RNASeq_samples.saturation.png</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples 饱和曲线分布图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/RNASeq_samples.saturation.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch3_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.4&nbsp;基因覆盖均一度</h3>
+<p class="paragraph">测序 Reads 在基因上覆盖度的分布情况，见<b>图10</b>。展示每个样品所有基因的5'到3'区域上序列覆盖情况，用于评估测序结果的均一性（或是否有偏向性)。理想条件下，Reads在所有表达的基因上的分布应该呈现均一化分布。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch3_4_img0_0_RNASeq_samples" class="" replace="RNASeq_samples">RNASeq_samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partD_ch3_4_img0_0_RNASeq_samples" src="./images/Expression/RNASeq_samples.geneBodyCoverage.png" replace="RNASeq_samples"></div></div></div><b class="imgname col-12">图10 基因上测序深度分布</b><p class="imgnote col-12">注：横坐标为单个基因的碱基长度占总碱基长度的百分比，0表示基因的5'端,100表示基因的3'端；纵坐标为比对到所有基因的横轴位置上相应区间内的序列条数的总和。图中体现了所有基因覆盖情况的叠加结果，曲线中每个点的纵坐标表示所有基因在该相对比例位置上所有序列的数量；曲线反映了测序所得序列是否在基因上均匀分布。若无明显偏向锋，则说明测序无偏向性。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples 基因上测序深度分布图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/RNASeq_samples.geneBodyCoverage.png</a></p>
+                    <p class="result-file" replace=RNASeq_samples>RNASeq_samples 基因上测序深度分布图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/RNASeq_samples.geneBodyCoverage.curves.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch3_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.5&nbsp;样品相关性分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">样品间<span varpoint="description">基因</span>表达水平相关性是检验实验可靠性和样本选择是否合理的重要指标，在做差异表达分析之前，应先检查样品间<span varpoint="description">基因</span>的表达水平相关性。我们用皮尔逊相关系数表示样品间<span varpoint="description">基因</span>的表达水平相关性，相关系数越接近1，表明样品之间表达模式的相似度越高。一般来说，相关系数在0.8-1之间属于极强相关，如果生物学重复的样本之间相关系数低于0.8，表示样品之间的相关性较低，见<b>图11</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/Expression/samples_correlation.png"><b class="imgname col-12">图11 样品相关性检验</b></div></div><p class="imgnote col-12">注：左侧和上侧为样本聚类情况，图中右侧和下侧为样本名称，不同颜色的方块代表两个样本的相关性高低情况。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >样品相关性检验图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/samples_correlation.png</a></p>
+                    <p class="result-file" >样品相关性检验图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/samples_correlation.pdf</a></p>
+                    <p class="result-file" >样本相关性检验结果：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/cor_pearson.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch3_6" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.6&nbsp;PCA分析</h3>
+<p class="paragraph">PCA 主成分分析（Principal Components Analysis），通过线性变换，将高维数据降低至二维或三维，同时保持各方差贡献最大的特征，即降低数据复杂度。当有多个样品时，我们使用R语言的 DESeq软件包，根据表达量对各样品进行 PCA 主成分分析。PCA 分析可以把相似的样本聚到一起，距离越近表明样本间相似性越高。结果见<b>图12</b>， PCA图中Replication与sample的对应关系见分析结果中的PCA.xlsx。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/Expression/PCA.png"><b class="imgname col-12">图12 PCA分析</b></div></div><p class="imgnote col-12">注：横坐标为第一主成分，纵坐标为第二主成分。在图中的不同形状表示不同的样品，不同的颜色表示不同的分组。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch3_6_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch3_6_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >PCA 分析图（png格式）：<a target='_blank' href='./images/Expression'>./images/Expression/PCA.png</a></p>
+                    <p class="result-file" >PCA 分析图：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/PCA.pdf</a></p>
+                    <p class="result-file" >PCA分析表格：<a target='_blank' href='./result/3_Expression'>./result/3_Expression/PCA.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partD_ch4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;差异分析</h2>
+                                
+                            <div id="partD_ch4_1" class="mar-bot-80">
+                                            <h3 class="section-title">3.1&nbsp;表达差异分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">我们采用 DESeq 对<span varpoint="description">基因</span>表达进行差异分析，筛选差异表达基因条件为：表达差异倍数 |<a data-toggle="tooltip" href="#" title="表达倍数差异，同一基因在两个样品中的表达量之商对2取对数，即 log2（sampleA/sampleB）。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="8">log2FoldChange</a>| &gt; 1 ，显著性<a data-toggle="tooltip" href="#" title="显著性，统计学根据显著性检验方法所得到的P 值，一般以P < 0.05 为显著， P <0.01 为非常显著，其含义是样本间的差异由抽样误差所致的概率小于0.05 或0.01。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="9">P-value</a>&lt;0.05 。部分差异分析结果见<b>表3</b>，不同分组之间的差异表达<span varpoint="description">基因</span>统计结果见<b>表4</b>。</p>
+<div class="" component_type="table"><b class="tablename col-12">表3 表达差异分析结果（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="DESeq_exam"></table></div><p class="tablenote col-12">注：id：<span varpoint="description">基因</span>编号；<br>baseMean：表示进行差异比较的两组全部样品该基因read count的均一化结果；<br>baseMean(sample)：表示该组全部样品该基因read count的均一化结果；<br>foldChange(Treat/Control)：表达差异倍数；<br>log2FoldChange：表达差异倍数对2取对数的值；<br>pval：显著性 p-value；<br>padj：校正后的显著性 p-value。</p></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><b class="tablename col-12">表4 表达差异分析结果统计</b><table class="onehead_table three-line-table table-sm" id="DE_stat"></table><p class="tablenote col-12">注：Treat：实验组样本；<br>Control：对照组样本；<br>Up-regulated Genes：Treat 相比于Control 上调表达<span varpoint="description">基因</span>；<br>Down-regulated Genes：Treat 相比于Control 下调表达的<span varpoint="description">基因</span>；<br>Total DEGs：Treat 相比于Control 差异表达<span varpoint="description">基因</span>。</p></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/DE/DEG_stat.png"><b class="imgname col-12">图13 表达差异分析结果统计</b></div></div><p class="imgnote col-12">注：横坐标表示进行差异分析的比较组，纵坐标表示差异基因的个数，颜色中红色表示上调基因，绿色表示下调基因。</p></div>
+<p class="paragraph">采用R语言 ggplots2 软件包绘制差异表达<span varpoint="description">基因</span>的火山图和 MA 图，见<b>图14</b>。火山图展示的是<span varpoint="description">基因</span>分布情况，<span varpoint="description">基因</span>的表达倍数差异和显著性结果，正常状况下，该图左右差异<span varpoint="description">基因</span>分布应大致对称，左侧为 Case 相比于 Control 下调<span varpoint="description">基因</span>，右侧为 Case 相比于 Control 上调<span varpoint="description">基因</span>。MA 图常用来展示标准化后的基因分布情况，一般标准化后，<span varpoint="description">基因</span>的表达量呈对称分布，即表达差异趋势不随<span varpoint="description">基因</span>表达量变化而发生偏向。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch4_1_img1_0_de_pairs" class="" replace="de_pairs">de_pairs 火山图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partD_ch4_1_img1_0_de_pairs" src="./images/DE/de_pairs.Volcano.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图14 差异表达<span varpoint="description">基因</span>的火山图</b><p class="imgnote col-12">注：火山图：横坐标为 log2FoldChange，纵坐标为 -log10（p-value）。图中两条竖虚线为2倍表达差异阈值；横虚线为 P-value=0.05 阈值。红点表示该组上调<span varpoint="description">基因</span>，蓝点表示该组下调<span varpoint="description">基因</span>，灰点表示非显著差异表达<span varpoint="description">基因</span>。</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch4_1_img2_0_de_pairs" class="" replace="de_pairs">de_pairs MA图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partD_ch4_1_img2_0_de_pairs" src="./images/DE/de_pairs.MA.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图15 差异表达<span varpoint="description">基因</span>MA图</b><p class="imgnote col-12">注：横坐标为两样品<span varpoint="description">基因</span>表达量之积对2取对数的值，即log2(A*B)，A和B分别表示<span varpoint="description">基因</span>在两样本的表达量，纵坐标为表达量之商对2取对数的值，即 log2(A/B)。红点表示该组上调<span varpoint="description">基因</span>，蓝点表示该组下调<span varpoint="description">基因</span>，灰点表示非显著差异表达<span varpoint="description">基因</span>。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch4_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch4_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >差异分析结果统计柱状图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/DEG_stat.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 火山图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/de_pairs.Volcano.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs MA图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/de_pairs.MA.png</a></p>
+                    <p class="result-file" >差异分析结果统计：<a target='_blank' href='./result/4_DEG/DESeq'>./result/4_DEG/DESeq/DEG_stat.xlsx</a></p>
+                    <p class="result-file" >表达差异分析结果统计图：<a target='_blank' href='./result/4_DEG/DESeq'>./result/4_DEG/DESeq/DEG_stat.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 中实验组下调基因：<a target='_blank' href='./result/4_DEG/DESeq/de_pairs'>./result/4_DEG/DESeq/de_pairs/de_pairs.DESeq.Down.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 中实验组上调基因：<a target='_blank' href='./result/4_DEG/DESeq/de_pairs'>./result/4_DEG/DESeq/de_pairs/de_pairs.DESeq.Up.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异分析结果：<a target='_blank' href='./result/4_DEG/DESeq/de_pairs'>./result/4_DEG/DESeq/de_pairs/de_pairs.DESeq.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs MA图：<a target='_blank' href='./result/4_DEG/V_MA'>./result/4_DEG/V_MA/de_pairs.MA.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 火山图：<a target='_blank' href='./result/4_DEG/V_MA'>./result/4_DEG/V_MA/de_pairs.Volcano.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch4_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.2&nbsp;表达差异分析比较</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">根据差异分析的结果，统计各比较组之间的共有特有差异基因数量，如<b>图16</b>。维恩图（仅提供两组、 三组、 四组和五组比较的维恩图）展示了各比较组间差异<span varpoint="description">基因</span>的个数，以及比较组间的重叠关系，Upset图（仅提供两组以上比较的矩阵图）展示了两两比较组间共有的差异<span varpoint="description">基因</span>数目。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch4_2_img0_0" class="active">Upset图</a><a data-toggle="pill" href="#partD_ch4_2_img0_1">维恩图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="只提供两组及以上的 UpSet 图" id="partD_ch4_2_img0_0" src="./images/DE/DEG_UpSet.png"><img class="img-fluid tab-pane" alt="仅提供两组、 三组、 四组和五组比较的维恩图" id="partD_ch4_2_img0_1" src="./images/DE/venn.png"></div></div></div><b class="imgname col-12">图16 各组差异分析之间共有特有的差异<span varpoint="description">基因</span></b><p class="imgnote col-12">注：Upset图：number in each set 表示每个比较组鉴定到的全部差异基因的数目，number of each intersection表示多个比较组鉴定到的共有差异基因的数目，横坐标一个点表示该比较组鉴定到的特有差异基因的数目，横坐标多个点连线表示连线的多个比较组鉴定到的共有差异基因的数目；维恩图：各个圈中的数字之和代表该比较组合的差异基因总个数，圆圈交叠的部分表示两个比较组之间共有的差异基因。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch4_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch4_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >各组差异分析之间共有特有差异基因维恩图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/venn.png</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异基因UpSet图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/DEG_UpSet.png</a></p>
+                    <p class="result-file" >韦恩图：<a target='_blank' href='./result/4_DEG/Venn'>./result/4_DEG/Venn/venn.pdf</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异基因列表：<a target='_blank' href='./result/4_DEG/Venn'>./result/4_DEG/Venn/diff_gene_of_all_groups.xlsx</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异基因UpSet图：<a target='_blank' href='./result/4_DEG/Venn'>./result/4_DEG/Venn/DEG_UpSet.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch4_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.3&nbsp;聚类分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">聚类分析用于判断差异表达<span varpoint="description">基因</span>在不同实验条件下的表达模式；在样品间表达量相关性高的<span varpoint="description">基因</span>被归为一类，通常这些<span varpoint="description">基因</span>在某些生物学过程，或者某个代谢、信号通路中存在实际的联系。因此通过表达量聚类我们可以发现<span varpoint="description">基因</span>间未知的生物学联系。</p>
+<p class="paragraph">我们使用R语言 Pheatmap 软件包对所有比较组的差异基因的并集和样品进行双向聚类分析，根据同一<span varpoint="description">基因</span>在不同样品中的表达水平和同一样品中不同<span varpoint="description">基因</span>的表达模式进行聚类，采用 Euclidean 方法计算距离，层次聚类最长距离法（Complete Linkage）进行聚类。结果见<b>图17</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/DE/all.png"><b class="imgname col-12">图17 差异表达<span varpoint="description">基因</span>聚类</b></div></div><p class="imgnote col-12">注：横向表示<span varpoint="description">基因</span>，每一列为一个样本，红色表示高表达<span varpoint="description">基因</span>，绿色表示低表达<span varpoint="description">基因</span>。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch4_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch4_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >差异表达基因聚类（png格式）：<a target='_blank' href='./images/DE'>./images/DE/all.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs差异表达基因聚类表：<a target='_blank' href='./result/4_DEG/heatmap'>./result/4_DEG/heatmap/de_pairs.heatmap.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs差异表达基因聚类图：<a target='_blank' href='./result/4_DEG/heatmap'>./result/4_DEG/heatmap/de_pairs.pdf</a></p>
+                    <p class="result-file" >差异表达基因聚类表：<a target='_blank' href='./result/4_DEG/heatmap'>./result/4_DEG/heatmap/all.heatmap.xlsx</a></p>
+                    <p class="result-file" >差异表达基因聚类图：<a target='_blank' href='./result/4_DEG/heatmap'>./result/4_DEG/heatmap/all.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch4_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.4&nbsp;趋势分析</h3>
+<p class="paragraph">根据上一节聚类分析中层次聚类的结果，将差异基因按照表达模式的不同，划分到不同的Cluster（同一个Cluster中的基因表达趋势相近），从而获得基因的聚类结果。结果展示见<b>图18</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/DE/all_cluster_plots.png"><b class="imgname col-12">图18 趋势分析</b></div></div><p class="imgnote col-12">注：图中灰色线展示每个Cluster中基因的表达模式，蓝色的线表示Cluster中的所有基因在样品中表达量的平均值。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch4_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch4_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >趋势分析图（png格式）：<a target='_blank' href='./images/DE'>./images/DE/all_cluster_plots.png</a></p>
+                    <p class="result-file" >趋势分析结果表格：<a target='_blank' href='./result/4_DEG/trend'>./result/4_DEG/trend/all_cluster.xlsx</a></p>
+                    <p class="result-file" >趋势分析图：<a target='_blank' href='./result/4_DEG/trend'>./result/4_DEG/trend/all_cluster_plots.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partD_ch5" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">4&nbsp;差异基因富集分析</h2>
+                                
+                            <div id="partD_ch5_1" class="mar-bot-80">
+                                            <h3 class="section-title">4.1&nbsp;GO富集分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">使用topGO进行GO富集分析，分析时利用GO term 注释的差异<span varpoint="description">基因</span>对每个term 的<span varpoint="description">基因</span>列表和<span varpoint="description">基因</span>数目进行计算，然后通过超几何分布方法计算P-value（显著富集的标准为P-value &lt; 0.05），找出与整个基因组背景相比，差异<span varpoint="description">基因</span>显著富集的GO term ，从而确定差异<span varpoint="description">基因</span>行使的主要生物学功能。</p>
+<div class="" component_type="table"><b class="tablename col-12">表5 GO富集分析（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="GO_enrichment_exam"></table></div><p class="tablenote col-12">注：Catergory：富集到的GO Term所处的分类；<br>GO_Term：富集到的GO条目；<br>Up/Down：富集到该GO条目的上/下调基因；<br>Pvalue：富集显著性P值；<br>FDR：P值校正值。</p></div>
+<p class="paragraph">对差异表达的<span varpoint="description">基因</span>的GO富集分析结果，按照分子功能MF、生物过程BP 和细胞组分CC 进行GO 分类，挑选每个GO 分类中挑选p-value最小即富集最显著的前10个GO term条目进行展示，结果见<b>图19</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch5_1_img0_0_de_pairs" class="" replace="de_pairs">de_pairs</a><a data-toggle="pill" href="#partD_ch5_1_img0_1_de_pairs" replace="de_pairs">de_pairs.UP</a><a data-toggle="pill" href="#partD_ch5_1_img0_2_de_pairs" replace="de_pairs">de_pairs.DOWN</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img0_0_de_pairs" src="./images/Enrichment/de_pairs.GO_enrichment_pvalue_barplot.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img0_1_de_pairs" src="./images/Enrichment/de_pairs.UP.GO_enrichment_pvalue_barplot.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img0_2_de_pairs" src="./images/Enrichment/de_pairs.DOWN.GO_enrichment_pvalue_barplot.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图19 GO富集分析柱状图</b><p class="imgnote col-12">注：横坐标为Go level2等级的term，纵坐标为每个term富集的-log10（p-value）。</p></div>
+<p class="paragraph">根据GO富集结果，通过Rich factor、FDR值和富集到此GO Term 上的<span varpoint="description">基因</span>个数来衡量富集的程度。其中，Rich factor 指该GO Term 中富集到的差异<span varpoint="description">基因</span>个数与注释到的差异<span varpoint="description">基因</span>个数的比值。Rich factor越大，表示富集的程度越大。FDR一般取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20个GO Term 条目进行展示，结果见<b>图20</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch5_1_img1_0_de_pairs" class="" replace="de_pairs">de_pairs</a><a data-toggle="pill" href="#partD_ch5_1_img1_1_de_pairs" replace="de_pairs">de_pairs.UP</a><a data-toggle="pill" href="#partD_ch5_1_img1_2_de_pairs" replace="de_pairs">de_pairs.DOWN</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img1_0_de_pairs" src="./images/Enrichment/de_pairs.GO.richfactor.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img1_1_de_pairs" src="./images/Enrichment/de_pairs.UP.GO.richfactor.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partD_ch5_1_img1_2_de_pairs" src="./images/Enrichment/de_pairs.DOWN.GO.richfactor.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图20 GO富集分析气泡图</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch5_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch5_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 GO 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.GO_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 GO 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.GO_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 GO 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.GO_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 GO 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.GO.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 GO 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.GO.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 GO 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.GO.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 GO 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/GO_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 GO 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/GO.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 GO 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/GO_enrichment.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 GO 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/GO_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 GO 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/GO.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 GO 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/GO_enrichment.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 GO 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/GO_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 GO 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/GO.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 GO 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/GO_enrichment.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch5_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.2&nbsp;GO有向无环图</h3>
+<p class="paragraph">富集分析结果会分别给出GO三个 ontology（细胞组分、分子功能和生物过程）的有向无环图，在这个图中，越接近根结点的 GO term越概括，往下分支的 GO term为注释到更细层级的 term。 程序默认把显著性最高前10个GO term设置为方形，其他的GO term为圆形。颜色越深，代表该GO term越显著，颜色由浅到深为无色-浅黄-深黄-红色，见<b>图21</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/DAG_exam.png"><b class="imgname col-12">图21 Gene Ontology DAG富集图（示例）</b></div></div><p class="imgnote col-12">注：每个节点代表一个 GO 术语，分支代表包含关系，从上至下所定义的功能范围越来越小，方框代表富集程度 top10 的 GO 术语，颜色越深代表富集程度越高。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch5_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch5_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在细胞的组件作用分类下的 GO 富集 DAG图(png格式) CC：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.topGO_CC_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在基因的分子功能分类下的 GO 富集 DAG图(png格式) MF：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.topGO_MF_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在生物学过程分类下的 GO 富集 DAG图(png格式) BP：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.topGO_BP_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在生物学过程分类下的 GO 富集 DAG图(png格式)：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.topGO_BP_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在基因的分子功能分类下的 GO 富集 DAG图(png格式)：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.topGO_MF_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在细胞的组件作用分类下的 GO 富集 DAG图(png格式)：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.topGO_CC_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因在生物学过程分类下的 GO 富集 DAG图(png格式)：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.topGO_BP_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因在基因的分子功能分类下的 GO 富集 DAG图(png格式)：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.topGO_MF_top10.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在基因的分子功能分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/topGO_MF_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在生物学过程分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/topGO_BP_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因在细胞的组件作用分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/topGO_CC_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因在细胞的组件作用分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/topGO_CC_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因在生物学过程分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/topGO_BP_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因在基因的分子功能分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/topGO_MF_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在细胞的组件作用分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/topGO_CC_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在生物学过程分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/topGO_BP_top10.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因在基因的分子功能分类下的 GO 富集 DAG图(pdf格式)：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/topGO_MF_top10.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch5_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.3&nbsp;KEGG富集分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div class="" component_type="table"><b class="tablename col-12">表6 KEGG富集分析（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="KEGG_enrichment_exam"></table></div><p class="tablenote col-12">注：PathwayID：通路ID；<br>Pathway：通路名称；<br>Up/Down_number：富集到该条通路下的上/下调基因数量；<br>DEG_number：富集到该条通路下的差异基因总数；<br>total_number：该条通路下的基因总数；<br>Up/Down_gene：富集到该条通路下的上/下调基因ID（名称）。</p></div>
+<p class="paragraph">根据差异表达的<span varpoint="description">基因</span>的 KEGG 富集分析结果，挑选 p-value 最小即富集最显著的前30个 Pathway 进行展示，结果见<b>图22</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch5_3_img0_0_de_pairs" class="" replace="de_pairs">de_pairs</a><a data-toggle="pill" href="#partD_ch5_3_img0_1_de_pairs" replace="de_pairs">de_pairs.UP</a><a data-toggle="pill" href="#partD_ch5_3_img0_2_de_pairs" replace="de_pairs">de_pairs.DOWN</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img0_0_de_pairs" src="./images/Enrichment/de_pairs.KEGG_enrichment_pvalue_barplot.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img0_1_de_pairs" src="./images/Enrichment/de_pairs.UP.KEGG_enrichment_pvalue_barplot.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img0_2_de_pairs" src="./images/Enrichment/de_pairs.DOWN.KEGG_enrichment_pvalue_barplot.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图22 KEGG Pathway 富集结果柱状图</b><p class="imgnote col-12">注：横坐标为pathway名称，纵坐标为每个pathway富集的-log10（p-value）。</p></div>
+<p class="paragraph">根据 KEGG 富集结果，通过 Rich factor、FDR 值和富集到此 pathway上的<span varpoint="description">基因</span>个数来衡量富集的程度。其中，Rich factor 指该pathway 中富集到的差异<span varpoint="description">基因</span>个数与注释到的差异<span varpoint="description">基因</span>个数的比值。Rich factor 越大，表示富集的程度越大。FDR 一般取值范围为0-1，越接近于零，表示富集越显著。挑选 FDR 值最小的即富集最显著的前20条 KEGG pathway 进行展示，结果见<b>图23</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch5_3_img1_0_de_pairs" class="" replace="de_pairs">de_pairs</a><a data-toggle="pill" href="#partD_ch5_3_img1_1_de_pairs" replace="de_pairs">de_pairs.UP</a><a data-toggle="pill" href="#partD_ch5_3_img1_2_de_pairs" replace="de_pairs">de_pairs.DOWN</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img1_0_de_pairs" src="./images/Enrichment/de_pairs.KEGG.richfactor.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img1_1_de_pairs" src="./images/Enrichment/de_pairs.UP.KEGG.richfactor.png" replace="de_pairs"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partD_ch5_3_img1_2_de_pairs" src="./images/Enrichment/de_pairs.DOWN.KEGG.richfactor.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图23 KEGG 富集分析</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch5_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch5_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 KEGG 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.KEGG_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 KEGG 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.KEGG_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 KEGG 富集分析柱状图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.KEGG_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 KEGG 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.KEGG.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 KEGG 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.UP.KEGG.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 KEGG 富集分析气泡图（png格式）：<a target='_blank' href='./images/Enrichment'>./images/Enrichment/de_pairs.DOWN.KEGG.richfactor.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 KEGG 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/KEGG_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 KEGG 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/KEGG.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 差异基因 KEGG 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/KEGG_enrichment.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 KEGG 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/KEGG_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 KEGG 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/KEGG.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因 KEGG 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/KEGG_enrichment.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 KEGG 富集分析柱状图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/KEGG_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 KEGG 富集分析气泡图（pdf格式）：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/KEGG.richfactor.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因 KEGG 富集分析结果：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/KEGG_enrichment.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch5_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.4&nbsp;KO 分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">ko 编号表示一个通路，这个通路是不分物种的，相当于所有物种的这一通路的并集。K 编号表示一个基因，是 ko 通路中的基本单位，某一 K 编号代表的不是某一具体物种的基因，而是所有物种的某一同源基因的统称。在 KEGG_enrichment.xls（具体位置见下方结果文件）中 URL 列为该行 Pathway 在 KEGG 数据库中对应的代谢通路图的链接，打开 URL 列的网页，可查看实验组和对照组差异表达<span varpoint="description">基因</span>在 Pathway 通路上的不同。下图为一个代谢通路图示例（仅为图片示例，不能演示 KEGG 网站中的动态效果），标红色的节点包含实验组上调<span varpoint="description">基因</span>；标绿色的节点包含对照组上调<span varpoint="description">基因</span>；标紫色的节点既包含实验组上调<span varpoint="description">基因</span>，也包含对照组上调<span varpoint="description">基因</span>。将鼠标指在节点上将会弹出节点的详细描述，点击各个节点可以跳转到 KEGG 数据库中对应的具体信息页。右键点击图片可选择保存该代谢通路图。</p>
+<div component_type="img"><div class="row"><div class="col-xl-12 col-lg-12 col-12"><img class="img-fluid" alt="" src="static/icon/KO_exam.png"><b class="imgname col-12">图24 代谢通路图示例</b></div></div><p class="imgnote col-12">注：方框一般表示酶，小圆圈表示代谢物，圆角框表示另一个代谢通路图。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch5_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch5_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs 代谢通路图网页版：<a target='_blank' href='./result/5_Enrichment/de_pairs'>./result/5_Enrichment/de_pairs/KEGG_enrichment_map.html</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 代谢通路图：<a target='_blank' href='./result/5_Enrichment/de_pairs/KEGG_Pathway_map'>./result/5_Enrichment/de_pairs/KEGG_Pathway_map</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因代谢通路图网页版：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN'>./result/5_Enrichment/de_pairs.DOWN/KEGG_enrichment_map.html</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 下调差异基因代谢通路图：<a target='_blank' href='./result/5_Enrichment/de_pairs.DOWN/KEGG_Pathway_map'>./result/5_Enrichment/de_pairs.DOWN/KEGG_Pathway_map</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因代谢通路图网页版：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP'>./result/5_Enrichment/de_pairs.UP/KEGG_enrichment_map.html</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 上调差异基因代谢通路图：<a target='_blank' href='./result/5_Enrichment/de_pairs.UP/KEGG_Pathway_map'>./result/5_Enrichment/de_pairs.UP/KEGG_Pathway_map</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partD_ch6" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">5&nbsp;结构分析</h2>
+                                
+                            <div id="partD_ch6_1" class="mar-bot-80">
+                                            <h3 class="section-title">5.1&nbsp;cSNP 和 InDel 分析</h3>
+<p class="paragraph"><a data-toggle="tooltip" href="#" title="SNP（Single Nucleotide Polymorphisms）是指在基因组上由单个核苷酸变异形成的遗传标记，其数量很多，多态性丰富。cSNP 是指在编码区出现的 SNP，这些 SNP 直接影响到氨基酸密码子。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="10">cSNP</a> 包括<a data-toggle="tooltip" href="#" title="嘧啶变成嘧啶或嘌呤变成嘌呤，即 A、G互换，T、C互换。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="11">转换</a>和<a data-toggle="tooltip" href="#" title="嘧啶突变成嘌呤或者相反，即 A、T互换，A、C互换，G、T互换，G、C互换。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="12">颠换</a>两种。SNP 在 CG 序列上出现的最为频繁，而且多是 C 转换为 T，原因是 CG 中的 C 常为甲基化的，自发地脱氨后即为胸腺嘧啶。SNP 出现的原因有很多，有的是遗传背景的单核苷酸多态性，有的是建库技术上造成的突变，有的则可能是测序中读取错误。<a data-toggle="tooltip" href="#" title="Insertion-Deletion，指相对于参考基因组，样本中发生的小片段的插入或者缺失，该插入缺失可能含有一个或多个碱基。InDel 可作为一种基因标记用于研究系统进化或物种鉴定。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="13">InDel</a>可能造成移码突变，导致 mRNA 翻译时遇上一个错误的终止密码子。一般 InDel 不是3的倍数的情况在编码区不常发生，在非编码区相对频繁地发生。除了在高度重复区域附近，InDel 发生的频率一般会低于 SNP。</p>
+<p class="paragraph">我们采用 Varscan 程序获取 SNP 和 InDel 位点，过滤标准为：</p>
+<ul>
+	<li class="text-li">1）SNP 位点碱基 Q &gt;20；</li>
+	<li class="text-li">2）覆盖该位点的 Reads 数目&gt; 8 ；</li>
+	<li class="text-li">3）支持突变位点的 Reads 数目&gt; 2；</li>
+	<li class="text-li">4）SNP 位点的 p-value &lt; 0.01。</li>
+</ul>
+<p class="paragraph">SNP 分析结果见<b>表7</b>，InDel 分析结果格式同 SNP 分析结果，SNP、InDel 和转换/颠换统计见<b>图25</b>。</p>
+<div class="" component_type="table"><b class="tablename col-12">表7 SNP 分析结果（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="SNP_exam"></table></div><p class="tablenote col-12">注：CHROM：SNP位点所在染色体；<br>POS：SNP位点在染色体上的位置；<br>REF/ALT：参考序列在该位点的基因型/突变基因型；<br>样品名下的列：支持各基因型的 Reads 数目。</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partD_ch6_1_img0_0" class="active">SNP 统计</a><a data-toggle="pill" href="#partD_ch6_1_img0_1">InDel 统计</a><a data-toggle="pill" href="#partD_ch6_1_img0_2">转换/颠换统计</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partD_ch6_1_img0_0" src="./images/Structure/Indel_Stat.png"><img class="img-fluid tab-pane" alt="" id="partD_ch6_1_img0_1" src="./images/Structure/Snp_Stat.png"><img class="img-fluid tab-pane" alt="" id="partD_ch6_1_img0_2" src="./images/Structure/Ts_Tv_Stat.png"></div></div></div><b class="imgname col-12">图25 SNP 和 InDel 统计</b><p class="imgnote col-12">注：Homo（homozygous-variant） 表示纯合子变异体，即这一位点的等位基因都突变了，并且突变相同，Hete（heterozygous-variant）表示杂合子变异体，即这一位点的等位基因至少有一个突变了，且突变后等位基因不同。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch6_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch6_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >Indel 统计图（png格式）：<a target='_blank' href='./images/Structure'>./images/Structure/Indel_Stat.png</a></p>
+                    <p class="result-file" >SNP 统计图（png格式）：<a target='_blank' href='./images/Structure'>./images/Structure/Snp_Stat.png</a></p>
+                    <p class="result-file" >转换/颠换统计图（png格式）：<a target='_blank' href='./images/Structure'>./images/Structure/Ts_Tv_Stat.png</a></p>
+                    <p class="result-file" >InDel 统计图：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/Indel_Stat.pdf</a></p>
+                    <p class="result-file" >SNP 统计图：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/Snp_Stat.pdf</a></p>
+                    <p class="result-file" >转换/颠换统计图：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/Ts_Tv_Stat.pdf</a></p>
+                    <p class="result-file" >Indel 分析结果：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/indel.xlsx</a></p>
+                    <p class="result-file" >SNP 分析结果：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/snp.xlsx</a></p>
+                    <p class="result-file" >SNP 和 Indel 分析结果统计：<a target='_blank' href='./result/6_Structure/SNP'>./result/6_Structure/SNP/result.stat.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch6_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">5.2&nbsp;SSR 预测</h3>
+<p class="paragraph">SSR（Simple Sequence Repeats），称为短串联重复序列和微卫星标记，是一类由几个核苷酸 (1~5个) 为重复单位组成的长达几十个核苷酸的重复序列，长度较短，且广泛均匀分布于真核生物基因组中。由于重复单位的次数不同或重复程度的不完全相同，造成了 SSR 长度的高度变异性。</p>
+<p class="paragraph">使用 <a data-toggle="tooltip" href="#" title="查看软件列表请点击该词跳转至附录-所用软件介绍。" data-template-id="Appendix_software" data-macro-id="29">MISA</a>程序在序列中搜索 SSR 位点，使用参数如下：1-6 个碱基的最低重复次数分别为 10、6、5、5、5、5，两个 SSR 之间距离小于 100 bp 就合并成一个复合型的 SSR。SSR 搜索统计结果见<b>表8</b>。然后使用 Primer3 对 MISA 预测得到位点设计引物。</p>
+<div class="row" component_type="table"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><b class="tablename col-12">表8 SSR 结果统计</b><table class="onehead_table three-line-table table-sm" id="SSR_summary"></table><p class="tablenote col-12">注：SSR type：SSR 类型，数字表示重复碱基，例如1表示单碱基重复，2表示两碱基重复等等；<br>SSR No.：每一种类型 SSR 的数量；<br>SSR (%)：每一种类型 SSR 所占的百分比。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch6_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch6_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >预测得到的引物：<a target='_blank' href='./result/6_Structure/SSR'>./result/6_Structure/SSR/SSR.primer.xlsx</a></p>
+                    <p class="result-file" >SSR 搜索结果：<a target='_blank' href='./result/6_Structure/SSR'>./result/6_Structure/SSR/Misa.xlsx</a></p>
+                    <p class="result-file" >SSR 搜索结果统计：<a target='_blank' href='./result/6_Structure/SSR'>./result/6_Structure/SSR/statistics.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partD_ch6_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">5.3&nbsp;ORF预测</h3>
+<p class="paragraph">ORF 预测分为两步：</p>
+<ul>
+	<li class="text-li">1）根据 Unigene 注释结果，按照 NR 蛋白库， Swiss-Prot 蛋白库的优先级顺序，从比对结果中提取出 Unigene 的 ORF 编码框信息，并按照密码子表翻译成蛋白质序列；</li>
+	<li class="text-li">2）对于没有 NR 和 Swiss-Prot 注释结果的序列，使用 Transdecoder 软件对序列进行 ORF（开放阅读框）预测。</li>
+</ul>
+<div component_type="img"><div class="row"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><img class="img-fluid" alt="" src="static/icon/transdecoder _orf.png"><b class="imgname col-12">图26 根据注释结果提取得到的ORF 结果</b></div></div><p class="imgnote col-12">注：TRINITY_DN*_c*_g* 代表 Unigene 的名字； orf length 表示开放阅读框的长度； frame 表示 ORF 在 Unigene 上的读码框， - 表示负链； start ：表示 ORF 在 Unigene 上的起始位置；end ：表示 ORF 在 Unigene 上的终止位置；最后为比对上的蛋白质序列的注释。</p></div>
+<div component_type="img"><div class="row"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><img class="img-fluid" alt="" src="static/icon/blast_orf.png"><b class="imgname col-12">图27 通过 Transdecoder 预测得到的 ORF 结果</b></div></div><p class="imgnote col-12">注：TRINITY_DN*_c*_g* 代表 Unigene 的名字； len 表示开放阅读框的长度； （+/-） 表示 ORF 在 Unigene 上的链方向， - 表示负链； c**_g*: 1-273：表示 ORF 在 Unigene 上的起始和终止位置； type:表示 ORF 的类型， complete 表示预测结果以起始密码子开始，并且以终止密码子结束， internal 表示，预测结果不是以起始密码子开始，且不是以终止密码子结束， 5prime_partial 表示不是起始密码子开始， 3prime_partial 表示不是以终止密码子结束。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partD_ch6_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partD_ch6_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >通过Transdecoder预测ORF得到的CDS序列：<a target='_blank' href='./result/6_Structure/ORF'>./result/6_Structure/ORF/Unigene.fa.transdecoder.cds.gz</a></p>
+                    <p class="result-file" >通过Transdecoder预测ORF得到的蛋白质序列：<a target='_blank' href='./result/6_Structure/ORF'>./result/6_Structure/ORF/Unigene.fa.transdecoder.pep.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partP" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">6&nbsp;蛋白网络互作分析</h2>
+                                
+                            <div id="partP_ch1" class="mar-bot-80">
+                                            <h3 class="section-title">6.1&nbsp;蛋白网络互作分析</h3>
+<p class="paragraph">STRING (Search3 Tool for the Retrieval of Interacting Genes/Proteins)是EMBL开发的蛋白质互作数据库，该数据库从最有力的实验证据到数据挖掘、同源预测的蛋白质互作关系都有收录。
+        当STRING数据库中收录该物种的PPI信息时，我们根据基因差异表达分析结果，直接数据库中筛选双端节点皆为差异基因并且Score&gt;0.95的PPI作用对。当STRING数据库中没有该物种的PPI信息时，我们选择相近物种与该物种的序列进行比对，进而得到该物种的蛋白质之间的相互关系。 分析结果见<b>图28</b></p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partP_ch1_img0_0_de_pairs" class="" replace="de_pairs">de_pairs</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="该比较组无双端皆为差异基因的互作关系对" id="partP_ch1_img0_0_de_pairs" src="./images/PPI/de_pairs.PPI.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图28 PPI网络图</b><p class="imgnote col-12">注：一条连线代表一组相互关系；节点大小表示该节点的度。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partP_ch1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partP_ch1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作图（png格式）：<a target='_blank' href='./images/PPI'>./images/PPI/de_pairs.PPI.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作节点属性：<a target='_blank' href='./result/7_PPI'>./result/7_PPI/de_pairs.attributes.txt</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作关系：<a target='_blank' href='./result/7_PPI'>./result/7_PPI/de_pairs.network.txt</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作图：<a target='_blank' href='./result/7_PPI'>./result/7_PPI/de_pairs.PPI.pdf</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作节点属性xlsx：<a target='_blank' href='./result/7_PPI'>./result/7_PPI/de_pairs.attributes.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs蛋白网络互作关系xlsx：<a target='_blank' href='./result/7_PPI'>./result/7_PPI/de_pairs..network.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partT" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">7&nbsp;转录因子分析</h2>
+                                
+                            <div id="partT_ch1" class="mar-bot-80">
+                                            <h3 class="section-title">7.1&nbsp;转录因子分析</h3>
+<p class="paragraph">真核生物转录起始过程十分复杂，往往需要多种蛋白因子的协助，转录因子（Transcription Factor，TF）是一类能与基因5‘端上游特定序列专一性结合，并与RNA聚合酶Ⅱ形成转录起始复合体，共同参与转录起始的过程的蛋白质分子。
+转录因子的预测是分别将植物和动物与PlantTFDB（Plant Transcription Factor Database）和AnimalTFDB（Animal Transcription Factor DataBase）数据库比较，从而预测得到转录因子以及转录因子所属的家族信息。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表9 转录因子预测结果（部分）</b><table class="onehead_table three-line-table table-sm" id="TF"></table><p class="tablenote col-12">注：GeneID：基因ID；<br>Symbol：基因名称；<br>Family：基因所属的转录因子家族；<br>Description：相关描述。</p></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="物种为真菌时无法做该项分析" src="./images/TF/TF.count.png"><b class="imgname col-12">图29 转录因子家族统计图</b></div></div><p class="imgnote col-12">注：横坐标为不同转录因子家族，纵坐标为落到该转录因子家族的基因数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partT_ch1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partT_ch1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >转录因子家族统计柱状图：<a target='_blank' href='./images/TF'>./images/TF/TF.count.png</a></p>
+                    <p class="result-file" >转录因子家族统计柱状图：<a target='_blank' href='./result/8_TF'>./result/8_TF/TF.count.pdf</a></p>
+                    <p class="result-file" >转录因子分析结果：<a target='_blank' href='./result/8_TF'>./result/8_TF/TF.detail.xlsx</a></p>
+                    <p class="result-file" >转录因子家族统计 结果：<a target='_blank' href='./result/8_TF'>./result/8_TF/TF.family.count.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partT_ch2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">7.2&nbsp;差异转录因子分析</h3>
+<p class="paragraph">对预测为转录因子的差异表达基因进行统计，根据转录因子所属家族信息，对比较组中各转录因子家族包含的差异表达转录因子数目进行柱状图展示。</p>
+<div class="" component_type="table"><b class="tablename col-12">表10 转录因子家族分布表(部分)</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="diff_TF"></table></div><p class="tablenote col-12">注：GeneID：基因ID<br>Symbol：基因名称<br>Family：基因所属的转录因子家族<br>Description：基因描述<br>Regulation：上下调信息</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partT_ch2_img0_0_de_pairs" class="" replace="de_pairs">de_pairs 转录因子家族分布</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或差异基因没有预测到转录因子" id="partT_ch2_img0_0_de_pairs" src="./images/TF/de_pairs.TF.deg.stat.png" replace="de_pairs"></div></div></div><b class="imgname col-12">图30 差异转录因子柱形图</b><p class="imgnote col-12">注：横坐标为不同转录因子家族，纵坐标为落到该转录因子家族的基因数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partT_ch2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partT_ch2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=de_pairs>de_pairs 差异转录因子家族统计柱状图（png格式）：<a target='_blank' href='./images/TF'>./images/TF/de_pairs.TF.deg.stat.png</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 转录因子家族统计 结果：<a target='_blank' href='./result/8_TF'>./result/8_TF/de_pairs.TF.deg.stat.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 转录因子家族分析结果：<a target='_blank' href='./result/8_TF'>./result/8_TF/de_pairs.TF.deg.xlsx</a></p>
+                    <p class="result-file" replace=de_pairs>de_pairs 转录因子家族统计柱状图(pdf格式)：<a target='_blank' href='./result/8_TF'>./result/8_TF/de_pairs.TF.deg.stat.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                </div>                
+            </div>
+            <div id="partA_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partA_ch1">1&nbsp;数据库介绍</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partA_ch1_1">1.1&nbsp;GO</a>
+                                    <a class="nav-link" href="#partA_ch1_2">1.2&nbsp;KEGG</a>
+                                    <a class="nav-link" href="#partA_ch1_3">1.3&nbsp;UniProt</a>
+                                    <a class="nav-link" href="#partA_ch1_4">1.4&nbsp;eggNOG</a>
+                            </nav>
+                            <a class="nav-link " href="#partA_ch2">2&nbsp;所用软件介绍</a>
+                            <a class="nav-link " href="#partA_ch3">3&nbsp;参考文献</a>
+                            <a class="nav-link " href="#partA_ch4">4&nbsp;名词解释</a>
+                            <a class="nav-link " href="#partA_ch5">5&nbsp;常用术语</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partA_ch5_1">5.1&nbsp;FASTQ 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_2">5.2&nbsp;质量值</a>
+                                    <a class="nav-link" href="#partA_ch5_3">5.3&nbsp;四分位数</a>
+                                    <a class="nav-link" href="#partA_ch5_4">5.4&nbsp;Sam / Bam 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_5">5.5&nbsp;RPKM / FPKM</a>
+                                    <a class="nav-link" href="#partA_ch5_6">5.6&nbsp;GFF /GTF 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_7">5.7&nbsp;FASTA 格式</a>
+                            </nav>
+                            <a class="nav-link " href="#partA_ch6">6&nbsp;常见问题</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">附录</h1>
+                        </div>
+                        <div id="partA_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;数据库介绍</h2>
+                                
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_1">GO</a>
+                                    </div>
+                                    <div id="partA_ch1_1" class="card-body collapse show">
+<p class="paragraph">基因本体论联合会建立的数据库（Gene Ontology，<a href="http://geneontology.org/" target="_blank">http://geneontology.org/</a>）。GO的产生主要是为了解决同一基因在不同数据库定义的混乱性以及不同物种的同一基因在功能定义上的混乱性。它是一个国际标准化的基因功能分类体系，提供了一套动态更新的标准词汇表（Controlled Vocabulary）来全面描述生物体中基因和基因产物的属性。GO 涵盖三个方面，分别描述基因的分子功能（Molecular Function）、细胞的组件作用（Cellular Component）、参与的生物学过程（Biological Process）。基因或蛋白质可以通过 ID 对应或者序列注释的方法找到与之对应的 GO 编号，而 GO 编号可用于对应到 GO Term，即功能类别或者细胞定位。</p>
+<p class="paragraph">GO 的基本单元是 Term，每个 Term 有一个唯一的标示符（由 “GO:” 加上7个数字组成，例如 GO:0072669）；每类 Ontology 的 Term 通过它们之间的联系( is_a, part_of, regulate)构成一个有向无环的拓扑结构。GOSlim 是缩减版的 GO 术语，它提供了 GO 注释的概述性结果。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_2">KEGG</a>
+                                    </div>
+                                    <div id="partA_ch1_2" class="card-body collapse show">
+    <p class="paragraph">京都基因与基因组百科全书（Kyoto Encyclopedia of Genes and Genomes，<a href=\"http://www.kegg.jp/\" target=\"_blank\">http://www.kegg.jp/</a>）是一个整合了基因组、化学和系统功能信息的数据库。把从已经完整测序的基因组中得到的基因目录与更高级别的细胞、物种和生态系统水平的系统功能关联起来是KEGG数据库的特色之一。KEGG 注释主要包括：（1）KO （KEGG Ortholog）注释，即将分子网络的相关信息进行跨物种注释； （2）KEGG Pathway 注释，即代谢通路注释，获得物种内分子间相互作用和反应的网络。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_3">UniProt</a>
+                                    </div>
+                                    <div id="partA_ch1_3" class="card-body collapse show">
+    <p class="paragraph">UniProt 知识库（UniProt Knowledgebase，<a href=\"http://www.uniprot.org/help/uniprotkb\" target=\"_blank\">http://www.uniprot.org/help/uniprotkb</a>）的子数据库，是经过有经验的分子生物学家和蛋白质化学家仔细核实的高质量的、手工注释的、非冗余的蛋白数据集。SwissProt数据库的每个条目都有详细的注释，包括结构域、功能位点、跨膜区域、二硫键位置、翻译后修饰、突变体等。该数据库中还包括了与核酸序列数据库EMBL/GenBank/DDBJ、蛋白质结构数据库PDB以及Prosite、PRINTTS等十多个二次数据库的交叉引用代码。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_4">eggNOG</a>
+                                    </div>
+                                    <div id="partA_ch1_4" class="card-body collapse show">
+    <p class="paragraph">真核生物直系同源蛋白质聚类（Evolutionary Genealogy of Genes: Non-supervised Orthologous Groups，<a href=\"http://eggnog.embl.de/version_3.0\" target=\"_blank\">http://eggnog.embl.de/version_3.0/</a>），具体信息请参考(<a href=\"http://www.ncbi.nlm.nih.gov/COG/\" target=\"_blank\">http://www.ncbi.nlm.nih.gov/COG/</a> )。我们将列出所有基因的 eggNOG ID ，然后把这些 eggNOG ID 归入适当的 eggNOG 分类单元(Category)，由此对基因组的所有基因功能做分类统计，从宏观上认识该物种的基因功能分布特征。</p>
+    <p class="paragraph">构成每个 eggNOG 的蛋白都是被假定为来自于一个祖先蛋白，并且因此或者是直系同源（Orthologs） 或者是旁系同源（Paralogs）。Orthologs 是指来自于不同物种的由垂直家系（物种形成）进化而来的蛋白，并且典型的保留与原始蛋白有相同的功能。Paralogs 是那些在一定物种中的来源于基因复制的蛋白，可能会进化出新的与原来有关的功能。</p>
+</div>   
+                            </div>
+                                        </div>
+                        <div id="partA_ch2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;所用软件介绍</h2>
+                                
+                                        
+                                        
+<div class="row">
+	<div class="col-xl-12 col-lg-12 col-12">
+		<b class="tablename col-12">表1 所用软件介绍</b>
+		<table class="onehead_table three-line-table table-sm"><tbody>
+			<tr><th>软件</th><th>功能</th><th>参数</th></tr>
+	        
+            <tr><td><a target="_blank" href="http://pgrc.ipk-gatersleben.de/misa/misa.html">MISA</a></td><td>SSR 预测</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://cutadapt.readthedocs.io/en/stable/">Cutadapt</a></td><td>数据过滤</td><td>至少 10 bp Overlap（AGATCGGAAG），允许 20% 的碱基错误率</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.bioinformatics.babraham.ac.uk/projects/fastqc">FastQC</a></td><td>质量控制</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://ggplot2.org/">ggplot2</a></td><td>绘制火山图、MA图</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://cran.r-project.org/web/packages/pheatmap/index.html">Pheatmap</a></td><td>聚类分析</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://varscan.sourceforge.net/">Varscan</a></td><td>SNP和Indel检测</td><td>--p-value 0.01 --min-avg-qual 20</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://github.com/trinityrnaseq/trinityrnaseq/wiki">Trinity</a></td><td>转录组拼接</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://github.com/bbuchfink/diamond">Diamond</a></td><td>序列比对</td><td>-evalue 1e-5 -max_target_seqs 5</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://github.com/eggnogdb/eggnog-mapper/">eggnog-mapper</a></td><td>GO注释</td><td>默认</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.genome.jp/tools/kaas/">KAAS</a></td><td>KEGG 注释</td><td>Bi-directional Best Hit (BBH)</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.bioconductor.org/packages/release/bioc/html/RamiGO.html">topGO</a></td><td>GO映射到DAG</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://deweylab.github.io/RSEM/">RSEM</a></td><td>转录组表达定量</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://github.com/TransDecoder/TransDecoder/wiki">Transdecoder</a></td><td>ORF 预测</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.bioconductor.org/packages/release/bioc/html/DESeq.html">DESeq</a></td><td>差异分析</td><td>|log2foldchang|>1 和 pvalue<0.05</td></tr>
+	        
+        </tbody></table>
+    </div>
+</div>
+
+                                        
+                                        </div>
+                        <div id="partA_ch3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;参考文献</h2>
+                                
+                                        
+                                        
+	<p class="literature">
+    
+            [1] Tatusov RL, Fedorova ND, Jackson JD, Jacobs AR, Kiryutin B, Koonin EV, Krylov DM, Mazumder R, Mekhedov SL, Nikolskaya AN, Rao BS, Smirnov S, Sverdlov AV, Vasudevan S, Wolf YI, Yin JJ, Natale DA. The COG database: an updated version includes eukaryotes[J]. BMC Bioinformatics. 2003 Sep 11,4:41. <br>
+    
+            [2] Powell S, Szklarczyk D, Trachana K, Roth A, Kuhn M, Muller J, Arnold R, Rattei T, Letunic I, Doerks T, Jensen LJ, von Mering C, Bork P. eggNOG v3.0: orthologous groups covering 1133 organisms at 41 different taxonomic ranges[J]. Nucleic Acids Res. Epub 2011 Nov 16; PubMed 22096231. <br>
+    
+            [3] The Gene Ontology Consortium, Michael Ashburner, Catherine A. Ball, Judith A. Blake, David Botstein, Heather Butler, J. Michael Cherry, Allan P. Davis, Kara Dolinski, Selina S. Dwight, Janan T. Eppig, Midori A. Harris, David P. Hill, Laurie Issel-Tarver, Andrew Kasarskis, Suzanna Lewis, John C. Matese, Joel E. Richardson, Martin Ringwald, Gerald M. Rubin, and Gavin Sherlock. Gene Ontology: tool for the unification of biology[J]. Nat Genet. 2000 May, 25（1）: 25–29. <br>
+    
+            [4] Minoru Kanehisa,* Susumu Goto, Shuichi Kawashima, Yasushi Okuno, and Masahiro Hattori. The KEGG resource for deciphering the genome[J]. Nucleic Acids Res. 2004 January 1; 32（Database issue）: D277–D280. <br>
+    
+            [5] Kanehisa M, Araki M, Goto S, Hattori M, Hirakawa M, et al. (2008). KEGG for linking genomes to life and the environment. Nucleic Acids researpartA_ch16:D480–484. <br>
+    
+            [6] Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ: Basic local alignment search tool. Journal of molecular biology 1990, 215(3):403-410. <br>
+    
+            [7] Camacho C, Coulouris G, Avagyan V, Ma N, Papadopoulos J, Bealer K, Madden TL: BLAST/: architecture and applications. BMC bioinformatics 2009, 10:421. <br>
+    
+            [8] Gotz S, Garcia-Gomez JM, Terol J, Williams TD, Nagaraj SH, Nueda MJ, Robles M, Talon M, Dopazo J, Conesa A: High-throughput functional annotation and data mining with the Blast2GO suite. Nucleic acids research 2008, 36(10):3420-3435. <br>
+    
+            [9] Buchfink B, Xie C, Huson DH:Fast and sensitive protein alignment using DIAMOND .Nature Methods . 2015,12:59-60. <br>
+    
+            [10] Wang L., Feng Z., Wang X., Wang X., Zhang X. (2010). DEGseq: an R package for identifying differentially expressed genes from RNA-seq data. Bioinformatics 26, 136-8. <br>
+    
+            [11] Trapnell C, Hendrickson DG, Sauvageau M, Goff L, Rinn JL, Pachter L: Differential analysis of gene regulation at transcript resolution with RNA-seq. Nature biotechnology 2013, 31(1):46-53. 
+    
+    </p>
+
+                                        
+                                        </div>
+                        <div id="partA_ch4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">4&nbsp;名词解释</h2>
+                                
+                                        
+                                        
+	<ul  class="list-group">
+	        
+	                <li class="list-group-item"><b>模糊碱基/ N：</b>测序中不能确定的碱基，以N表示。一条序列中 N 越多说明该序列质量越低，一般该种序列需要剔除掉。</li>
+	        
+	                <li class="list-group-item"><b>接头/ Adapter：</b>接头是测序时在序列两端分别加上的一段人工序列，接头上含有与测序引物互补结合的序列，通过和测序引物结合来对目的片段进行测序。当加上接头后的序列片段比实际测序读长短时， 3’端会测到接头序列，接头序列在分析之前需要去除掉。</li>
+	        
+	                <li class="list-group-item"><b>K-mer：</b>K-mer 指一条 Read 被连续切割，逐个碱基划动得到的一序列长度为 K 的核苷酸序列。K-mer 频次统计信息用以揭示生物序列中各种子序列的分布规律，是衡量序列相似性的重要工具。</li>
+	        
+	                <li class="list-group-item"><b>Contig：</b>Reads 通过片段重叠，能够组装成一个更大的片段，称为 Contig。</li>
+	        
+	                <li class="list-group-item"><b>log2FoldChange：</b>表达倍数差异，同一基因在两个样品中的表达量之商对2取对数，即 log2（sampleA/sampleB）。</li>
+	        
+	                <li class="list-group-item"><b>P-value：</b>显著性，统计学根据显著性检验方法所得到的P 值，一般以P < 0.05 为显著， P <0.01 为非常显著，其含义是样本间的差异由抽样误差所致的概率小于0.05 或0.01。</li>
+	        
+	                <li class="list-group-item"><b>cSNP：</b>SNP（Single Nucleotide Polymorphisms）是指在基因组上由单个核苷酸变异形成的遗传标记，其数量很多，多态性丰富。cSNP 是指在编码区出现的 SNP，这些 SNP 直接影响到氨基酸密码子。</li>
+	        
+	                <li class="list-group-item"><b>SNP 转换：</b>嘧啶变成嘧啶或嘌呤变成嘌呤，即 A、G互换，T、C互换。</li>
+	        
+	                <li class="list-group-item"><b>SNP 颠换：</b>嘧啶突变成嘌呤或者相反，即 A、T互换，A、C互换，G、T互换，G、C互换。</li>
+	        
+	                <li class="list-group-item"><b>InDel：</b>Insertion-Deletion，指相对于参考基因组，样本中发生的小片段的插入或者缺失，该插入缺失可能含有一个或多个碱基。InDel 可作为一种基因标记用于研究系统进化或物种鉴定。</li>
+	        
+	                <li class="list-group-item"><b>Raw Data / Raw Reads：</b>测序下机的原始数据。</li>
+	        
+	                <li class="list-group-item"><b>Clean Data / Clean Reads：</b>去除接头和低质量 Reads 后的数据，后续分析均基于Clean Data。</li>
+	        
+	                <li class="list-group-item"><b>Read / Reads：</b>测序中每一条序列称为一个 Read。</li>
+	        
+	                <li class="list-group-item"><b>Read count：</b>比对到一个基因上的 Reads 数目。</li>
+	        
+	                <li class="list-group-item"><b>转录本 / Transcript：</b>是由一条基因通过转录形成的一种或多种可供编码蛋白质的成熟的mRNA。</li>
+	        
+	                <li class="list-group-item"><b>FoldChange：</b>表达倍数差异，同一基因在两个组中的表达量之商，即baseMean_Treat/baseMean_Control。</li>
+	        
+	                <li class="list-group-item"><b>DAG：</b>有向无环图，在图论中，如果一个有向图无法从某个顶点出发经过若干条边回到该点，则这个图是一个有向无环图。有向无环图是描述一项工程进行过程的有效工具。</li>
+	        
+	</ul>
+
+                                        
+                                        </div>
+                        <div id="partA_ch5" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">5&nbsp;常用术语</h2>
+                                
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_1">FASTQ 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_1" class="card-body collapse show">
+<p class="paragraph">FASTQ 格式（<a href="http://en.wikipedia.org/wiki/FASTQ_format" target="_blank">http://en.wikipedia.org/wiki/FASTQ_format</a>）是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本编辑软件（如写字板、UltraEdit 、EditPlus等工具）打开，由于文件较大，对电脑的内存要求较高。FASTQ 格式中，每个 Read 由四行信息表示。</p>
+<p class="paragraph">第一行为序列名称，以 @ 开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。示例如下：</p>
+<ul>
+	<li class="text-li">@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:06</li>
+	<li class="text-li">ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC</li>
+	<li class="text-li">+</li>
+	<li class="text-li">ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEGGEG</li>
+</ul>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_2">质量值</a>
+                                    </div>
+                                    <div id="partA_ch5_2" class="card-body collapse show">
+<p class="paragraph">我们使用 Sanger 质量值来评估下机数据的测序质量。质量值，简称 Q 值，是碱基读取错误率 p 的取整映射结果，等于 Phred quality score，计算公式为：</p>
+<div component_type="sourcehtml"><p style="text-align: center;font-size: 1.1em;margin: 10px auto">Q<sub><i>phred</i></sub>&nbsp;&nbsp;&nbsp;=&nbsp;&nbsp;&nbsp;-10&nbsp;log<sub>10</sub>&nbsp;&nbsp;<i>p</i> </p><b class="gongshiming">Phred quality score计算公式</b>    </div>
+<p class="paragraph">测序错误率与 Q 值的简明对应方式如<b>表2</b>所示。</p>
+<div class="row" component_type="table"><div class="col-xl-4 col-lg-4 col-4 offset-xl-4 offset-lg-4 offset-4"><b class="tablename col-12">表2 错误率与Q值对应关系</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>测序错误率</th><th>Q 值</th></tr><tr><td>5%</td><td>13</td></tr><tr><td>1%</td><td>20</td></tr><tr><td>0.1%</td><td>30</td></tr><tr><td>0.01%</td><td>40</td></tr></tbody></table></div></div>
+<p class="paragraph">不同的测序平台，采用不同的方案对FASTQ文件中的碱基进行质量编码， Q 值与碱基质量的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码值对照表（见<b>表3</b>）转换成对应的字符，参考信息如下所示：</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><img class="img-fluid" alt="" src="static/icon/phred_range.png"></div></div></div>
+<p class="paragraph">我们的FASTQ文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII 值减去偏移值 33，即可得到碱基的 Q 值。例如，字符 I 的ASCII值为73，减去33 后得到 40，那么该字符对应位置的碱基质量为40，测序错误率则为0.01%。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><b class="tablename col-12">表3 ASCII码表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th></tr><tr><td>32</td><td>　</td><td>　</td><td>48</td><td>0</td><td>15</td><td>64</td><td>@</td><td>31</td><td>80</td><td>P</td><td>47</td></tr><tr><td>33</td><td>！</td><td>0</td><td>49</td><td>1</td><td>16</td><td>65</td><td>A</td><td>32</td><td>81</td><td>Q</td><td>48</td></tr><tr><td>34</td><td>“</td><td>1</td><td>50</td><td>2</td><td>17</td><td>66</td><td>B</td><td>33</td><td>82</td><td>R</td><td>49</td></tr><tr><td>35</td><td>#</td><td>2</td><td>51</td><td>3</td><td>18</td><td>67</td><td>C</td><td>34</td><td>83</td><td>S</td><td>50</td></tr><tr><td>36</td><td>$</td><td>3</td><td>52</td><td>4</td><td>19</td><td>68</td><td>D</td><td>35</td><td>84</td><td>T</td><td>51</td></tr><tr><td>37</td><td>%</td><td>4</td><td>53</td><td>5</td><td>20</td><td>69</td><td>E</td><td>36</td><td>85</td><td>U</td><td>52</td></tr><tr><td>38</td><td>&amp;</td><td>5</td><td>54</td><td>6</td><td>21</td><td>70</td><td>F</td><td>37</td><td>86</td><td>V</td><td>53</td></tr><tr><td>39</td><td>’</td><td>6</td><td>55</td><td>7</td><td>22</td><td>71</td><td>G</td><td>38</td><td>87</td><td>W</td><td>54</td></tr><tr><td>40</td><td>(</td><td>7</td><td>56</td><td>8</td><td>23</td><td>72</td><td>H</td><td>39</td><td>88</td><td>X</td><td>55</td></tr><tr><td>41</td><td>）</td><td>8</td><td>57</td><td>9</td><td>24</td><td>73</td><td>I</td><td>40</td><td>89</td><td>Y</td><td>56</td></tr><tr><td>42</td><td>*</td><td>9</td><td>58</td><td>:</td><td>25</td><td>74</td><td>J</td><td>41</td><td>90</td><td>Z</td><td>57</td></tr><tr><td>43</td><td>+</td><td>10</td><td>59</td><td>:</td><td>26</td><td>75</td><td>K</td><td>42</td><td>91</td><td>[</td><td>58</td></tr><tr><td>44</td><td>，</td><td>11</td><td>60</td><td>&lt;</td><td>27</td><td>76</td><td>L</td><td>43</td><td>92</td><td></td><td>59</td></tr><tr><td>45</td><td>-</td><td>12</td><td>61</td><td>=</td><td>28</td><td>77</td><td>M</td><td>44</td><td>93</td><td>]</td><td>60</td></tr><tr><td>46</td><td>.</td><td>13</td><td>62</td><td>&gt;</td><td>29</td><td>78</td><td>N</td><td>45</td><td>94</td><td>^</td><td>61</td></tr><tr><td>47</td><td>／</td><td>14</td><td>63</td><td>?</td><td>30</td><td>79</td><td>O</td><td>46</td><td>95</td><td>_</td><td>62</td></tr></tbody></table></div></div>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_3">四分位数</a>
+                                    </div>
+                                    <div id="partA_ch5_3" class="card-body collapse show">
+<p class="paragraph">四分位数是指把所有数值由小到大排列并分成四等份，处于第一和第三个分割点位置的数值就是四分位数。</p>
+<p class="paragraph">四分位数示例：</p>
+<div component_type="img"><div class="row"><div class="col-xl-4 col-lg-4 col-4 offset-xl-4 offset-lg-4 offset-4"><img class="img-fluid" alt="" src="static/icon/boxplot_exam.png"></div></div></div>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_4">Sam / Bam 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_4" class="card-body collapse show">
+<p class="paragraph">Sam（sequence alignment/map format）是一种由 Sanger 制定的序列比对格式标准，以 Tab 为分割符的文本格式，可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus等工具），主要应用于测序序列比对到基因组上的结果表示，当然也可以表示任意的多重比对结果。当把 fastq 文件比对到基因组上之后，我们通常会得到一个 Sam 或者 Bam 为扩展名的文件。而 Bam 就是 Sam 的二进制文件(B 取自 binary)，占用空间更小，不可打开，只能用 samtools 等软件转换为 Sam 格式后打开。</p>
+<p class="paragraph">Sam 分为两部分，注释信息（header section）和比对结果（alignment section）。注释信息可有可无，每一行都是以@开头，用不同的 tag 表示不同的信息，tag 包括 @HD（符合标准的版本、对比序列的排列顺序说明）、@SQ（参考序列说明）、@RG（比对上的序列说明）、@PG（使用的程序说明）、@CO（任意的说明信息）。比对结果部分的每一行表示一个片段（segment）的比对信息，包括11个必须的字段（mandatory fields）和一个可选的字段，字段之间用 Tab 分割。示例及介绍如下：</p>
+<div component_type="img"><div class="row"><div class="col-xl-12 col-lg-12 col-12"><img class="img-fluid" alt="" src="static/icon/sam_format.jpg"></div></div></div>
+<p class="paragraph">1. QNAME，比对片段的编号</p>
+<p class="paragraph">2. FLAG，位标识，1 表示该 read 是 pair 中的一条（read 表示本条 read，mate 表示 pair 中的另一条 read ），2 表示 pair 一正一负地比对上参考序列，4 表示这条 read 没有比对上，8 表示 mate 没有比对上，16 表示这条 read 比对上负链，32 表示 mate 比对上负链，64 表示这条 read 是 read1，128 表示这条 read 是 read2 等，FLAG 的值是符合情况的数字相加总和，即83=（64+16+2+1）表示该 read 为 read1，比对到负链上，其 mate 比对到正链上</p>
+<p class="paragraph">3. RNAME，参考序列的编号</p>
+<p class="paragraph">4. POS，比对上的位置，注意是从1开始计数，如果没有比对上，此处为0</p>
+<div component_type="sourcehtml"><p class="paragraph">5. MAPQ，比对的质量，越高则位点越独特，计算方法：Q = -10 log 10<sub>p</sub>，p 是该序列不来自这个位点的估计值</p></div>
+<p class="paragraph">6. CIGAR（Compact Idiosyncratic Gapped Alignment Report），使用数字加字母表示比对结果，如 M 表示 match/mismatch，I 表示 insertion，D 表示 deletion等，数字表示碱基个数，即 42M4I5M 为该序列42个碱基匹配，4个 insertion，5个碱基匹配</p>
+<p class="paragraph">7. RNEXT，mate 的名称，如果没有 mate，用 * 表示</p>
+<p class="paragraph">8. PNEXT，mate 的位置，如果没有 mate，用 0 表示</p>
+<p class="paragraph">9. TLEN， paired reads 间的距离，当 mate 序列位于本序列上游时该值为负值，如果比对区域仅有一个区段，或者不可用时，此处为0</p>
+<p class="paragraph">10.SEQ，read 序列</p>
+<p class="paragraph">11.QUAL，read 质量</p>
+<p class="paragraph">12.Optional Fields，可选字段，格式如：TAG:TYPE:VALUE，其中 TAG 由两个大写字母组成，每个 TAG 代表一类信息，如 AS 表示匹配的得分，XS 表示第二好的匹配得分，YS表示 mate 序列匹配的得分等，TYPE 表示 TAG 对应值的类型，可以是字符串（Z）、整数（i）等</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_5">RPKM / FPKM</a>
+                                    </div>
+                                    <div id="partA_ch5_5" class="card-body collapse show">
+<p class="paragraph">不同样品过滤后获得的数据量不可能完全一致，不同基因长度也有很大差异。为了能够在样品内（不同基因）以及样品间（不同分组）比较基因的表达量， 需要采用 FPKM 对表达量进行标准化（Normalization）。</p>
+<p class="paragraph">FPKM（Fragments Per Kilobase Million），为每百万 Reads 中来自某一基因每千碱基长度的 Reads 数目，是一种普遍采用的基因表达量标准化方法，这种方法同时考虑了测序深度和基因长度对基因表达量计数的影响。其计算公式如下所示：</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/未标题-1.png"><b class="imgname col-12">图1 FPKM 计算公式</b></div></div></div>
+<p class="paragraph">目前以FPKM为基准的表达量标准化方法逐渐被其他统计学方法所取代，但是作为一种绝对化的标准化方法，其生物学意义明确，利于不同项目之间比较。在有参转录组当中， 我们一般认为 FPKM&gt;1 的基因是表达的。这个阈值是主流杂志推荐的， 也能够很好的反应基因的表达水平。</p>
+<p class="paragraph">此外，也可通过 RPKM 值描述基因表达量，FPKM 与 RPKM 计算方法基本一致，不同点在于： 对于 Pair-End 测序，每个 Fragments 会有两个 Reads，FPKM 只计算两个 Reads 能比对到同一个转录本的 Fragments 数量， RPKM 计算是比对到转录本的 Reads 数量。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_6">GFF /GTF 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_6" class="card-body collapse show">
+<p class="paragraph">gff 格式是一种 Sanger 研究所定义的，可以简单方便地描述 DNA、RNA 以及蛋白质序列的特征的数据格式，已经成为序列注释的通用格式，许多软件都支持输入或者输出 gff 格式。每一行代表一个特征条目（如基因、转录本、CDS、exon 等），每行有9列，以 Tab 为分割符，每列分别列出该特征条目的一些信息。 gff 可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus 等工具）。目前 gff 的最新版本是版本3。示例如下：</p>
+<div component_type="sourcehtml"><table class="table-sm mb-3"> <tbody><tr><td>ctg123</td><td>PFAM</td><td>gene</td><td>1000</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=gene001;Name=EDEN</td></tr><tr><td>ctg123</td><td>PFAM</td><td>TF_binding_site</td><td>1000</td><td>1012</td><td>.</td><td>+</td><td>.</td><td>Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>mRNA</td><td>1050</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=mRNA001;Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>mRNA</td><td>1050</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=mRNA002;Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>exon</td><td>1300</td><td>1500</td><td>.</td><td>+</td><td>.</td><td>Parent=mRNA001<br></td></tr><tr><td>ctg123</td><td>PFAM</td><td>exon</td><td>1050</td><td>1500</td><td>.</td><td>+</td><td>.</td><td>Parent=mRNA001,mRNA002</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>1201</td><td>3902</td><td>.</td><td>+</td><td>0</td><td>ID=cds001;Parent=mRNA001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>3000</td><td>4600</td><td>.</td><td>+</td><td>2</td><td>ID=cds001;Parent=mRNA001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>1201</td><td>1500</td><td>.</td><td>+</td><td>1</td><td>ID=cds002;Parent=mRNA002</td></tr>  </tbody></table></div>
+<ul>
+	<li class="text-li">1. 序列编号，可能是染色体或者 scaffold 的名称<br></li>
+	<li class="text-li">2. 来源，产生这一特征条目的程序、数据库或者项目<br></li>
+	<li class="text-li">3. 类型，如 gene，transcript，CDS，mRNA，exon，five/three_prime_utr，start/stop_codon等</li>
+	<li class="text-li">4. 起始位点，这一特征条目在序列上的起始位置，从1开始计数</li>
+	<li class="text-li">5. 终止位点，这一特征条目在序列上的终止位置，不能大于序列的长度<br></li>
+	<li class="text-li">6. 得分，是注释信息可能性的说明，可以是序列相似性比对时的 E-values 值或者基因预测是的 P-values 值。“.”表示为空<br></li>
+	<li class="text-li">7. 序列的方向， + 表示正义链, - 反义链 , ? 表示未知<br></li>
+	<li class="text-li">8. 相位，仅对类型为 “CDS”的条目有效，有效值为0、1、2，0 表示这一特征条目的第一个碱基是一个密码子的第一个碱基，1 表示这一特征条目的第二个碱基是一个密码子的第一个碱基，以此类推<br></li>
+	<li class="text-li">9. 属性，以多个键值对组成的注释信息描述，键与值之间用“=”，不同的键值对用“;”隔开，一个键可以有多个值，不同值用“,”分割。键可以为ID（该特征条目的编号，在一个gff文件中必须唯一），Name（该特征条目的名称，可以重复），Parent（该特征条目的父级特征条目，值为父级特征条目的编号，比如外显子所属的转录本编号，转录本所属的基因的编号。值可以为多个）等<br></li>
+</ul>
+<p class="paragraph">gtf 格式与 gff 格式前8列基本相同，不同之处在于第9列，虽然同样是标签与值配对的情况，但 gtf 格式的标签与值之间以空格分开，且每个属性之后都要有分号;（包括最后一个属性），而且第9列必须以 gene_id 以及 transcript_id 开头。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_7">FASTA 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_7" class="card-body collapse show">
+<p class="paragraph">在生物信息学中，FASTA格式（又称为Pearson格式），是一种基于文本用于表示核苷酸序列或氨基酸序列的格式，可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus等工具）。序列文件的第一行是由大于号“&gt;”或分号“;”打头的任意文字说明（习惯常用“&gt;”作为起始），用于序列标记。从第二行开始为序列本身，只允许使用既定的核苷酸或氨基酸编码符号。通常核苷酸符号大小写均可，而氨基酸常用大写字母。文件每行的字母一般不应超过80个字符。示例如下：</p>
+<p class="paragraph">&gt;Seq1</p>
+<p class="paragraph">ADQLTEEQIAEFKEAFSLFDKDGDGTITTKELGTVMRSLGQNPTEAELQDMINEVDAD*</p>
+</div>   
+                            </div>
+                                        </div>
+                        <div id="partA_ch6" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">6&nbsp;常见问题</h2>
+                                
+                                        
+                                        
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_1">问：结果文件中 static 和 images 文件夹是干什么的？</a></div>
+			<div  id="QA_1" class="card-body collapse show">
+				<p>答：static 文件夹下是网页格式所需的静态文件，不包含结果相关内容，static 下的文件请不要改动，否则将会影响网页报告的内容展示。在 images 文件夹下有所有图片的 png 格式，其所属分析内容及对应 pdf 在每一章节下的“结果文件”中均写明了，如果修改或移动 images 文件夹及里面的内容同样也会影响网页报告的内容展示。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_2">问：当 PCA 分析、样本相关性检验和聚类分析热图的聚类结果不同时哪个更可靠？</a></div>
+			<div  id="QA_2" class="card-body collapse show">
+				<p>答：PCA 分析和样本相关性检验均基于样品所有基因的表达量，而聚类热图是基于差异基因的表达量对样品和基因双向聚类，两者针对的问题不同。而如果 PCA 和样品相关性检验的聚类结果不一致，则以 PCA 聚类结果为准，因为 PCA 分析中会保留对样品贡献大的基因的信息，而样品相关性检验则对所有基因作相同的处理，PCA 聚类结果更精确。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_3">问：为什么派森诺在差异分析时使用 p value 而不使用 校正后的 p value 来筛选？</a></div>
+			<div  id="QA_3" class="card-body collapse show">
+				<p>答：因为 DESeq2 的 p value 计算方法已经非常严格了，使用 p value 足以作为筛选标准，如果使用校正后的 p value 来筛选可能筛选出较少的差异基因 / LncRNA / CircRNA，甚至没有。如果筛选出的差异基因 / LncRNA / CircRNA 数目较多，可以通过调整 p value 来减少筛选出的差异基因的数目。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_4">问：能否修改筛选条件以获得不同数目的差异基因 / LncRNA / CircRNA ？</a></div>
+			<div  id="QA_4" class="card-body collapse show">
+				<p>答：可以，差异表达是一个相对的概念，可通过修改筛选条件获取期望的差异基因 / LncRNA / CircRNA 数目，不过一般推荐使用 pvalue < 0.05 和 |log2FoldChange|>1。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_5">问：能否只使用部分基因 / LncRNA / CircRNA 做差异分析？</a></div>
+			<div  id="QA_5" class="card-body collapse show">
+				<p>答：不能，差异分析是基于所有基因 / LncRNA / CircRNA 作为背景做的，如果使用部分基因 / LncRNA / CircRNA 做差异分析，则会丢失整体的信息，如测序深度、reads 分布特征等，从而产生偏差。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_6">问：为什么有的基因 / LncRNA / CircRNA 在两个样本中表达量差别很大，却不属于显著差异的基因 / LncRNA / CircRNA ？,</a></div>
+			<div  id="QA_6" class="card-body collapse show">
+				<p>答：因为显著差异是一个基于统计学的概念，不能直观地通过表达量的大小来判断基因 / LncRNA / CircRNA 是否显著差异，而需要在整体的基础上进行计算后判断。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_7">问：聚类分析热图能否调整基因 / LncRNA / CircRNA 或样品的顺序？</a></div>
+			<div  id="QA_7" class="card-body collapse show">
+				<p>答：不能，聚类分析热图是根据表达量自动聚类形成的，相似的基因 / LncRNA / CircRNA 或样品会被聚在一起，其结果代表了样品或基因 / LncRNA / CircRNA 间的距离。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_8">问：GO 功能富集和 GO 功能分类有何区别？</a></div>
+			<div  id="QA_8" class="card-body collapse show">
+				<p>答：GO 功能分类是将基因注释到相应功能的 GO 分类下，而 GO 功能富集分析则是将功能相似的基因集通过统计学检验算法富集到一起，从而方便研究具有某一类功能的基因。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_9">问：为什么派森诺在差异基因 KEGG 富集分析结果中只提供代谢通路图的链接而不直接提供代谢通路图？</a></div>
+			<div  id="QA_9" class="card-body collapse show">
+				<p>答：第一，图片格式所占空间会很大；第二，在链接到的 KEGG 网页上会提供更丰富的内容，鼠标悬停在节点上会出现该节点的编号等信息，点击节点将会跳转到节点的详细信息，还可通过选择物种查看相应物种特有的代谢通路，如果想保存代谢通路图，则可用鼠标右键点击图片保存。</p>
+			</div>   
+		</div>
+	
+
+                                        
+                                        </div>
+                </div>                
+            </div> 
+        </div>           
+</body>
+</html>

@@ -1,0 +1,2 @@
+#!/bin/sh
+echo -e "indir <- \"$1/05_Expression/\"\noutdir <- \"$2/5_diffExp/5.4_heatmap/example/output/\"\nmap <- \"map.tsv\"\nexp <- \"fpkm\"\ndIn <- \"$2/5_diffExp/5.2_diffStats/example/output/\"\nscale <- \"row\"\ngroup <- \"F\"\nclustering_distance_rows <- \"euclidean\"\nclustering_distance_cols <- \"euclidean\"\nclustering_method_rows <- \"average\"\nclustering_method_cols <- \"average\"" > $2/5_diffExp/5.4_heatmap/example/5.4_heatmap_analysis.conf

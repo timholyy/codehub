@@ -1,0 +1,34 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {}, 
+        "description": "use miranda to find interaction between miRNA and other RNA.", 
+        "name": "run_miranda", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "miranda": "miranda"
+            }, 
+            "240": {
+                "miranda": "miranda"
+            }, 
+            "yz1": {
+                "miranda": "miranda"
+            }, 
+            "yz2": {
+                "miranda": "miranda"
+            },
+            "yz3": {
+                "miranda": "miranda"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "lncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

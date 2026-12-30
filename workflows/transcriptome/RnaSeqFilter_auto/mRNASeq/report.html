@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>mRNA只建库测序结题报告</title>
+    <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="static/css/report.css">
+    <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="static/js/tables.js" type="text/javascript"></script>
+    <script src="static/js/base.js" type="text/javascript"></script>
+</head>
+
+<body data-spy="scroll" data-target=".scrollspy">
+    <div id="sidebar" class="fixed-column bg-blue d-print-none">
+        <ul class="nav justify-content-center">
+            <li class="mb-3"><a class="active" data-toggle="pill" href="#part0_tab_pane">项目概况</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partB_tab_pane">基本分析</a></li></ul>
+    </div>
+        
+    <div id="frontpage" class="d-none d-print-block">
+        <img src="static/icon/page_bg.jpg">
+        <div id="pageTitle">
+            <p id="project_name"></p>
+            <p id="client"></p>
+            <p id="date"></p>
+        </div>
+    </div>
+
+    <div id="print-catalog" class="d-none d-print-block">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h1 class="text-center"><b>目录</b></h1>
+        <ul>
+                <li><a href="#part0_tab_pane">项目概况</a></li>
+                <ul>
+                        <li><a href="#part0_ch1">1&nbsp;项目概况</a></li>
+                        <li><a href="#part0_ch2">1&nbsp;实验流程</a></li>
+                </ul>
+                <li><a href="#partB_tab_pane">基本分析</a></li>
+                <ul>
+                        <li><a href="#partB_ch1">2&nbsp;原始数据整理、过滤及质量评估</a></li>
+                        <ul>
+                                <li><a href="#partB_ch1_1">2.1&nbsp;文库基本情况</a></li>
+                                <li><a href="#partB_ch1_2">2.2&nbsp;数据整理</a></li>
+                                <li><a href="#partB_ch1_3">2.3&nbsp;数据过滤</a></li>
+                                <li><a href="#partB_ch1_4">2.4&nbsp;碱基质量分布</a></li>
+                                <li><a href="#partB_ch1_5">2.5&nbsp;碱基含量分布</a></li>
+                                <li><a href="#partB_ch1_6">2.6&nbsp;Reads 平均质量分布</a></li>
+                        </ul>
+                </ul>
+        </ul>
+</div>
+
+        <div id="report_title" class="d-print-none">
+            <h1>mRNA只建库测序结题报告</h1>
+            <a href="mRNA只建库测序结题报告.pdf">pdf 报告</a>
+        </div>
+
+
+        <div id="floatbar" class="d-print-none">
+                <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-earphone"></span><p>联系方式</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p><a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">售后满意度<br>反馈</a></p></div>
+                <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div>
+        </div>
+
+        <div class="float_tips" class="d-print-none">
+                <p><b>联系电话：</b><br>021-64502808</p>
+                <p><b>邮箱：</b><br>market@personalbio.cn</p>
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+
+        <div class="tab-content">
+            <div id="part0_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#part0_ch1">1&nbsp;项目概况</a>
+                            <a class="nav-link " href="#part0_ch2">2&nbsp;实验流程</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">项目概况</h1>
+                        </div>
+                        <div id="part0_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;项目概况</h2>
+                                
+                                        
+                                        
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><table class="nohead_table three-line-table table-sm" id="project_info"></table></div></div>
+
+                                        
+                                        </div>
+                        <div id="part0_ch2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;实验流程</h2>
+                                
+                                        
+                                        
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">我们从样本提取到上机测序，有严格的样本检测、质控流程，通过各环节对样本质量控制，确保数据的真实可信。操作流程如下：</p>
+<div component_type="sourcehtml"><div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/mRNA_library.png"></div></div></div></div>
+<p class="paragraph"><span varpoint="library_method">本项目通过 Oligo(dT) 磁珠富集总 RNA 中带有 polyA 结构的 mRNA</span>，采用离子打断的方式，将 RNA 打断到长度300bp左右的片段。选择长度为300bp的片段，这是因为接头长度是固定的，如被打断的片段长度较短，将导致接头序列的比例偏高，从而降低了有效数据的比例；如被打断的片段长度较长，则不利于上机测序过程中簇的生成。以 RNA 为模板，用6碱基随机引物和逆转录酶合成 cDNA 第一链，并以第一链 cDNA 为模板进行第二链 cDNA 的合成。</p>
+<p class="paragraph">文库构建完成后，采用PCR扩增进行文库片段富集，之后根据片段大小进行文库选择，文库大小在450bp。接着，通过 Agilent 2100 Bioanalyzer 对文库进行质检，再对文库总浓度及文库有效浓度进行检测。然后根据文库的有效浓度以及文库所需数据量，将含有不同 Index 序列（各样本加上不同的 Index，最后根据 Index 区分各样本的下机数据）的文库按比例进行混合。混合文库统一稀释到2nM，通过碱变性，形成单链文库。</p>
+<p class="paragraph">样品经过 RNA 抽提、纯化、建库之后，采用第二代测序技术（Next-Generation Sequencing，NGS），基于 Illumina  测序平台，对这些文库进行双末端 （Paired-end，PE）测序。</p>
+
+                                        
+                                        </div>
+                </div>                
+            </div>
+            <div id="partB_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partB_ch1">1&nbsp;原始数据整理、过滤及质量评估</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partB_ch1_1">1.1&nbsp;文库基本情况</a>
+                                    <a class="nav-link" href="#partB_ch1_2">1.2&nbsp;数据整理</a>
+                                    <a class="nav-link" href="#partB_ch1_3">1.3&nbsp;数据过滤</a>
+                                    <a class="nav-link" href="#partB_ch1_4">1.4&nbsp;碱基质量分布</a>
+                                    <a class="nav-link" href="#partB_ch1_5">1.5&nbsp;碱基含量分布</a>
+                                    <a class="nav-link" href="#partB_ch1_6">1.6&nbsp;Reads 平均质量分布</a>
+                            </nav>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">基本分析</h1>
+                        </div>
+                        <div id="partB_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;原始数据整理、过滤及质量评估</h2>
+                                
+                            <div id="partB_ch1_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;文库基本情况</h3>
+<p class="paragraph">每一个文库的基本情况见<b>表1</b>。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1"><b class="tablename col-12">表1 文库基本情况</b><table class="onehead_table three-line-table table-sm" id="library_info"></table><p class="tablenote col-12">注：Sample：样品名称；<br>Lib. Name：文库名；<br>Lib. Insert Size：文库插入片段长度；<br>Sequencing platform：测序平台；<br>Sequencing Mode：测序模式。</p></div></div>
+</div>
+                                            
+                            <div id="partB_ch1_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;数据整理</h3>
+<p class="paragraph">样品经过上机测序，得到图像文件，由测序平台自带软件进行转化，生成 <a data-toggle="tooltip" href="#" title="FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值，以四行为一个单位展示一条read的信息。第一行为序列名称，以@开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。
+查看详细信息请点击该词跳转至附录-常用术语-FASTQ格式。" data-template-id="Appendix_template_4" data-macro-id="8">FASTQ</a> 的原始数据（Raw Data），即下机数据。我们对每个样品的下机数据（Raw Data）分别进行统计，包括样品名、 <a data-toggle="tooltip" href="#" title="即碱基错误率为0.1%以下的碱基总数。
+查看详细信息请点击该词跳转至附录-常用术语-质量值。" data-template-id="Appendix_template_4" data-macro-id="9">Q30</a> 、<a data-toggle="tooltip" href="#" title="测序中不能确定的碱基，以N表示。一条序列中 N 越多说明该序列质量越低，一般该种序列需要剔除掉。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="6">模糊碱基</a>所占百分比、以及 Q20(%) 和 Q30(%) 。统计结果见<b>表2</b>。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1"><b class="tablename col-12">表2 下机数据统计</b><table class="onehead_table three-line-table table-sm" id="rawdata_info"></table><p class="tablenote col-12">注：Sample：样品名；<br>Reads No.：Reads总数；<br>Bases(bp)： 碱基总数；<br>Q30 (bp)：碱基识别准确率在99.9%以上的碱基总数；<br>N(%)：模糊碱基所占百分比；<br>Q20(%)：碱基识别准确率在99%以上的碱基所占百分比；<br>Q30(%)：碱基识别准确率在99.9%以上的碱基所占百分比。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partB_ch1_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partB_ch1_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples Read1 FASTQ文件：<a target='_blank' href='./result/RawData'>./result/RawData/samples_R1.fastq.gz</a></p>
+                    <p class="result-file" replace=samples>samples Read2 FASTQ文件：<a target='_blank' href='./result/RawData'>./result/RawData/samples_R2.fastq.gz</a></p>
+                    <p class="result-file" replace=samples>samples Read1 FASTQ文件：<a target='_blank' href='./result/CleanData'>./result/CleanData/samples_R1.fastq.gz</a></p>
+                    <p class="result-file" replace=samples>samples Read2 FASTQ 文件：<a target='_blank' href='./result/CleanData'>./result/CleanData/samples_R2.fastq.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partB_ch1_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.3&nbsp;数据过滤</h3>
+<p class="paragraph">测序数据包含一些带<a data-toggle="tooltip" href="#" title="接头是测序时在序列两端分别加上的一段人工序列，接头上含有与测序引物互补结合的序列，通过和测序引物结合来对目的片段进行测序。当加上接头后的序列片段比实际测序读长短时， 3’端会测到接头序列，接头序列在分析之前需要去除掉。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="5">接头</a> 、低质量的 Reads，这些序列会对后续的信息分析造成很大的干扰，因此需要对测序数据进行进一步过滤。数据过滤的基本情况见<b>表3</b>。数据过滤的标准主要包括：</p>
+<ul>
+	<li class="text-li">1）采用 Fastp 去除 3' 端带接头的序列；</li>
+	<li class="text-li">2）去除平均质量分数低于 Q20 的 Reads。</li>
+</ul>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表3 数据过滤统计</b><table class="onehead_table three-line-table table-sm" id="cleandata_info"></table><p class="tablenote col-12">注：Sample：样品名；<br>Clean Reads No：高质量序列read数；<br>Clean Data (bp)：高质量序列碱基数；<br>Clean Reads %： 高质量序列 reads 占测序 reads 的百分比；<br>Clean Data %：  高质量序列碱基占测序碱基的百分比。</p></div></div>
+</div>
+                                            
+                            <div id="partB_ch1_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.4&nbsp;碱基质量分布</h3>
+<p class="paragraph">测序错误率受测序仪本身、测序试剂、样品等多个因素共同影响。 对于 RNASeq 技术，测序错误率分布具有两个特点：</p>
+<ul>
+	<li class="text-li">1）测序错误率会随着测序序列的长度增加而升高，这是由测序过程中化学试剂的消耗导致的，是 Illumina 高通量测序平台都具有的特征；</li>
+	<li class="text-li">2）前6个碱基的位置（即建库过程中反转录所需要的随机引物的长度）也会发生较高的测序错误率，这种错误是由随机引物和 RNA 模板的不完全结合引起的。</li>
+</ul>
+<p class="paragraph">我们用测序数据的单碱基质量分布图评价单个位置的碱基质量。一般而言，Reads 的 5’端和 3’端的碱基质量较低，中间部分的碱基质量较高。大部分序列的碱基质量在20以上，代表测序质量较好。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partB_ch1_4_img0_0_samples" class="" replace="samples">samples_R1</a><a data-toggle="pill" href="#partB_ch1_4_img0_1_samples" replace="samples">samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partB_ch1_4_img0_0_samples" src="./result/FastQC/samples_R1_fastqc/per_base_quality.png" replace="samples"><img class="img-fluid tab-pane" alt="" id="partB_ch1_4_img0_1_samples" src="./result/FastQC/samples_R2_fastqc/per_base_quality.png" replace="samples"></div></div></div><b class="imgname col-12">图1 单碱基质量分布图</b><p class="imgnote col-12">注：横坐标是 Reads 中碱基位置（5’-&gt;3’），纵坐标是对应位点碱基 Q 值。红线代表中位数，蓝线代表平均数，黄色区域代表 25%-75%区间（按照<a data-toggle="tooltip" class="noneditable" href="#Appendix_template_4/10" title="四分位数是指把所有数值由小到大排列并分成四等份，处于第一和第三个分割点位置的数值就是四分位数。<br>查看详细信息请点击该词跳转至附录-常见术语-四分位数。">四分位数</a>划分），触须表示 10%-90% 区间。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partB_ch1_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partB_ch1_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples Read1 单碱基质量分布图：<a target='_blank' href='./result/FastQC/samples_R1_fastqc'>./result/FastQC/samples_R1_fastqc/per_base_quality.png</a></p>
+                    <p class="result-file" replace=samples>samples Read2 单碱基质量分布图：<a target='_blank' href='./result/FastQC/samples_R2_fastqc'>./result/FastQC/samples_R2_fastqc/per_base_quality.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partB_ch1_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.5&nbsp;碱基含量分布</h3>
+<p class="paragraph">碱基含量分布一般用于检测有无AT、GC分离现象。对于RNASeq来说，鉴于序列打断的随机性和G/C、A/T含量分别相等的原则，理论上每个测序循环中的GC含量相等、AT含量相等（如果是链特异性建库，可能会出现AT分离和/或GC分离），且在整个测序过程基本稳定不变，呈水平线。但在现有的高通量测序技术中，反转录合成 cDNA 时所用的6bp的随机引物会引起前几个位置的核苷酸组成存在一定的偏好性，这种波动属于正常情况。碱基含量分布结果见<b>图2</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partB_ch1_5_img0_0_samples" class="" replace="samples">samples_R1</a><a data-toggle="pill" href="#partB_ch1_5_img0_1_samples" class="" replace="samples">samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partB_ch1_5_img0_0_samples" src="./result/FastQC/samples_R1_fastqc/per_base_sequence_content.png" replace="samples"><img class="img-fluid tab-pane" alt="" id="partB_ch1_5_img0_1_samples" src="./result/FastQC/samples_R2_fastqc/per_base_sequence_content.png" replace="samples"></div></div></div><b class="imgname col-12">图2 碱基含量分布图</b><p class="imgnote col-12">注：横坐标是 Reads 中碱基位置(5’-&gt;3’)，纵坐标是该位点某碱基所占的比例统计。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partB_ch1_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partB_ch1_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples Read1 碱基含量分布图：<a target='_blank' href='./result/FastQC/samples_R1_fastqc'>./result/FastQC/samples_R1_fastqc/per_base_sequence_content.png</a></p>
+                    <p class="result-file" replace=samples>samples Read2 碱基含量分布图：<a target='_blank' href='./result/FastQC/samples_R2_fastqc'>./result/FastQC/samples_R2_fastqc/per_base_sequence_content.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partB_ch1_6" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.6&nbsp;Reads 平均质量分布</h3>
+<p class="paragraph">Reads 平均质量分布主要用来检测测序数据的平均质量分布情况。峰尖代表主体 Reads 测序质量，峰宽表示整体测序质量分布，较大峰宽或者前拖尾峰表示测序数据的部分数据质量偏低，峰尖对应值较低表明整体测序结果较差，如果没有峰尖，则表示 Reads 整体质量很好。Reads 平均质量分布结果见<b>图3</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partB_ch1_6_img0_0_samples" class="" replace="samples">samples_R1</a><a data-toggle="pill" href="#partB_ch1_6_img0_1_samples" replace="samples">samples_R2</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partB_ch1_6_img0_0_samples" src="./result/FastQC/samples_R1_fastqc/per_sequence_quality.png" replace="samples"><img class="img-fluid tab-pane" alt="" id="partB_ch1_6_img0_1_samples" src="./result/FastQC/samples_R2_fastqc/per_sequence_quality.png" replace="samples"></div></div></div><b class="imgname col-12">图3 Reads 平均质量分布图</b><p class="imgnote col-12">注：Reads质量分布图，横坐标表示 Reads 的平均质量，纵坐标为对应平均质量值的 Reads 数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partB_ch1_6_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partB_ch1_6_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples Read1 平均质量分布图：<a target='_blank' href='./result/FastQC/samples_R1_fastqc'>./result/FastQC/samples_R1_fastqc/per_sequence_quality.png</a></p>
+                    <p class="result-file" replace=samples>samples Read2 平均质量分布图：<a target='_blank' href='./result/FastQC/samples_R2_fastqc'>./result/FastQC/samples_R2_fastqc/per_sequence_quality.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                </div>                
+            </div> 
+        </div>           
+</body>
+</html>

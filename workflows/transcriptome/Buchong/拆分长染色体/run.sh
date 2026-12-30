@@ -1,0 +1,1 @@
+perl split_long_chr.pl -i ~/../Datum/Database/genome/Oryza_sativa_101/DNA/Oryza_sativa.IRGSP-1.0.dna.toplevel.fa -chr chr_length -o outdir -len 10000000 -gtf ~/../Datum/Database/genome/Oryza_sativa_101/GTF/Oryza_sativa.IRGSP-1.0.48.gtf

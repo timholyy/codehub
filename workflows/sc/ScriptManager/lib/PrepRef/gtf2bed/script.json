@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {}, 
+        "description": "transform gtf to bed format.", 
+        "name": "gtf2bed", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

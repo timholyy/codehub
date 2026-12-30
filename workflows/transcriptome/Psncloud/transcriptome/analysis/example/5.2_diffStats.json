@@ -1,0 +1,27 @@
+{
+    "plot_data":{
+        "Col_0Mock_vs_wrky33Mock":{
+            "down":321,
+            "up":348
+        },
+        "Col_0Mock_vs_Col_0AB":{
+            "down":1828,
+            "up":2320
+        },
+        "wrky33Mock_vs_wrky33AB":{
+            "down":792,
+            "up":2506
+        },
+        "Col_0AB_vs_wrky33AB":{
+            "down":790,
+            "up":1745
+        }
+    },
+    "table_data": [
+        ["Control_vs_Treat", "Up-regulated", "Down-regulated","Total"],
+        ["Col_0Mock_vs_wrky33Mock",348,321,669],
+        ["Col_0Mock_vs_Col_0AB",2320,1828,4148],
+        ["wrky33Mock_vs_wrky33AB",2506,792,3298],
+        ["Col_0AB_vs_wrky33AB",1745,790,2535]
+    ]
+}

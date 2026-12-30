@@ -1,0 +1,45 @@
+{
+    "main": {
+        "category": "Compare", 
+        "dependency": {}, 
+        "description": "use phyml to build phylogy tree and plot.", 
+        "name": "build_phylogy_tree", 
+        "package": {
+	    "perl":["Bio::SeqIO"],
+	    "r":["ape"]
+	}, 
+        "pathInEnv": {
+            "201": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+		"clustalw2":"/home/Public/Software/clustalw-2.1-linux-x86_64-libcppstatic/clustalw2",
+		"jmodeltest":"/home/Public/Software/jmodeltest-2.1.7"
+	    }, 
+            "240": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "clustalw2":"/home/Public/Software/clustalw-2.1-linux-x86_64-libcppstatic/clustalw2",
+                "jmodeltest":"/home/Public/Software/jmodeltest-2.1.7"
+	    }, 
+            "yz1": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "clustalw2":"/home/Public/Software/clustalw-2.1-linux-x86_64-libcppstatic/clustalw2",
+                "jmodeltest":"/home/Public/Software/jmodeltest-2.1.7"
+	    }, 
+            "yz2": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "clustalw2":"/home/Public/Software/clustalw-2.1-linux-x86_64-libcppstatic/clustalw2",
+                "jmodeltest":"/home/Public/Software/jmodeltest-2.1.7"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

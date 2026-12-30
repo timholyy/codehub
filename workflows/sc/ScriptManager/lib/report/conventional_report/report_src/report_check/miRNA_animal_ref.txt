@@ -1,0 +1,422 @@
+###miRNA自动化报告缺的文件比较多，做报告的注意一下，有好几步需要自己手动做一下，后面更新报告模板和脚本
+./report/result/Ref_Genome/Annotation.xlsx
+###比较组venn图
+
+./
+├── 01_Rawdata
+│   ├── B1_R1.fastq.gz
+│   ├── B1_R1.fastq.gz.md5
+│   ├── B2_R1.fastq.gz
+│   ├── B2_R1.fastq.gz.md5
+│   ├── B3_R1.fastq.gz
+│   ├── B3_R1.fastq.gz.md5
+│   ├── C1_R1.fastq.gz
+│   ├── C1_R1.fastq.gz.md5
+│   ├── C2_R1.fastq.gz
+│   ├── C2_R1.fastq.gz.md5
+│   ├── C3_R1.fastq.gz
+│   ├── C3_R1.fastq.gz.md5
+│   ├── L1_R1.fastq.gz
+│   ├── L1_R1.fastq.gz.md5
+│   ├── L2_R1.fastq.gz
+│   ├── L2_R1.fastq.gz.md5
+│   ├── L3_R1.fastq.gz
+│   ├── L3_R1.fastq.gz.md5
+│   ├── M1_R1.fastq.gz
+│   ├── M1_R1.fastq.gz.md5
+│   ├── M2_R1.fastq.gz
+│   ├── M2_R1.fastq.gz.md5
+│   ├── M3_R1.fastq.gz
+│   └── M3_R1.fastq.gz.md5
+└── report
+    ├── images
+    │   └── miRNA
+    │       ├── 1_Annotation
+    │       │   ├── B1_total_repeat_type.png
+    │       │   ├── B1_unique_repeat_type.png
+    │       │   ├── B2_total_repeat_type.png
+    │       │   ├── B2_unique_repeat_type.png
+    │       │   ├── B3_total_repeat_type.png
+    │       │   ├── B3_unique_repeat_type.png
+    │       │   ├── C1_total_repeat_type.png
+    │       │   ├── C1_unique_repeat_type.png
+    │       │   ├── C2_total_repeat_type.png
+    │       │   ├── C2_unique_repeat_type.png
+    │       │   ├── C3_total_repeat_type.png
+    │       │   ├── C3_unique_repeat_type.png
+    │       │   ├── composition_total.png
+    │       │   ├── composition_uniq.png
+    │       │   ├── L1_total_repeat_type.png
+    │       │   ├── L1_unique_repeat_type.png
+    │       │   ├── L2_total_repeat_type.png
+    │       │   ├── L2_unique_repeat_type.png
+    │       │   ├── L3_total_repeat_type.png
+    │       │   ├── L3_unique_repeat_type.png
+    │       │   ├── M1_total_repeat_type.png
+    │       │   ├── M1_unique_repeat_type.png
+    │       │   ├── M2_total_repeat_type.png
+    │       │   ├── M2_unique_repeat_type.png
+    │       │   ├── M3_total_repeat_type.png
+    │       │   └── M3_unique_repeat_type.png
+    │       ├── 2_miRNA_character
+    │       │   ├── miRNA_First_Nucleotide_Bias.png
+    │       │   └── miRNA_Nucleotide_Bias_at_Each_Position.png
+    │       ├── 3_Expression
+    │       │   ├── B1.CPM_distribution.png
+    │       │   ├── B2.CPM_distribution.png
+    │       │   ├── B3.CPM_distribution.png
+    │       │   ├── C1.CPM_distribution.png
+    │       │   ├── C2.CPM_distribution.png
+    │       │   ├── C3.CPM_distribution.png
+    │       │   ├── cor_pearson.png
+    │       │   ├── DEG
+    │       │   │   ├── ALL_cluster_plots.png
+    │       │   │   ├── ALL.png
+    │       │   │   ├── Control_vs_BRS.MA.png
+    │       │   │   ├── Control_vs_BRS.Volcano.png
+    │       │   │   ├── Control_vs_LRS.MA.png
+    │       │   │   ├── Control_vs_LRS.Volcano.png
+    │       │   │   ├── DEG_stat.barplot.png
+    │       │   │   ├── DEG_Upset.png
+    │       │   │   ├── Model_vs_BRS.MA.png
+    │       │   │   ├── Model_vs_BRS.Volcano.png
+    │       │   │   ├── Model_vs_Control.MA.png
+    │       │   │   ├── Model_vs_Control.Volcano.png
+    │       │   │   ├── Model_vs_LRS.MA.png
+    │       │   │   ├── Model_vs_LRS.Volcano.png
+    │       │   │   └── venn.png
+    │       │   ├── density.png
+    │       │   ├── L1.CPM_distribution.png
+    │       │   ├── L2.CPM_distribution.png
+    │       │   ├── L3.CPM_distribution.png
+    │       │   ├── M1.CPM_distribution.png
+    │       │   ├── M2.CPM_distribution.png
+    │       │   ├── M3.CPM_distribution.png
+    │       │   ├── PCA.png
+    │       │   ├── UpSet.png
+    │       │   └── violin_plot.png
+    │       ├── 4_miRNA_target
+    │       │   ├── Control_vs_BRS_GO_enrichment_pvalue_barplot.png
+    │       │   ├── Control_vs_BRS_GO.richfactor.png
+    │       │   ├── Control_vs_BRS_KEGG_enrichment_pvalue_barplot.png
+    │       │   ├── Control_vs_BRS_KEGG.richfactor.png
+    │       │   ├── Control_vs_LRS_GO_enrichment_pvalue_barplot.png
+    │       │   ├── Control_vs_LRS_GO.richfactor.png
+    │       │   ├── Control_vs_LRS_KEGG_enrichment_pvalue_barplot.png
+    │       │   ├── Control_vs_LRS_KEGG.richfactor.png
+    │       │   ├── Model_vs_BRS_GO_enrichment_pvalue_barplot.png
+    │       │   ├── Model_vs_BRS_GO.richfactor.png
+    │       │   ├── Model_vs_BRS_KEGG_enrichment_pvalue_barplot.png
+    │       │   ├── Model_vs_BRS_KEGG.richfactor.png
+    │       │   ├── Model_vs_Control_GO_enrichment_pvalue_barplot.png
+    │       │   ├── Model_vs_Control_GO.richfactor.png
+    │       │   ├── Model_vs_Control_KEGG_enrichment_pvalue_barplot.png
+    │       │   ├── Model_vs_Control_KEGG.richfactor.png
+    │       │   ├── Model_vs_LRS_GO_enrichment_pvalue_barplot.png
+    │       │   ├── Model_vs_LRS_GO.richfactor.png
+    │       │   ├── Model_vs_LRS_KEGG_enrichment_pvalue_barplot.png
+    │       │   └── Model_vs_LRS_KEGG.richfactor.png
+    │       ├── Rawdata
+    │       │   ├── B1_length_distribution.png
+    │       │   ├── B2_length_distribution.png
+    │       │   ├── B3_length_distribution.png
+    │       │   ├── C1_length_distribution.png
+    │       │   ├── C2_length_distribution.png
+    │       │   ├── C3_length_distribution.png
+    │       │   ├── L1_length_distribution.png
+    │       │   ├── L2_length_distribution.png
+    │       │   ├── L3_length_distribution.png
+    │       │   ├── M1_length_distribution.png
+    │       │   ├── M2_length_distribution.png
+    │       │   └── M3_length_distribution.png
+    │       └── SmallRNA_sequence
+    │           ├── all.venn_total.png
+    │           ├── all.venn_uniq.png
+    │           ├── B1_distribution_in_genome_total.png
+    │           ├── B2_distribution_in_genome_total.png
+    │           ├── B3_distribution_in_genome_total.png
+    │           ├── C1_distribution_in_genome_total.png
+    │           ├── C2_distribution_in_genome_total.png
+    │           ├── C3_distribution_in_genome_total.png
+    │           ├── L1_distribution_in_genome_total.png
+    │           ├── L2_distribution_in_genome_total.png
+    │           ├── L3_distribution_in_genome_total.png
+    │           ├── M1_distribution_in_genome_total.png
+    │           ├── M2_distribution_in_genome_total.png
+    │           └── M3_distribution_in_genome_total.png
+    ├── report.html
+    ├── result
+    │   ├── miRNA
+    │   │   ├── 1_Annotation
+    │   │   │   ├── all_annotation_total_summary.xlsx
+    │   │   │   ├── all_annotation.txt.gz
+    │   │   │   ├── all_annotation_uniq_summary.xlsx
+    │   │   │   ├── composition_total.pdf
+    │   │   │   ├── composition_uniq.pdf
+    │   │   │   ├── gene
+    │   │   │   │   └── exon_intron_annotation.summary.xlsx
+    │   │   │   ├── miRNA
+    │   │   │   │   ├── known_miRNA_pdfs.tar.gz
+    │   │   │   │   └── miR_annotation.summary.xlsx
+    │   │   │   ├── ncRNA
+    │   │   │   │   ├── ncRNA_annotation.xlsx
+    │   │   │   │   ├── ncRNA_summary_total.xlsx
+    │   │   │   │   └── ncRNA_summary_unique.xlsx
+    │   │   │   ├── novo_RNA
+    │   │   │   │   ├── MFEI.xlsx
+    │   │   │   │   ├── mireap.aln
+    │   │   │   │   ├── mireap.gff
+    │   │   │   │   ├── novo_annotation.summary.xlsx
+    │   │   │   │   ├── novo_annotation.xlsx
+    │   │   │   │   ├── novo_mature.fa
+    │   │   │   │   ├── novo_precursor.fa
+    │   │   │   │   ├── structure.tar.gz
+    │   │   │   │   └── structure.xlsx
+    │   │   │   ├── piRNA
+    │   │   │   │   ├── piR_annotation.summary.xlsx
+    │   │   │   │   └── piR_annotation.xlsx
+    │   │   │   └── repeat
+    │   │   │       ├── B1_repeat_type_total.summary.xlsx
+    │   │   │       ├── B1_repeat_type_unique.summary.xlsx
+    │   │   │       ├── B1_total_repeat_type.pdf
+    │   │   │       ├── B1_unique_repeat_type.pdf
+    │   │   │       ├── B2_repeat_type_total.summary.xlsx
+    │   │   │       ├── B2_repeat_type_unique.summary.xlsx
+    │   │   │       ├── B2_total_repeat_type.pdf
+    │   │   │       ├── B2_unique_repeat_type.pdf
+    │   │   │       ├── B3_repeat_type_total.summary.xlsx
+    │   │   │       ├── B3_repeat_type_unique.summary.xlsx
+    │   │   │       ├── B3_total_repeat_type.pdf
+    │   │   │       ├── B3_unique_repeat_type.pdf
+    │   │   │       ├── C1_repeat_type_total.summary.xlsx
+    │   │   │       ├── C1_repeat_type_unique.summary.xlsx
+    │   │   │       ├── C1_total_repeat_type.pdf
+    │   │   │       ├── C1_unique_repeat_type.pdf
+    │   │   │       ├── C2_repeat_type_total.summary.xlsx
+    │   │   │       ├── C2_repeat_type_unique.summary.xlsx
+    │   │   │       ├── C2_total_repeat_type.pdf
+    │   │   │       ├── C2_unique_repeat_type.pdf
+    │   │   │       ├── C3_repeat_type_total.summary.xlsx
+    │   │   │       ├── C3_repeat_type_unique.summary.xlsx
+    │   │   │       ├── C3_total_repeat_type.pdf
+    │   │   │       ├── C3_unique_repeat_type.pdf
+    │   │   │       ├── L1_repeat_type_total.summary.xlsx
+    │   │   │       ├── L1_repeat_type_unique.summary.xlsx
+    │   │   │       ├── L1_total_repeat_type.pdf
+    │   │   │       ├── L1_unique_repeat_type.pdf
+    │   │   │       ├── L2_repeat_type_total.summary.xlsx
+    │   │   │       ├── L2_repeat_type_unique.summary.xlsx
+    │   │   │       ├── L2_total_repeat_type.pdf
+    │   │   │       ├── L2_unique_repeat_type.pdf
+    │   │   │       ├── L3_repeat_type_total.summary.xlsx
+    │   │   │       ├── L3_repeat_type_unique.summary.xlsx
+    │   │   │       ├── L3_total_repeat_type.pdf
+    │   │   │       ├── L3_unique_repeat_type.pdf
+    │   │   │       ├── M1_repeat_type_total.summary.xlsx
+    │   │   │       ├── M1_repeat_type_unique.summary.xlsx
+    │   │   │       ├── M1_total_repeat_type.pdf
+    │   │   │       ├── M1_unique_repeat_type.pdf
+    │   │   │       ├── M2_repeat_type_total.summary.xlsx
+    │   │   │       ├── M2_repeat_type_unique.summary.xlsx
+    │   │   │       ├── M2_total_repeat_type.pdf
+    │   │   │       ├── M2_unique_repeat_type.pdf
+    │   │   │       ├── M3_repeat_type_total.summary.xlsx
+    │   │   │       ├── M3_repeat_type_unique.summary.xlsx
+    │   │   │       ├── M3_total_repeat_type.pdf
+    │   │   │       ├── M3_unique_repeat_type.pdf
+    │   │   │       └── repeat_annotation.xlsx
+    │   │   ├── 2_miRNA_character
+    │   │   │   ├── bias
+    │   │   │   │   ├── miRNA_First_Nucleotide_Bias.pdf
+    │   │   │   │   └── miRNA_Nucleotide_Bias_at_Each_Position.pdf
+    │   │   │   ├── conservation
+    │   │   │   │   └── conservation.result.xlsx
+    │   │   │   ├── edit
+    │   │   │   │   └── miRBase.xlsx
+    │   │   │   └── family
+    │   │   │       └── family.txt.xlsx
+    │   │   ├── 3_Expression
+    │   │   │   ├── B1.CPM_distribution.pdf
+    │   │   │   ├── B2.CPM_distribution.pdf
+    │   │   │   ├── B3.CPM_distribution.pdf
+    │   │   │   ├── C1.CPM_distribution.pdf
+    │   │   │   ├── C2.CPM_distribution.pdf
+    │   │   │   ├── C3.CPM_distribution.pdf
+    │   │   │   ├── cor_pearson.pdf
+    │   │   │   ├── cor_pearson.xlsx
+    │   │   │   ├── CPM.xlsx
+    │   │   │   ├── DEG
+    │   │   │   │   ├── DESeq
+    │   │   │   │   │   ├── Control_vs_BRS.DESeq.DE_results.xlsx
+    │   │   │   │   │   ├── Control_vs_BRS.Down.xlsx
+    │   │   │   │   │   ├── Control_vs_BRS.Up.xlsx
+    │   │   │   │   │   ├── Control_vs_LRS.DESeq.DE_results.xlsx
+    │   │   │   │   │   ├── Control_vs_LRS.Down.xlsx
+    │   │   │   │   │   ├── Control_vs_LRS.Up.xlsx
+    │   │   │   │   │   ├── DEG_stat.barplot.pdf
+    │   │   │   │   │   ├── Model_vs_BRS.DESeq.DE_results.xlsx
+    │   │   │   │   │   ├── Model_vs_BRS.Down.xlsx
+    │   │   │   │   │   ├── Model_vs_BRS.Up.xlsx
+    │   │   │   │   │   ├── Model_vs_Control.DESeq.DE_results.xlsx
+    │   │   │   │   │   ├── Model_vs_Control.Down.xlsx
+    │   │   │   │   │   ├── Model_vs_Control.Up.xlsx
+    │   │   │   │   │   ├── Model_vs_LRS.DESeq.DE_results.xlsx
+    │   │   │   │   │   ├── Model_vs_LRS.Down.xlsx
+    │   │   │   │   │   └── Model_vs_LRS.Up.xlsx
+    │   │   │   │   ├── Heatmap
+    │   │   │   │   │   ├── ALL.heatmap.xlsx
+    │   │   │   │   │   └── ALL.pdf
+    │   │   │   │   ├── trend
+    │   │   │   │   │   ├── ALL_cluster_plots.pdf
+    │   │   │   │   │   └── ALL_cluster.xlsx
+    │   │   │   │   ├── Venn
+    │   │   │   │   │   ├── DEG_Upset.pdf
+    │   │   │   │   │   ├── diff_gene_of_all_groups.xlsx
+    │   │   │   │   │   ├── venn.pdf
+    │   │   │   │   │   └── venn.png
+    │   │   │   │   └── V_MA
+    │   │   │   │       ├── Control_vs_BRS.MA.pdf
+    │   │   │   │       ├── Control_vs_BRS.Volcano.pdf
+    │   │   │   │       ├── Control_vs_LRS.MA.pdf
+    │   │   │   │       ├── Control_vs_LRS.Volcano.pdf
+    │   │   │   │       ├── Model_vs_BRS.MA.pdf
+    │   │   │   │       ├── Model_vs_BRS.Volcano.pdf
+    │   │   │   │       ├── Model_vs_Control.MA.pdf
+    │   │   │   │       ├── Model_vs_Control.Volcano.pdf
+    │   │   │   │       ├── Model_vs_LRS.MA.pdf
+    │   │   │   │       └── Model_vs_LRS.Volcano.pdf
+    │   │   │   ├── density.pdf
+    │   │   │   ├── L1.CPM_distribution.pdf
+    │   │   │   ├── L2.CPM_distribution.pdf
+    │   │   │   ├── L3.CPM_distribution.pdf
+    │   │   │   ├── M1.CPM_distribution.pdf
+    │   │   │   ├── M2.CPM_distribution.pdf
+    │   │   │   ├── M3.CPM_distribution.pdf
+    │   │   │   ├── PCA.pdf
+    │   │   │   ├── PCA.xlsx
+    │   │   │   ├── UpSet.pdf
+    │   │   │   └── violin_plot.pdf
+    │   │   ├── 4_miRNA_target
+    │   │   │   ├── Control_vs_BRS
+    │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── GO_enrichment.xlsx
+    │   │   │   │   ├── GO.richfactor.pdf
+    │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── KEGG_enrichment.xlsx
+    │   │   │   │   ├── KEGG.richfactor.pdf
+    │   │   │   │   ├── topGO_BP_top10.pdf
+    │   │   │   │   ├── topGO_CC_top10.pdf
+    │   │   │   │   └── topGO_MF_top10.pdf
+    │   │   │   ├── Control_vs_LRS
+    │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── GO_enrichment.xlsx
+    │   │   │   │   ├── GO.richfactor.pdf
+    │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── KEGG_enrichment.xlsx
+    │   │   │   │   ├── KEGG.richfactor.pdf
+    │   │   │   │   ├── topGO_BP_top10.pdf
+    │   │   │   │   ├── topGO_CC_top10.pdf
+    │   │   │   │   └── topGO_MF_top10.pdf
+    │   │   │   ├── miRNA_target.txt.gz
+    │   │   │   ├── Model_vs_BRS
+    │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── GO_enrichment.xlsx
+    │   │   │   │   ├── GO.richfactor.pdf
+    │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── KEGG_enrichment.xlsx
+    │   │   │   │   ├── KEGG.richfactor.pdf
+    │   │   │   │   ├── topGO_BP_top10.pdf
+    │   │   │   │   ├── topGO_CC_top10.pdf
+    │   │   │   │   └── topGO_MF_top10.pdf
+    │   │   │   ├── Model_vs_Control
+    │   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── GO_enrichment.xlsx
+    │   │   │   │   ├── GO.richfactor.pdf
+    │   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+    │   │   │   │   ├── KEGG_enrichment.xlsx
+    │   │   │   │   ├── KEGG.richfactor.pdf
+    │   │   │   │   ├── topGO_BP_top10.pdf
+    │   │   │   │   ├── topGO_CC_top10.pdf
+    │   │   │   │   └── topGO_MF_top10.pdf
+    │   │   │   └── Model_vs_LRS
+    │   │   │       ├── GO_enrichment_pvalue_barplot.pdf
+    │   │   │       ├── GO_enrichment.xlsx
+    │   │   │       ├── GO.richfactor.pdf
+    │   │   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+    │   │   │       ├── KEGG_enrichment.xlsx
+    │   │   │       ├── KEGG.richfactor.pdf
+    │   │   │       ├── topGO_BP_top10.pdf
+    │   │   │       ├── topGO_CC_top10.pdf
+    │   │   │       └── topGO_MF_top10.pdf
+    │   │   ├── Rawdata
+    │   │   │   ├── Picture
+    │   │   │   │   ├── B1_length_distribution.pdf
+    │   │   │   │   ├── B2_length_distribution.pdf
+    │   │   │   │   ├── B3_length_distribution.pdf
+    │   │   │   │   ├── C1_length_distribution.pdf
+    │   │   │   │   ├── C2_length_distribution.pdf
+    │   │   │   │   ├── C3_length_distribution.pdf
+    │   │   │   │   ├── L1_length_distribution.pdf
+    │   │   │   │   ├── L2_length_distribution.pdf
+    │   │   │   │   ├── L3_length_distribution.pdf
+    │   │   │   │   ├── M1_length_distribution.pdf
+    │   │   │   │   ├── M2_length_distribution.pdf
+    │   │   │   │   └── M3_length_distribution.pdf
+    │   │   │   └── Reads_count.xlsx
+    │   │   └── smallRNA_Sequence
+    │   │       ├── all.venn_total.pdf
+    │   │       ├── all.venn_uniq.pdf
+    │   │       ├── B1_distribution_in_genome_total.pdf
+    │   │       ├── B2_distribution_in_genome_total.pdf
+    │   │       ├── B3_distribution_in_genome_total.pdf
+    │   │       ├── C1_distribution_in_genome_total.pdf
+    │   │       ├── C2_distribution_in_genome_total.pdf
+    │   │       ├── C3_distribution_in_genome_total.pdf
+    │   │       ├── L1_distribution_in_genome_total.pdf
+    │   │       ├── L2_distribution_in_genome_total.pdf
+    │   │       ├── L3_distribution_in_genome_total.pdf
+    │   │       ├── M1_distribution_in_genome_total.pdf
+    │   │       ├── M2_distribution_in_genome_total.pdf
+    │   │       ├── M3_distribution_in_genome_total.pdf
+    │   │       ├── reads_collapsed.fa.gz
+    │   │       └── reads_collapsed_vs_genome.arf.gz
+    │   └── Ref_Genome
+    │       └── Annotation.xlsx
+    ├── SmallRNA_Animal_readme.pdf
+    ├── static
+    │   ├── css
+    │   │   ├── bootstrap.min.css
+    │   │   └── report.css
+    │   ├── fonts
+    │   │   ├── glyphicons-halflings-regular.eot
+    │   │   ├── glyphicons-halflings-regular.svg
+    │   │   ├── glyphicons-halflings-regular.ttf
+    │   │   ├── glyphicons-halflings-regular.woff
+    │   │   └── glyphicons-halflings-regular.woff2
+    │   ├── icon
+    │   │   ├── boxplot_exam.png
+    │   │   ├── CircRNA_library.png
+    │   │   ├── DAG_exam.png
+    │   │   ├── known_1.png
+    │   │   ├── known_2.png
+    │   │   ├── KO_exam.png
+    │   │   ├── LncRNA_library.png
+    │   │   ├── logo.png
+    │   │   ├── miRNA_analysis_flow.png
+    │   │   ├── miRNA_experiment_flow.png
+    │   │   ├── mRNA_library.png
+    │   │   ├── page_bg.jpg
+    │   │   ├── phred_range.png
+    │   │   ├── sam_format.jpg
+    │   │   ├── structure.PNG
+    │   │   ├── 图片20.png
+    │   │   └── 未标题-1.png
+    │   └── js
+    │       ├── base.js
+    │       ├── bootstrap.min.js
+    │       ├── jquery-3.1.0.min.js
+    │       ├── tables.js
+    │       └── tables.js.bak
+    └── 大鼠Small RNA报告.pdf
+
+47 directories, 368 files

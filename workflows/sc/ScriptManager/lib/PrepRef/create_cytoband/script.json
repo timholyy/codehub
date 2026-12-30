@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {}, 
+        "description": "select specified chromosome from cytoband.txt or create cytoband.txt from hrds.", 
+        "name": "create_cytoband", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

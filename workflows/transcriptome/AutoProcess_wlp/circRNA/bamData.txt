@@ -1,0 +1,13 @@
+#Sample Group   FindCircName    PCA     Sam/Bam
+shconL1	shconL	SL1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconL1.bam
+shconL2	shconL	SL2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconL2.bam
+shconO1	shconO	SO1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconO1.bam
+shconO2	shconO	SO2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconO2.bam
+shconS1	shconS	SS1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconS1.bam
+shconS2	shconS	SS2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shconS2.bam
+shg3bp2L1	shg3bp2L	GL1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2L1.bam
+shg3bp2L2	shg3bp2L	GL2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2L2.bam
+shg3bp2O1	shg3bp2O	GO1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2O1.bam
+shg3bp2O2	shg3bp2O	GO2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2O2.bam
+shg3bp2S1	shg3bp2S	GS1	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2S1.bam
+shg3bp2S2	shg3bp2S	GS2	Y	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/03_Map//shg3bp2S2.bam

@@ -1,0 +1,1282 @@
+/PERSONALBIO/work/microbio/m00/software/database/mmseqs2/
+├── fungene
+│   └── Biogeochemical_cycles
+│       ├── add1.seeds
+│       ├── add2.seeds
+│       ├── alp_new.seeds
+│       ├── alp.seeds
+│       ├── amiE.seeds
+│       ├── amoA_AOA.seeds
+│       ├── amoA_AOB_like.seeds
+│       ├── amoA_AOB.seeds
+│       ├── amoA_comammox.seeds
+│       ├── anfD.seeds
+│       ├── ansA.seeds
+│       ├── apr.seeds
+│       ├── bpp.seeds
+│       ├── buk.seeds
+│       ├── but.seeds
+│       ├── cbh1.seeds
+│       ├── chb.seeds
+│       ├── chiA.seeds
+│       ├── col.seeds
+│       ├── cooS.seeds
+│       ├── cpg.seeds
+│       ├── dsrA.seeds
+│       ├── DsrB.seeds
+│       ├── mcrA.seeds
+│       ├── napA.seeds
+│       ├── narG.seeds
+│       ├── nifD.seeds
+│       ├── nifH.seeds
+│       ├── nirK.seeds
+│       ├── nirS.seeds
+│       ├── norB.seeds
+│       ├── nosZ.seeds
+│       ├── npr.seeds
+│       ├── nrfA.seeds
+│       ├── nxrA_nitrobacter.seeds
+│       ├── nxrB.seeds
+│       ├── phnX.seeds
+│       ├── phoC.seeds
+│       ├── phoD.seeds
+│       ├── pmoA.seeds
+│       ├── ppk.seeds
+│       ├── pufM.seeds
+│       ├── soxB.seeds
+│       ├── sub.seeds
+│       ├── sul1.seeds
+│       └── ureC.seeds
+├── names.dmp
+├── nodes.dmp
+├── nr
+└── nt
+    └── zw
+        ├── 12S
+        │   ├── 12S
+        │   ├── 12S.dbtype
+        │   ├── 12S.fa
+        │   ├── 12S_h
+        │   ├── 12S_h.dbtype
+        │   ├── 12S_h.index
+        │   ├── 12S.index
+        │   ├── 12S.lookup
+        │   ├── 12S_mapping
+        │   ├── 12S.source
+        │   ├── 12S_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 12S_mitofish
+        │   ├── 12S_mitofish
+        │   ├── 12S_mitofish.dbtype
+        │   ├── 12S_mitofish.fa
+        │   ├── 12S_mitofish_h
+        │   ├── 12S_mitofish_h.dbtype
+        │   ├── 12S_mitofish_h.index
+        │   ├── 12S_mitofish.index
+        │   ├── 12S_mitofish.lookup
+        │   ├── 12S_mitofish_mapping
+        │   ├── 12S_mitofish.seq
+        │   ├── 12S_mitofish.source
+        │   ├── 12S_mitofish_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 16S
+        │   ├── 16S
+        │   ├── 16S.dbtype
+        │   ├── 16S.fa
+        │   ├── 16S_h
+        │   ├── 16S_h.dbtype
+        │   ├── 16S_h.index
+        │   ├── 16S.index
+        │   ├── 16S.lookup
+        │   ├── 16S_mapping
+        │   ├── 16S.seq
+        │   ├── 16S.source
+        │   ├── 16S_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_animals
+        │   ├── 18S_animals
+        │   ├── 18S_animals.dbtype
+        │   ├── 18S_animals.fa
+        │   ├── 18S_animals_h
+        │   ├── 18S_animals_h.dbtype
+        │   ├── 18S_animals_h.index
+        │   ├── 18S_animals.index
+        │   ├── 18S_animals.lookup
+        │   ├── 18S_animals_mapping
+        │   ├── 18S_animals.source
+        │   ├── 18S_animals_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_Euk
+        │   ├── 18S_Euk
+        │   ├── 18S_Euk.dbtype
+        │   ├── 18S_Euk.fa
+        │   ├── 18S_Euk_h
+        │   ├── 18S_Euk_h.dbtype
+        │   ├── 18S_Euk_h.index
+        │   ├── 18S_Euk.index
+        │   ├── 18S_Euk.lookup
+        │   ├── 18S_Euk_mapping
+        │   ├── 18S_Euk.seq
+        │   ├── 18S_Euk.source
+        │   ├── 18S_Euk_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_Fungi
+        │   ├── 18S_Fungi
+        │   ├── 18S_Fungi.dbtype
+        │   ├── 18S_Fungi.fa
+        │   ├── 18S_Fungi_h
+        │   ├── 18S_Fungi_h.dbtype
+        │   ├── 18S_Fungi_h.index
+        │   ├── 18S_Fungi.index
+        │   ├── 18S_Fungi.lookup
+        │   ├── 18S_Fungi_mapping
+        │   ├── 18S_Fungi.source
+        │   ├── 18S_Fungi_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_Metazoan
+        │   ├── 18S_Metazoan
+        │   ├── 18S_Metazoan.dbtype
+        │   ├── 18S_Metazoan.fa
+        │   ├── 18S_Metazoan_h
+        │   ├── 18S_Metazoan_h.dbtype
+        │   ├── 18S_Metazoan_h.index
+        │   ├── 18S_Metazoan.index
+        │   ├── 18S_Metazoan.lookup
+        │   ├── 18S_Metazoan_mapping
+        │   ├── 18S_Metazoan.seq
+        │   ├── 18S_Metazoan.source
+        │   ├── 18S_Metazoan_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_nematode
+        │   ├── 18S_nematode
+        │   ├── 18S_nematode.dbtype
+        │   ├── 18S_nematode.fa
+        │   ├── 18S_nematode_h
+        │   ├── 18S_nematode_h.dbtype
+        │   ├── 18S_nematode_h.index
+        │   ├── 18S_nematode.index
+        │   ├── 18S_nematode.lookup
+        │   ├── 18S_nematode_mapping
+        │   ├── 18S_nematode.seq
+        │   ├── 18S_nematode.source
+        │   ├── 18S_nematode_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── 18S_protists
+        │   ├── 18S_protists
+        │   ├── 18S_protists.dbtype
+        │   ├── 18S_protists.fa
+        │   ├── 18S_protists_h
+        │   ├── 18S_protists_h.dbtype
+        │   ├── 18S_protists_h.index
+        │   ├── 18S_protists.index
+        │   ├── 18S_protists.lookup
+        │   ├── 18S_protists_mapping
+        │   ├── 18S_protists.source
+        │   ├── 18S_protists_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── Algae_Cyanobacteria
+        │   ├── Algae_Cyanobacteria
+        │   ├── Algae_Cyanobacteria.dbtype
+        │   ├── Algae_Cyanobacteria.fa
+        │   ├── Algae_Cyanobacteria_h
+        │   ├── Algae_Cyanobacteria_h.dbtype
+        │   ├── Algae_Cyanobacteria_h.index
+        │   ├── Algae_Cyanobacteria.index
+        │   ├── Algae_Cyanobacteria.lookup
+        │   ├── Algae_Cyanobacteria_mapping
+        │   ├── Algae_Cyanobacteria.source
+        │   ├── Algae_Cyanobacteria_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── Alkaline_phosphatase
+        │   ├── Alkaline_phosphatase
+        │   ├── Alkaline_phosphatase.dbtype
+        │   ├── Alkaline_phosphatase.fa
+        │   ├── Alkaline_phosphatase_h
+        │   ├── Alkaline_phosphatase_h.dbtype
+        │   ├── Alkaline_phosphatase_h.index
+        │   ├── Alkaline_phosphatase.index
+        │   ├── Alkaline_phosphatase.lookup
+        │   ├── Alkaline_phosphatase_mapping
+        │   ├── Alkaline_phosphatase.source
+        │   ├── Alkaline_phosphatase_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── alp
+        │   ├── alp
+        │   ├── alp.dbtype
+        │   ├── alp.fa
+        │   ├── alp_h
+        │   ├── alp_h.dbtype
+        │   ├── alp_h.index
+        │   ├── alp.index
+        │   ├── alp.lookup
+        │   ├── alp_mapping
+        │   ├── alp.seq
+        │   ├── alp.source
+        │   ├── alp_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── amiE
+        │   ├── amiE
+        │   ├── amiE.dbtype
+        │   ├── amiE.fa
+        │   ├── amiE_h
+        │   ├── amiE_h.dbtype
+        │   ├── amiE_h.index
+        │   ├── amiE.index
+        │   ├── amiE.lookup
+        │   ├── amiE_mapping
+        │   ├── amiE.source
+        │   ├── amiE_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── amoA
+        │   ├── amoA
+        │   ├── amoA.dbtype
+        │   ├── amoA.fa
+        │   ├── amoA_h
+        │   ├── amoA_h.dbtype
+        │   ├── amoA_h.index
+        │   ├── amoA.index
+        │   ├── amoA.lookup
+        │   ├── amoA_mapping
+        │   ├── amoA.source
+        │   ├── amoA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── amoA_AOA
+        │   ├── amoA_AOA
+        │   ├── amoA_AOA.dbtype
+        │   ├── amoA_AOA.fa
+        │   ├── amoA_AOA_h
+        │   ├── amoA_AOA_h.dbtype
+        │   ├── amoA_AOA_h.index
+        │   ├── amoA_AOA.index
+        │   ├── amoA_AOA.lookup
+        │   ├── amoA_AOA_mapping
+        │   ├── amoA_AOA.source
+        │   ├── amoA_AOA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── amoA_AOB
+        │   ├── amoA_AOB
+        │   ├── amoA_AOB.dbtype
+        │   ├── amoA_AOB.fa
+        │   ├── amoA_AOB_h
+        │   ├── amoA_AOB_h.dbtype
+        │   ├── amoA_AOB_h.index
+        │   ├── amoA_AOB.index
+        │   ├── amoA_AOB.lookup
+        │   ├── amoA_AOB_mapping
+        │   ├── amoA_AOB.source
+        │   ├── amoA_AOB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── anfD
+        │   ├── anfD
+        │   ├── anfD.dbtype
+        │   ├── anfD.fa
+        │   ├── anfD_h
+        │   ├── anfD_h.dbtype
+        │   ├── anfD_h.index
+        │   ├── anfD.index
+        │   ├── anfD.lookup
+        │   ├── anfD_mapping
+        │   ├── anfD.source
+        │   ├── anfD_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── ansA
+        │   ├── ansA
+        │   ├── ansA.dbtype
+        │   ├── ansA.fa
+        │   ├── ansA_h
+        │   ├── ansA_h.dbtype
+        │   ├── ansA_h.index
+        │   ├── ansA.index
+        │   ├── ansA.lookup
+        │   ├── ansA_mapping
+        │   ├── ansA.source
+        │   ├── ansA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── Anthozoa
+        │   ├── Anthozoa
+        │   ├── Anthozoa.dbtype
+        │   ├── Anthozoa.fa
+        │   ├── Anthozoa_h
+        │   ├── Anthozoa_h.dbtype
+        │   ├── Anthozoa_h.index
+        │   ├── Anthozoa.index
+        │   ├── Anthozoa.lookup
+        │   ├── Anthozoa_mapping
+        │   ├── Anthozoa.source
+        │   ├── Anthozoa_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── appA
+        │   ├── appA
+        │   ├── appA.dbtype
+        │   ├── appA.fa
+        │   ├── appA_h
+        │   ├── appA_h.dbtype
+        │   ├── appA_h.index
+        │   ├── appA.index
+        │   ├── appA.lookup
+        │   ├── appA_mapping
+        │   ├── appA.source
+        │   ├── appA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── apr
+        │   ├── apr
+        │   ├── apr.dbtype
+        │   ├── apr.fa
+        │   ├── apr_h
+        │   ├── apr_h.dbtype
+        │   ├── apr_h.index
+        │   ├── apr.index
+        │   ├── apr.lookup
+        │   ├── apr_mapping
+        │   ├── apr.seq
+        │   ├── apr.source
+        │   ├── apr_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── aprA
+        │   ├── aprA
+        │   ├── aprA.dbtype
+        │   ├── aprA.fa
+        │   ├── aprA_h
+        │   ├── aprA_h.dbtype
+        │   ├── aprA_h.index
+        │   ├── aprA.index
+        │   ├── aprA.lookup
+        │   ├── aprA_mapping
+        │   ├── aprA.source
+        │   ├── aprA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── bonyfish
+        │   ├── bonyfish
+        │   ├── bonyfish.dbtype
+        │   ├── bonyfish.fa
+        │   ├── bonyfish_h
+        │   ├── bonyfish_h.dbtype
+        │   ├── bonyfish_h.index
+        │   ├── bonyfish.index
+        │   ├── bonyfish.lookup
+        │   ├── bonyfish_mapping
+        │   ├── bonyfish.source
+        │   ├── bonyfish_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── bpp
+        │   ├── bpp
+        │   ├── bpp.dbtype
+        │   ├── bpp.fa
+        │   ├── bpp_h
+        │   ├── bpp_h.dbtype
+        │   ├── bpp_h.index
+        │   ├── bpp.index
+        │   ├── bpp.lookup
+        │   ├── bpp_mapping
+        │   ├── bpp.source
+        │   ├── bpp_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── buk
+        │   ├── buk
+        │   ├── buk.dbtype
+        │   ├── buk.fa
+        │   ├── buk_h
+        │   ├── buk_h.dbtype
+        │   ├── buk_h.index
+        │   ├── buk.index
+        │   ├── buk.lookup
+        │   ├── buk_mapping
+        │   ├── buk.source
+        │   ├── buk_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── but
+        │   ├── but
+        │   ├── but.dbtype
+        │   ├── but.fa
+        │   ├── but_h
+        │   ├── but_h.dbtype
+        │   ├── but_h.index
+        │   ├── but.index
+        │   ├── but.lookup
+        │   ├── but_mapping
+        │   ├── but.source
+        │   ├── but_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── cbbl
+        │   ├── cbbl
+        │   ├── cbbl.dbtype
+        │   ├── cbbl.fa
+        │   ├── cbbl_h
+        │   ├── cbbl_h.dbtype
+        │   ├── cbbl_h.index
+        │   ├── cbbl.index
+        │   ├── cbbl.lookup
+        │   ├── cbbl_mapping
+        │   ├── cbbl.source
+        │   ├── cbbl_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── cbbm
+        │   ├── cbbm
+        │   ├── cbbm.dbtype
+        │   ├── cbbm.fa
+        │   ├── cbbm_h
+        │   ├── cbbm_h.dbtype
+        │   ├── cbbm_h.index
+        │   ├── cbbm.index
+        │   ├── cbbm.lookup
+        │   ├── cbbm_mapping
+        │   ├── cbbm.seq
+        │   ├── cbbm.source
+        │   ├── cbbm_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── cbh1
+        │   ├── cbh1
+        │   ├── cbh1.dbtype
+        │   ├── cbh1.fa
+        │   ├── cbh1_h
+        │   ├── cbh1_h.dbtype
+        │   ├── cbh1_h.index
+        │   ├── cbh1.index
+        │   ├── cbh1.lookup
+        │   ├── cbh1_mapping
+        │   ├── cbh1.source
+        │   ├── cbh1_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── chb
+        │   ├── chb
+        │   ├── chb.dbtype
+        │   ├── chb.fa
+        │   ├── chb_h
+        │   ├── chb_h.dbtype
+        │   ├── chb_h.index
+        │   ├── chb.index
+        │   ├── chb.lookup
+        │   ├── chb_mapping
+        │   ├── chb.source
+        │   ├── chb_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── chiA
+        │   ├── chiA
+        │   ├── chiA.dbtype
+        │   ├── chiA.fa
+        │   ├── chiA_h
+        │   ├── chiA_h.dbtype
+        │   ├── chiA_h.index
+        │   ├── chiA.index
+        │   ├── chiA.lookup
+        │   ├── chiA_mapping
+        │   ├── chiA.source
+        │   ├── chiA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── chrR
+        │   ├── chrR
+        │   ├── chrR.dbtype
+        │   ├── chrR.fa
+        │   ├── chrR_h
+        │   ├── chrR_h.dbtype
+        │   ├── chrR_h.index
+        │   ├── chrR.index
+        │   ├── chrR.lookup
+        │   ├── chrR_mapping
+        │   ├── chrR.source
+        │   ├── chrR_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── COI
+        │   ├── COI
+        │   ├── COI.dbtype
+        │   ├── COI.fa
+        │   ├── COI_h
+        │   ├── COI_h.dbtype
+        │   ├── COI_h.index
+        │   ├── COI.index
+        │   ├── COI.lookup
+        │   ├── COI_mapping
+        │   ├── COI.source
+        │   ├── COI_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── col
+        │   ├── col
+        │   ├── col.dbtype
+        │   ├── col.fa
+        │   ├── col_h
+        │   ├── col_h.dbtype
+        │   ├── col_h.index
+        │   ├── col.index
+        │   ├── col.lookup
+        │   ├── col_mapping
+        │   ├── col.seq
+        │   ├── col.source
+        │   ├── col_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── cooS
+        │   ├── cooS
+        │   ├── cooS.dbtype
+        │   ├── cooS.fa
+        │   ├── cooS_h
+        │   ├── cooS_h.dbtype
+        │   ├── cooS_h.index
+        │   ├── cooS.index
+        │   ├── cooS.lookup
+        │   ├── cooS_mapping
+        │   ├── cooS.source
+        │   ├── cooS_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── cpg
+        │   ├── cpg
+        │   ├── cpg.dbtype
+        │   ├── cpg.fa
+        │   ├── cpg_h
+        │   ├── cpg_h.dbtype
+        │   ├── cpg_h.index
+        │   ├── cpg.index
+        │   ├── cpg.lookup
+        │   ├── cpg_mapping
+        │   ├── cpg.source
+        │   ├── cpg_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── dsrA
+        │   ├── dsrA
+        │   ├── dsrA.dbtype
+        │   ├── dsrA.fa
+        │   ├── dsrA_h
+        │   ├── dsrA_h.dbtype
+        │   ├── dsrA_h.index
+        │   ├── dsrA.index
+        │   ├── dsrA.lookup
+        │   ├── dsrA_mapping
+        │   ├── dsrA.source
+        │   ├── dsrA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── DsrB
+        │   ├── DsrB
+        │   ├── DsrB.dbtype
+        │   ├── DsrB.fa
+        │   ├── DsrB_h
+        │   ├── DsrB_h.dbtype
+        │   ├── DsrB_h.index
+        │   ├── DsrB.index
+        │   ├── DsrB.lookup
+        │   ├── DsrB_mapping
+        │   ├── DsrB.seq
+        │   ├── DsrB.source
+        │   ├── DsrB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── freshwater_fish
+        │   ├── freshwater_fish
+        │   ├── freshwater_fish.dbtype
+        │   ├── freshwater_fish.fa
+        │   ├── freshwater_fish_h
+        │   ├── freshwater_fish_h.dbtype
+        │   ├── freshwater_fish_h.index
+        │   ├── freshwater_fish.index
+        │   ├── freshwater_fish.lookup
+        │   ├── freshwater_fish_mapping
+        │   ├── freshwater_fish.source
+        │   ├── freshwater_fish_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── gcd
+        │   ├── gcd
+        │   ├── gcd.dbtype
+        │   ├── gcd.fa
+        │   ├── gcd_h
+        │   ├── gcd_h.dbtype
+        │   ├── gcd_h.index
+        │   ├── gcd.index
+        │   ├── gcd.lookup
+        │   ├── gcd_mapping
+        │   ├── gcd.source
+        │   ├── gcd_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── groL
+        │   ├── groL
+        │   ├── groL.dbtype
+        │   ├── groL.fa
+        │   ├── groL_h
+        │   ├── groL_h.dbtype
+        │   ├── groL_h.index
+        │   ├── groL.index
+        │   ├── groL.lookup
+        │   ├── groL_mapping
+        │   ├── groL.source
+        │   ├── groL_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── HAO
+        │   ├── HAO
+        │   ├── HAO.dbtype
+        │   ├── HAO.fa
+        │   ├── HAO_h
+        │   ├── HAO_h.dbtype
+        │   ├── HAO_h.index
+        │   ├── HAO.index
+        │   ├── HAO.lookup
+        │   ├── HAO_mapping
+        │   ├── HAO.source
+        │   ├── HAO_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── hzsB
+        │   ├── hzsB
+        │   ├── hzsB.dbtype
+        │   ├── hzsB.fa
+        │   ├── hzsB_h
+        │   ├── hzsB_h.dbtype
+        │   ├── hzsB_h.index
+        │   ├── hzsB.index
+        │   ├── hzsB.lookup
+        │   ├── hzsB_mapping
+        │   ├── hzsB.source
+        │   ├── hzsB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── ITS_fungi
+        │   ├── ITS_fungi
+        │   ├── ITS_fungi.dbtype
+        │   ├── ITS_fungi.fa
+        │   ├── ITS_fungi_h
+        │   ├── ITS_fungi_h.dbtype
+        │   ├── ITS_fungi_h.index
+        │   ├── ITS_fungi.index
+        │   ├── ITS_fungi.lookup
+        │   ├── ITS_fungi_mapping
+        │   ├── ITS_fungi.seq
+        │   ├── ITS_fungi.source
+        │   ├── ITS_fungi_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── ITS_plants
+        │   ├── ITS_plants
+        │   ├── ITS_plants.dbtype
+        │   ├── ITS_plants.fa
+        │   ├── ITS_plants_h
+        │   ├── ITS_plants_h.dbtype
+        │   ├── ITS_plants_h.index
+        │   ├── ITS_plants.index
+        │   ├── ITS_plants.lookup
+        │   ├── ITS_plants_mapping
+        │   ├── ITS_plants.seq
+        │   ├── ITS_plants.source
+        │   ├── ITS_plants_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── lacZ
+        │   ├── lacZ
+        │   ├── lacZ.dbtype
+        │   ├── lacZ.fa
+        │   ├── lacZ_h
+        │   ├── lacZ_h.dbtype
+        │   ├── lacZ_h.index
+        │   ├── lacZ.index
+        │   ├── lacZ.lookup
+        │   ├── lacZ_mapping
+        │   ├── lacZ.source
+        │   ├── lacZ_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── marine_fish
+        │   ├── marine_fish
+        │   ├── marine_fish.dbtype
+        │   ├── marine_fish.fa
+        │   ├── marine_fish_h
+        │   ├── marine_fish_h.dbtype
+        │   ├── marine_fish_h.index
+        │   ├── marine_fish.index
+        │   ├── marine_fish.lookup
+        │   ├── marine_fish_mapping
+        │   ├── marine_fish.source
+        │   ├── marine_fish_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── mcrA
+        │   ├── mcrA
+        │   ├── mcrA.dbtype
+        │   ├── mcrA.fa
+        │   ├── mcrA_h
+        │   ├── mcrA_h.dbtype
+        │   ├── mcrA_h.index
+        │   ├── mcrA.index
+        │   ├── mcrA.lookup
+        │   ├── mcrA_mapping
+        │   ├── mcrA.source
+        │   ├── mcrA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── napA
+        │   ├── napA
+        │   ├── napA.dbtype
+        │   ├── napA.fa
+        │   ├── napA_h
+        │   ├── napA_h.dbtype
+        │   ├── napA_h.index
+        │   ├── napA.index
+        │   ├── napA.lookup
+        │   ├── napA_mapping
+        │   ├── napA.seq
+        │   ├── napA.source
+        │   ├── napA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── narG
+        │   ├── narG
+        │   ├── narG.dbtype
+        │   ├── narG.fa
+        │   ├── narG_h
+        │   ├── narG_h.dbtype
+        │   ├── narG_h.index
+        │   ├── narG.index
+        │   ├── narG.lookup
+        │   ├── narG_mapping
+        │   ├── narG.seq
+        │   ├── narG.source
+        │   ├── narG_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── negative
+        │   ├── negative
+        │   ├── negative.dbtype
+        │   ├── negative.fa
+        │   ├── negative_h
+        │   ├── negative_h.dbtype
+        │   ├── negative_h.index
+        │   ├── negative.index
+        │   ├── negative.lookup
+        │   ├── negative_mapping
+        │   ├── negative.source
+        │   ├── negative_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nifD
+        │   ├── nifD
+        │   ├── nifD.dbtype
+        │   ├── nifD.fa
+        │   ├── nifD_h
+        │   ├── nifD_h.dbtype
+        │   ├── nifD_h.index
+        │   ├── nifD.index
+        │   ├── nifD.lookup
+        │   ├── nifD_mapping
+        │   ├── nifD.seq
+        │   ├── nifD.source
+        │   ├── nifD_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nifH
+        │   ├── nifH
+        │   ├── nifH.dbtype
+        │   ├── nifH.fa
+        │   ├── nifH_h
+        │   ├── nifH_h.dbtype
+        │   ├── nifH_h.index
+        │   ├── nifH.index
+        │   ├── nifH.lookup
+        │   ├── nifH_mapping
+        │   ├── nifH.seq
+        │   ├── nifH.source
+        │   ├── nifH_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nirK
+        │   ├── nirK
+        │   ├── nirK.dbtype
+        │   ├── nirK.fa
+        │   ├── nirK_h
+        │   ├── nirK_h.dbtype
+        │   ├── nirK_h.index
+        │   ├── nirK.index
+        │   ├── nirK.lookup
+        │   ├── nirK_mapping
+        │   ├── nirK.seq
+        │   ├── nirK.source
+        │   ├── nirK_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nirK_Fungi
+        │   ├── nirK_Fungi
+        │   ├── nirK_Fungi.dbtype
+        │   ├── nirK_Fungi.fa
+        │   ├── nirK_Fungi_h
+        │   ├── nirK_Fungi_h.dbtype
+        │   ├── nirK_Fungi_h.index
+        │   ├── nirK_Fungi.index
+        │   ├── nirK_Fungi.lookup
+        │   ├── nirK_Fungi_mapping
+        │   ├── nirK_Fungi.seq
+        │   ├── nirK_Fungi.source
+        │   ├── nirK_Fungi_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nirS
+        │   ├── nirS
+        │   ├── nirS.dbtype
+        │   ├── nirS.fa
+        │   ├── nirS_h
+        │   ├── nirS_h.dbtype
+        │   ├── nirS_h.index
+        │   ├── nirS.index
+        │   ├── nirS.lookup
+        │   ├── nirS_mapping
+        │   ├── nirS.seq
+        │   ├── nirS.source
+        │   ├── nirS_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── norB
+        │   ├── norB
+        │   ├── norB.dbtype
+        │   ├── norB.fa
+        │   ├── norB_h
+        │   ├── norB_h.dbtype
+        │   ├── norB_h.index
+        │   ├── norB.index
+        │   ├── norB.lookup
+        │   ├── norB_mapping
+        │   ├── norB.seq
+        │   ├── norB.source
+        │   ├── norB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nosZ
+        │   ├── nosZ
+        │   ├── nosZ.dbtype
+        │   ├── nosZ.fa
+        │   ├── nosZ_h
+        │   ├── nosZ_h.dbtype
+        │   ├── nosZ_h.index
+        │   ├── nosZ.index
+        │   ├── nosZ.lookup
+        │   ├── nosZ_mapping
+        │   ├── nosZ.seq
+        │   ├── nosZ.source
+        │   ├── nosZ_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── npr
+        │   ├── npr
+        │   ├── npr.dbtype
+        │   ├── npr.fa
+        │   ├── npr_h
+        │   ├── npr_h.dbtype
+        │   ├── npr_h.index
+        │   ├── npr.index
+        │   ├── npr.lookup
+        │   ├── npr_mapping
+        │   ├── npr.seq
+        │   ├── npr.source
+        │   ├── npr_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nrfA
+        │   ├── nrfA
+        │   ├── nrfA.dbtype
+        │   ├── nrfA.fa
+        │   ├── nrfA_h
+        │   ├── nrfA_h.dbtype
+        │   ├── nrfA_h.index
+        │   ├── nrfA.index
+        │   ├── nrfA.lookup
+        │   ├── nrfA_mapping
+        │   ├── nrfA.seq
+        │   ├── nrfA.source
+        │   ├── nrfA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nxrA
+        │   ├── nxrA
+        │   ├── nxrA.dbtype
+        │   ├── nxrA.fa
+        │   ├── nxrA_h
+        │   ├── nxrA_h.dbtype
+        │   ├── nxrA_h.index
+        │   ├── nxrA.index
+        │   ├── nxrA.lookup
+        │   ├── nxrA_mapping
+        │   ├── nxrA.seq
+        │   ├── nxrA.source
+        │   ├── nxrA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── nxrB
+        │   ├── nxrB
+        │   ├── nxrB.dbtype
+        │   ├── nxrB.fa
+        │   ├── nxrB_h
+        │   ├── nxrB_h.dbtype
+        │   ├── nxrB_h.index
+        │   ├── nxrB.index
+        │   ├── nxrB.lookup
+        │   ├── nxrB_mapping
+        │   ├── nxrB.seq
+        │   ├── nxrB.source
+        │   ├── nxrB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pceA
+        │   ├── pceA
+        │   ├── pceA.dbtype
+        │   ├── pceA.fa
+        │   ├── pceA_h
+        │   ├── pceA_h.dbtype
+        │   ├── pceA_h.index
+        │   ├── pceA.index
+        │   ├── pceA.lookup
+        │   ├── pceA_mapping
+        │   ├── pceA.seq
+        │   ├── pceA.source
+        │   ├── pceA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── phnX
+        │   ├── phnX
+        │   ├── phnX.dbtype
+        │   ├── phnX.fa
+        │   ├── phnX_h
+        │   ├── phnX_h.dbtype
+        │   ├── phnX_h.index
+        │   ├── phnX.index
+        │   ├── phnX.lookup
+        │   ├── phnX_mapping
+        │   ├── phnX.seq
+        │   ├── phnX.source
+        │   ├── phnX_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── phoC
+        │   ├── phoC
+        │   ├── phoC.dbtype
+        │   ├── phoC.fa
+        │   ├── phoC_h
+        │   ├── phoC_h.dbtype
+        │   ├── phoC_h.index
+        │   ├── phoC.index
+        │   ├── phoC.lookup
+        │   ├── phoC_mapping
+        │   ├── phoC.seq
+        │   ├── phoC.source
+        │   ├── phoC_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── phoD
+        │   ├── phoD
+        │   ├── phoD.dbtype
+        │   ├── phoD.fa
+        │   ├── phoD_h
+        │   ├── phoD_h.dbtype
+        │   ├── phoD_h.index
+        │   ├── phoD.index
+        │   ├── phoD.lookup
+        │   ├── phoD_mapping
+        │   ├── phoD.seq
+        │   ├── phoD.source
+        │   ├── phoD_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── phoN
+        │   ├── phoN
+        │   ├── phoN.dbtype
+        │   ├── phoN.fa
+        │   ├── phoN_h
+        │   ├── phoN_h.dbtype
+        │   ├── phoN_h.index
+        │   ├── phoN.index
+        │   ├── phoN.lookup
+        │   ├── phoN_mapping
+        │   ├── phoN.seq
+        │   ├── phoN.source
+        │   ├── phoN_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pitA
+        │   ├── pitA
+        │   ├── pitA.dbtype
+        │   ├── pitA.fa
+        │   ├── pitA_h
+        │   ├── pitA_h.dbtype
+        │   ├── pitA_h.index
+        │   ├── pitA.index
+        │   ├── pitA.lookup
+        │   ├── pitA_mapping
+        │   ├── pitA.seq
+        │   ├── pitA.source
+        │   ├── pitA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pmoA
+        │   ├── pmoA
+        │   ├── pmoA.dbtype
+        │   ├── pmoA.fa
+        │   ├── pmoA_h
+        │   ├── pmoA_h.dbtype
+        │   ├── pmoA_h.index
+        │   ├── pmoA.index
+        │   ├── pmoA.lookup
+        │   ├── pmoA_mapping
+        │   ├── pmoA_sequence.txt
+        │   ├── pmoA.source
+        │   ├── pmoA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── ppk
+        │   ├── ppk
+        │   ├── ppk.dbtype
+        │   ├── ppk.fa
+        │   ├── ppk_h
+        │   ├── ppk_h.dbtype
+        │   ├── ppk_h.index
+        │   ├── ppk.index
+        │   ├── ppk.lookup
+        │   ├── ppk_mapping
+        │   ├── ppk.seq
+        │   ├── ppk.source
+        │   ├── ppk_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pqqC
+        │   ├── pqqC
+        │   ├── pqqC.dbtype
+        │   ├── pqqC.fa
+        │   ├── pqqC_h
+        │   ├── pqqC_h.dbtype
+        │   ├── pqqC_h.index
+        │   ├── pqqC.index
+        │   ├── pqqC.lookup
+        │   ├── pqqC_mapping
+        │   ├── pqqC.seq
+        │   ├── pqqC.source
+        │   ├── pqqC_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── psbA
+        │   ├── psbA
+        │   ├── psbA.dbtype
+        │   ├── psbA.fa
+        │   ├── psbA_h
+        │   ├── psbA_h.dbtype
+        │   ├── psbA_h.index
+        │   ├── psbA.index
+        │   ├── psbA.lookup
+        │   ├── psbA_mapping
+        │   ├── psbA.seq
+        │   ├── psbA.source
+        │   ├── psbA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pstS
+        │   ├── pstS
+        │   ├── pstS.dbtype
+        │   ├── pstS.fa
+        │   ├── pstS_h
+        │   ├── pstS_h.dbtype
+        │   ├── pstS_h.index
+        │   ├── pstS.index
+        │   ├── pstS.lookup
+        │   ├── pstS_mapping
+        │   ├── pstS.seq
+        │   ├── pstS.source
+        │   ├── pstS_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── pufM
+        │   ├── pufM
+        │   ├── pufM.dbtype
+        │   ├── pufM.fa
+        │   ├── pufM_h
+        │   ├── pufM_h.dbtype
+        │   ├── pufM_h.index
+        │   ├── pufM.index
+        │   ├── pufM.lookup
+        │   ├── pufM_mapping
+        │   ├── pufM.seq
+        │   ├── pufM.source
+        │   ├── pufM_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── rbcL
+        │   ├── rbcL
+        │   ├── rbcL.dbtype
+        │   ├── rbcL.fa
+        │   ├── rbcL_h
+        │   ├── rbcL_h.dbtype
+        │   ├── rbcL_h.index
+        │   ├── rbcL.index
+        │   ├── rbcL.lookup
+        │   ├── rbcL_mapping
+        │   ├── rbcL.seq
+        │   ├── rbcL.source
+        │   ├── rbcL_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── sdimo
+        │   ├── sdimo
+        │   ├── sdimo.dbtype
+        │   ├── sdimo.fa
+        │   ├── sdimo_h
+        │   ├── sdimo_h.dbtype
+        │   ├── sdimo_h.index
+        │   ├── sdimo.index
+        │   ├── sdimo.lookup
+        │   ├── sdimo_mapping
+        │   ├── sdimo.source
+        │   ├── sdimo_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── SJ
+        │   ├── SJ
+        │   ├── SJ.dbtype
+        │   ├── SJ.fa
+        │   ├── SJ_h
+        │   ├── SJ_h.dbtype
+        │   ├── SJ_h.index
+        │   ├── SJ.index
+        │   ├── SJ.lookup
+        │   ├── SJ_mapping
+        │   ├── SJ.source
+        │   ├── SJ_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── soxB
+        │   ├── soxB
+        │   ├── soxB.dbtype
+        │   ├── soxB.fa
+        │   ├── soxB_h
+        │   ├── soxB_h.dbtype
+        │   ├── soxB_h.index
+        │   ├── soxB.index
+        │   ├── soxB.lookup
+        │   ├── soxB_mapping
+        │   ├── soxB.source
+        │   ├── soxB_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── sul1
+        │   ├── sul1
+        │   ├── sul1.dbtype
+        │   ├── sul1.fa
+        │   ├── sul1_h
+        │   ├── sul1_h.dbtype
+        │   ├── sul1_h.index
+        │   ├── sul1.index
+        │   ├── sul1.lookup
+        │   ├── sul1_mapping
+        │   ├── sul1.source
+        │   ├── sul1_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── sul2
+        │   ├── sul2
+        │   ├── sul2.dbtype
+        │   ├── sul2.fa
+        │   ├── sul2_h
+        │   ├── sul2_h.dbtype
+        │   ├── sul2_h.index
+        │   ├── sul2.index
+        │   ├── sul2.lookup
+        │   ├── sul2_mapping
+        │   ├── sul2.source
+        │   ├── sul2_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── taxonomy
+        │   ├── delnodes.dmp
+        │   ├── mapping_genomes
+        │   ├── merged.dmp
+        │   ├── names.dmp
+        │   └── nodes.dmp
+        ├── tfdA
+        │   ├── tfdA
+        │   ├── tfdA.dbtype
+        │   ├── tfdA.fa
+        │   ├── tfdA_h
+        │   ├── tfdA_h.dbtype
+        │   ├── tfdA_h.index
+        │   ├── tfdA.index
+        │   ├── tfdA.lookup
+        │   ├── tfdA_mapping
+        │   ├── tfdA.seq
+        │   ├── tfdA.source
+        │   ├── tfdA_taxonomy
+        │   └── tmp
+        │       └── createindex.sh
+        ├── tmp
+        │   └── createindex.sh
+        ├── trnL
+        │   ├── tmp
+        │   │   └── createindex.sh
+        │   ├── trnL
+        │   ├── trnL.dbtype
+        │   ├── trnL.fa
+        │   ├── trnL_h
+        │   ├── trnL_h.dbtype
+        │   ├── trnL_h.index
+        │   ├── trnL.index
+        │   ├── trnL.lookup
+        │   ├── trnL_mapping
+        │   ├── trnL.seq
+        │   ├── trnL.source
+        │   └── trnL_taxonomy
+        ├── ureC
+        │   ├── tmp
+        │   │   └── createindex.sh
+        │   ├── ureC
+        │   ├── ureC.dbtype
+        │   ├── ureC.fa
+        │   ├── ureC_h
+        │   ├── ureC_h.dbtype
+        │   ├── ureC_h.index
+        │   ├── ureC.index
+        │   ├── ureC.lookup
+        │   ├── ureC_mapping
+        │   ├── ureC.source
+        │   └── ureC_taxonomy
+        ├── xyn
+        │   ├── tmp
+        │   │   └── createindex.sh
+        │   ├── xyn
+        │   ├── xyn.dbtype
+        │   ├── xyn.fa
+        │   ├── xyn_h
+        │   ├── xyn_h.dbtype
+        │   ├── xyn_h.index
+        │   ├── xyn.index
+        │   ├── xyn.lookup
+        │   ├── xyn_mapping
+        │   ├── xyn.seq
+        │   ├── xyn.source
+        │   └── xyn_taxonomy
+        └── \345\273\272\345\272\223.sh
+
+175 directories, 1104 files

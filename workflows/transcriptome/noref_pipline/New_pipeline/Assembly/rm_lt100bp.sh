@@ -1,0 +1,1 @@
+awk 'BEGIN{FS=" "}{if($0~/^>/){if($9>=100){print;c=1;next;}else{c=0;next;}}else{if(c==1){print}else{next;}}}' $1 

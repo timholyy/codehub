@@ -1,0 +1,31 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "use DESeq in trinity to do differential expression analysis.", 
+        "name": "runDESeq", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"run_DE_analysis.pl":"run_DE_analysis.pl"
+	    }, 
+            "240": {
+		"run_DE_analysis.pl":"run_DE_analysis.pl"
+	    }, 
+            "yz1": {
+		"run_DE_analysis.pl":"run_DE_analysis.pl"
+	    }, 
+            "yz2": {
+		"run_DE_analysis.pl":"run_DE_analysis.pl"
+	    }, 
+            "yz3": {
+                "run_DE_analysis.pl":"/Business/psn_company/t01/public/software/trinityrnaseq_r20140717/Analysis/DifferentialExpression/run_DE_analysis.pl"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["NGS"],
+	"updateDescription":"", 
+        "version": "v1.0.0"
+    }
+}

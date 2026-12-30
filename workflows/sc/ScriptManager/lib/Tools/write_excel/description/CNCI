@@ -1,0 +1,7 @@
+## 该表格是使用 CNCI 对潜在的 lncRNA 转录本进行编码潜能预测的结果。
+## Transcript ID： 转录本 ID，使用 StringTie 拼接时为转录本命名，以 MSTRG 开头。
+## Index：编码潜能预测结果，noncoding 表示该转录本为非编码转录本，coding 表示该转录本为编码转录本。
+## Score：分值，<0 表示对应的该转录为非编码。
+## Start：编码区起始位置。
+## End：编码区终止位置。
+## Length：转录本长度。

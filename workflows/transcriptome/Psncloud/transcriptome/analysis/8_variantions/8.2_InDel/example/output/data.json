@@ -1,0 +1,54 @@
+{
+  "plot_data": {
+    "categories": [
+      "Col-0Mock_1", 
+      "Col-0Mock_2", 
+      "Col-0Mock_3", 
+      "Col-0AB_1", 
+      "Col-0AB_2", 
+      "Col-0AB_3", 
+      "wrky33Mock_1", 
+      "wrky33Mock_2", 
+      "wrky33Mock_3", 
+      "wrky33AB_1", 
+      "wrky33AB_2", 
+      "wrky33AB_3"
+    ], 
+    "type_plot": [
+      {
+        "data": [
+          136, 
+          128, 
+          144, 
+          143, 
+          133, 
+          134, 
+          135, 
+          130, 
+          122, 
+          138, 
+          121, 
+          131
+        ], 
+        "name": "Homo"
+      }, 
+      {
+        "data": [
+          433, 
+          495, 
+          500, 
+          512, 
+          448, 
+          419, 
+          436, 
+          425, 
+          422, 
+          495, 
+          389, 
+          470
+        ], 
+        "name": "Hete"
+      }
+    ]
+  }
+}

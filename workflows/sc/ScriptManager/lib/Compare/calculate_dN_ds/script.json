@@ -1,0 +1,41 @@
+{
+    "main": {
+        "category": "Compare", 
+        "dependency": {}, 
+        "description": "use yn00 under paml to calculate dN/dS for each ortholog pair.", 
+        "name": "calculate_dN_ds", 
+        "package": {
+	    "perl":["Bio::SeqIO"],
+	    "r":["ggplot2", "reshape2"]
+	}, 
+        "pathInEnv": {
+            "201": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+		"yn00":"/home/Public/Software/paml4.9e/bin/yn00"
+	    }, 
+            "240": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "yn00":"/home/Public/Software/paml4.9e/bin/yn00"
+	    }, 
+            "yz1": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "yn00":"/home/Public/Software/paml4.9e/bin/yn00"
+	    }, 
+            "yz2": {
+                "orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+                "muscle":"/home/Public/Software/muscle3.8.31_i86linux64",
+                "yn00":"/home/Public/Software/paml4.9e/bin/yn00"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

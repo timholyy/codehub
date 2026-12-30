@@ -1,0 +1,37 @@
+Header	表头	Description	描述
+Protein	蛋白登陆号	Identifier of the protein this peptide is associated with.	肽段所属蛋白质组中得分最高的蛋白质登录号。备注：后续生信分析按照该蛋白进行。
+Protein name	蛋白名	Protein name  this peptide is associated with.	肽段所属蛋白质组中得分最高蛋白质的蛋白名。
+Gene name	基因名	Gene name  of the protein is associated with.	肽段所属蛋白质组中得分最高的蛋白质对应基因名。
+Function	蛋白功能	Protein function annotaion  this peptide is associated with.	肽段所属蛋白质组中得分最高的蛋白质功能描述。备注：仅使用uniprot数据库时，显示该描述。
+Mol weight [kDa]	蛋白质的理论分子质量	Molecular weight of the leading protein sequence contained in the protein group.	肽段所属蛋白质组中得分最高的蛋白质的理论分子量。
+Sequence length	蛋白质序列长度	The length of the protein this peptide is associated with.	肽段所属蛋白质组中得分最高的蛋白质的氨基酸个数。
+Proteins	蛋白登陆号	Identifiers of proteins this site is associated with.	肽段所属蛋白质组的所有蛋白质登录号。
+Positions within Proteins	修饰位点的位置	For each protein identifier in the 'Proteins' column you find here the position of the site in the respective protein sequence. 	修饰位点在蛋白质组所有蛋白质氨基酸序列中的位置。
+Fasta headers	蛋白质在数据库中命名及描述	Descriptions of proteins this peptide is associated with.	肽段所属蛋白质在数据库中命名及描述。
+Leading proteins	leading蛋白质组登陆号	The identifiers of the proteins in the proteinGroups file, with this protein as best match, this particular peptide is associated with.	proteinGroups文件中与该特定肽段相关的最匹配蛋白质登陆号
+Positions within Leading proteins	leading蛋白质组中修饰位点位置	For each protein identifier in the 'Leading Proteins' column you find here the position of the site in the respective protein sequence. 	leading蛋白质组中每一个蛋白，修饰位点在该蛋白质氨基酸序列中的位置。
+Position	修饰位点的位置	The positions of the modifications in the protein amino acid sequence.	修饰位点在蛋白质氨基酸序列中的位置。
+Amino acid	修饰氨基酸	Modified amino acid residue	发生修饰的氨基酸残基
+Sequence window	序列窗口	Protein sequence upstream and downstream of a peptide in a protein.	肽段序列在蛋白中上下游的蛋白序列。
+Score	肽段总得分	The Andromeda score of the best identified modified peptide containing this site.	Andromeda 肽段总得分。
+Score for localization	修饰位点的总得分	The Andromeda score of the MS/MS spectrum used for calculating the localization score for this site.	修饰位点的Andromeda 总得分。
+Phospho (STY) Probabilities	修饰位点的可能性	The possibility of modification of the amino acid,  is relatively more reliable with a modification of 0.75 and above.	修饰位点发生修饰的可能性，可能性在0.75及以上的修饰相对比较可信。
+Phospho (STY) Score diffs	修饰肽段得分与非修饰肽段得分的差值	Sequence representation for each of the possible PTM positions in each possible configuration, the difference is calculated between the identification score with the PTM added to that position and the best scoring identification where no PTM is added to that position. When this value is negative, it is unlikely that the particular modification is located at this position.	修饰肽段的得分与该位点不发生修饰时的肽段的得分之间的差值，该值为负值时说明位点不太可能发生修饰。
+Position in peptide	修饰位点在肽段中的位置	The positions of the modifications in the peptide amino acid sequence.	修饰位点在肽段中的位置。
+Charge	电荷数	Charge state of the precursor ion.	检测到的肽段电荷数。
+Mass error [ppm]	质量偏差	Mass error of the recalibrated mass-over-charge value of the precursor ion in comparison to the predicted monoisotopic mass of the identified peptide sequence.	肽段检测到的分子量与理论分子量的偏差。
+Potential contaminant	是否为潜在污染肽段	When marked with '+', this particular peptide was found to be part of a commonly occurring contaminant. 	MaxQuant查库除分析目标数据库（正库）和反库外，还包含一个标准的污染库，该数据库中包含如keratins, BSA, and trypsin等常见污染蛋白质序列。如果检测到的肽段与这些潜在的污染蛋白序列匹配上，则会被标注“+”，请根据实验具体情况决定是否参与后续分析，例如某些污染蛋白可能是血清、乳清样本中重要的组成蛋白。
+Intensity X	样品X的肽段强度值	The peptide intensity in sample X	样品X中的肽段强度值,即肽段表达水平。
+Average (XXX)	组内多个强度值的平均值 	The average expression level  of peptide in a group.	组内多个样品的肽段强度值平均值，即组内肽段表达水平均值。
+Ratio (XXX/YYY)	两组样品间的肽段表达丰度的比值	Ratio of peptide abundance between two groups.	肽段在XXX组样品中强度值的平均值与在YYY组样品中强度值的平均值的比值。
+P value （t-test ）	两组样品间的肽段相对表达量的统计学检验	Statistical test of relative expression of peptides between two groups. P value (t-test) : each group of samples includes at least three or more biological repeats. 	基于t-test 的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+Significance A	两组样品间的肽段相对表达量的统计学检验	Statistical test of relative expression of peptides between two groups. P value (Significance A) : each group of samples has less than three biological repeats.	基于Significance A的p value适用情况：适用于每组样品少于三次生物学重复的实验设计。
+One-way ANOVA	多组样品间的肽段相对表达量的统计学检验	Statistical test of relative expression of peptides among mutiple groups. P value (One-way ANOVA) : each group of samples includes at least three or more biological repeats. 	基于One-way ANOVA的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+post-hoc	事后检验	post hoc analysis or post hoc test:statistical analyses that were not specified before the data was seen.	事后检验：获得数据之后才确认的统计学分析。注：比较对数越多, 越易出现实际不存在的差异，故需对ANOVA得到的显著差异结果进行事后检验。采用Tukey's HSD 事后检验，计算出单一值确定处理均值间的最小差异，考查此差异在统计上是否显著。
+Identified or Quantified peptide	鉴定肽段或可定量肽段	Quantified peptide:Peptides have intensities in more than half of the biological repeats in at least one group	可定量肽段指：肽段在至少一个组别中，有超过一半以上生物学重复中有定量值。
+GO annotations	GO功能注释	GO function annotation for the protein	蛋白GO功能注释（类别：GO条目）。
+KO(Name)	KO号（名称）	KO, KEGG Orthology identifier, also called K number. Name,protein name  this peptide is associated with. 	KO,  KEGG通路中该蛋白对应的K number。Name, KEGG通路中K number对应的名称。
+Pathways	KEGG通路	KEGG pathway maps	该蛋白所注释到的KEGG通路编号及通路名称。
+Subcellular localization	亚细胞定位	Subcellular localization prediction for the protein	蛋白的亚细胞定位预测。
+Domain	结构域	Domain annotation for the protein	蛋白的结构域注释。
+备注：差异分析表中，采用红色标识上调差异表达修饰肽段，绿色标识下调差异表达修饰肽段。	-	-	-

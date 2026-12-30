@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "MapQC", 
+        "dependency": {}, 
+        "description": "summarize bowtie map result.", 
+        "name": "bowtie_map_stat", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,16 @@
+Header	表头	Description	描述
+Sequence	肽段序列	The amino acid sequence of the identified peptide.	描述肽段氨基酸的组成。
+Length	肽段的氨基酸个数	The length of the sequence stored in the column "Sequence".	显示Sequence列中肽段的氨基酸个数。
+Missed cleavages	漏切位点数量	Number of missed enzymatic cleavages.	鉴定肽段序列中含有胰蛋白酶漏切位点（即K和R）的数量。。
+Mass	肽段分子量	Monoisotopic mass of the peptide.	肽段的单同位素分子量。
+Proteins	蛋白登录号	Identifiers of proteins this peptide is associated with.	肽段所属蛋白质组的所有蛋白质登录号。
+Leading razor protein	得分最高的蛋白质	Identifiers of the best scoring protein this peptide is associated with.	蛋白质组中得分最高的蛋白质，一般为蛋白质组中排名第一位的蛋白质。
+Protein names	蛋白质名称	Shown annotation information of protein name in Fasta headers.	显示Fasta header列中注释的蛋白质名称，如果数据库中的注释信息不完整或没有蛋白质名称，则不显示该内容。
+Gene names	基因名称	Shown annotation information of gene name in Fasta headers	显示Fasta header列中注释的基因名称，如果数据库中的注释信息不完整或没有基因名称，则不显示该内容。
+Unique (Groups)	是否是唯一肽段	When marked with 'yes', this particular peptide is unique to a single protein group in the proteinGroups file	当标注为“YES”,说明该肽段为专属于某一蛋白质组（proteinGroups file）的唯一肽段
+Charges	电荷数	All charge states that have been observed.	检测到的肽段电荷数。
+PEP	后验错误概率	Posterior Error Probability of the identification. This value essentially operates as a p-value, where smaller is more significant.	后验错误概率，本质上是一个p值，其中值越小则越有意义。
+Score	肽段得分	Andromeda score for the best associated MS/MS spectrum.	Andromeda肽段得分。
+Intensity	肽段总强度值	Summed up eXtracted Ion Current (XIC) of all isotopic clusters associated with the identified AA sequence.	所有样品中的肽段强度值总和。
+Intensity X	肽段强度值	the peptides intensity in sample X	样品X中的肽段强度值。
+Contaminant	是否为污染肽段	When marked with ‘+’, this particular peptide was found to be part of a commonly occurring contaminant. These should be removed for further data analysis.	MaxQuant查库除分析目标数据库（正库）和反库外，还包含一个标准的污染库，该数据库中包含如keratins, BSA, and trypsin等常见污染蛋白质序列。如果检测到的肽段为常见的污染蛋白质序列，则会被标注“+”，不参与后续数据分析。

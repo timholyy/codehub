@@ -1,0 +1,7 @@
+Category	
+Estimated Number of Cells	
+Fraction Reads in Cells	
+Mean Reads per Cell	
+Median UMI Counts per Cell	
+Median Genes per Cell	
+Total Genes Detected	

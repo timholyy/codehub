@@ -1,0 +1,16 @@
+Total Reads                   264562
+Total Tags                    305120
+Total Assigned Tags           291512
+=====================================================================
+Group               Total_bases         Tag_count           Tags/Kb             
+CDS_Exons           4583979             291497              63.59             
+5'UTR_Exons         0                   0                   0.00              
+3'UTR_Exons         0                   0                   0.00              
+Introns             0                   0                   0.00              
+TSS_up_1kb          771517              15                  0.02              
+TSS_up_5kb          845421              15                  0.02              
+TSS_up_10kb         852615              15                  0.02              
+TES_down_1kb        705520              0                   0.00              
+TES_down_5kb        842359              0                   0.00              
+TES_down_10kb       852816              0                   0.00              
+=====================================================================

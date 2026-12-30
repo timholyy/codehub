@@ -1,0 +1,7 @@
+项目编号	Mgnj202004007
+开题单号	MgPL202005289
+项目类型	重测序分析
+样本数目	21
+测序平台	Illumina NovaSeq
+完成日期	2020年10月29日
+技术支持	025-58185663-832，microsupport@personalbio.cn

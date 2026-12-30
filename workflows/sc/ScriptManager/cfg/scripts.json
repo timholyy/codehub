@@ -1,0 +1,656 @@
+{
+    "Annotation": {
+        "GO_level2": {
+            "mainScriptName": "GO_level2.pl", 
+            "subScript": {}
+        }, 
+        "NR_tophit_stat": {
+            "mainScriptName": "NR_tophit_stat.pl", 
+            "subScript": {}
+        }, 
+        "add_Annotation": {
+            "mainScriptName": "add_Annotation.pl", 
+            "subScript": {}
+        }, 
+        "blastXmlParser": {
+            "mainScriptName": "blastXmlParser.pl", 
+            "subScript": {}
+        }, 
+        "collect_discarded_isoform": {
+            "mainScriptName": "collect_discarded_isoform.pl", 
+            "subScript": {}
+        }, 
+        "correctBlastXml2.26Bug": {
+            "mainScriptName": "correctBlastXml2.26Bug.pl", 
+            "subScript": {}
+        }, 
+        "eggNOGClassBarplot": {
+            "mainScriptName": "eggNOGClassBarplot.r", 
+            "subScript": {}
+        }, 
+        "eggNOG_stat": {
+            "mainScriptName": "eggNOG_stat.pl", 
+            "subScript": {}
+        }, 
+        "eggNOG_summary": {
+            "mainScriptName": "eggNOG_summary.pl", 
+            "subScript": {}
+        }, 
+        "eggnog_mapper_stat": {
+            "mainScriptName": "eggnog_mapper.sh", 
+            "subScript": {}
+        }, 
+        "kegg_level2": {
+            "mainScriptName": "kegg_level2.pl", 
+            "subScript": {}
+        }, 
+        "knownIsoformAnnoSummary": {
+            "mainScriptName": "knownIsoformAnnoSummary.pl", 
+            "subScript": {}
+        }, 
+        "mergeAnnotation": {
+            "mainScriptName": "mergeAnnotation.pl", 
+            "subScript": {}
+        }, 
+        "novel_unigene_annotation": {
+            "mainScriptName": "novel_unigene_annotation.pl", 
+            "subScript": {}
+        }
+    }, 
+    "AutoProcess": {
+        "Rip_auto": {
+            "mainScriptName": "Rip_auto.pl", 
+            "subScript": {}
+        }, 
+        "mRNA_lncRNA_auto": {
+            "mainScriptName": "mRNA_lncRNA_auto.pl", 
+            "subScript": {}
+        }
+    }, 
+    "Compare": {
+        "build_phylogy_tree": {
+            "mainScriptName": "build_phylogy_tree.pl", 
+            "subScript": {}
+        }, 
+        "calculate_dN_ds": {
+            "mainScriptName": "calculate_dN_ds.pl", 
+            "subScript": {}
+        }, 
+        "match_cds_pep_from_Ensembl": {
+            "mainScriptName": "match_cds_pep_from_Ensembl.pl", 
+            "subScript": {}
+        }, 
+        "merge_protein": {
+            "mainScriptName": "merge_protein.pl", 
+            "subScript": {}
+        }, 
+        "use_orthomcl": {
+            "mainScriptName": "use_orthomcl.pl", 
+            "subScript": {}
+        }
+    }, 
+    "DE": {
+        "DEG_count": {
+            "mainScriptName": "DEG_count.pl", 
+            "subScript": {}
+        }, 
+        "DEG_stat": {
+            "mainScriptName": "DEG_stat.pl", 
+            "subScript": {}
+        }, 
+        "LncRNA_DE_main": {
+            "mainScriptName": "LncRNA_DE_main.pl", 
+            "subScript": {}
+        }, 
+        "abstract_DE_lncRNA": {
+            "mainScriptName": "abstract_DE_lncRNA.pl", 
+            "subScript": {}
+        }, 
+        "diff_gene_venn": {
+            "mainScriptName": "diff_gene_venn.pl", 
+            "subScript": {}
+        }, 
+        "exon_DEXSeq": {
+            "mainScriptName": "exon_DEXSeq.pl", 
+            "subScript": {}
+        }, 
+        "genome_circlize": {
+            "mainScriptName": "genome_circlize.pl", 
+            "subScript": {}
+        }, 
+        "heatmap": {
+            "mainScriptName": "heatmap.r", 
+            "subScript": {}
+        }, 
+        "mRNA_DE_main": {
+            "mainScriptName": "mRNA_DE_main.pl", 
+            "subScript": {}
+        }, 
+        "GSEA": {
+            "mainScriptName": "GSEA_main.py", 
+            "subScript": {}
+        }, 
+        "diffTF": {
+            "mainScriptName": "diff_TF.py", 
+            "subScript": {}
+        }, 
+        "make_deseq_matrix_to_upset": {
+            "mainScriptName": "make_deseq_matrix_to_upset.pl", 
+            "subScript": {}
+        }, 
+        "matrix_DEGs": {
+            "mainScriptName": "matrix_DEGs.r", 
+            "subScript": {}
+        }, 
+        "plot_upset": {
+            "mainScriptName": "plot_upset.r", 
+            "subScript": {}
+        }, 
+        "runDESeq": {
+            "mainScriptName": "runDESeq.pl", 
+            "subScript": {}
+        }, 
+        "run_heatmap": {
+            "mainScriptName": "run_heatmap.pl", 
+            "subScript": {}
+        }, 
+        "venn_DEGs": {
+            "mainScriptName": "venn_DEGs.r", 
+            "subScript": {}
+        }, 
+        "venn_list": {
+            "mainScriptName": "venn_list.r", 
+            "subScript": {}
+        }, 
+        "volcano_MA": {
+            "mainScriptName": "volcano_MA.r", 
+            "subScript": {}
+        }
+    }, 
+    "Enrichment": {
+        "Gene_enrichment": {
+            "mainScriptName": "Gene_enrichment.pl", 
+            "subScript": {}
+        }, 
+        "Pass_DESeq_list": {
+            "mainScriptName": "Pass_DESeq_list.pl", 
+            "subScript": {}
+        }, 
+        "Pass_DESeq_result": {
+            "mainScriptName": "Pass_DESeq_result.pl", 
+            "subScript": {}
+        }, 
+        "creat_gaf": {
+            "mainScriptName": "creat_gaf.pl", 
+            "subScript": {}
+        }, 
+        "down_all_pathway": {
+            "mainScriptName": "down_all_pathway.pl", 
+            "subScript": {}
+        }, 
+        "enrich": {
+            "mainScriptName": "enrich.r", 
+            "subScript": {}
+        }, 
+        "richfactor": {
+            "mainScriptName": "richfactor.r", 
+            "subScript": {}
+        }
+    }, 
+    "Expression": {
+        "LncRNA_expr_main": {
+            "mainScriptName": "LncRNA_expr_main.pl", 
+            "subScript": {}
+        }, 
+        "PCA": {
+            "mainScriptName": "PCA.r", 
+            "subScript": {}
+        }, 
+        "PCA_DESeq": {
+            "mainScriptName": "PCA_DESeq.r", 
+            "subScript": {}
+        }, 
+        "RNA_cal_tpm": {
+            "mainScriptName": "RNA_cal_tpm.pl", 
+            "subScript": {}
+        }, 
+        "boxplot": {
+            "mainScriptName": "boxplot.r", 
+            "subScript": {}
+        }, 
+        "change_expression_matrix_to_upset": {
+            "mainScriptName": "change_expression_matrix_to_upset.pl", 
+            "subScript": {}
+        }, 
+        "cor_pearson": {
+            "mainScriptName": "cor_pearson.r", 
+            "subScript": {}
+        }, 
+        "density": {
+            "mainScriptName": "density.r", 
+            "subScript": {}
+        }, 
+        "exp_distribution": {
+            "mainScriptName": "exp_distribution.pl", 
+            "subScript": {}
+        }, 
+        "geneBiotypeStat": {
+            "mainScriptName": "geneBiotypeStat.pl", 
+            "subScript": {}
+        }, 
+        "lncRNA_length": {
+            "mainScriptName": "lncRNA_length.pl", 
+            "subScript": {}
+        }, 
+        "lncRNA_stat_expr": {
+            "mainScriptName": "lncRNA_stat_expr.pl", 
+            "subScript": {}
+        }, 
+        "mRNA_cal_fpkm": {
+            "mainScriptName": "mRNA_cal_fpkm.pl", 
+            "subScript": {}
+        }, 
+        "mRNA_expr_main": {
+            "mainScriptName": "mRNA_expr_main.pl", 
+            "subScript": {}
+        }, 
+        "violin": {
+            "mainScriptName": "violin.r", 
+            "subScript": {}
+        }
+    }, 
+    "Interaction": {
+        "PROGRAM_Network": {
+            "mainScriptName": "PROGRAM_Network.pl", 
+            "subScript": {}
+        }, 
+        "co_expression": {
+            "mainScriptName": "co_expression.r", 
+            "subScript": {}
+        }, 
+        "degPPI": {
+            "mainScriptName": "degPPI.pl", 
+            "subScript": {}
+        }, 
+        "network": {
+            "mainScriptName": "network.r", 
+            "subScript": {}
+        }
+    }, 
+    "IsoSeq": {
+        "abstract_unmapped_fastq": {
+            "mainScriptName": "abstract_unmapped_fastq.pl", 
+            "subScript": {}
+        }, 
+        "classify_stat": {
+            "mainScriptName": "classify_stat.r", 
+            "subScript": {}
+        }, 
+        "collect_discarded_isoform": {
+            "mainScriptName": "collect_discarded_isoform.pl", 
+            "subScript": {}
+        }, 
+        "collect_novel_unigene": {
+            "mainScriptName": "collect_novel_unigene.pl", 
+            "subScript": {}
+        }, 
+        "createDbFileFromIsoform": {
+            "mainScriptName": "createDbFileFromIsoform.pl", 
+            "subScript": {}
+        }, 
+        "cut_out_bam": {
+            "mainScriptName": "cut_out_bam.pl", 
+            "subScript": {}
+        }, 
+        "fasta_length_stat": {
+            "mainScriptName": "fasta_length_stat.pl", 
+            "subScript": {}
+        }, 
+        "further_collapsed": {
+            "mainScriptName": "further_collapsed.pl", 
+            "subScript": {}
+        }, 
+        "pretreat_sequel": {
+            "mainScriptName": "pretreat_sequel.pl", 
+            "subScript": {}
+        }, 
+        "rename_isoform_as_trinity": {
+            "mainScriptName": "rename_isoform_as_trinity.pl", 
+            "subScript": {}
+        }, 
+        "rename_rsem_geneid_to_isoform": {
+            "mainScriptName": "rename_rsem_geneid_to_isoform.pl", 
+            "subScript": {}
+        }, 
+        "rename_unigene_as_trinity": {
+            "mainScriptName": "rename_unigene_as_trinity.pl", 
+            "subScript": {}
+        }, 
+        "roi_summary": {
+            "mainScriptName": "roi_summary.pl", 
+            "subScript": {}
+        }
+    }, 
+    "LncRNA": {
+        "LncRNA_target_main": {
+            "mainScriptName": "LncRNA_target_main.pl", 
+            "subScript": {}
+        }, 
+        "Novel_lnc_main": {
+            "mainScriptName": "Novel_lnc_main.pl", 
+            "subScript": {}
+        }, 
+        "compareMrnaAndLncRNA": {
+            "mainScriptName": "compareMrnaAndLncRNA.pl", 
+            "subScript": {}
+        }, 
+        "LncRNA_Annotation": {
+            "mainScriptName": "Get_LncRNA_Annotation.pl", 
+            "subScript": {}
+        }, 
+        "Merge_fpkm_read_count": {
+            "mainScriptName": "lncRNA_expression.sh", 
+            "subScript": {}
+        }, 
+        "deLncRNACisTargetNetWork": {
+            "mainScriptName": "deLncRNACisTargetNetWork.pl", 
+            "subScript": {}
+        }, 
+        "deLncRNATransTargetNetWork": {
+            "mainScriptName": "deLncRNATransTargetNetWork.pl", 
+            "subScript": {}
+        }, 
+        "findCisTarget": {
+            "mainScriptName": "findCisTarget.pl", 
+            "subScript": {}
+        }, 
+        "findDELncRNACisTarget": {
+            "mainScriptName": "findDELncRNACisTarget.pl", 
+            "subScript": {}
+        }, 
+        "findDELncRNATransTarget": {
+            "mainScriptName": "findDELncRNATransTarget.pl", 
+            "subScript": {}
+        }, 
+        "find_potential_lncRNA": {
+            "mainScriptName": "find_potential_lncRNA.pl", 
+            "subScript": {}
+        }, 
+        "obtain_novel_lncRNA_by_codingpotential": {
+            "mainScriptName": "obtain_novel_lncRNA_by_codingpotential.pl", 
+            "subScript": {}
+        }, 
+        "prepare_pfam_orf": {
+            "mainScriptName": "prepare_pfam_orf.pl", 
+            "subScript": {}
+        }, 
+        "run_CNCI": {
+            "mainScriptName": "run_CNCI.pl", 
+            "subScript": {}
+        }, 
+        "run_miranda": {
+            "mainScriptName": "run_miranda.pl", 
+            "subScript": {}
+        }
+    }, 
+    "MapQC": {
+        "MapQC_main": {
+            "mainScriptName": "MapQC_main.pl", 
+            "subScript": {}
+        }, 
+        "ReadDistributionPlot": {
+            "mainScriptName": "ReadDistributionPlot.r", 
+            "subScript": {}
+        }, 
+        "bowtie_map_stat": {
+            "mainScriptName": "bowtie_map_stat.pl", 
+            "subScript": {}
+        }, 
+        "mappedIsoformOnChrStat": {
+            "mainScriptName": "mappedIsoformOnChrStat.pl", 
+            "subScript": {}
+        }, 
+        "mappedReadsDepthOnChr": {
+            "mainScriptName": "mappedReadsDepthOnChr.pl", 
+            "subScript": {}
+        }, 
+        "tophat_map_stat": {
+            "mainScriptName": "tophat_map_stat.pl", 
+            "subScript": {}
+        }
+    }, 
+    "PerlPackage": {
+        "Check_config": {
+            "mainScriptName": "Check_config.pm", 
+            "subScript": {}
+        }, 
+        "Command_or_log": {
+            "mainScriptName": "Command_or_log.pl", 
+            "subScript": {}
+        }, 
+        "Run_DESeq": {
+            "mainScriptName": "Run_DESeq.pm", 
+            "subScript": {}
+        }, 
+        "deGroupContrast": {
+            "mainScriptName": "deGroupContrast.pm", 
+            "subScript": {}
+        }, 
+        "fasta_parser": {
+            "mainScriptName": "fasta_parser.pm", 
+            "subScript": {}
+        }, 
+        "gtf_parser": {
+            "mainScriptName": "gtf_parser.pm", 
+            "subScript": {}
+        }, 
+        "optparse": {
+            "mainScriptName": "optparse.pl", 
+            "subScript": {}
+        }
+    }, 
+    "PrepRef": {
+        "abstract_lncRNA_gtf": {
+            "mainScriptName": "abstract_lncRNA_gtf.pl", 
+            "subScript": {}
+        }, 
+        "calculate_fasta_basepair": {
+            "mainScriptName": "calculate_fasta_basepair.pl", 
+            "subScript": {}
+        }, 
+        "create_cytoband": {
+            "mainScriptName": "create_cytoband.pl", 
+            "subScript": {}
+        }, 
+        "create_hrds": {
+            "mainScriptName": "create_hrds.pl", 
+            "subScript": {}
+        }, 
+        "ensemblEggNogIDMapFromEggNOGv4.5": {
+            "mainScriptName": "ensemblEggNogIDMapFromEggNOGv4.5.pl", 
+            "subScript": {}
+        }, 
+        "gtf2bed": {
+            "mainScriptName": "gtf2bed.pl", 
+            "subScript": {}
+        }, 
+        "integrate_annotation_ensembl": {
+            "mainScriptName": "integrate_annotation_ensembl.pl", 
+            "subScript": {}
+        }, 
+        "ppiProteinIDToGeneID": {
+            "mainScriptName": "ppiProteinIDToGeneID.pl", 
+            "subScript": {}
+        }, 
+        "stat_Annotation": {
+            "mainScriptName": "stat_Annotation.pl", 
+            "subScript": {}
+        }
+    }, 
+    "RawdataQC": {
+        "RNASeq_Filter": {
+            "mainScriptName": "RNASeq_Filter.pl", 
+            "subScript": {}
+        }, 
+        "run_fastqc": {
+            "mainScriptName": "run_fastqc.pl", 
+            "subScript": {}
+        }
+    }, 
+    "Rip": {
+        "PeakDisOnChr_plot": {
+            "mainScriptName": "PeakDisOnChr_plot.r", 
+            "subScript": {}
+        }, 
+        "anno_pie": {
+            "mainScriptName": "anno_pie.r", 
+            "subScript": {}
+        }, 
+        "classify_nereast_locus_annotation": {
+            "mainScriptName": "classify_nereast_locus_annotation.pl", 
+            "subScript": {}
+        }, 
+        "diff_peaks": {
+            "mainScriptName": "diff_peaks.pl", 
+            "subScript": {}
+        }, 
+        "dist_to_tss": {
+            "mainScriptName": "dist_to_tss.r", 
+            "subScript": {}
+        }, 
+        "find_diffpeak_related_gene": {
+            "mainScriptName": "find_diffpeak_related_gene.pl", 
+            "subScript": {}
+        }, 
+        "peak_info_summary": {
+            "mainScriptName": "peak_info_summary.pl", 
+            "subScript": {}
+        }, 
+        "peaks_AvgProf": {
+            "mainScriptName": "peaks_AvgProf.r", 
+            "subScript": {}
+        }, 
+        "peaks_annotation": {
+            "mainScriptName": "peaks_annotation.r", 
+            "subScript": {}
+        }, 
+        "prepare_motif_fa": {
+            "mainScriptName": "prepare_motif_fa.pl", 
+            "subScript": {}
+        }
+    }, 
+    "Structure": {
+        "DenovoSplice": {
+            "mainScriptName": "DenovoSplice.py", 
+            "subScript": {}
+        }, 
+        "SSR": {
+            "mainScriptName": "SSR.pl", 
+            "subScript": {}
+        }, 
+        "Structure_main": {
+            "mainScriptName": "Structure_main.pl", 
+            "subScript": {}
+        }, 
+        "UTR_search": {
+            "mainScriptName": "UTR_search.pl", 
+            "subScript": {}
+        }, 
+        "Vcf_stat": {
+            "mainScriptName": "Vcf_stat.pl", 
+            "subScript": {}
+        }, 
+        "add_refgene_id_to_ASprofile_result": {
+            "mainScriptName": "add_refgene_id_to_ASprofile_result.pl", 
+            "subScript": {}
+        }, 
+        "fusion_gene_annotation": {
+            "mainScriptName": "fusion_gene_annotation.pl", 
+            "subScript": {}
+        }, 
+        "gene_structure_optimize": {
+            "mainScriptName": "gene_structure_optimize.pl", 
+            "subScript": {}
+        }, 
+        "mergeNewTranscriptTmpAndAnnotation": {
+            "mainScriptName": "mergeNewTranscriptTmpAndAnnotation.pl", 
+            "subScript": {}
+        }, 
+        "obtainNewTranscript": {
+            "mainScriptName": "obtainNewTranscript.pl", 
+            "subScript": {}
+        }, 
+        "rMatsForDiffAS": {
+            "mainScriptName": "rMatsForDiffAS.pl", 
+            "subScript": {}
+        }, 
+        "runVarScanParallel": {
+            "mainScriptName": "runVarScanParallel.pl", 
+            "subScript": {}
+        }, 
+        "run_SpliceGrapher": {
+            "mainScriptName": "run_SpliceGrapher.pl", 
+            "subScript": {}
+        }, 
+        "run_annovar": {
+            "mainScriptName": "run_annovar.pl", 
+            "subScript": {}
+        }, 
+        "stat_ASprofile": {
+            "mainScriptName": "stat_ASprofile.pl", 
+            "subScript": {}
+        }, 
+        "translate_cds_blast": {
+            "mainScriptName": "translate_cds_blast.pl", 
+            "subScript": {}
+        }
+    }, 
+    "Tools": {
+        "Quick_Bsub": {
+            "mainScriptName": "Quick_Bsub.pl", 
+            "subScript": {}
+        }, 
+        "Quick_Qsub": {
+            "mainScriptName": "Quick_Qsub.pl", 
+            "subScript": {}
+        }, 
+        "cdhitClstrToTable": {
+            "mainScriptName": "cdhitClstrToTable.pl", 
+            "subScript": {}
+        }, 
+        "gydocker_run": {
+            "mainScriptName": "gydocker_run.pl", 
+            "subScript": {}
+        }, 
+        "reconstruct_blast_xml": {
+            "mainScriptName": "reconstruct_blast_xml.pl", 
+            "subScript": {}
+        }, 
+        "splitBam": {
+            "mainScriptName": "splitBam.pl", 
+            "subScript": {}
+        }, 
+        "split_fa": {
+            "mainScriptName": "split_fa.pl", 
+            "subScript": {}
+        }, 
+        "split_xml": {
+            "mainScriptName": "split_xml.pl", 
+            "subScript": {}
+        }, 
+        "write_excel": {
+            "mainScriptName": "write_excel.pl", 
+            "subScript": {}
+        }
+    }, 
+    "report": {
+        "conventional_report": {
+            "mainScriptName": "conventional_report.pl", 
+            "subScript": {}
+        }, 
+        "report_common_handle": {
+            "mainScriptName": "report_common_handle.pl", 
+            "subScript": {}
+        }
+    }
+}

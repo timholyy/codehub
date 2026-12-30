@@ -1,0 +1,13 @@
+Header	表头	Description	描述
+Sequence	肽段序列	The amino acid sequence of the identified peptide.	描述肽段氨基酸的组成。
+PSMs	匹配到肽段的质谱图谱总数	Peptide spectrum matches:The total number of identified peptide sequences for the protein, including those redundantly identified.	全称是peptide spectrum matches，为该蛋白质组的所有肽段匹配到全部质谱图的数量。
+Protein Group Accessions	蛋白质登录号	Identifier of the  protein in the FASTA. database	蛋白质序列数据库（FASTA database）中的蛋白质编号。
+Modifications	修饰	type of modifications in the peptide	描述修饰氨基酸、位置及修饰方式
+MH+ [Da]	肽段分子量	Calculated  molecular weight of the  peptide. 	肽段理论分子量。
+IonScore 	肽段得分	Mascot score for the peptide.	Mascot肽段得分。
+Exp Value	期望值	The number of times we would expect to obtain an equal or higher score, purely by chance. The lower this value, the more significant the result	肽段匹配的期望值，一般期望值越低，匹配错误概率越低
+PEP	后验错误概率	Posterior Error Probability of the identification. The posterior error probability (PEP) is the probability that the observed PSM is incorrect. This value essentially operates as a p-value, where smaller is more significant.For example, if the PEP associated with (EAMRPK, s) is 5 percent, there is a 95 percent chance that the EAMRPK peptide was in the mass spectrometer when spectrum s was generated. The FDR measures the error rate associated with a collection of PSMs, and the PEP measures the probability of error for a single PSM. 	后验错误概率，相当于局部的FDR（Local FDR）。本质上是一个p值，其中值越小则越有意义。
+Missed Cleavages	漏切位点数目	the number of Missed Cleavages in a peptide	肽段中漏切位点数目
+Ratio (XXX/REF)	样品组相对于内参的蛋白质相对表达量	Corrected ratio of the signal intensity of the labeled channel of the sample to the reported ion peak signal value of the internal reference (REF).	样品标记通道与内参（REF）的报告离子峰信号强度值矫正后的比值。内参可以是实验中设计的内标样品，也可以是指定的对照样品或者各样品标记标签的平均值。
+Ratio Count	参与计算蛋白质相对表达量的肽段比值数目	The number of peptide ratios that were actually used to calculate a particular protein ratio.	参与计算蛋白质相对表达量的肽段比值数目
+Ratio Variability [%]	用于计算蛋白质相对表达量的肽段比值的变异系数	The variability of peptide ratios that were actually used to calculate a particular protein ratio.	用于计算蛋白质相对表达量的肽段比值的变异系数

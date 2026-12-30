@@ -1,0 +1,24 @@
+表头	定义	描述
+Protein	蛋白质ID	该列即为PG.ProteinGroup列排名第一位的protein group
+Protein Description	蛋白质信息描述	该列为PG.ProteinDescriptions中排名第一的蛋白功能描述信息
+Gene Name	基因名称	该列为PG.Genes列排名第一的蛋白对应的基因名称
+PG.ProteinAccessions	蛋白质登录号	蛋白质序列数据库中的蛋白质编号
+PG.ProteinGroup	蛋白质组登录号	所属蛋白质组登录号
+PG.Genes	基因名称	基因名称
+PG.ProteinName	蛋白质登录号	所属蛋白质登录号
+PG.ProteinDescriptions	蛋白质信息描述	蛋白质名称
+Seqnumber	肽段鉴定个数	该蛋白质组鉴定到的唯一肽段个数
+PG_Cscore		蛋白groups鉴定打分,越高越可信，一般1分左右
+X.raw.PG.Quantity	蛋白质的定量值	“X”为样本数据名称；“X”为QC时，该值为QC样本的蛋白质定量值
+Average (XXX)	组内样品蛋白质表达量的平均值	Average value of multiple intensity in the group
+Ratio (XXX/YYY)	两组样品间的蛋白质表达丰度的比值	Ratio of peptide abundance between two groups.
+P value （t-test ）	两组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (t-test) : each group of samples includes at least three or more biological repeats. 
+Significance A	两组样品间的蛋白质表达丰度相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (Significance A) : each group of samples has less than three biological repeats.
+One-way ANOVA	多组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins among mutiple groups. P value (One-way ANOVA) : each group of samples includes at least three or more biological repeats. 
+post-hoc	事后检验	post hoc analysis or post hoc test:statistical analyses that were not specified before the data was seen.
+GO annotations	GO功能注释	GO function annotation for the protein
+KO(Name)	KO号（名称）	KO, KEGG Orthology identifier, also called K number. Name,protein name  this peptide is associated with. 
+Pathways	KEGG通路	KEGG pathway maps
+Subcellular localization	亚细胞定位	Subcellular localization prediction for the protein
+Domain	结构域	Domain annotation for the protein
+备注：差异分析表中，采用红色标识上调差异表达蛋白，绿色标识下调差异表达蛋白。		

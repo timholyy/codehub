@@ -1,0 +1,52 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {
+            "IsoSeq-classify_stat": "*", 
+            "IsoSeq-fasta_length_stat": "*", 
+            "IsoSeq-roi_summary": "*", 
+            "PerlPackage-Command_or_log": "*"
+        }, 
+        "description": "pretreat sequel data.", 
+        "name": "pretreat_sequel", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "bax2bam": "bax2bam", 
+                "ccs": "ccs", 
+                "pbindex": "pbindex", 
+                "pbtranscript": "pbtranscript", 
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "bax2bam": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/bax2bam", 
+                "ccs": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/ccs", 
+                "pbindex": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbindex", 
+                "pbtranscript": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbtranscript", 
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "bax2bam": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/bax2bam", 
+                "ccs": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/ccs", 
+                "pbindex": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbindex", 
+                "pbtranscript": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbtranscript", 
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "bax2bam": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/bax2bam", 
+                "ccs": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/ccs", 
+                "pbindex": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbindex", 
+                "pbtranscript": "/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbtranscript", 
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "IsoSeq pretreat", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

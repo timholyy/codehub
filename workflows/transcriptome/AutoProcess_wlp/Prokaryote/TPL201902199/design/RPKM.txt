@@ -1,0 +1,2 @@
+NO1	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/Prokaryote/TPL201902199//03_Map/MapExp/NO1.rpkm
+NO2	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/Prokaryote/TPL201902199//03_Map/MapExp/NO2.rpkm

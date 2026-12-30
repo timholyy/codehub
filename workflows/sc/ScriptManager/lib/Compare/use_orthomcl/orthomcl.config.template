@@ -1,0 +1,14 @@
+# this config assumes a mysql database named 'orthomcl'.  adjust according
+# to your situation.
+dbVendor=mysql 
+dbConnectString=dbi:mysql:database=my_orthomcl;host=192.168.2.240
+dbLogin=orthomcl
+dbPassword=123456
+similarSequencesTable=SimilarSequences
+orthologTable=Ortholog
+inParalogTable=InParalog
+coOrthologTable=CoOrtholog
+interTaxonMatchView=InterTaxonMatch
+percentMatchCutoff=70
+evalueExponentCutoff=-5
+oracleIndexTblSpc=NONE

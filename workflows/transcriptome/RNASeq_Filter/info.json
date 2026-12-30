@@ -1,0 +1,144 @@
+{
+  "project": {
+    "company_name": "中国科学院上海有机化学研究所",
+    "contractID": "YF20224608",
+    "projectID": "TPL202304933",
+    "bioInfo": "实习生3",
+    "techSuport": "林宇杰",
+    "projectInfo": "转录组只建库测序，YF20224608/TPL202304933<br><br>数据过滤"
+  },
+  "sample": {
+    "HBP_12A": {
+      "sampleID": "HBP_12A",
+      "exceptData": "6",
+      "sequencedData": "6.06",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120163",
+      "sequenceTimes": 1
+    },
+    "HBP_0C": {
+      "sampleID": "HBP_0C",
+      "exceptData": "6",
+      "sequencedData": "5.84",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120161",
+      "sequenceTimes": 1
+    },
+    "HBP_12D": {
+      "sampleID": "HBP_12D",
+      "exceptData": "6",
+      "sequencedData": "6.82",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120166",
+      "sequenceTimes": 1
+    },
+    "HBP_0B": {
+      "sampleID": "HBP_0B",
+      "exceptData": "6",
+      "sequencedData": "6.6",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120160",
+      "sequenceTimes": 2
+    },
+    "HBP_0D": {
+      "sampleID": "HBP_0D",
+      "exceptData": "6",
+      "sequencedData": "5.93",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120162",
+      "sequenceTimes": 1
+    },
+    "HBP_24A": {
+      "sampleID": "HBP_24A",
+      "exceptData": "6",
+      "sequencedData": "6.5",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120167",
+      "sequenceTimes": 1
+    },
+    "HBP_24B": {
+      "sampleID": "HBP_24B",
+      "exceptData": "6",
+      "sequencedData": "6.68",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120168",
+      "sequenceTimes": 1
+    },
+    "HBP_0A": {
+      "sampleID": "HBP_0A",
+      "exceptData": "6",
+      "sequencedData": "7",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120159",
+      "sequenceTimes": 2
+    },
+    "HBP_12B": {
+      "sampleID": "HBP_12B",
+      "exceptData": "6",
+      "sequencedData": "7.59",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120164",
+      "sequenceTimes": 1
+    },
+    "HBP_24D": {
+      "sampleID": "HBP_24D",
+      "exceptData": "6",
+      "sequencedData": "6.92",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120170",
+      "sequenceTimes": 2
+    },
+    "HBP_24C": {
+      "sampleID": "HBP_24C",
+      "exceptData": "6",
+      "sequencedData": "6.82",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120169",
+      "sequenceTimes": 1
+    },
+    "HBP_12C": {
+      "sampleID": "HBP_12C",
+      "exceptData": "6",
+      "sequencedData": "6.96",
+      "dataUnit": "G(raw data)",
+      "sequencePlatform": "NovaSeq",
+      "sequenceModule": "PE150",
+      "libraryType": "真核非链特异性转录组文库",
+      "libraryID": "LRA120165",
+      "sequenceTimes": 1
+    }
+  }
+}

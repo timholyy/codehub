@@ -1,0 +1,2 @@
+Sample	Lib. Name	Sequencing platform
+1-1	R7f3287	pacbio

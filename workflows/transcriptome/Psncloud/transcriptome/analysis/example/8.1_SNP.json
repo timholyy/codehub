@@ -1,0 +1,387 @@
+{
+    "distr_plot": {
+        "Col-0AB_1": {
+            "frameshift substitution": {
+                "num": 84,
+                "percent": "20.59%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "0.98%"
+            },
+            "nonsynonymous SNV": {
+                "num": 244,
+                "percent": "59.8%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.49%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 74,
+                "percent": "18.14%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "Col-0AB_2": {
+            "frameshift substitution": {
+                "num": 72,
+                "percent": "20.57%"
+            },
+            "nonframeshift substitution": {
+                "num": 5,
+                "percent": "1.43%"
+            },
+            "nonsynonymous SNV": {
+                "num": 201,
+                "percent": "57.43%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.57%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 70,
+                "percent": "20.0%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "Col-0AB_3": {
+            "frameshift substitution": {
+                "num": 59,
+                "percent": "17.66%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.2%"
+            },
+            "nonsynonymous SNV": {
+                "num": 203,
+                "percent": "60.78%"
+            },
+            "stopgain": {
+                "num": 3,
+                "percent": "0.9%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 65,
+                "percent": "19.46%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "Col-0Mock_1": {
+            "frameshift substitution": {
+                "num": 70,
+                "percent": "24.14%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.38%"
+            },
+            "nonsynonymous SNV": {
+                "num": 156,
+                "percent": "53.79%"
+            },
+            "stopgain": {
+                "num": 1,
+                "percent": "0.34%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 59,
+                "percent": "20.34%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "Col-0Mock_2": {
+            "frameshift substitution": {
+                "num": 82,
+                "percent": "24.26%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.18%"
+            },
+            "nonsynonymous SNV": {
+                "num": 183,
+                "percent": "54.14%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.59%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 67,
+                "percent": "19.82%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "Col-0Mock_3": {
+            "frameshift substitution": {
+                "num": 81,
+                "percent": "25.39%"
+            },
+            "nonframeshift substitution": {
+                "num": 5,
+                "percent": "1.57%"
+            },
+            "nonsynonymous SNV": {
+                "num": 167,
+                "percent": "52.35%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.63%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 64,
+                "percent": "20.06%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33AB_1": {
+            "frameshift substitution": {
+                "num": 80,
+                "percent": "22.99%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.15%"
+            },
+            "nonsynonymous SNV": {
+                "num": 200,
+                "percent": "57.47%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.57%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 62,
+                "percent": "17.82%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33AB_2": {
+            "frameshift substitution": {
+                "num": 69,
+                "percent": "20.47%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.19%"
+            },
+            "nonsynonymous SNV": {
+                "num": 195,
+                "percent": "57.86%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.59%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 67,
+                "percent": "19.88%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33AB_3": {
+            "frameshift substitution": {
+                "num": 73,
+                "percent": "20.17%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.1%"
+            },
+            "nonsynonymous SNV": {
+                "num": 214,
+                "percent": "59.12%"
+            },
+            "stopgain": {
+                "num": 3,
+                "percent": "0.83%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 68,
+                "percent": "18.78%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33Mock_1": {
+            "frameshift substitution": {
+                "num": 74,
+                "percent": "21.89%"
+            },
+            "nonframeshift substitution": {
+                "num": 5,
+                "percent": "1.48%"
+            },
+            "nonsynonymous SNV": {
+                "num": 196,
+                "percent": "57.99%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.59%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 61,
+                "percent": "18.05%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33Mock_2": {
+            "frameshift substitution": {
+                "num": 81,
+                "percent": "23.96%"
+            },
+            "nonframeshift substitution": {
+                "num": 4,
+                "percent": "1.18%"
+            },
+            "nonsynonymous SNV": {
+                "num": 192,
+                "percent": "56.8%"
+            },
+            "stopgain": {
+                "num": 2,
+                "percent": "0.59%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 59,
+                "percent": "17.46%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        },
+        "wrky33Mock_3": {
+            "frameshift substitution": {
+                "num": 85,
+                "percent": "25.6%"
+            },
+            "nonframeshift substitution": {
+                "num": 5,
+                "percent": "1.51%"
+            },
+            "nonsynonymous SNV": {
+                "num": 180,
+                "percent": "54.22%"
+            },
+            "stopgain": {
+                "num": 1,
+                "percent": "0.3%"
+            },
+            "stoploss": {
+                "num": 0,
+                "percent": "0.0%"
+            },
+            "synonymous SNV": {
+                "num": 61,
+                "percent": "18.37%"
+            },
+            "unknown": {
+                "num": 0,
+                "percent": "0.0%"
+            }
+        }
+    },
+    "categories": [
+        "Col-0Mock_1",
+        "Col-0Mock_2",
+        "Col-0Mock_3",
+        "Col-0AB_1",
+        "Col-0AB_2",
+        "Col-0AB_3",
+        "wrky33Mock_1",
+        "wrky33Mock_2",
+        "wrky33Mock_3",
+        "wrky33AB_1",
+        "wrky33AB_2",
+        "wrky33AB_3"
+    ],
+    "type_plot": [{
+            "data": [210, 245, 231, 307, 251, 251, 266, 270, 233, 274, 257, 284],
+            "name": "Homo"
+        },
+        {
+            "data": [93, 105, 113, 172, 146, 154, 132, 114, 139, 131, 132, 141],
+            "name": "Hete"
+        }
+    ]
+}

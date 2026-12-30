@@ -1,0 +1,31 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "use tama to cluster isoform by mapping position.", 
+        "name": "further_collapsed", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "tama_collapse": "/PERSONALBIO/Work/Transcriptome/Datum/software/tama-master/tama_collapse.py"
+            }, 
+            "240": {
+                "tama_collapse": "/home/transcriptome/software/tama-master/tama_collapse.py"
+            }, 
+            "yz1": {
+                "tama_collapse": "/home/transcriptome/software/tama-master/tama_collapse.py"
+            }, 
+            "yz2": {
+                "tama_collapse": "/home/transcriptome/software/tama-master/tama_collapse.py"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "cluster", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {
+	    "PerlPackage-gtf_parser":"*"
+	}, 
+        "description": "integrate annotations mainly from ensembl.", 
+        "name": "integrate_annotation_ensembl", 
+        "package": {
+	    "perl":["Bio::SeqIO"]
+	}, 
+        "pathInEnv": {
+            "201": {
+		"ensembl_eggnog":"/home/Public/Database/eggnog4.5/Ensembl_EggNOG.v4.5"
+	    }, 
+            "240": {
+		"ensembl_eggnog":"/home/Public/Database/eggnog4.5/Ensembl_EggNOG.v4.5"
+	    }, 
+            "yz1": {
+		"ensembl_eggnog":"/home/Public/Database/eggnog4.5/Ensembl_EggNOG.v4.5"
+	    }, 
+            "yz2": {
+		"ensembl_eggnog":"/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/eggNOG.v4.5/Ensembl_EggNOG.v4.5"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS",
+	    "TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

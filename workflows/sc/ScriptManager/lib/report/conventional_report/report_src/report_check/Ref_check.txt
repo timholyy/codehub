@@ -1,0 +1,309 @@
+##look out 
+./report/Ref_mRNA_readme.pdf   
+./result/Ref_Genome/Annotation.xlsx  ##基因组注释文件
+./result/mRNA/6_Exon_diff/WT_vs_R106W/plot.tar #差异外显子结果
+####venn 图需要自己手动画一下的一定不要忘记给
+
+./
+├── images
+│   ├── Gene_Body_Coverage
+│   │   ├── R106W_1.png
+│   │   ├── R106W_2.png
+│   │   ├── R106W_3.png
+│   │   ├── WT_1.png
+│   │   ├── WT_2.png
+│   │   └── WT_3.png
+│   ├── Mapped_Reads_Depth
+│   │   ├── R106W_1.png
+│   │   ├── R106W_2.png
+│   │   ├── R106W_3.png
+│   │   ├── WT_1.png
+│   │   ├── WT_2.png
+│   │   └── WT_3.png
+│   ├── mRNA
+│   │   ├── 1_Expression
+│   │   │   ├── allsample.UpSet.png
+│   │   │   ├── Density.png
+│   │   │   ├── PCA.png
+│   │   │   ├── R106W_1.fpkm_distribution.png
+│   │   │   ├── R106W_2.fpkm_distribution.png
+│   │   │   ├── R106W_3.fpkm_distribution.png
+│   │   │   ├── samples_correlation.png
+│   │   │   ├── violin_plot.png
+│   │   │   ├── WT_1.fpkm_distribution.png
+│   │   │   ├── WT_2.fpkm_distribution.png
+│   │   │   └── WT_3.fpkm_distribution.png
+│   │   ├── 2_DEG
+│   │   │   ├── all_cluster_plots.png
+│   │   │   ├── all.png
+│   │   │   ├── DEG_stat.png
+│   │   │   ├── genomeCircos.png
+│   │   │   ├── WT_vs_R106W_MA.png
+│   │   │   └── WT_vs_R106W_Volcano.png
+│   │   ├── 3_Enrichment
+│   │   │   ├── WT_vs_R106W_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── WT_vs_R106W_GO_richfactor.png
+│   │   │   ├── WT_vs_R106W_KEGG_enrichment_pvalue_barplot.png
+│   │   │   └── WT_vs_R106W_KEGG_richfactor.png
+│   │   ├── 4_Structure
+│   │   │   ├── Annotation.distribution.png
+│   │   │   ├── funcElement.stat.png
+│   │   │   ├── Indel_Stat.png
+│   │   │   ├── newTranscriptClassCodeDistribution.png
+│   │   │   ├── R106W_1_mutation.png
+│   │   │   ├── R106W_2_mutation.png
+│   │   │   ├── R106W_3_mutation.png
+│   │   │   ├── Snp_Stat.png
+│   │   │   ├── Ts_Tv_Stat.png
+│   │   │   ├── WT_1_mutation.png
+│   │   │   ├── WT_2_mutation.png
+│   │   │   ├── WT_3_mutation.png
+│   │   │   └── WT_vs_R106W.diffAsSummary.png
+│   │   ├── 5_TFs_family
+│   │   │   └── TF.count.png
+│   │   └── 7_PPI
+│   │       └── WT_vs_R106W.network.png
+│   ├── Read_Distribution
+│   │   ├── R106W_1.png
+│   │   ├── R106W_2.png
+│   │   ├── R106W_3.png
+│   │   ├── WT_1.png
+│   │   ├── WT_2.png
+│   │   └── WT_3.png
+│   └── Saturation
+│       ├── R106W_1.png
+│       ├── R106W_2.png
+│       ├── R106W_3.png
+│       ├── WT_1.png
+│       ├── WT_2.png
+│       └── WT_3.png
+├── Ref_mRNA_readme.pdf
+├── report.html
+├── result
+│   ├── 02_FastQC
+│   │   ├── R106W_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── R106W_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── R106W_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── R106W_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── R106W_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── R106W_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── WT_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── WT_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── WT_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── WT_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── WT_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   └── WT_3_R2_fastqc
+│   │       ├── per_base_quality.png
+│   │       ├── per_base_sequence_content.png
+│   │       └── per_sequence_quality.png
+│   ├── 04_MapQC
+│   │   ├── genebody_coverage
+│   │   │   ├── R106W_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── R106W_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── R106W_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── WT_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── WT_2.geneBodyCoverage.curves.pdf
+│   │   │   └── WT_3.geneBodyCoverage.curves.pdf
+│   │   ├── mappedReadsDepth
+│   │   │   ├── R106W_1.mapped_reads_depth.pdf
+│   │   │   ├── R106W_2.mapped_reads_depth.pdf
+│   │   │   ├── R106W_3.mapped_reads_depth.pdf
+│   │   │   ├── WT_1.mapped_reads_depth.pdf
+│   │   │   ├── WT_2.mapped_reads_depth.pdf
+│   │   │   └── WT_3.mapped_reads_depth.pdf
+│   │   ├── read_distribution
+│   │   │   ├── R106W_1.read_distribution.pdf
+│   │   │   ├── R106W_2.read_distribution.pdf
+│   │   │   ├── R106W_3.read_distribution.pdf
+│   │   │   ├── WT_1.read_distribution.pdf
+│   │   │   ├── WT_2.read_distribution.pdf
+│   │   │   └── WT_3.read_distribution.pdf
+│   │   └── RPKM_saturation
+│   │       ├── R106W_1.saturation.pdf
+│   │       ├── R106W_2.saturation.pdf
+│   │       ├── R106W_3.saturation.pdf
+│   │       ├── WT_1.saturation.pdf
+│   │       ├── WT_2.saturation.pdf
+│   │       └── WT_3.saturation.pdf
+│   ├── mRNA
+│   │   ├── 1_Expression
+│   │   │   ├── allsample.UpSet.pdf
+│   │   │   ├── cor_pearson.xlsx
+│   │   │   ├── density.pdf
+│   │   │   ├── expression.rangecount.xlsx
+│   │   │   ├── Expression.xlsx
+│   │   │   ├── geneBiotype.stat.xlsx
+│   │   │   ├── PCA.pdf
+│   │   │   ├── PCA.xlsx
+│   │   │   ├── R106W_1.fpkm_distribution.pdf
+│   │   │   ├── R106W_2.fpkm_distribution.pdf
+│   │   │   ├── R106W_3.fpkm_distribution.pdf
+│   │   │   ├── sample_cor_matrix.pdf
+│   │   │   ├── violin_plot.pdf
+│   │   │   ├── WT_1.fpkm_distribution.pdf
+│   │   │   ├── WT_2.fpkm_distribution.pdf
+│   │   │   └── WT_3.fpkm_distribution.pdf
+│   │   ├── 2_DEG
+│   │   │   ├── DESeq
+│   │   │   │   ├── DEG_stat.pdf
+│   │   │   │   ├── DEG_stat.xlsx
+│   │   │   │   └── WT_vs_R106W
+│   │   │   │       ├── WT_vs_R106W.DESeq.Down.xlsx
+│   │   │   │       ├── WT_vs_R106W.DESeq.Up.xlsx
+│   │   │   │       └── WT_vs_R106W.DESeq.xlsx
+│   │   │   ├── genomeCircos
+│   │   │   │   └── genomeCircos.pdf
+│   │   │   ├── Heatmap
+│   │   │   │   ├── all.heatmap.xlsx
+│   │   │   │   ├── all.pdf
+│   │   │   │   ├── WT_vs_R106W.heatmap.xlsx
+│   │   │   │   └── WT_vs_R106W.pdf
+│   │   │   ├── trend
+│   │   │   │   ├── all_cluster_plots.pdf
+│   │   │   │   └── all_cluster.xlsx
+│   │   │   ├── Venn
+│   │   │   └── V_MA
+│   │   │       ├── WT_vs_R106W.MA.pdf
+│   │   │       └── WT_vs_R106W.Volcano.pdf
+│   │   ├── 3_Enrichment
+│   │   │   └── WT_vs_R106W
+│   │   │       ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │       ├── GO_enrichment.xlsx
+│   │   │       ├── GO.richfactor.pdf
+│   │   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │       ├── KEGG_enrichment.xlsx
+│   │   │       ├── KEGG.richfactor.pdf
+│   │   │       ├── topGO_BP_top10.pdf
+│   │   │       ├── topGO_CC_top10.pdf
+│   │   │       └── topGO_MF_top10.pdf
+│   │   ├── 4_Structure
+│   │   │   ├── diffAS
+│   │   │   │   └── WT_vs_R106W
+│   │   │   │       ├── A3SS.xlsx
+│   │   │   │       ├── A5SS.xlsx
+│   │   │   │       ├── diffAsSummary.pdf
+│   │   │   │       ├── MXE.xlsx
+│   │   │   │       ├── RI.xlsx
+│   │   │   │       └── SE.xlsx
+│   │   │   ├── New_Transcript
+│   │   │   │   ├── annotation.summary.xlsx
+│   │   │   │   ├── newTranscript.Annotation.xlsx
+│   │   │   │   ├── newTranscriptClassCodeDistribution.pdf
+│   │   │   │   ├── newTranscript.fasta
+│   │   │   │   └── newTranscript.gtf
+│   │   │   ├── SNP
+│   │   │   │   ├── funcElement.stat.pdf
+│   │   │   │   ├── Indel_Stat.pdf
+│   │   │   │   ├── indel.xlsx
+│   │   │   │   ├── R106W_1_mutation.pdf
+│   │   │   │   ├── R106W_2_mutation.pdf
+│   │   │   │   ├── R106W_3_mutation.pdf
+│   │   │   │   ├── result.stat.xlsx
+│   │   │   │   ├── Snp_Stat.pdf
+│   │   │   │   ├── snp.xlsx
+│   │   │   │   ├── Ts_Tv_Stat.pdf
+│   │   │   │   ├── WT_1_mutation.pdf
+│   │   │   │   ├── WT_2_mutation.pdf
+│   │   │   │   └── WT_3_mutation.pdf
+│   │   │   ├── Transcript
+│   │   │   │   ├── R106W_1.gtf
+│   │   │   │   ├── R106W_2.gtf
+│   │   │   │   ├── R106W_3.gtf
+│   │   │   │   ├── WT_1.gtf
+│   │   │   │   ├── WT_2.gtf
+│   │   │   │   └── WT_3.gtf
+│   │   │   └── UTR
+│   │   │       └── UTR_result.xlsx
+│   │   ├── 5_TFs_family
+│   │   │   ├── TF.count.pdf
+│   │   │   ├── TF.detail.xlsx
+│   │   │   └── TF.family.count.xlsx
+│   │   ├── 6_Exon_diff
+│   │   │   └── WT_vs_R106W
+│   │   │       ├── plot.tar
+│   │   │       ├── WT_vs_R106W.DEXSeq.padj_0.05.txt
+│   │   │       └── WT_vs_R106W.DEXSeqResults.txt
+│   │   └── 7_PPI
+│   │       ├── WT_vs_R106W.attributes.txt
+│   │       ├── WT_vs_R106W.attributes.xlsx
+│   │       ├── WT_vs_R106W.network.txt
+│   │       ├── WT_vs_R106W.network.xlsx
+│   │       └── WT_vs_R106W.PPI.pdf
+│   └── Ref_Genome
+│       └── Annotation.xlsx
+├── static
+│   ├── css
+│   │   ├── bootstrap.min.css
+│   │   └── report.css
+│   ├── fonts
+│   │   ├── glyphicons-halflings-regular.eot
+│   │   ├── glyphicons-halflings-regular.svg
+│   │   ├── glyphicons-halflings-regular.ttf
+│   │   ├── glyphicons-halflings-regular.woff
+│   │   └── glyphicons-halflings-regular.woff2
+│   ├── icon
+│   │   ├── 2Dplot_1.jpg
+│   │   ├── 2Dplot_2.png
+│   │   ├── AS_type.jpg
+│   │   ├── boxplot_exam.png
+│   │   ├── CircRNA_library.png
+│   │   ├── DAG_exam.png
+│   │   ├── diffExon.png
+│   │   ├── Exon_MA.PNG
+│   │   ├── htseq.png
+│   │   ├── KO_exam.png
+│   │   ├── LncRNA_library.png
+│   │   ├── logo2.png
+│   │   ├── logo.png
+│   │   ├── mRNA_flow.png
+│   │   ├── mRNA_library.png
+│   │   ├── page_bg.jpg
+│   │   ├── phred_range.png
+│   │   ├── sam_format.jpg
+│   │   ├── 图片1.png
+│   │   ├── 图片20.png
+│   │   ├── 图片2.png
+│   │   ├── 图片5.png
+│   │   └── 未标题-1.png
+│   └── js
+│       ├── base.js
+│       ├── bootstrap.min.js
+│       ├── jquery-3.1.0.min.js
+│       ├── tables.js
+│       └── tables.js.bak
+└── 小鼠有参转录组测序分析报告.pdf
+
+60 directories, 240 files

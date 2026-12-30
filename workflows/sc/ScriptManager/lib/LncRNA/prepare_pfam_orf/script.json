@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {}, 
+        "description": "use getorf to prepare sequences for pfam to find coding potential.", 
+        "name": "prepare_pfam_orf", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "getorf": "getorf"
+            }, 
+            "240": {
+                "getorf": "getorf"
+            }, 
+            "yz1": {
+                "getorf": "getorf"
+            }, 
+            "yz2": {
+                "getorf": "getorf"
+            },
+            "yz3": {
+                "getorf": "getorf"
+            }
+
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "lncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

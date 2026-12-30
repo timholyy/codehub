@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Enrichment", 
+        "dependency": {}, 
+        "description": "calculate hypergeometric distribution for gene enrichment under KEGG pathway.", 
+        "name": "enrich", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "rScript", 
+        "tag": [
+            "KEGG", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

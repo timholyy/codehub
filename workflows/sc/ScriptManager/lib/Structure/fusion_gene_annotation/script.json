@@ -1,0 +1,42 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "use fusion_finder.py to find fusion in isoform and use matchAnnot.py to annotate 2 parts in fusion.", 
+        "name": "fusion_gene_annotation", 
+        "package": {
+            "r": [
+                "circlize"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "fusion_finder.py": "fusion_finder.py", 
+                "matchAnnot": "matchAnnot.py", 
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "fusion_finder.py": "fusion_finder.py", 
+                "matchAnnot": "matchAnnot.py", 
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "fusion_finder.py": "fusion_finder.py", 
+                "matchAnnot": "matchAnnot.py", 
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "fusion_finder.py": "fusion_finder.py", 
+                "matchAnnot": "matchAnnot.py", 
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.1"
+    }
+}

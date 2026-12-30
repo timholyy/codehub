@@ -1,0 +1,102 @@
+{
+  "plot_data": {
+    "A/C": {
+      "num": 90, 
+      "percent": "9.73%"
+    }, 
+    "A/G": {
+      "num": 302, 
+      "percent": "32.65%"
+    }, 
+    "A/T": {
+      "num": 135, 
+      "percent": "14.59%"
+    }, 
+    "C/G": {
+      "num": 58, 
+      "percent": "6.27%"
+    }, 
+    "C/M": {
+      "num": 1, 
+      "percent": "0.11%"
+    }, 
+    "C/T": {
+      "num": 273, 
+      "percent": "29.51%"
+    }, 
+    "G/S": {
+      "num": 1, 
+      "percent": "0.11%"
+    }, 
+    "G/T": {
+      "num": 62, 
+      "percent": "6.7%"
+    }, 
+    "K/T": {
+      "num": 3, 
+      "percent": "0.32%"
+    }, 
+    "Transition (Ts)": {
+      "num": 575, 
+      "percent": "62.16%"
+    }, 
+    "Transversion (Tv)": {
+      "num": 345, 
+      "percent": "37.3%"
+    }
+  }, 
+  "table_data": [
+    [
+      "Genetype", 
+      "Number"
+    ], 
+    [
+      "A/C", 
+      90
+    ], 
+    [
+      "A/G", 
+      302
+    ], 
+    [
+      "A/T", 
+      135
+    ], 
+    [
+      "C/G", 
+      58
+    ], 
+    [
+      "C/M", 
+      1
+    ], 
+    [
+      "C/T", 
+      273
+    ], 
+    [
+      "G/S", 
+      1
+    ], 
+    [
+      "G/T", 
+      62
+    ], 
+    [
+      "K/T", 
+      3
+    ], 
+    [
+      "Transition (Ts)", 
+      575
+    ], 
+    [
+      "Transversion (Tv)", 
+      345
+    ], 
+    [
+      "Ts/Tv ratio", 
+      "1.66666666666667"
+    ]
+  ]
+}

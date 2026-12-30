@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {}, 
+        "description": "parse blast xml result and write into table format.", 
+        "name": "blastXmlParser", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "PerlPackage", 
+        "dependency": {
+            "PerlPackage-Command_or_log": "*"
+        }, 
+        "description": "use DESeq in trinity to do differential expression analysis.", 
+        "name": "Run_DESeq", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "run_DE_analysis": "run_DE_analysis.pl"
+            }, 
+            "240": {
+                "run_DE_analysis": "run_DE_analysis.pl"
+            }, 
+            "yz2": {
+                "run_DE_analysis": "run_DE_analysis.pl"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlPackage", 
+        "tag": [
+            "DESeq"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

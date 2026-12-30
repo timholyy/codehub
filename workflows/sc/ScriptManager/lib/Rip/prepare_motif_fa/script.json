@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "get specified length sequences by peaks.bed to predict peak motif.", 
+        "name": "prepare_motif_fa", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"fastaFromBed":"/home/public/bio_software/bedtools/bedtools2/bin/fastaFromBed"
+	    }, 
+            "240": {
+		"fastaFromBed":"/home/public/bio_software/bedtools/bedtools2/bin/fastaFromBed"
+	    }, 
+            "yz1": {
+		"fastaFromBed":"/home/public/bio_software/bedtools/bedtools2/bin/fastaFromBed"
+	    }, 
+            "yz2": {
+		"fastaFromBed":"/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/software/bedtools2-2.19.1/bin/fastaFromBed"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

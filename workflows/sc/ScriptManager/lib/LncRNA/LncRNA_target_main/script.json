@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+            "LncRNA-find_DE_lncRNA_targetgene": "*", 
+            "LncRNA-find_neighborgene": "*", 
+            "PerlPackage-Command_or_log": "*", 
+            "PerlPackage-optparse": "*", 
+            "Tools-write_excel": "*"
+        }, 
+        "description": "gathering lncRNA-mRNA-interaction-related commands.", 
+        "name": "LncRNA_target_main", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "lncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "upset plot.", 
+        "name": "plot_upset", 
+        "package": {
+            "r": [
+                "optparse",
+                "UpSetR"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "NGS",
+            "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

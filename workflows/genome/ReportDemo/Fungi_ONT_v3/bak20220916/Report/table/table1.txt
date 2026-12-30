@@ -1,0 +1,3 @@
+Sample	Insert Size	Sequencing platform	Sequencing Mode
+B1	400	Illumina NovaSeq	Paired-end, 2x150bp
+B1	--	ONT	Standard

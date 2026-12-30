@@ -1,0 +1,20 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "Get TPM from readsCount", 
+        "name": "RNA_cal_tpm", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,8 @@
+library(ggplot2)
+Args <-  commandArgs()
+SNP_info <- read.table(Args[6],header=F,stringsAsFactors=F)
+colnames(SNP_info) <- c("Types_of_SNPs")
+theme_set(theme_gray(base_size=10))
+pic <- qplot(Types_of_SNPs,data=SNP_info,geom="bar",fill=Types_of_SNPs) + theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0))
+ggsave(filename='freq_SNP.jpg',plot=pic)
+ggsave(filename='freq_SNP.pdf',plot=pic)

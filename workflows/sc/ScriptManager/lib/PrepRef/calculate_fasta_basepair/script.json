@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {}, 
+        "description": "calculate basepair of sequences in a fasta file.", 
+        "name": "calculate_fasta_basepair", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

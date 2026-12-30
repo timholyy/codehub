@@ -1,0 +1,4 @@
+sample	group
+AC1	AC1
+AC2	AC2
+HC3	HC3

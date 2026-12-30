@@ -1,0 +1,29 @@
+name: CelliD
+prefix: /PERSONALBIO/work/singlecell/s04/mambaforge/envs/CelliD
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3.2
+  - r-seurat=5
+  - r-seuratobject=5
+  - r-devtools
+  - r-terra
+  - r-data.table
+  - r-tidyverse
+  - r-lme4
+  - r-magrittr
+  - r-ggrastr
+  - r-pheatmap
+  - r-plotly
+  - r-gplots
+  - r-ggpubr
+  - bioconductor-cellid=1.10.1
+  - bioconductor-limma
+  - bioconductor-s4vectors
+  - bioconductor-summarizedexperiment
+  - bioconductor-batchelor
+  - bioconductor-hdf5array
+  - bioconductor-complexheatmap
+  - libgdal
+  - libudunits2

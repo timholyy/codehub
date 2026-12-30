@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "MapQC", 
+        "dependency": {}, 
+        "description": "summary the mapping quality of tophat bam result.", 
+        "name": "tophat_map_stat", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

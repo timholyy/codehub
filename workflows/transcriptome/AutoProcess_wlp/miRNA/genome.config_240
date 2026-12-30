@@ -1,0 +1,24 @@
+Genome=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/genomeNoSpace.fa
+Index1=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/genomeNoSpace
+Chromosome=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/chr
+mature=/home/R05/Database/miRBase22/Metazoa/gga_mature.fa
+precurse=/home/R05/Database/miRBase22/Metazoa/gga_precurse.fa
+Annotation=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/Annotation.xls
+piRBase=/home/R05/Database/piRNA/piRBase/gallus/piR_GalGal5.database
+Kind=Animal
+short=gga
+GTF=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/Gallus_gallus.Gallus_gallus-5.0.94.gtf
+
+# grep -P \"\\tgene\\t\" GTF|grep -P \"snRNA|snoRNA|rRNA|tRNA\" |cut -f 1,4,5,7,9 > ncRNA_gtf_temp
+# perl /home/R05/bin/miRNA/sRNA/smallRNA/sRNA_extract_tRNA_annotation_through_ensembl_api.pl $species tRNAscan
+# cat ncRNA_gtf_temp tRNAscan > ncRNA_db
+ncRNA=/data/working/R04/work/Tnj201809039/TPL201810152/Databse/ncRNA.database
+
+#perl /home/R05/bin/miRNA/201901/script/sRNA_make_repeat_database.pl repeat_feature.txt repeat_consensus.txt seq_region.txt mmu_repeat.database
+#perl /home/R05/bin/miRNA/201901/script/sRNA_sort_repeat_database.pl gga_repeat.database > gga_repeat_sorted.database
+
+repeat=/home/R05/bin/miRNA/201901/database/gga_repeat_sorted.database
+# grep 'three_prime_utr' GTF/*gtf > UTR/UTR3.gtf
+# gffread -w UTR/UTR3.fa -g DNA/genomeNoSpace.fa UTR/UTR3.gtf
+# /home/Public/Database/genome/Gallus_gallus_5.88/UTR/UTR2gene.pl
+miRNATargetFA=/home/Public/Database/genome/Gallus_gallus_5.88/UTR/gene.fa

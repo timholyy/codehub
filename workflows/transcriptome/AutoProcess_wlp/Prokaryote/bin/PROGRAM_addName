@@ -1,0 +1,832 @@
+#!/usr/bin/perl -w
+use strict;
+
+use Getopt::Long;
+my ($program,$gbk,$DESeq,$out_prefix,$pvalue,$log2FC);
+my ($circRNA_info_file,$circRNA_info_new_file);
+my ($gtf,$gtfl);
+my ($in,$out,$flag);
+GetOptions(
+		"program=s"=>\$program,
+		"gbk=s"=>\$gbk,
+		"out_prefix=s"=>\$out_prefix,
+		"pvalue=s"=>\$pvalue,
+		"log2FC=s"=>\$log2FC,
+
+		"DESeq=s"=>\$DESeq,
+
+		"gtf=s"=>\$gtf,
+		"gtfl=s"=>\$gtfl,
+
+		"in=s"=>\$in,
+		"out=s"=>\$out,
+		"flag=s"=>\$flag,
+		
+		"info=s"=>\$circRNA_info_file,
+		"info_out=s"=>\$circRNA_info_new_file,
+
+);
+
+#print $gbk."\n";
+my $usage=<<"USAGE";
+
+ >>>>>>For  Different file, 7 usages:
+	1: for mRNA
+		perl $0 -program mRNA -gbk <> -gtf <> -DESeq <> -out_prefix <> 
+		        ( -pvalue <> -log2FC <> )
+	2: for miRNA
+		perl $0 -program miRNA -DESeq <> -out_prefix <>
+		        ( -pvalue <> -log2FC <> )
+	3: for circRNA
+		perl $0 -program circRNA -gbk <> -gtf <> -info <> -info_out <> -DESeq <> -out_prefix <> 
+		        ( -pvalue <> -log2FC <> )
+	4: for lncRNA
+		perl $0 -program lncRNA -gbk <> -gtf <> -DESeq <> -out_prefix <> 
+		        ( -pvalue <> -log2FC <> )
+
+	5: for lncRNA_mRNA_target
+		perl $0 -program lncRNA_mRNA -gbk <> -gtf <> -gtfl <> -in <> -out <> 
+
+	6: for miRNA_mRNA_target
+		perl $0 -program miRNA_mRNA -gbk <> -gtf <> -in <> -out <> -flag <>
+
+	7: for miRNA_lncRNA_target
+		perl $0 -program miRNA_lncRNA -gbk <> -gtfl <> -in <> -out <> -flag <>
+
+	8: for mRNA_lncRNA_trans_target
+		perl $0 -program mRNA_lncRNA_trans -gbk <> -gtf -gtfl <> -in <> -out <>
+
+ >>>>>> Parameters
+    [Required]
+        -gbk         /home/transcriptome/Database/genome/Ovis_aries/DAT/gbk
+        -DESeq       DESeq results (>2 files seperated by comma , i.e. <mRNA.GB_vs_XB.DESeq.DE_results,mRNA.GB_vs_XK.DESeq.DE_results>)
+                     mRNA:     mRNA.GB_vs_XB.DESeq.DE_results
+                     miRNA:    miRNA.GB_vs_XB.DESeq.DE_results
+                     circRNA:  circRNA.GB_vs_XB.DESeq.DE_results
+                     lncRNA:   lncRNA.GB_vs_XB.DESeq.DE_results
+        -out_prefix  GB_vs_XK, ( >2 flag seperated by comma , i.e. GB_vs_XB,GB_vs_XK)
+        -info        /home/R04/work/RNAseq/May_2017/YF39-R201704023/RPL201704227/circRNA/Expression/circRNA.info
+        -info_out    circRNA.info.txt
+        -gtf         /home/transcriptome/Database/genome/Ovis_aries/GTF/Ovis_aries.Oar_v3.1.78.gtf
+        -gtfl         lncRNA.gtf, 
+        -in          target_gene.txt
+                     target_cis.csv
+        -out         lncRNA_mRNA_cis.txt
+                     miRNA_mRNA.txt
+                     miRNA_lncRNA.txt
+                     lncRNA_mRNA_trans.txt
+        -flag        RNA or gene
+    
+    [optional]
+        -pvalue    optional,  default 0.05
+        -log2FC    optional, default 1
+
+
+USAGE
+
+
+$pvalue= $pvalue ||  0.05;
+$log2FC= $log2FC || 1;
+
+die $usage unless ($program);
+
+if ($program eq "lncRNA") {
+	die $usage unless ($gbk && $out_prefix && $DESeq);
+
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtf                $gtf
+	-lncRNA_DESeq       $DESeq
+	-out_prefix         $out_prefix
+	-pvalue             $pvalue
+	-log2FC             $log2FC
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+
+	my @lncRNA_DESeq=split(",",$DESeq);
+	my @out_prefix=split(",",$out_prefix);
+
+	foreach my $in (0..$#lncRNA_DESeq) {
+		my $DESeq_new="$out_prefix[$in].lncRNA.DESeq_results.txt";
+		&lncRNA_addName($lncRNA_DESeq[$in],$DESeq_new,$info,$log2FC,$pvalue);
+
+	}
+}
+
+if ($program eq "mRNA") {
+	die $usage unless ($gbk && $gtf && $out_prefix && $DESeq);
+
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtf                $gtf
+	-mRNA_DESeq         $DESeq
+	-out_prefix         $out_prefix
+	-pvalue             $pvalue
+	-log2FC             $log2FC
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+
+	my @mRNA_DESeq=split(",",$DESeq);
+	my @out_prefix=split(",",$out_prefix);
+
+	foreach my $in (0..$#mRNA_DESeq) {
+		my $DESeq_new="$out_prefix[$in].mRNA.DESeq_results.txt";
+		&DESeq_addName($mRNA_DESeq[$in],$DESeq_new,$gene_info,$gene_description,$log2FC,$pvalue);
+
+	}
+}
+
+if ($program eq "circRNA"){
+	die $usage unless ($gbk && $gtf && $circRNA_info_file && $circRNA_info_new_file && $DESeq && $out_prefix);
+	my $p=<<"P";
+
+ [Parameters]
+	-program                 $program
+	-gbk                     $gbk
+	-gtf                     $gtf
+	-circRNA_info_file       $circRNA_info_file
+	-circRNA_info_new_file   $circRNA_info_new_file
+	-circRNA_DESeq           $DESeq
+	-out_prefix              $out_prefix
+	-pvalue                  $pvalue
+	-log2FC                  $log2FC
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+
+	my $circRNA_mRNA=&circRNA_info($circRNA_info_file,$circRNA_info_new_file,$gene_info);
+	
+	my @circRNA_DESeq=split(",",$DESeq);
+	my @out_prefix=split(",",$out_prefix);
+
+	foreach my $in (0..$#circRNA_DESeq) {
+		my $circRNA_DESeq_new="$out_prefix[$in].circRNA.DESeq_results.txt";
+		&circRNA_DESeq_addName($circRNA_DESeq[$in],$circRNA_DESeq_new,$circRNA_mRNA,$log2FC,$pvalue);
+	}
+}
+
+if ($program eq "miRNA"){
+	die $usage unless ($DESeq && $out_prefix);
+	my $p=<<"P";
+
+ [Parameters]
+	-program                 $program
+	-miRNA_DESeq             $DESeq
+	-out_prefix              $out_prefix
+	-pvalue                  $pvalue
+	-log2FC                  $log2FC
+P
+	print $p;
+
+	my @miRNA_DESeq=split(",",$DESeq);
+	my @out_prefix=split(",",$out_prefix);
+
+	foreach my $in (0..$#miRNA_DESeq) {
+		my $DESeq_new="$out_prefix[$in].miRNA.DESeq_results.txt";
+		&miRNA_add($miRNA_DESeq[$in],$DESeq_new,$log2FC,$pvalue);
+
+	}
+}
+
+if ($program eq "lncRNA_mRNA") {
+	die $usage unless ($gbk && $gtf && $gtfl && $out && $in);
+
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtf                $gtf
+	-gtfl               $gtfl
+	-lncRNA_mRNA        $in
+	-out                $out
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+	my ($infol,$gene_infol)=&GTF($gtfl,$gene_name,$gene_description);
+	my %gene_info_tmp=%{$gene_info};
+	&lncRNA_mRNA_addName($in,$out,$gene_infol,$gene_info,$gene_description);
+}
+
+if ($program eq "miRNA_lncRNA") {
+	die $usage unless ($gbk && $gtfl && $out && $in && $flag);
+
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtfl                $gtfl
+	-miRNA_mRNA         $in
+	-out                $out
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtfl,$gene_name,$gene_description);
+
+	if($flag eq "gene"){
+		&miRNA_mRNA_addName($in,$out,$flag,$gene_info,$gene_description);
+	}elsif($flag eq "RNA"){
+		&miRNA_mRNA_addName($in,$out,$flag,$info);
+	}
+}
+
+if ($program eq "miRNA_mRNA") {
+	die $usage unless ($gbk && $gtf && $out && $in && $flag);
+
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtf                $gtf
+	-miRNA_mRNA         $in
+	-out                $out
+P
+	print $p;
+
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+
+	if($flag eq "gene"){
+		&miRNA_mRNA_addName($in,$out,$flag,$gene_name,$gene_description);
+	}elsif($flag eq "RNA"){
+		&miRNA_mRNA_addName($in,$out,$flag,$info);
+	}
+}
+if ($program eq "mRNA_lncRNA_trans") {
+	die $usage unless ($gbk && $gtf && $gtfl && $out && $in);
+	my $p=<<"P";
+
+ [Parameters]
+	-program            $program
+	-gbk                $gbk
+	-gtf                $gtf
+	-gtfl               $gtfl
+	-lncRNA_mRNA_trans  $in
+	-out                $out
+P
+	print $p;
+	my ($gene_name,$gene_description)=&GBK($gbk);
+	my ($info,$gene_info)=&GTF($gtf,$gene_name,$gene_description);
+	my ($infol,$gene_infol)=&GTF($gtfl,$gene_name,$gene_description);
+	&mRNA_lncRNA_trans_addName($in,$out,$info,$gene_info,$gene_infol);
+}
+
+#		$info{$transcript_id}{gene_id}=$gene_id;
+#		$info{$transcript_id}{gene_name}=$gene_name;
+#		$info{$transcript_id}{gene_description}=$gene_description;
+#		$gene_info{$gene_id}{gene_name}=$gene_name;
+#		$gene_info{$gene_id}{gene_description}=$gene_description;
+
+sub mRNA_lncRNA_trans_addName{
+	my $in=$_[0];
+	my $out=$_[1];
+	my %info=%{$_[2]};
+	my %gene_name=%{$_[3]};
+	my %gene_namel=%{$_[4]};
+	print "\n[InPut] Read Info for $in\n";
+	print "\n[OutPut] Read Info for $out\n";
+	open IN,$in;
+	open R,">$out";
+	print R "lncRNA	mRNA_gene	pvalue	correlation	lncRNA_gene	lncRNA_gene_Name	mRNA_gene_Name\n";
+	while (<IN>) {
+		next unless(/\S/);
+		chomp;
+		s/ //g;
+		my @d=split(/\t/,$_);
+		my $lncRNA=$d[0];
+		my $mRNA_gene=$d[1];
+		my ($lncRNA_gene,$lncRNA_gene_Name,$mRNA_gene_Name);
+		if(exists $info{$lncRNA}{"gene_id"}){$lncRNA_gene=$info{$lncRNA}{"gene_id"}}else{$lncRNA_gene="-"};
+		#print "$lncRNA	$lncRNA_gene\n";
+		if(exists $info{$lncRNA}{"gene_name"}){$lncRNA_gene_Name=$info{$lncRNA}{"gene_name"}}else{$lncRNA_gene_Name="-"};
+		if(exists $gene_name{$mRNA_gene}{gene_name}){$mRNA_gene_Name=$gene_name{$mRNA_gene}}else{$mRNA_gene_Name="-"};
+		print R "$lncRNA	$mRNA_gene	$d[2]	$d[3]	$lncRNA_gene	$lncRNA_gene_Name	$mRNA_gene_Name\n";
+	}
+	close IN;
+	close R;
+	
+}
+sub miRNA_mRNA_addName{
+	my $in=$_[0];
+	my $out=$_[1];
+	print "\n[InPut] Read Info for $in\n";
+	print "\n[OutPut] Read Info for $out\n";
+
+	my $flag=$_[2];
+	my (%info,%gene_name,%gene_description);
+	if($flag eq "gene"){
+		%gene_name=%{$_[3]};
+		%gene_description=%{$_[4]};
+	}elsif($flag eq "RNA"){
+		%info=%{$_[3]};
+	}
+	my ($gene_name,$gene_description);
+	if($in =~ /gz$/){open F,"gunzip -dc $in|"}else{open F,$in};
+	open R,">$out";
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my @d=split(/\t/,$_);
+		my ($gene_id,$gene_name,$gene_description);
+		if($d[0] eq "miRNA"){
+			if($flag eq "gene"){
+				push @d,"geneName";
+				push @d,"geneDescription";
+			}elsif($flag eq "RNA"){
+				push @d,"geneID";
+				push @d,"geneName";
+				push @d,"geneDescription";
+			}
+		}else{
+			if($flag eq "gene"){
+				if(exists $gene_name{$d[1]}{gene_name}){$gene_name=$gene_name{$d[1]}{gene_name}}else{$gene_name="-"};
+				if(exists $gene_description{$d[1]}){$gene_description=$gene_description{$d[1]}}else{$gene_description="-"};
+				push @d,$gene_name;
+				push @d,$gene_description;
+			}elsif($flag eq "RNA"){
+				if(exists $info{$d[1]}{"gene_id"}){$gene_id=$info{$d[1]}{"gene_id"}}else{$gene_id="-"};
+				if(exists $info{$d[1]}{"gene_name"}){$gene_name=$info{$d[1]}{"gene_name"}}else{$gene_name="-"};
+				if(exists $info{$d[1]}{"gene_description"}){$gene_description=$info{$d[1]}{"gene_description"}}else{$gene_description="-"};
+
+				my $d1=$d[1];
+				$d1=~s/\.[0-9]*$//g;
+				if(exists $info{$d1}{"gene_id"}){$gene_id=$info{$d1}{"gene_id"}};
+				if(exists $info{$d1}{"gene_name"}){$gene_name=$info{$d1}{"gene_name"}};
+				if(exists $info{$d1}{"gene_description"}){$gene_description=$info{$d1}{"gene_description"}};
+
+				push @d,$gene_id;
+				push @d,$gene_name;
+				push @d,$gene_description;
+			}
+		}
+		my $term=join("\t",@d);
+		print R $term."\n";
+	}
+	close F;
+	close R;
+}
+
+sub lncRNA_mRNA_addName{
+
+	my $in=$_[0];
+	my $out=$_[1];
+	my %gene_info=%{$_[2]};
+	my %gene_name=%{$_[3]};
+	my %gene_description=%{$_[4]};
+	open F,$in;
+	open R,">$out";
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my @d=split(/\t/,$_);
+		my ($lncRNA_gene_name,$mRNA_gene_name,$lncRNA_gene_description,$mRNA_gene_description)=("-","-","-","-");
+		if($d[0] =~ /RNA/){
+			push @d,"LncRNA_GeneName";
+			push @d,"mRNA_GeneName";
+			push @d,"LncRNA_Description";
+			push @d,"mRNA_Description";
+		}else{
+			if(exists $gene_info{$d[0]}{gene_name}){$lncRNA_gene_name=$gene_info{$d[0]}{gene_name}}else{$lncRNA_gene_name=$d[0]};
+			if(exists $gene_info{$d[0]}{gene_description}){$lncRNA_gene_description=$gene_info{$d[0]}{gene_description}}else{$lncRNA_gene_description="-"};
+			if(exists $gene_name{$d[1]}{gene_name}){$mRNA_gene_name=$gene_name{$d[1]}{gene_name}}else{$mRNA_gene_name="-"};
+			if(exists $gene_description{$d[1]}){$mRNA_gene_description=$gene_description{$d[1]}}else{$mRNA_gene_description="-"};
+			push @d,"$lncRNA_gene_name";
+			push @d,"$mRNA_gene_name";
+			push @d,"$lncRNA_gene_description";
+			push @d,"$mRNA_gene_description";
+		}
+		my $term=join("\t",@d);
+		print R $term."\n";
+	}
+	close F;
+	close R;
+}
+
+sub lncRNA_addName{
+	my $in=$_[0];
+	my $out=$_[1];
+	my %info=%{$_[2]};
+	my $log2FC=$_[3];
+	my $pvalue=$_[4];
+
+	my @head;
+	my %term;
+	open F,$in;
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my @d=split(/\t/,$_);
+		my ($Regulation,$gene_id,$gene_name,$gene_description);
+		my $id=(shift @d);
+	
+		if(($id eq "trans_id") or ($id eq "id")){
+#			unshift @d,"id";
+			unshift @d,"GeneID";
+			unshift @d,"GeneName";
+			unshift @d,"id";
+			push @d,"Description";
+			push @d,"Regulation";
+			@head=@d;
+		}else{
+			if(exists $info{$id}{gene_id}){$gene_id=$info{$id}{gene_id}}else{$gene_id="-"};
+			if(exists $info{$id}{gene_name}){$gene_name=$info{$id}{gene_name}}else{$gene_name="-"};
+			if(exists $info{$id}{gene_description}){$gene_description=$info{$id}{gene_description}}else{$gene_description="-"};
+			my $FC_col=$#d-2;
+			my $pval_col=$#d-1;
+			if($d[0] eq "0"){
+				$Regulation="Nodiff";
+				next;
+			}elsif(($d[$FC_col]<((-1)*$log2FC)) and ($d[$pval_col]<$pvalue)){
+				$Regulation="Down Regulation";
+			}elsif(($d[$FC_col]>($log2FC)) and ($d[$pval_col]<$pvalue)){
+				$Regulation="Up Regulation";
+			}else{
+				$Regulation="Nodiff";
+			}
+			unshift @d,$gene_id;
+			unshift @d,$gene_name;
+			push @d,$gene_description;
+			push @d,$Regulation;
+			my $term=(join("\t",@d));
+			$term{$Regulation}{$id}=$term;
+		}
+	}
+	close F;
+
+	open R,">$out";
+	print R (join("\t",@head))."\n";
+	if(exists $term{"Up Regulation"}){
+		foreach my $name (sort(keys %{$term{"Up Regulation"}})) {
+			print R "$name	$term{'Up Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Down Regulation"}){
+		foreach my $name (sort(keys %{$term{"Down Regulation"}})) {
+			print R "$name	$term{'Down Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Nodiff"}){
+		foreach my $name (sort(keys %{$term{"Nodiff"}})) {
+			print R "$name	$term{'Nodiff'}{$name}\n";
+		}
+	}
+
+	close R;
+}
+
+sub GTF{
+	my $GTF=$_[0];
+	print "\n[InPut] Read Info for $GTF\n";
+	my %gene_name=%{$_[1]};
+	my %gene_description=%{$_[2]};
+	my (%info,%gene_info,$gene_id,$gene_description,$gene_name,$transcript_id);
+	open F,$GTF;
+	while (<F>) {
+		next unless(/\S/);
+		next if(/^\#/);
+		chomp;
+		my @d=split(/\t/,$_);
+		next unless($d[2] eq "transcript");
+		if($d[8]=~/gene_id \"([^\"]+)\"/){
+			$gene_id=$1;
+			#print "$gene_id\n";
+			if(exists $gene_description{$gene_id}){
+				$gene_description=$gene_description{$gene_id};
+			}else{
+				$gene_description="-";
+			}
+		}else{
+			$gene_id="-";
+			$gene_description="-";
+		}
+		if($d[8]=~/gene_name \"([^\"]+)\"/){
+			$gene_name=$1;
+			if(exists $gene_name{$gene_id}){
+				if($gene_name ne $gene_name{$gene_id}){
+					print "error: $gene_name in GTF ne $gene_name{$gene_id} in GBK\n";
+				}
+			}
+		}else{
+			$gene_name=$gene_id;
+		}
+		if($d[8]=~/transcript_id \"([^\"]+)\"/){
+			$transcript_id=$1;
+		}else{
+			$transcript_id="-";
+		}
+		$info{$transcript_id}{gene_id}=$gene_id;
+		$info{$transcript_id}{gene_name}=$gene_name;
+		$info{$transcript_id}{gene_description}=$gene_description;
+		$gene_info{$gene_id}{gene_name}=$gene_name;
+		$gene_info{$gene_id}{gene_description}=$gene_description;
+		#print "$transcript_id	$gene_description\n";
+	}
+	close F;
+	#print "GTF $gene_info{ENSG00000110799}{gene_name}\n\n";
+	return(\%info,\%gene_info);
+}
+
+sub GBK{
+	my $file=$_[0];
+	my %gene_name;
+	my %gene_description;
+	open F,$file;
+	while (<F>) {
+		my @d=split(/\t/,$_);
+		$gene_name{$d[0]}=$d[5];
+		$gene_description{$d[0]}=$d[8];
+		my $d0=$d[0];
+		$d0=~s/\.[0-9]+$//g;
+		$gene_name{$d0}=$d[5];
+		$gene_description{$d0}=$d[8];
+	}
+	close F;
+	return(\%gene_name,\%gene_description);
+}
+
+sub DESeq_addName{
+	my $DESeq_file=$_[0];
+	my $DESeq_new=$_[1];
+	my %name=%{$_[2]};
+	my %description=%{$_[3]};
+	my $log2FC=$_[4];
+	my $pvalue=$_[5];
+
+	my %regulation;
+	my %term;
+	print "\n[InPut]  $DESeq_file\n";
+	print "[OutPut]  $DESeq_new\n";
+	#open TMP,">tmp";
+	open F,$DESeq_file;
+	my @head;
+	while (<F>) {
+		chomp;
+		my @d=split(/\t/,$_);
+		my $id=(shift @d);
+		#print TMP $id."\n";
+		my ($name,$description,$Regulation);
+		if($id eq "id"){
+			@head=@d;
+			unshift @head,"GeneName";
+			unshift @head,"id";
+			push @head,"Description";
+			push @head,"Regulation";
+		}else{
+			if(exists $name{$id}{gene_name}){$name=$name{$id}{gene_name}}else{$name="-"};
+			if(exists $description{$id}){$description=$description{$id}}else{$description="-"};
+			if($d[0] == 0){
+				$Regulation="Nodiff";
+				next;
+			}elsif(($d[4]<((-1)*$log2FC)) and ($d[5]<$pvalue)){
+				$Regulation="Down Regulation";
+				$regulation{$name}{$Regulation}=1;
+			}elsif(($d[4]>($log2FC)) and ($d[5]<$pvalue)){
+				$Regulation="Up Regulation";
+				$regulation{$name}{$Regulation}=1;
+			}else{
+				$Regulation="Nodiff";
+			}
+			unshift @d,$name;
+			push @d,$description;
+			push @d,$Regulation;
+			my $term=(join("\t",@d));
+			$term{$d[$#d]}{$id}=$term;
+			next if($name eq "-");
+		}
+	}
+	close F;
+	#close TMP;
+
+	open R,">$DESeq_new";
+	print R (join("\t",@head))."\n";
+	if(exists $term{"Up Regulation"}){
+		foreach my $name (sort(keys %{$term{"Up Regulation"}})) {
+			print R "$name	$term{'Up Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Down Regulation"}){
+		foreach my $name (sort(keys %{$term{"Down Regulation"}})) {
+			print R "$name	$term{'Down Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Nodiff"}){
+		foreach my $name (sort(keys %{$term{"Nodiff"}})) {
+			print R "$name	$term{'Nodiff'}{$name}\n";
+		}
+	}
+	close R;
+	delete $regulation{"-"};
+	#return(\%regulation);
+}
+
+sub circRNA_info{
+	my $circRNA_info_file=$_[0];
+	my $circRNA_info_new_file=$_[1];
+	my %gene_name=%{$_[2]};
+
+	my %circRNA_mRNA;
+	my @head;
+	open F,$circRNA_info_file;
+	open R,">$circRNA_info_new_file";
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my @d=split(/\t/,$_);
+		if(/^name/){
+			@head=@d;
+			print R "$head[0]	$head[1]	SourceGene_Name	$head[2]	$head[3]	$head[4]	$head[5]	$head[6]	$head[7]	$head[8]	$head[9]\n";
+		}else{
+			my @gene=split(";",$d[1]);
+			my %SourceGene_Name;
+			foreach my $gene (@gene) {
+				if(exists $gene_name{$gene}{gene_name}){
+					next if ($gene_name{$gene}{gene_name} eq "-");
+					$SourceGene_Name{$gene_name{$gene}{gene_name}}=1;
+				}
+			}
+			my @SourceGene_Name=(keys %SourceGene_Name);
+			my $SourceGene_Name;
+			if(@SourceGene_Name>0){
+				$SourceGene_Name=join(";",@SourceGene_Name);
+			}else{
+				$SourceGene_Name="-";
+			}
+			print R "$d[0]	$d[1]	$SourceGene_Name	$d[2]	$d[3]	$d[4]	$d[5]	$d[6]	$d[7]	$d[8]	$d[9]\n";
+			$circRNA_mRNA{$d[0]}{SourceGene_Name}=$SourceGene_Name;
+			$circRNA_mRNA{$d[0]}{Position}="$d[2]:$d[4]"."-"."$d[5]:$d[3]";
+		}
+	}
+	close F;
+	return(\%circRNA_mRNA);
+}
+
+sub circRNA_DESeq_addName{
+	my $circRNA_DESeq=$_[0];
+	my $circRNA_DESeq_new=$_[1];
+	my %circRNA_mRNA=%{$_[2]};
+	my $log2FC=$_[3];
+	my $pvalue=$_[4];
+
+	my %term;
+	my @head;
+	my %pair;
+	my ($SourceGene_Name,$Position,$Regulation,%regulation);
+	open F,$circRNA_DESeq;
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my @d=split(/\t/,$_);
+		my $id=(shift @d);
+		if(/^id/){
+			@head=@d;
+			unshift @head,"Position";
+			unshift @head,"SourceGene_Name";
+			unshift @head,"id";
+			push @head,"Regulation";
+		}else{
+			if(exists $circRNA_mRNA{$id}{Position}){$Position=$circRNA_mRNA{$id}{Position}}else{$Position="-"};
+			if(exists $circRNA_mRNA{$id}{SourceGene_Name}){$SourceGene_Name=$circRNA_mRNA{$id}{SourceGene_Name}}else{$SourceGene_Name="-"};
+			if($d[0] == 0){
+				$Regulation="Nodiff";
+				next;
+			}elsif(($d[4]<((-1)*$log2FC)) and ($d[5]<$pvalue)){
+				$Regulation="Down Regulation";
+				$regulation{$id}{$Regulation}=1;
+			}elsif(($d[4]>($log2FC)) and ($d[5]<$pvalue)){
+				$Regulation="Up Regulation";
+				$regulation{$id}{$Regulation}=1;
+			}else{
+				$Regulation="Nodiff";
+			}
+			unshift @d,$Position;
+			unshift @d,$SourceGene_Name;
+			push @d,$Regulation;
+			my $term=(join("\t",@d));
+			$term{$d[$#d]}{$id}=$term;
+		}
+	}
+	close F;
+
+	open R,">$circRNA_DESeq_new";
+	print R (join("\t",@head))."\n";
+	if(exists $term{"Up Regulation"}){
+		foreach my $name (sort(keys %{$term{"Up Regulation"}})) {
+			print R "$name	$term{'Up Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Down Regulation"}){
+		foreach my $name (sort(keys %{$term{"Down Regulation"}})) {
+			print R "$name	$term{'Down Regulation'}{$name}\n";
+		}
+	}
+	if(exists $term{"Nodiff"}){
+		foreach my $name (sort(keys %{$term{"Nodiff"}})) {
+			print R "$name	$term{'Nodiff'}{$name}\n";
+		}
+	}
+	close R;
+}
+
+sub miRNA_add{
+	my $in=$_[0];
+	my $out=$_[1];
+
+	my (@head,%term);
+	open F,$in;
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my $Regulation;
+		my @d=split(/\t/,$_);
+		if($d[0] eq "id"){
+			push @d,"Regulation";
+			@head=@d;
+		}else{
+			if($d[1] == 0){
+				next;
+			}elsif(($d[5]<((-1)*$log2FC)) and ($d[6]<$pvalue)){
+				$Regulation="Down Regulation";
+			}elsif(($d[5]>($log2FC)) and ($d[6]<$pvalue)){
+				$Regulation="Up Regulation";
+			}else{
+				$Regulation="Nodiff";
+			}
+			push @d,"$Regulation";
+			my $term=join("\t",@d);
+			$term{$Regulation}{$term}=1;
+		}
+	}
+	close F;
+
+
+	open R,">$out";
+	print R (join("\t",@head))."\n";
+	if(exists $term{"Up Regulation"}){
+		foreach my $name (sort(keys %{$term{"Up Regulation"}})) {
+			print R "$name\n";
+		}
+	}
+	if(exists $term{"Down Regulation"}){
+		foreach my $name (sort(keys %{$term{"Down Regulation"}})) {
+			print R "$name\n";
+		}
+	}
+	if(exists $term{"Nodiff"}){
+		foreach my $name (sort(keys %{$term{"Nodiff"}})) {
+			print R "$name\n";
+		}
+	}
+	close R;
+}
+
+sub lncRNA_add{
+	my $in=$_[0];
+	my $out=$_[1];
+	open F,$in;
+	open R,">$out";
+	while (<F>) {
+		next unless(/\S/);
+		chomp;
+		my $Regulation;
+		my @d=split(/\t/,$_);
+		if($d[0] eq "id"){
+			push @d,"Regulation";
+		}else{
+			if($d[1] == 0){
+				next;
+			}elsif(($d[5]<((-1)*$log2FC)) and ($d[6]<$pvalue)){
+				$Regulation="Down Regulation";
+			}elsif(($d[5]>($log2FC)) and ($d[6]<$pvalue)){
+				$Regulation="Up Regulation";
+			}else{
+				$Regulation="Nodiff";
+			}
+			push @d,"$Regulation";
+		}
+		my $term=join("\t",@d);
+		print R $term."\n";
+
+
+	}
+	close R;
+	close F;
+}

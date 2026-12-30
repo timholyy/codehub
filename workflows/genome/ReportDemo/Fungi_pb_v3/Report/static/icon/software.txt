@@ -1,0 +1,44 @@
+软件 / 数据库	版本 / 更新日期	描述	网址
+fastp	v0.23.1	下机数据质控	https://github.com/OpenGene/fastp
+SPAdes	v3.15.4	基因组序列拼装	http://cab.spbu.ru/files/release3.12.0/manual.html
+flye	v2.9.1	基因组序列拼装	https://github.com/fenderglass/Flye
+NextDenovo	v2.5.0	基因组序列拼装	https://github.com/Nextomics/NextDenovo
+hifiasm	v0.18.5	基因组序列拼装	https://hifiasm.readthedocs.io/en/latest/
+JELLYFISH	v2.3.0	基因组大小评估	https://genome.umd.edu/jellyfish.html#Release
+genomescope	v2.0	基因组大小评估	http://qb.cshl.edu/genomescope/genomescope2.0/
+BWA	v0.7.17	比对	https://sourceforge.net/projects/bio-bwa/files/
+Pilon	v1.24	拼装序列碱基校正	https://github.com/broadinstitute/pilon
+BUSCO 	v5.4.5	基因组拼装完整性与连续性评估	https://busco.ezlab.org/
+RepeatMasker	v4.1.4	重复序列同源注释	https://www.repeatmasker.org/cgi-bin/WEBRepeatMasker/
+RepeatModler	v2.0.4	重复序列从头注释	https://www.repeatmasker.org/RepeatModeler/
+TRF	v4.10.0	重复序列从头注释	https://tandem.bu.edu/trf/home
+GeneMarkS	v4.71	基因模型的从头预测	http://topaz.gatech.edu/GeneMark/
+Augustus	v2.5.5	基因模型的从头预测	http://bioinf.uni-greifswald.de/augustus/
+glimmerHMM	v3.0.4	基因模型的从头预测	http://ccb.jhu.edu/software/glimmerhmm/
+exonerate	v2.2.0	近缘物种的同源预测	https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate
+EVidenceModeler	v2.0.0	基因整合	http://www.ebi.ac.uk/about/vertebrate-genomics/software/
+tRNAscan-SE	v2.0	tRNA 预测	http://lowelab.ucsc.edu/tRNAscan-SE/
+Barrnap 0.9		rRNA 预测	http://www.vicbioinformatics.com/software.barrnap.shtml
+Rfam	v14.1	ncRNA 注释数据库	http://rfam.xfam.org/
+SignalP	v5.0	信号肽预测	http://www.cbs.dtu.dk/services/SignalP/
+TMHMM	v2.0	跨膜螺旋预测	http://www.cbs.dtu.dk/services/TMHMM/
+Blast	v2.5.0	蛋白编码基因注释	https://blast.ncbi.nlm.nih.gov/Blast.cgi
+Blast	v2.13.0	蛋白编码基因注释	https://blast.ncbi.nlm.nih.gov/Blast.cgi
+diamond	v2.0.14	蛋白编码基因注释	http://github.com/bbuchfink/diamond
+hmmscan	v3.2.1	蛋白编码基因注释	http://hmmer.org/
+map2slim	v0.14	GOSlim 注释	https://metacpan.org/pod/distribution/go-perl/scripts/map2slim
+DFVF	-	致病毒力因子数据库	http://sysbio.unl.edu/DFVF/
+CARD	-	抗生素抗性数据库	https://card.mcmaster.ca/
+CAZy	-	碳水化合物活性酶	http://www.cazy.org/
+TargetP	v2.0	蛋白质亚细胞定位	https://services.healthtech.dtu.dk/services/TargetP-2.0/
+antiSMASH	v7	次级代谢产物基因簇分析	https://antismash.secondarymetabolites.org/#!/start
+EffectorP	v3.0	效应蛋白预测	https://effectorp.csiro.au/
+NR	-	Refseq 非冗余蛋白库	ftp://ftp.ncbi.nih.gov/blast/db/
+eggNOG(KOG)	-	同源聚类基因注释数据库	http://eggnogdb.embl.de/#/app/home/
+KEGG	在线版	代谢途径注释数据库	http://www.genome.jp/kegg/
+Swiss-prot	v20171122	蛋白注释数据库	http://www.uniprot.org/
+GO	-	分子功能、细胞组分和生物学过程	http://www.geneontology.org/
+TCDB	-	TCDB数据库	http://www.tcdb.org/
+Pfam	-	Pfam数据库	http://pfam.xfam.org/
+PHI	-	PHI数据库	http://www.phi-base.org/
+MEROPS	-	MEROPS蛋白酶注释数据库	https://www.ebi.ac.uk/merops/

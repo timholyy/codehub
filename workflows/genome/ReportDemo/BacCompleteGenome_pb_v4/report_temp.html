@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>细菌基因组完成图 项目结题报告</title>
+    
+    <!-- css/js 样式 -->
+    <link type="text/css" rel="stylesheet" href="src/js_css/report.css">
+    <script src="src/js_css/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="src/js_css/basejs.js" type="text/javascript"></script>
+    <script src="src/js_css/jquery.tablescroll.js" type="text/javascript"></script>
+    
+    <script>
+    function mouseOver() {
+        $("#DplotImg").css('display', 'block');
+    }
+    function mouseOut () {
+        $("#DplotImg").css('display', 'none');
+    }
+    </script>
+<!---
+    <style>
+    @media print
+    {
+    h2 {page-break-before:always;}
+    table {break-inside:avoid;}
+
+    }
+    </style>
+</head>
+-->
+</head>
+
+<!-- 网页主体部分 -->
+<body>
+
+<!-- 标题栏 -->
+<div id="head">
+    <div id="logo"><a href="javascript:void(0)" onclick="js_open('http://www.personalbio.cn')" target="_blank"><img src="src/image/logo.png" link="www.personalbio.cn"></a></div>
+    <div id="title" align="center"><h2 style="color:#246A8A">细菌基因组完成图 项目结题报告</h2></div>
+    <div id="contact">
+        <p style="font-size: 12px">部门：派森诺生物基因组产品线<br/>邮箱：microsupport@personalbio.cn</p>
+    </div>
+</div>
+
+<!-- 正文部分 -->
+<div id="content">
+    
+    <!-- 右侧窗格 -->
+    <div id="floatbar">
+            <a id="top" href="#chapter0"><img  src="src/image/Top.jpg"></a>
+            <img src="src/image/QR.png" id="DplotIcon" onmouseover="mouseOver()" onmouseout="mouseOut()">
+            <a href="javascript:void(0)" id="fankui" onclick="js_open('http://c.eqxiu.com/s/U1PFE5Pk')" target="_blank">满意度<br>反馈</a>
+    </div>
+    <div id="DplotImg" style="display: none">
+        <p>微信订阅号</p>
+        <img src="src/image/2Dplot.jpg" alt="">
+    </div>
+
+    <!-- 左侧目录 -->
+    <div id="navcontainer">
+        <span id="hideMenu">隐藏目录</span><span id="foldAll">全部展开</span>
+        <div id="nav">
+            <ul>
+                <li class="menu1"><a href="#chapter0">&nbsp;+&nbsp;项目概况及整体流程介绍</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter0_1">&nbsp;&nbsp;&nbsp;I 项目概况</a></li>
+                    <li><a href="#chapter0_2">&nbsp;&nbsp;&nbsp;II 分析流程</a></li>
+                    <li><a href="#chapter0_3">&nbsp;&nbsp;&nbsp;III 分析项目</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter1">&nbsp;+&nbsp;1 测序策略</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter1_1">&nbsp;&nbsp;&nbsp;1.1 样品质检</a></li>
+                    <li><a href="#chapter1_2">&nbsp;&nbsp;&nbsp;1.2 二代建库及测序</a></li>
+                    <li><a href="#chapter1_3">&nbsp;&nbsp;&nbsp;1.3 三代建库及测序</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter2">&nbsp;+&nbsp;2 测序数据整理及质量评估</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter2_1">&nbsp;&nbsp;&nbsp;2.1 二代测序数据整理</a></li>
+                    <li><a href="#chapter2_2">&nbsp;&nbsp;&nbsp;2.2 二代测序数据质控</a></li>
+                    <li><a href="#chapter2_3">&nbsp;&nbsp;&nbsp;2.3 二代测序高质量数据获取</a></li>
+                    <li><a href="#chapter2_4">&nbsp;&nbsp;&nbsp;2.4 基因组大小评估</a></li>
+                    <li><a href="#chapter2_5">&nbsp;&nbsp;&nbsp;2.5 三代测序数据序列统计</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter3">&nbsp;+&nbsp;3 基因组序列拼装与分析</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter3_1">&nbsp;&nbsp;&nbsp;3.1 基因组序列拼装</a></li>
+                    <li><a href="#chapter3_2">&nbsp;&nbsp;&nbsp;3.2 基因组拼装效果评价</a></li>
+                    <li><a href="#chapter3_3">&nbsp;&nbsp;&nbsp;3.3 质粒比对</a></li>
+                    <li><a href="#chapter3_4">&nbsp;&nbsp;&nbsp;3.4 基因组序列比对</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter4">&nbsp;+&nbsp;4 功能元件分析</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter4_1">&nbsp;&nbsp;&nbsp;4.1 蛋白编码基因预测</a></li>
+                    <li><a href="#chapter4_2">&nbsp;&nbsp;&nbsp;4.2 非编码 RNA 预测</a></li>
+                    <li><a href="#chapter4_3">&nbsp;&nbsp;&nbsp;4.3 CRISPRs 预测</a></li>
+                    <li><a href="#chapter4_4">&nbsp;&nbsp;&nbsp;4.4 重复序列预测</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter5">&nbsp;+&nbsp;5 亚系统分析</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter5_1">&nbsp;&nbsp;&nbsp;5.1 致病菌毒力因子分析</a></li>
+                    <li><a href="#chapter5_2">&nbsp;&nbsp;&nbsp;5.2 抗生素抗性（CARD）分析</a></li>
+                    <li><a href="#chapter5_3">&nbsp;&nbsp;&nbsp;5.3 原噬菌体预测</a></li>
+                    <li><a href="#chapter5_4">&nbsp;&nbsp;&nbsp;5.4 基因岛预测</a></li>
+                    <li><a href="#chapter5_5">&nbsp;&nbsp;&nbsp;5.5 碳水化合物活性酶（CAZy）分析</a></li>
+                    <li><a href="#chapter5_6">&nbsp;&nbsp;&nbsp;5.6 病原体生物攻防因子（MvirDB）分析</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter6">&nbsp;+&nbsp;6 蛋白编码基因的亚细胞定位分析</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter6_1">&nbsp;&nbsp;&nbsp;6.1 信号肽预测</a></li>
+                    <li><a href="#chapter6_2">&nbsp;&nbsp;&nbsp;6.2 跨膜螺旋预测</a></li>
+                    <li><a href="#chapter6_3">&nbsp;&nbsp;&nbsp;6.3 分泌蛋白预测</a></li>
+                    <li><a href="#chapter6_4">&nbsp;&nbsp;&nbsp;6.4 T3SS效应蛋白预测</a></li>
+                    <li><a href="#chapter6_5">&nbsp;&nbsp;&nbsp;6.5 次级代谢产物基因簇分析</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter7">&nbsp;+&nbsp;7 蛋白编码基因功能注释</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter7_1">&nbsp;&nbsp;&nbsp;7.1 蛋白编码基因的 NR 注释</a></li>
+                    <li><a href="#chapter7_2">&nbsp;&nbsp;&nbsp;7.2 蛋白编码基因的 eggNOG 注释</a></li>
+                    <li><a href="#chapter7_3">&nbsp;&nbsp;&nbsp;7.3 蛋白编码基因的 KEGG 注释</a></li>
+                    <li><a href="#chapter7_4">&nbsp;&nbsp;&nbsp;7.4 蛋白编码基因的 Swiss-Prot 注释</a></li>
+                    <li><a href="#chapter7_5">&nbsp;&nbsp;&nbsp;7.5 蛋白编码基因的 GO 注释</a></li>
+                    <li><a href="#chapter7_6">&nbsp;&nbsp;&nbsp;7.6 TCDB 注释</a></li>
+                    <li><a href="#chapter7_7">&nbsp;&nbsp;&nbsp;7.7 Pfam 注释</a></li>
+                    <li><a href="#chapter7_8">&nbsp;&nbsp;&nbsp;7.8 PHI 注释</a></li>
+                    <li><a href="#chapter7_9">&nbsp;&nbsp;&nbsp;7.9 MEROPS蛋白酶数据库注释</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter8">&nbsp;+&nbsp;8 基因组圈图绘制</a></li>
+
+                <!-- <li class="menu1"><a href="#chapter8">&nbsp;+&nbsp;9 甲基化圈图</a></li> -->
+                <!-- <ul class="menu2"> -->
+                    <!-- <li><a href="#chapter9_1">&nbsp;&nbsp;&nbsp;9.1 表观修饰</a></li> -->
+                    <!-- <li><a href="#chapter9_2">&nbsp;&nbsp;&nbsp;9.2 甲基化motif在GR/IGR上的分布统计</a></li> -->
+                    <!-- <li><a href="#chapter9_3">&nbsp;&nbsp;&nbsp;9.3 motif基因注释</a></li> -->
+                    <!-- <li><a href="#chapter9_4">&nbsp;&nbsp;&nbsp;9.4 COG注释分布图</a></li> -->
+                    <!-- <li><a href="#chapter9_5">&nbsp;&nbsp;&nbsp;9.5 甲基化圈图</a></li> -->
+                <!-- </ul> -->
+
+                <li class="menu1"><a href="#chapter9">&nbsp;+&nbsp;9 参考文献</a></li>
+                <li class="menu1"><a href="#chapter10">&nbsp;+&nbsp;10 附录</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter10_1">&nbsp;&nbsp;&nbsp;10.1 文件打开或浏览方法</a></li>
+                    <li><a href="#chapter10_2">&nbsp;&nbsp;&nbsp;10.2 主要软件和数据库</a></li>
+                    <li><a href="#chapter10_3">&nbsp;&nbsp;&nbsp;10.3 交付文档列表</a></li>
+                    <li><a href="#chapter10_4">&nbsp;&nbsp;&nbsp;10.4 测序数据上传NCBI教程</a></li>
+                    <li><a href="#chapter10_5">&nbsp;&nbsp;&nbsp;10.5 材料方法描述</a></li>
+                    <li><a href="#chapter10_6">&nbsp;&nbsp;&nbsp;10.6 结题报告解读文件</a></li>
+                </ul>
+             </ul>
+         </div>
+    </div>
+    
+    <div id="main">
+        
+        <!-- 报告封面 -->
+        <div id="frontpage">
+            <img src="./src/image/report.png">
+            <div id="pageTitle" style="text-indet: 10px">
+                <p>项目名称：细菌基因组完成图</p>
+                <p>委托单位：@@单位名称@@</p>
+                <p>制定日期：@@制定日期@@</p>
+            </div>
+        </div>
+        
+        <!-- 0 项目概况及整体流程介绍 -->
+        <div>
+            <h2 id="chapter0" class="target">项目概况及整体流程介绍</h2>
+            
+            <!--  I 项目概况-->
+            <h3 id="chapter0_1" class="target">I 项目概况</h3>
+            <br><br>
+            <table align="center" border=1 width=700px cellspacing=0>
+                @@title@@
+            </table>
+            <br><br>
+            
+            <!--  II 分析流程-->
+            <h3 id="chapter0_2" class="target">II 分析流程</h3>
+            <br><a href="./src/image/flow.png" target="_blank"><center><img src="./src/image/flow.png"/ height="90%" width="85%"></center></a><br>
+            
+            <!--  III 分析项目-->
+            <h3 id="chapter0_3" class="target">III 分析项目</h3>
+            <br>
+            <table align="center" border=1 width=700px cellspacing=0>
+                <tr><td align="center" width="100px">序号</td><td align="center" width="400px">分析项目</td><td align="center" width="100px">类别</td><td align="center" width="100px">分析</td><td align="center" width="300px">备注</td></tr>
+                <tr><td align="center" width="100px">1</td><td align="center" width="400px">数据整理</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">2</td><td align="center" width="400px">数据质控</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">3</td><td align="center" width="400px">高质量数据获取</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">4</td><td align="center" width="400px">Survey分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">5</td><td align="center" width="400px">基因组序列拼装与分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">6</td><td align="center" width="400px">质粒序列比对分析</td><td align="center" width="100px">B</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">7</td><td align="center" width="400px">基因组序列比对分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">8</td><td align="center" width="400px">蛋白编码基因预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">9</td><td align="center" width="400px">非编码 RNA 预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">10</td><td align="center" width="400px">CRISPRs 预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">11</td><td align="center" width="400px">重复序列 预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">12</td><td align="center" width="400px">致病菌毒力因子分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">13</td><td align="center" width="400px">抗生素抗性（CARD）分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">14</td><td align="center" width="400px">原噬菌体预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">15</td><td align="center" width="400px">基因岛预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">16</td><td align="center" width="400px">碳水化合物活性酶（CAZy）分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">17</td><td align="center" width="400px">病原体生物攻防因子(MvirDB)分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">18</td><td align="center" width="400px">信号肽预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">19</td><td align="center" width="400px">跨膜螺旋预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">20</td><td align="center" width="400px">分泌蛋白预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">21</td><td align="center" width="400px">T3SS效应蛋白预测</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">22</td><td align="center" width="400px">次级代谢产物基因簇分析</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">23</td><td align="center" width="400px">蛋白编码基因的NR 注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">24</td><td align="center" width="400px">蛋白编码基因的 eggNOG注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">25</td><td align="center" width="400px">蛋白编码基因的 KEGG注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">26</td><td align="center" width="400px">蛋白编码基因的 Swiss-Prot注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">27</td><td align="center" width="400px">蛋白编码基因的GO 注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">28</td><td align="center" width="400px">蛋白编码基因的 Pfam注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+				<tr><td align="center" width="100px">29</td><td align="center" width="400px">蛋白编码基因的 TCDB注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+				<tr><td align="center" width="100px">30</td><td align="center" width="400px">蛋白编码基因的PHI注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+				<tr><td align="center" width="100px">31</td><td align="center" width="400px">蛋白编码基因的MEROPS注释</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">32</td><td align="center" width="400px">基因组圈图绘制</td><td align="center" width="100px">B</td><td align="center" width="100px">√</td><td align="center" width="300px">完成图</td></tr>
+                <tr><td align="center" width="100px">33</td><td align="center" width="400px">基因家族分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">参考基因组数量≥1</td></tr>
+                <tr><td align="center" width="100px">34</td><td align="center" width="400px">基于单拷贝基因的系统发育树重构</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">参考基因组数量≥2</td></tr>
+                <tr><td align="center" width="100px">35</td><td align="center" width="400px">基于 16s rDNA 的系统发育树重构</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">参考基因组数量≥2</td></tr>
+                <tr><td align="center" width="100px">36</td><td align="center" width="400px">分歧时间估算</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">1 ≤ 参考基因组数量 ≤ 20</td></tr>
+                <tr><td align="center" width="100px">37</td><td align="center" width="400px">基因家族收缩与扩张</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">1 ≤ 参考基因组数量 ≤ 20</td></tr>
+                <tr><td align="center" width="100px">38</td><td align="center" width="400px">泛基因组分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px">参考基因组数量≥10</td></tr>
+                <tr><td align="center" width="100px">39</td><td align="center" width="400px">基于 Mauve 的全基因组序列比对</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">40</td><td align="center" width="400px">基于 MUMmer 的全基因组序列比对</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">41</td><td align="center" width="400px">比较基因簇分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">42</td><td align="center" width="400px">比较基因组圈图</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">43</td><td align="center" width="400px">ANI分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">44</td><td align="center" width="400px">基因组层面拷变异</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">45</td><td align="center" width="400px">ka/ks值分布</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">46</td><td align="center" width="400px">正选择分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+				<tr><td align="center" width="100px">47</td><td align="center" width="400px">基因组基本信息比较分析</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">48</td><td align="center" width="400px">基因组数据上传</td><td align="center" width="100px">C</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">49</td><td align="center" width="400px">特有共有毒力因子耐药基因分析</td><td align="center" width="100px">D</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">50</td><td align="center" width="400px">耐药基因/毒力基因热图</td><td align="center" width="100px">D</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">51</td><td align="center" width="400px">MLST分析</td><td align="center" width="100px">D</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+                <tr><td align="center" width="100px">52</td><td align="center" width="400px">圈图定制</td><td align="center" width="100px">D</td><td align="center" width="100px"></td><td align="center" width="300px"></td></tr>
+            </table>
+            <br>
+            <p class="load_character biaozhu" style="text-indent:12em">A：框架图标准信息分析内容；</p>
+            <p class="load_character biaozhu" style="text-indent:12em">A+B：完成图标准分析内容；</p>
+            <p class="load_character biaozhu" style="text-indent:12em">C：比较基因组分析内容；</p>
+            <p class="load_character biaozhu" style="text-indent:12em">D：个性化分析内容。</p>
+            <br>
+        </div>
+        
+        <!-- 1 测序策略 -->
+        <div>
+            <br>
+            <h2 id="chapter1" class="target">1 测序策略</h2>
+            <p class="load_character">本项目采用全基因组鸟枪法（Whole Genome Shotgun，WGS）策略，构建不同插入片段的文库，利用第二代测序技术（Next-Generation Sequencing，NGS），基于 Illumina @@PE@@ 测序平台，同时利用第三代单分子测序技术，基于 PacBio @@pacbio@@ 测序平台对这些文库分别进行测序。本次测序总共构建了 2 个文库，文库的具体信息请参见下表。</p>
+            
+            <br>
+            <b class="tuming">表 测序策略概述</b>
+            @@table_sample@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Lib. Name：文库名；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Lib. Insert Size：文库插入片段长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Sequencing platform：测序平台；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Sequencing Mode：测序模式。</p>
+            
+            <br>
+            <p class="load_character">样品经过 DNA 抽提、纯化、建库和测序，得到下机数据。各环节简要过程如下所述。</p>
+            <br><a href="./src/image/experiment.png" target="_blank"><center><img src="./src/image/experiment.png"  height="55%" width="55%" /></center></a><br>
+            
+            <h3 id="chapter1_1" class="target">1.1 样品质检</h3> 
+            <p class="load_character">（1）使用荧光染料（Quant-iT PicoGreen dsDNA Assay Kit）检测 DNA 总量； </p>
+            <p class="load_character">（2）通过 1% 琼脂糖凝胶电泳检测 DNA 的完整性； </p>
+            <p class="load_character">（3）DNA 稀释的工作液保存于 4℃，储存液保存于 -20℃。 </p>
+            
+            <br>
+            <h3 id="chapter1_2" class="target">1.2 二代建库及测序</h3> 
+            <p class="load_character"><b>1.2.1 二代文库制备</b></p>
+            <p class="load_character">采用标准的 Illumina TruSeq Nano DNA LT 文库制备实验流程（Illumina TruSeq DNA Sample Preparation Guide）构建所需的基因组上机文库。实验主要流程如下（试剂盒：TruSeqTM DNA Sample Prep Kit ）：</p>
+            <p class="load_character">（1）DNA 片段化：利用 Covaris 打断 DNA，使其片段化，并通过磁珠纯化分选目标片段； </p>
+            <p class="load_character">（2）DNA 双末端修复：利用 End Repair Mix中 3’-5’ 核酸外切酶和聚合酶的共同作用，修复带有突出末端的 DNA 片段； </p>
+            <p class="load_character">（3）3’ 端引入“A”碱基：在修复平整的 DNA 片段 3’ 端引入单碱基“A”；而在接头的 3’ 末端含有单碱基“T”，从而保证 DNA 片断和接头能够通过“A”“T”互补配对连接，并防止接头连接 DNA 片段的过程中，DNA 插入片断彼此相连； </p>
+            <p class="load_character">（4）接头连接：在连接酶的作用下，孵育含有标签的接头与 DNA 片段，使其相连；</p>
+            <p class="load_character">（5）纯化连接产物：磁珠纯化连接产物，去除游离的及发生自连的接头序列；</p>
+            <p class="load_character">（6）富集 DNA 片段：利用 PCR 选择性地富集两端连有接头的 DNA 片段，同时扩增 DNA 文库； </p>
+            <p class="load_character">（7）验证文库：利用 Pico green 定量文库；并使用 Agilent Bioanalyzer 2100 对 PCR 富集片段进行质量控制，验证 DNA 文库的片段大小及分布； </p>
+            <p class="load_character">（8）均一化并混合文库：多样品 DNA 文库（multiplexed DNA libraries）均一化至 10nM 后等体积混合；</p>
+            <p class="load_character">（9）上机测序：将混合好的文库（10 nM）逐步稀释定量至 4-5 pM 后进行上机测序.</p>
+            <br><a href="./src/image/library2.png" target="_blank"><center><img src="./src/image/library2.png"  height="70%" width="70%" /></center></a><br>
+            
+            <p class="load_character"><b>1.2.2 二代上机测序</b></p> 
+            <p class="load_character">（1）DNA文库变性：使用 NaOH 将双链 DNA 文库变性为单链； </p>
+            <p class="load_character">（2）模板链杂交：将单链 DNA 模板杂交到 Flow Cell上； </p>
+            <p class="load_character">（3）第一链合成：以 Flow Cell 表面上的 oligos 为引物合成第一链；</p>
+            <p class="load_character">（4）桥式 PCR：冲走单链 DNA 模板，以合成的第一链为模板进行桥式 PCR 扩增；</p>
+            <p class="load_character">（5）线性化：将于P5接头链接的 DNA 链从 Flow Cell 上去除；</p>
+            <p class="load_character">（6）阻断 3’-OH：防止在后续测序过程中继续延伸 DNA 链；</p>
+            <p class="load_character">（7）进行 Read 1测序； </p>
+            <p class="load_character">（8）杂交 Index 测序引物，进行 Index测序；</p>
+            <p class="load_character">（9）变性掉已完成测序的片段，恢复被阻断的 3’-OH； </p>
+            <p class="load_character">（10）重复（4）——（7）完成 Read 2测序。</p>
+            
+            <br>
+            <p class="load_character"><b>1.2.3 二代测序碱基读取原理</b></p> 
+            <p class="load_character">（1）加入改造过的 DNA 聚合酶和带有 4 种荧光标记的 dNTP，每次循环只掺入单种碱基；</p>
+            <p class="load_character">（2）用激光扫描反应板表面，读取每条模板序列第一轮反应所聚合上去的核苷酸种类； </p>
+            <p class="load_character">（3）将"荧光基团"和"终止基团"化学切割，恢复 3'端粘性，继续聚合第二个核苷酸；</p>
+            <p class="load_character">（4）统计每轮收集到的荧光信号结果，得到模板 DNA 片段的碱基序列。</p>
+            
+            <br>
+            <h3 id="chapter1_3" class="target">1.3 三代建库及测序</h3>
+            <p class="load_character"><b>1.3.1 三代文库制备</b></p>
+            <p class="load_character">采用标准的 Pacbio Template Prep Kit 1.0 文库制备实验流程（20kb Template Preparation Using BluePippin Size Selection）构建所需的基因组上机文库。实验主要流程如下（试剂盒：Template Prep Kit 1.0）： </p>
+            <br><a href="./src/image/library3.png" target="_blank"><center><img src="./src/image/library3.png"  height="70%" width="70%" /></center></a><br>
+            <p class="load_character">（1）样品纯化：磁珠纯化提取好的基因组 DNA，然后用 Qubit 荧光计进行定量；</p>
+            <p class="load_character">（2）DNA 打断：纯化后的 DNA 加入 g-tube（covaris）打断管中打断，并用磁珠纯化；</p>
+            <p class="load_character">（3）加入 ExoVII 核酸外切酶进行防止片段自连；</p>
+            <p class="load_character">（4）DNA Damage Repair Mix 修复 DNA 片断内部的 缺口；</p>
+            <p class="load_character">（5）End Repair Mix 修复 DNA 片段的黏性末端；</p>
+            <p class="load_character">（6）磁珠再次纯化，并用 Qubit 荧光计定量；</p>
+            <p class="load_character">（7）接头连接：在连接酶的作用下，孵育接头与 DNA 片段，使两者相连；</p>
+            <p class="load_character">（8）再次加入核酸外切酶消化未连接片段；</p>
+            <p class="load_character">（9）文库纯化：使用磁珠纯化，每步纯化后都进行 Qubit 定量；随后使用 Agilent Bioanalyzer 2100 检测文库，判定接下来片段分选的起始大小；</p>
+            <p class="load_character">（10）BluePippin 文库片段分选，并用磁珠纯化、Qubit 定量；</p>
+            <p class="load_character">（11）使用 DNA Damage Repair Mix 孵育纯化分选片段 DNA 缺口修复。</p>
+            <p class="load_character">（12）修复后文库进行磁珠纯化、Qubit 定量、2100 质检。</p>
+            
+            <br>
+            <p class="load_character"><b>1.3.2 三代上机测序</b></p> 
+            <p class="load_character">将文库单链环退火，分别与测序引物和聚合酶结合，随后将 binding 样品固定到 ZMW（zero-mode waveguides，零模波导孔）孔上，开始测序。</p>
+            
+            <br>
+            <p class="load_character"><b>1.3.3 三代测序碱基读取原理</b></p>
+            <p class="load_character">在一个 SMRTCell（反应管：单分子实时反应孔）中有许多圆形纳米小孔——ZMW（零模波导孔），外径比检测激光波长小，激光从底部打上去后不能穿透小孔进入上方溶液区，能量被限制在一个小范围里，正好足够覆盖需要检测的部分，使得信号仅来自这个小反应区域，孔外过多游离核苷酸单体依然留在黑暗中，将背景降到最低。单个 ZMW 底部固定有一个结合了模板 DNA 的聚合酶，当加入测序反应试剂后，每个碱基配对合成后会发出相应的光并被检测。一个 Sequel SMRTCell 中有 100 万个 ZMW，每个孔中有一个单分子 DNA 链在高速合成。原始检测数据的结果，每合成一个碱基即显示为一个脉冲峰，每分钟 >100 个碱基的速度，配上高分辨率的光学检测系统，就能实时进行检测。 </p>
+            
+        </div>
+        
+        <!-- 2 二代测序与三代测序数据整理及质量评估 -->
+        <div>
+            <br>
+            <h2 id="chapter2" class="target">2 测序数据整理及质量评估</h2>
+            
+            <p class="load_character">下机数据以双端（Paired-end）FASTQ 格式保存。FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本工具（如写字板、UltraEdit 等工具）打开，其中第一行为序列名称（以“@”开头）；第二行为原始序列；第三行为“+”号；不代表任何意义；第四行为第二行序列所对应的碱基质量信息。</p>
+            <div id="fastq">
+                <p>@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:0:6</p>
+                <p>ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC</p>
+                <p>+</p>
+                <p>ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEGGEG</p>
+            </div>
+            <b class="tuming">图 FASTQ 格式示例</b>
+            
+            <br>
+            <p class="load_character">质量值，简称 Q 值，是碱基读取错误率 p 的取整映射结果。目前，Q 值与 p 值的对应关系有两种计算方式：标准 Sanger 变体计算方式以及早期 Solexa 管道（如 Illumina Genome Analyzer 软件）计算方式。以标准 Sanger 变体方式为例，Q 值被称为 Phred quality score，它与 p 值之间的对应关系用以下公式计算得到：</p>
+            <br><a href="./src/image/Q.png" target="_blank"><center><img src="./src/image/Q.png"/></center></a><br>
+            <p class="load_character">测序错误率与Q值的简明对应方式如下：</p>
+            <br>
+            <div align="center" style="padding-bottom:15px">
+                <table id="utable1">
+                        <thead>
+                            <tr><th>测序错误率</th><th>Q值</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td align="center" width="200px">5%</td><td align="center" width="200px">13</td></tr>
+                            <tr><td align="center" width="200px">1%</td><td align="center" width="200px">20</td></tr>
+                            <tr><td align="center" width="200px">0.1%</td><td align="center" width="200px">30</td></tr>
+                            <tr><td align="center" width="200px">0.01%</td><td align="center" width="200px">40</td></tr>
+                        </tbody>
+                    </table>
+            </div>
+            
+            <br>
+            <p class="load_character">不同测序平台得到的 FASTQ 文件中碱基的质量编码采用不同的方案，Q 值与碱基质量的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码表转换成对应的字符，参考信息如下所示（ <a href="http://en.wikipedia.org/wiki/FASTQ_format" target="_blank">http://en.wikipedia.org/wiki/FASTQ_format</a>）。</p>
+            <br><a href="./src/image/FASTQ.png" target="_blank"><center><img src="./src/image/FASTQ.png"/></center></a><br>
+            <p class="load_character">以本次分析结果为例，FASTQ 文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII 值减去偏移值 33，即可得到碱基的 Q 值。如字符 I 在 ASCII 码表中对应的值为 73，减去 33 后得到 40，则该字符对应位置的碱基的 Q 值为 40，换算为测序错误率为 0.01%。</p>
+            
+            <!-- 2.1 二代测序数据整理 -->
+            <br>
+            <h3 id="chapter2_1" class="target">2.1 二代测序数据整理</h3> 
+            <p class="load_character">对样品的二代下机数据进行统计，结果见下表。</p>
+            <br>
+            <b class="tuming">表 测序数据统计</b>
+            @@table_rawdata_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Lib. Name：文库名；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Reads Num：Reads 总数</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N(%)：模糊碱基所占百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC(%)：GC 含量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Q20(%)：碱基识别准确率在 99% 以上的碱基所占百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Q30(%)：碱基识别准确率在 99.9% 以上的碱基所占百分比。</p>
+            
+            <br><h4 class="target">结果目录: 1_RawData/illumina</h4><br>
+            
+            <!-- 2.2 二代测序数据质控 -->
+            <h3 id="chapter2_2" class="target">2.2 二代测序数据质控</h3> 
+            <p class="load_character">采用 FastQC（Patel R 和 Jain M，2012）对数据进行质量控制。以样本 @@sample_name@@ 的 R1 端数据为例，具体结果分别见下图。</p>
+            
+            <br>
+            <p class="load_character"><b>2.2.1 碱基质量分布</b></p>
+            <p class="load_character">测序错误率受测序仪本身、测序试剂、样品等多个因素共同影响。Reads不同位置的碱基平均质量值分布如下图所示。</p>
+            @@figure-per_base_quality@@
+            <b class="tuming">图 碱基质量分布图</b>
+            <p class="load_character">横坐标表示碱基所在的Reads的位置，纵坐标表示单碱基的平均质量值。虚线左边为双端测序序列的R1端测序 Reads的碱基质量值分布 情况，虚线右边为R2端测序reads 的碱基质量分布情况。</p>
+            
+            <br>
+            <p class="load_character"><b>2.2.2 Reads 平均错误率分布</b></p>
+            <p class="load_character">测序错误率是由每个碱基的测序 Phred 值（Phred score, Qphred）转化得到的。主要用来评价测序数据的预期出现测序错误的概率。Reads 平均预估错误率分布结果见下图。</p>
+            @@figure-error@@
+            <b class="tuming">图 Reads 平均错误率分布图</b>
+            <p class="load_character">横坐标表示碱基所在的Reads的位置，纵坐标 为reads该位置上的平均错误率百分比。虚线左边为双端测序序列的R1端测序 Reads的错 误率分布情况，虚线右边为R2端测序reads 的错误率分布情况。</p>
+            
+            <br>
+            <p class="load_character"><b>2.2.3 Reads 测序碱基含量分布</b></p>
+            <p class="load_character">测序碱基类型（Base content）分布主要用于检测测序数据是否存在AT、GC分离现象。通常根据碱基互补配对原则AT、GC的数目应该是一致的，如果存在分离现象一般可能由于建库过程中的扩增或测序引入，这种现象会影响后续的生物信息分析结果。但是每条Reads起始的位置由于测序本身的局限性可能前几个碱基的A/T和C/G含量会有波动性，但并不会影响整体的数据质量。本次测序的Base content分布结果见下图。</p>
+            @@figure-basecontent@@            
+            <b class="tuming">图 Reads 测序碱基含量分布图</b>
+            <p class="load_character">横坐标表示碱基所在的Reads的位置，纵坐标 为reads该位置上的平均碱基含量百分比。不同颜色的线代表不同类型的碱基。虚线左边为双端测序序列的R1端测序碱基含量分布情况，虚线右边为R2端测序reads的碱基含量分布情况。</p>
+            
+            <br>
+            
+            <br><h4 class="target">结果目录：1_RawData/illumina/QC </h4><br>
+            
+            <!-- 2.3 二代测序高质量数据获取 -->
+            <h3 id="chapter2_3" class="target">2.3 二代测序高质量数据获取</h3> 
+            <p class="load_character">测序数据包含一些带接头、低质量的 reads，这些序列会对后续的信息分析造成很大的干扰，为了保证后续信息分析质量，需要对下机数据进行进一步过滤，，即将原始下机数据（rawdata）过滤生成高质量序列（high quality data）。数据过滤的标准主要包括以下几点：</p>
+            <p class="load_character">(1) 接头污染去除，采用 fastp软件 去除 3'  端的接头污染；</p>
+            <p class="load_character">(2)  质量过滤，采用滑动窗口法进行质量过滤，窗口大小设置为 5 bp 。从 3' 端向 5' 端滑动窗口，计算窗口内碱基的平均 Q 值，若 Q 值 < 20，删除窗口内的碱基；若 Q 值 ≥ 20，则停止滑动；</p>
+            <p class="load_character">(3)  长度过滤，若双末端中任意一条 reads 的长度 ≤ 50 bp，则去除该双末端 reads。</p>
+            <p class="load_character">(4)  模糊碱基N过滤，若双末端中 N碱基 的个数 ≥ 5，则去除该双末端 reads。</p>
+            <p class="load_character">数据过滤的基本情况见下表。</p>
+            
+            <br>
+            <b class="tuming">表 数据过滤统计</b>
+            @@table_cleandata_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">HQ Reads：高质量reads数目；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">HQ Reads%：高质量reads 占下机reads 的百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">HQ Data(bp)：高质量 reads 碱基数；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">HQ Data %：高质量序列碱基占下机碱基的百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Coverage (×)：测序深度，基因组大小参照拼接得到的基因组序列长度。</p>
+            
+            <br><h4 class="target">结果目录：2_HQData </h4><br>
+            
+            <!-- 2.4 基因组大小评估 -->
+            <h3 id="chapter2_4" class="target">2.4 基因组大小评估</h3> 
+            <p class="load_character">在进行正式的基因组组装前，可利用测序得到短插入片段文库（文库插入片段小于 1,500 bp）reads信息估算基因组的基本特征（如基因组大小）。即从一段连续序列中迭代地选取长度为K 个碱基的序列，若read 的长度为L，K-mer长度为K，则对于每一个reads，可以得到L-K+1 个K-mer，选取K=19 进行后续分析。K-mer深度分布曲线属于标准的泊松分布曲线，该曲线的形态受到以下几个因素的影响：测序错误率、基因组的杂合度和重复序列。以一个杂合度较高的物种的K-mer分布图为例，见K-mer分布曲线示意图。最左边的峰为测序错误峰；第二个峰为杂合峰，如果基因组杂合度比较低，则不会出现该峰；第三个峰为纯合峰，杂合峰的峰值所在位置一般为纯合峰所在位置的一半，基因组的杂合度越高，则杂合峰与纯合峰的比值越大；第四个峰为重复序列峰，在纯合峰值所在位置的两倍以上，重复序列越高，重复峰所占面积越大。</p>
+            @@figure-kmer_example@@
+            <b class="tuming">图 K-mer分布曲线图</b>
+            <p class="load_character">采用jellyfish（version 2.3.0）计算K-mer的分布,得到分布结果kmer.histo。K-mer的深度分布见下图。</p>
+            @@figure-survey_plot@@
+            <b class="tuming">图 K-mer深度分布图</b>
+            <br>
+            <br>
+            <b class="tuming">表 基因组大小评估</b>
+            @@table_survey@@
+            <p class="load_character biaozhu" style="text-indent:9em">K-mer： K个碱基的序列；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">K-mer depth： K-mer分布图的峰值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Homozygous(%)： 纯合度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Repetitive fraction： 重复序列比例；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Genome size(bp)： 基因组大小；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Used bases(G): 使用数据量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">X： 数据量乘数。</p>
+            <br>
+
+            <br><h4 class="target">结果目录：2_HQData/Survey </h4><br>
+
+            <!-- 2.5 三代测序数据序列统计 -->
+            <h3 id="chapter2_4" class="target">2.4 三代测序数据序列统计</h3> 
+            <p class="load_character">对样品的三代下机数据进行统计，具体结果见表下表，统计三代测序数据序列的长度分布，结果见下图。</p>
+            
+            <br>
+            <b class="tuming">表 三代测序数据序列长度统计</b>
+            @@table_pacbio_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Total sequence number：总序列数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Total sequence length (bp)：基因组长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Longest (bp)：最长序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Shortest (bp)：最短序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N20 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 20% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N50 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 50% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N90 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 90% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N number：不确定碱基数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N rate：不确定碱基数量占拼接序列长度的比例；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC content：GC 含量。</p>
+            
+            @@figure-pacbio_reads_length@@
+            <b class="tuming">图 三代测序数据序列长度分布图</b>
+            
+            <br><h4 class="target">结果目录：1_RawData/pacbio </h4><br>
+        </div>
+        
+        <!-- 3 基因组序列拼装与分析 -->
+        <div>
+            <h2 id="chapter3" class="target">3 基因组序列拼装与分析</h2>
+            
+            <!-- 3.1 基因组序列拼装 -->
+            <h3 id="chapter3_1" class="target">3.1 基因组序列拼装</h3> 
+            <p class="load_character">第三代单分子测序数据拼装：将3代下机数据使用 Unicycler、Flye软件进行拼装，得到 contig 序列。</p>
+            <p class="load_character">二代数据对三代结果进行纠错：将二代的高质量数据使用 pilon（Walker BJ 等，2014）软件对三代 contig 结果进行校正，最终拼接得到完整序列。</p>
+            
+            <!-- 3.2 基因组拼装效果评价 -->
+            <br>
+            <h3 id="chapter3_2" class="target">3.2 基因组拼装效果评价</h3> 
+            <p class="load_character">对拼接最终得到的完整序列进行拼装效果评价，具体的拼装效果评估结果见下表。</p>
+            
+            <br>
+            <b class="tuming">表 基因组拼装的数据统计</b>
+            @@table_genome_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Seq Length(bp)：序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC Content(%)：GC 含量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Seq Type：序列类型（circular，环状基因组；linear，线性基因组）。</p>
+<!--
+            <br>
+            @@figure-depth_gc@@
+            <b class="tuming">图 二代depth GC 分布图</b>  -->
+
+
+            <!-- 3.3 质粒序列比对 -->
+            <br>
+            <h3 id="chapter3_3" class="target">3.3 质粒序列比对</h3>
+            @@table_plasmids_summary@@
+
+            <br>
+            <!-- 3.4 基因组序列NT库比对 -->
+            <h3 id="chapter3_4" class="target">3.4 基因组序列比对</h3>
+            <p class="load_character">通过将基因组序列与核酸序列数据库（Nucleotide Sequence Database，NT）进行比对，得到基因组的物种信息，部分结果如下表所示，详细结果见表“*nt.xls”。</p>
+            <b class="tuming">表 NT库物种信息比对结果TOP5</b>
+
+            @@table_nt_summary@@
+
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Subject_id：比对上的目标序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">qstart：序列起始位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">qend：序列终止位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">length：比对长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">pidentity：序列比对的一致性百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Evalue：比对结果的期望值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">bitscore：比对分数；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">stitle：描述；</p>
+            <br><h4 class="target">结果目录：3_Assembly</h4><br>
+        </div>
+        
+         <!-- 4 功能元件分析 -->
+        <div>
+            <h2 id="chapter4" class="target">4 功能元件分析</h2>
+            
+            <!-- 4.1 蛋白编码基因预测 -->
+            <h3 id="chapter4_1" class="target">4.1 蛋白编码基因预测</h3> 
+            <p class="load_character">采用 GeneMarkS（John B 等，2001）软件对全基因序列进行基因预测。GeneMarkS 用于细菌基因组的蛋白质编码基因预测。该软件预测方法是通过 GeneMark.hmm 建立相应的统计模型，利用序列中核酸使用的频率表矩阵作为基础，来预测序列中潜在的编码区域，可提高基因翻译位点识别度，减少基因预测的假阳性率。同时该软件也是 NCBI 公认的原核生物编码基因预测软件。开放阅读框的基本信息见下表。所有开放阅读框的氨基酸序列见“*.protein.faa”，所有开放阅读框的核酸序列见“*.gene.fas”，所有开放阅读框的起始终止位置文件见“*.gff3”；* 代表样品名。</p>
+            
+            <br>
+            <b class="tuming">表 开放阅读框预测的数据统计</b>
+            @@table_gene_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF number：开放阅读框数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF total length：开放阅读框所占碱基数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF density：基因编码密度（即每1kb碱基内存在的基因个数）；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Longest ORF length：最长开放阅读框序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF average length：开放阅读框平均序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Intergenetic region length：基因间区序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF / Genome (coding percentage)：开放阅读框总长度占基因组长度的比例；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Intergenetic length / Genome：基因间区总长度占基因组长度的比例；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC content in ORF region：开放阅读框平均GC含量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC content in intergenetic region：基因间区平均GC含量。</p>
+            
+            <br>
+            @@figure-genelength@@
+            <b class="tuming">图 基因长度分布图</b>
+
+            <br><h4 class="target">结果目录：4_FunctionElements/1_gene</h4><br>
+
+
+            
+            <!-- 4.2 非编码 RNA 预测 -->
+            <h3 id="chapter4_2" class="target">4.2 非编码 RNA 预测</h3> 
+            <p class="load_character">对于微生物而言，非编码 RNA 的主要类型包括 sRNA、rRNA、tRNA、snRNA、snoRNA 及 miRNA 等。从长度上可将其大致划为两类：小于 50nt，包括 miRNA，siRNA 等；50nt 到 500nt，包括 rRNA，tRNA，snRNA，snoRNA 等。对于细菌，ncRNA 的类型主要指 sRNA、tRNA 及 rRNA 三种，其中 tRNA 和 rRNA 这两种常见的非编码 RNA 含量最高。</p>
+            <p class="load_character">tRNA：指具有携带并转运氨基酸功能的一类小分子核糖核酸，由 70-90 个核苷酸组成。通过 tRNAscan-SE 软件可预测 tRNA 区域和 tRNA 的二级结构。该软件能以每 15 千兆碱基低于一个假阳性的灵敏度识别 99%-100% 的 tRNA 基因，是目前用来预测 tRNA 最广泛和最有利的工具。</p>
+            <p class="load_character">rRNA：即核糖体 RNA。原核生物的 rRNA 分三类：5S rRNA、16S rRNA 和 23S rRNA；这些 rRNA 在相邻物种中高度保守。rRNA 的预测方法有两种，一是通过比对 rRNA 库找到 rRNA，二是用 Barrnap 软件预测 rRNA。rRNA 库比对方法是通过与近缘参考序列的 rRNA 序列进行 BLASTn 比对，并去除那些覆盖率低于 50% 的比对从而得到可靠的结果。Barrnap 是一种能对所有界水平的物种进行 rRNA 预测的结构预测工具，该软件能对大量样本序列以极快、极高的准确率进行 rRNA 预测（包括那些新出现的、未被注释的 rRNAs）。</p>
+            <p class="load_character">采用 tRNAscan-SE预测全基因组中的 tRNA 基因（Lowe TM 等，1997），采用 Barrnap 预测 rRNA 基因，其余非编码 RNA 的预测主要通过与 Rfam 数据库进行比较获得（Kalvari I 等，2017），非编码 RNA 预测的具体结果见下表。</p>
+            
+            <br>
+            <b class="tuming">表 非编码 RNA 预测的数据统计</b>
+            @@table_ncRNA_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Type：类型；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Copy number：拷贝数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Avg. length (bp)：序列平均长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Total length (bp)：序列总长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">percent of genome (%)：非编码 RNA 序列总长度占基因组序列总长度的百分比。</p>
+            
+            <br><h4 class="target">结果目录：4_FunctionElements/2_ncRNA</a></h4><br>
+            
+            <!-- 4.3 CRISPRs 预测 -->
+            <h3 id="chapter4_3" class="target">4.3 CRISPRs 预测</h3> 
+            <p class="load_character">成簇的规律间隔的短回文重复序列（Clustered Regularly Interspaced Short Palindromic Repeats，CRISPRs）是一类独特的 DNA 正向重复序列家族，广泛存在于原核生物基因组中（存在于 40% 的细菌基因组以及 90% 的古菌中）。CRISPRs 通常由长度为 25~48 的重复序列以及单一序列间隔组成。目前的研究认为 CRISPRs 能够给宿主提供某种获得性免疫。外源 DNA 的短片段（间隔序列，spacers），通过 CRISPR 重复片段的间隔区整合到宿主基因组中，并作为一种记忆元件。CRISPRs 的作用机制类似于真核生物的 RNAi，即利用间隔区识别并沉默外源的遗传物质。</p>
+            <p class="load_character">利用 CRISPR finder 预测全基因组中的 DRs（正向重复序列）和 Spacers（间隔区）（Ibtissem G 等，2007）。</p>
+            <p class="load_character">@@CRISPRs@@，结果见下表。</p>
+            
+            <br>
+            <b class="tuming">表 CRISPRs 预测结果</b>
+            @@table_CRISPRs_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Start：CRISPRs 起始位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">End：CRISPRs 终止位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Num. of Spacers：CRISPRs 间隔区的数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Length (bp)：CRISPRs 的长度；</p>
+            
+            <br><h4 class="target">结果目录：4_FunctionElements/3_CRISPRs</h4><br>
+
+         <!-- 4.4 重复序列分析 -->
+            <h3 id="chapter4_4" class="target">4.4 重复序列分析</h2>
+            <p class="load_character">重复序列指基因组中重复出现的DNA序列，包括串联重复序列(Tandem repeats) 和散在重复序列(Interpersed repeats)两大类。</p>
+            <p class="load_character">（1）串联重复指基因组中由1-500个碱基的重复单元首尾依次相连构成的重复序列，包括微卫星、小卫星和卫星等。微卫星DNA（microsatellites DNA）,即短串联重复序列（short tandem repeat，STR）或简单重复序列（simple sequence repeat,SSR），是一类以1-6个碱基为重复单元串联重复形成的长度在50bp至100bp之间的DNA序列。小卫星DNA（minisatellites DNA）,即可变数目串联重复（variable number tandem repeat，VNTR），由15-65个碱基组成的重复单元串联而成，总长度一般小于20kb。卫星DNA（satellite DNA），一类重复单元长度大于100bp的高度重复序列DNA。</p>
+            <p class="load_character">（2）散在重复序列指在基因组中分布比较均匀的重复序列，主要包括转座元件（transposable elements, TEs）。TEs分为两大类，classI为反转录转座子（Retrotransposon）即RNA通过“Copy&Paste”介导的转座机制，classII为DNA转座子（DNA Transposon）即DNA通过“Cut&Paste”介导的转座机制。classI TEs中包括长末端重复反转座子（long terminal repeat，LTR），含长末端重复的反转座子统称 non-LTR,包括短散在重复（short interspersed elements，SINEs）和长散在重复（long interspersed nuclear elements，LINEs）等类型，其中LTR具有编码功能而non-LTR不具有。classII TEs通过转座过程中剪切DNA的单链或双链分为SubclassI和SubclassII两个亚类，其下又分为不同种类型以及超家族，其中MITEs（miniature inverted repeat transposable elements）是DNA转座子的一个亚类但其通过RNA介导的“Copy&Paste”机制进行转座。</p>
+            <br>
+            <p class="load_character">重复序列的鉴定主要通过同源注释和从头注释两种方式。通过RepeatMasker软件（version 4.0.5）（Tempel S，2012）进行散在重复序列预测，将基因组与已知的重复序列数据库（Repbase）进行同源比对寻找基因组中的重复区域。通过TRF软件（version 4.10.0）进行串联重复序列预测，得到物种特异的重复序列。</p>
+            <br>
+
+            <b class="tuming">表 串联重复统计</b>
+            @@table_repeatstrf@@
+            <p class="load_character biaozhu" style="text-indent:4em">TR 串联重复序列；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">microsatellites DNA 微卫星DNA；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">minisatellites DNA 小卫星DNA；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">satellite DNA 卫星DNA。</p>
+            <br>
+            <b class="tuming">表 散在重复统计</b>
+            @@table_repeatsmask@@
+            <p class="load_character biaozhu" style="text-indent:4em">Sample 样本名称；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">SINEs 短分散重复序列；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">LINEs 长分散重复序列；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">LTR 长末端重复序列；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">DNA elements DNA 转座子；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Unclassified 其他未分类interspersed repeats；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Intergenetic region length：基因间区序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Small RNA 小RNA；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Satellites 卫星RNA；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Simple repeats 简单重复；</p>
+            <p class="load_character biaozhu" style="text-indent:4em">Low complexity 低复杂度序列。</p>
+
+            <br><h4 class="target">结果目录：4_FunctionElements/4_Repeat</h4><br>
+
+        </div>
+        
+        <!-- 5 亚系统分析 -->
+        <div>
+            <h2 id="chapter5" class="target">5 亚系统分析</h2>
+            <p class="load_character">亚系统是生物体中功能的集合体，该集合体执行某一特定的生物学过程或形成特殊的结构复合体。</p>
+            
+            
+             <!-- 5.3 致病菌毒力因子分析 -->
+             <h3 id="chapter5_1" class="target">5.1 致病菌毒力因子分析</h3> 
+             <p class="load_character">毒力因子是指微生物能够在特定物种的宿主内建立自身并增强其引起疾病的潜力的性质（即基因产物）。毒力因素包括细菌毒素，介导细菌附着的细胞表面蛋白，细胞表面碳水化合物和保护细菌的蛋白，以及可能有助于细菌致病性的水解酶。截止 2016 年，致病菌毒力因子数据库（Chen LH 等，2016）收集的致病菌包括 74 个属、据实验证实的毒力因子为 532 种，据实验证实的毒力因子相关的基因 2,599 个。</p>
+             <p class="load_character">采用 BLAST 软件（Stephen F.A 等，1990），将基因编码蛋白序列与毒力因子相关基因数据库当中的氨基酸序列（Set A）进行比对，预测在基因组中存在的毒力因子相关基因。BLAST 比对设定参数 E-value 为 1e-5，氨基酸序列的一致性在 60% 以上，且序列比对的长度与其对应毒力因子相关基因序列长度的比值不低于 70% ，比对的 gap 长度小于序列比对长度的 10%。序列比对筛选统计结果见“*.summary”文件，序列比对筛选具体结果见“*.STD”文件。以 chr 为例，毒力因子的统计结果见下表（若大于 10 条则仅在此展示 10 条，若低于 10 条则全部展出）。</p>
+             
+             <br>
+             <b class="tuming">表 部分毒力因子结果统计</b>
+             @@table_VFDB_summary@@
+             <p class="load_character biaozhu" style="text-indent:9em">VFs ID：在致病菌毒力因子数据库中对应的ID号；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">ORF name：开放阅读框的名称；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">VFs name：毒力因子简称。</p>
+             
+             <br><h4 class="target">结果目录：5_SubSystem/1_VFs</h4><br>
+             
+             <!-- 5.4 抗生素抗性（CARD）分析 -->
+             <h3 id="chapter5_2" class="target">5.2 抗生素抗性（CARD）分析</h3> 
+             <p class="load_character">CARD 全称为 The Comprehensive Antibiotic Resistance Database，即综合的抗生素抗性数据库（McArthur AG 等，2013），通过抗生素抗性分析可以获得基因组序列中的抗生素抗性基因。</p>
+             <p class="load_character">采用 BLAST 软件预测在基因组中存在的与抗生素抗性相关的基因，BLAST 比对设定参数 E-value 为 1e-6，氨基酸序列的一致性在 45% 以上，且序列比对的长度与其序列长度的比值不低于 70%。抗生素抗性分析的结果统计见下表。</p>
+             
+             <br>
+             <b class="tuming">表 抗生素抗性分析结果统计</b>
+             @@table_CARD_summary@@
+             <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">Antibiotic Resistance genes：抗生素耐药性基因；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">Antibiotic Target genes：抗生素靶基因；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">Antibiotic Biosynthesis genes：抗生素合成相关基因；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">Number of Genes：基因数量；</p>
+             <p class="load_character biaozhu" style="text-indent:9em">Percentage：基因数量占总蛋白编码基因的比例。</p>
+             
+             <br><h4 class="target">结果目录：5_SubSystem/2_CARD</h4><br>
+            
+             
+            <!-- 5.3 原噬菌体预测 -->
+            <br>
+            <h3 id="chapter5_3" class="target">5.3 原噬菌体预测</h3> 
+            <p class="load_character">原噬菌体（prophage）指某些温和噬菌体侵染细菌后，其核酸整合到宿主细菌染色体中。处于这种整合状态的噬菌体称为原噬菌体。它是繁殖和传递噬菌体本身遗传信息的一种重要方式，带有前噬菌体基因组的细菌称为溶原性细菌（lysogenic bacterium）。溶原性细菌具有抵抗同种或有亲缘关系噬菌体重复感染的能力，即使得宿主菌处在一种噬菌体免疫状态。</p>
+            <p class="load_character">采用 PhiSpy （v4.2.21），预测基因组中存在的原噬菌体（Sajia Akhter等，2012）。结果显示，在该基因组中，@@PHASTER@@。“prophage.tsv”为原噬菌体预测的具体结果，“prophage.gff3”文件表示原噬菌体预测统计结果；每一个预测的原噬菌体的统计结果见下表。</p>
+            
+            <br>
+            <b class="tuming">表 原噬菌体预测结果概述</b>
+            @@table_prophage_summary@@
+
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">prophage ID：噬菌体区域编号；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">start：噬菌体区域起始位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">end：噬菌体区域终止位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">start of attL；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">end of attL；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">start of attR；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">end of attR。</p>
+        
+            @@figure-prophage.vfs.card@@
+            <b class="tuming">图 card和vfs在原噬菌体上的分布图</b>
+            <br><h4 class="target">结果目录：5_SubSystem/3_Prophage</h4><br>
+
+            <!-- 5.4 基因岛预测 -->
+            <h3 id="chapter5_4" class="target">5.4 基因岛预测</h3> 
+            <p class="load_character">基因岛（Genomics Islands，GIs）是一些细菌、噬菌体或质粒中有横向起源迹象的一部分基因组。目前在多种微生物基因组中都发现了多个基因岛，例如沙门氏菌、铜绿假单胞菌、鲍曼不动杆菌、金黄色葡萄球菌、肺炎杆菌等。基因岛大小通常从 10 到 500  Kbp，其 GC 含量和密码子选择与基因组的其余部分不同。一个基因岛可以与多种生物功能相关，能与共生或病原机理相关，与生物体的适应性相关等，因此一直以来都是研究的热点。</p>
+            <p class="load_character">基因岛的许多亚分类基于它们所表现出来的功能，如病原性基因岛（Pathogenicity islands，PAIs）其上包含有毒力基因，与致病机理相关，抗生素抗性基因岛包含有许多抗生素抗性基因。</p>
+            <p class="load_character">基因岛通常被认为通过水平转移获得。这些区域常包含抗生素抗性及毒力相关基因。目前，常用的基因岛预测方法包括基于序列组成差异预测法、比较基因组预测法等。</p>
+            <p class="load_character">通过 IslandViewer 4预测基因组中存在的基因岛（Claire B 等，2017），每一个区块的位置信息见“*.xls”文件，“*”表示序列名。以 chr 序列为例，预测结果概览见下图。</p>
+            
+            @@figure-islandview@@
+            <b class="tuming">图 基因岛预测圈图（chr）</b>
+            <br>
+            <p class="load_character">红色代表两种方法整合后的基因组岛预测结果（Predicted by at least one method）；蓝色代表 IslandPath-DIMOB 的预测结果；黄色代表 SIGI-HMM 的预测结果。</p>
+            <br>
+            @@figure-island.gene@@
+            <b class="tuming">图 基因岛上基因分布图</b>
+            <br>
+            @@figure-island.vfs.card@@
+            <b class="tuming">图 card和vfs在基因岛上的分布图</b>
+
+            <br><h4 class="target">结果目录：5_SubSystem/4_Islandview</h4><br>
+            
+            <!-- 5.5 碳水化合物活性酶（CAZy）分析 -->
+            <h3 id="chapter5_5" class="target">5.5 碳水化合物活性酶（CAZy）分析</h3> 
+            <p class="load_character">CAZy（ Carbohydrate-Active enZYmes Database）即碳水化合物活性酶数据库（Vincent L 等，2014）。该数据库主要包含与糖苷键降解、修饰及生成相关的酶类家族。主要包含 5 大分类：糖苷水解酶（Glycoside Hydrolases，GHs）、糖基转移酶（Glycosyl Transferases，GTs）、多糖裂解酶（Polysaccharide Lyases，PLs）、碳水化合物酯酶（Carbohydrate Esterases，CEs)、辅助活性酶（Auxiliary Activities，AAs）。此外，该数据库还包含与碳水化合物结合相关的酶（Carbohydrate-Binding Modules，CBMs）。</p>
+            <p class="load_character">碳水化合物结合结构域是一种非催化结构域，能折叠成特定的三维空间结构，具有结合碳水化合物的功能。近年来研究表明：碳水化合物结合结构域能通过结合碳水化合物活性酶的底物，提高碳水化合物活性酶的催化结构域作用于底物的活性。</p>
+            <p class="load_character">采用 hmmscan（Anders K 等，1994）软件来预测在基因组序列中存在的 CAZy 酶类基因。比对结果选取ORF序列长度 > 80 个氨基酸，E-value 临界值设置为 1e-5；氨基酸序列比对长度大于数据库当中氨基酸序列的 30%；若序列比对长度 < 80 个氨基酸，E-value 临界值设置为 1e-3，氨基酸序列比对长度大于数据库当中氨基酸序列的 30% 也作为选取对象。CAZy 分析的结果统计见下表，以 chr 序列为例，CAZy 功能分类图，见下图。</p>
+            
+            <br>
+            <b class="tuming">表 CAZy 分析结果统计</b>
+            @@table_CAZy_summary@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Property：碳水化合物酶类型；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Number of ORF：注释到的 ORF 数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Percentage (%)：注释到的 ORF 数量占总预测到的 ORF 数量的比例。</p>
+
+            @@figure-CAZy@@
+            <b class="tuming">图 CAZy功能分类图（chr）</b>
+           
+            <br><h4 class="target">结果目录：5_SubSystem/5_CAZy</h4><br>
+
+            <!-- 5.6 病原体生物攻防因子（MvirDB）分析 -->
+            <h3 id="chapter5_6" class="target">5.6 病原体生物攻防因子MvirDB注释</h3> 
+            <p class="load_character">MvirDB生物防御数据库（2012-04-22）收录了用于生物防御的蛋白质毒素、毒力因子和抗生素耐药基因。采用 BLAST 软件（Stephen F.A 等，1990），将基因基因组序列与MvirDB数据库进行比对，得到基因组MvirDB数据库的注释结果，如下表所示。</p>
+            <br>
+            <b class="tuming">表 MvirDB数据库注释表</b>
+            @@table_mvirdb@@
+            <br>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF name：蛋白质 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Subject_id：比对上的目标序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">qstart：序列起始位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">qend：序列终止位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">length：比对长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">pidentity：序列比对的一致性百分比；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">stitle：描述；</p>
+
+
+            <br><h4 class="target">结果目录：5_SubSystem/6_MvirDB</h4><br>
+            <br>
+        </div>
+        
+        <!-- 6 蛋白编码基因的亚细胞定位分析 -->
+        <div>
+            <h2 id="chapter6" class="target">6 蛋白编码基因的亚细胞定位分析</h2>
+            
+            <!-- 6.1 信号肽预测 -->
+            <h3 id="chapter6_1" class="target">6.1 信号肽预测</h3> 
+            <p class="load_character">信号肽（signal peptides），是指引导新合成的蛋白质向分泌通路转移的短肽链（长度一般为 5~30 个氨基酸）。</p>
+            <p class="load_character">采用 SignalP 软件预测蛋白编码基因中存在的信号肽序列（Petersen TN 等，2011），该软件基于神经网络法原理来判断信号肽序列在蛋白中的位置，其判断过程主要涉及 3 个值：C、S 和 Y。</p>
+            <p class="load_character">S 值：每个氨基酸对应 1 个 S 值，在结果显示的图表中有一个曲线显示 S 值的变化趋势，信号肽区域的 S 值较高。</p>
+            <p class="load_character">C 值：剪切位点值。每个氨基酸会有一个 C 值，在剪切位点处 C 值是最高的。</p>
+            <p class="load_character">Y 值：Y-max综合考虑 S 值和 C 值的一个参数，其比单独考虑 C 值要更精确。因为在一条系列中 C 值可能有不止一个较高的位点，但是剪切位点只有一个；此时的剪切位点就由 Y-max 值来推测的，为 S 值是陡峭的位置和具有高 C 值的位点。</p>
+            <p class="load_character">信号肽断裂位点原理如下图所示，该图中第 30 个氨基酸位置即为信号肽剪切位点。</p>
+            
+            @@figure-signalp_example@@
+            <b class="tuming">图 信号肽预测原理图</b>
+            
+            <p class="load_character">结果显示，@@SignalP@@。具体每一个蛋白质序列的信号肽预测结果及切割位置见“signalp.xls”，以 chr 为例，部分结果如下表所示。</p>
+            
+            <br>
+            <b class="tuming">表 信号肽预测的部分结果</b>
+            @@table_signalp@@
+            <p class="load_character biaozhu" style="text-indent:9em">ORF name：蛋白质 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Cmax、Ymax、Smax：分别对应上述 C、Y、S 值得最大值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">pos：依次表示 Cmax、Ymax、Smax 所在氨基酸位点；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Smean：从 N 端氨基酸开始到剪切位点处各氨基酸的平均 S 值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">D：S-mean 和 Y-max 的平均值，对区分是否为分泌蛋白具有重要作用。</p>
+            
+            <br><h4 class="target">结果目录：6_SubcellularLocations/1_Signal</h4><br>
+            
+            <!-- 6.2 跨膜螺旋预测 -->
+            <h3 id="chapter6_2" class="target">6.2 跨膜螺旋预测</h3> 
+            <p class="load_character">采用 TMHMM 软件预测蛋白编码基因中的跨膜螺旋结构（Chen Y 等，2003），该软件的预测原理主要基于隐马尔科夫模型。TMHMM 读取 FASTA 格式的蛋白质序列，预测每一条蛋白质序列中跨膜区域、细胞内及细胞外区域。</p>
+            <p class="load_character">结果显示，@@TMHMM@@。具体每一个蛋白质序列的跨膜螺旋预测结果见“tmhmm_final.txt”。</p>
+            
+            <br><h4 class="target">结果目录：6_SubcellularLocations/2_Tmhmm</h4><br>
+            
+             <!-- 6.3 分泌蛋白预测 -->
+            <h3 id="chapter6_3" class="target">6.3 分泌蛋白预测</h3> 
+            <p class="load_character">分泌蛋白是指在细胞内合成后，在信号肽的引导下穿过细胞膜分泌到细胞外起作用的蛋白质。分泌蛋白中有许多是生命活动所需的重要酶类。分泌蛋白的N端是由 15～30 个氨基酸组成的信号肽，对分泌蛋白的分泌起主导作用。</p>
+            <p class="load_character">使用信号肽预测工具 SignalP，采用神经网络和隐马氏模型的方法预测蛋白序列是否是具有信号肽结构，再通过 TMHMM 工具对蛋白序列进行跨膜结构预测，最终筛选具有信号肽结构并且不含有跨膜结构的蛋白为分泌蛋白，结果统计如下表所示：</p>
+            <p class="load_character">结果显示，@@secretory_protein@@。具体每一个蛋白质序列的信号肽预测结果及切割位置见“secretory_protein.xls”，部分结果如下表所示。</p>
+            
+            <br>
+            <b class="tuming">表 分泌蛋白预测的部分结果</b>
+            @@table_secretory_protein@@
+            <p class="load_character biaozhu" style="text-indent:9em">ORF name：蛋白质 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Cmax、Ymax、Smax：分别对应上述 C、Y、S 值得最大值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">pos：依次表示 Cmax、Ymax、Smax 所在氨基酸位点；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Smean：从 N 端氨基酸开始到剪切位点处各氨基酸的平均 S 值；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">D：S-mean 和 Y-max 的平均值，对区分是否为分泌蛋白具有重要作用。</p>
+            
+            <br><h4 class="target">结果目录：6_SubcellularLocations/3_Secretory_Protein</h4><br>
+
+            <!-- 6.4 分泌系统蛋白及T3SS效应蛋白预测 -->
+            <h3 id="chapter6_4" class="target">6.4 T3SS效应蛋白预测</h3> 
+            <p class="load_character">致病菌的生存繁殖扩散和非致病菌为了适应生存环境均会向外分泌蛋白质，其中细菌通过分泌通路进行蛋白质的跨胞浆膜转运的系统称为分泌系统。目前，分泌系统分为7类：I-VII，其中III型分泌系统(T3SS)与许多病原菌的感染机制相关。使用EffectiveT3软件，模型EffectiveT3对T3SS分泌系统蛋白进行预测，结果如下表所示。</p>            
+            <br>
+            <b class="tuming">表 T3SS 预测部分结果</b>
+            @@table_t3ss@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">orf_name：蛋白质 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Description：序列描述；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Score:得分</p>
+            <p class="load_character biaozhu" style="text-indent:9em">is secreted：是否为效应蛋白；</p>
+            <br><h4 class="target">结果目录：6_SubcellularLocations/4_T3SS</h4><br>
+
+            <!-- 6.5  次级代谢产物基因簇分析 -->
+            <h3 id="chapter6_5" class="target">6.5 次级代谢产物基因簇分析</h3> 
+            <p class="load_character">许多微生物基因组中含有多个（30-40）编码次级代谢产物的基因簇。因而挖掘遗传数。据已成为现代检测抗生素或化疗药物等生物活性物质的重要方法。使用 antiSMASH（https://antismash.secondarymetabolites.org）寻找次级代谢产物，antiSMASH（The antibiotics and secondary metabolites analysis shell）是由 Tilmann Weber/Kai Blin (DTU) 和 Marnix Medema（Wageningen University）所开发的从基因组中寻找次级代谢基因簇的综合流程。</p>     
+            <br>
+            <b class="tuming">表 antismash分析结果</b>
+            @@table_antismash@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Region: 次级产物索引；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Type: 产物类型；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">From, To: 在核酸序列上的位置；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Most similar known cluster: 在 MiBIG 数据库中找到的最相近的化合物；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Similarity: 与最相近的化合物的相似度；</p>
+            <br>
+            @@figure-antiSMASH@@
+            <b class="tuming">图 次级代谢产物基因簇分析</b>
+
+            <br>
+            <p class="load_character biaozhu" style="text-indent:9em">1. antiSMASH 版本信息；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">2. 预测到的次级代谢产物，颜色表示类型；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">3. 输入序列信息；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">4. 预测到的次级产物在输入序列上的位置分布；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">5. 预测到的次级产物的具体信息;</p>
+            
+
+
+            <br><h4 class="target">结果目录：6_SubcellularLocations/5_antiSMASH</h4><br>     
+            <br>
+        </div>
+        
+         <!-- 7 蛋白编码基因功能注释 -->
+        <div>
+            <h2 id="chapter7" class="target">7 蛋白编码基因功能注释</h2>
+            <p class="load_character">蛋白编码基因的功能注释的主要目的是对所有蛋白编码基因进行功能解析，从而在分子水平上对该物种进行解析。</p>
+            <p class="load_character">蛋白编码基因功能注释的主要方法是将所有预测得到的蛋白编码基因与各种数据库中包含的蛋白质进行比较，若该蛋白质和数据中的某一蛋白质具有显著的序列相似性，则可以初步确定该蛋白具有和数据库中的蛋白质具有相似甚至是相同的功能。蛋白编码基因的功能注释的准确性依赖于两方面：</p>
+            <p class="load_character">（1）数据库本身的准确性。数据库根据其数据来源可以分为一级数据库和二级数据库。一般而言，二级数据库的准确性高于一级数据库，如 Swiss-Prot 数据库均来自于文献，准确性比较高；而其他大部分蛋白质数据库如 Refseq，NR，NT 大部分序列采用功能注释的方法获得，因此相对包含比较多的错误注释信息。在进行功能注释的过程中，尽量选取准确性高的数据库。</p>
+            <p class="load_character">（2）判别规则的严谨性。即在序列比对的过程中，如何才能认为两个蛋白质序列具有显著的序列的相似性。一般而言，两条序列比对的区域越长，序列一致性越高，那么两条序列的功能就越有可能相似。在进行功能注释的过程中，尽量选取较为严谨的判别规则。</p>
+            <p class="load_character">蛋白编码基因功能注释的概述性结果见下表。</p>
+            
+            <br>
+            <b class="tuming">表 蛋白编码基因功能注释概述</b>
+            @@table_gene_annoation@@
+            <p class="load_character biaozhu" style="text-indent:9em">Seq ID：序列 ID；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Annotation in Database：	蛋白编码基因能在数据库中搜索到 Hits；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">No. Of Genes：在数据库中能搜索到 Hits 的蛋白编码基因数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">%：在数据库中能搜索到 Hits 的蛋白编码基因数量占总预测到的 ORF 数量的百分比；</p>
+            <br>
+            @@figure-annotation.summary@@
+            <b class="tuming">图 蛋白编码基因功能注释统计图</b>
+            <br>
+
+            
+            <!-- 7.1 蛋白编码基因的 NR 注释 -->
+            <br>
+            <h3 id="chapter7_1" class="target">7.1 蛋白编码基因的 NR 注释</h3> 
+            <p class="load_character">蛋白编码基因的序列比对采用  diamond 软件来完成（B. Buchfink 等，2015），序列比对所采用的数据库为 NCBI NR 数据库（准确性相对较高），序列比对的临界值选取为 1e-6，选取一个最佳的 Hits 进行功能的判别。序列比对的具体结果见“blastnr.xls”。</p>
+            <br>
+            @@figure-nr.species@@
+            <b class="tuming">图 NR注释物种统计图</b>
+            <br>
+            
+            <br><h4 class="target">结果目录：7_Annotation/1_NR</h4><br>
+            
+            <!-- 7.2 蛋白编码基因的 eggNOG 注释 -->
+            <h3 id="chapter7_2" class="target">7.2 蛋白编码基因的 eggNOG 注释</h3> 
+            <p class="load_character">eggNOG 是 evolutionary genealogy of genes: Non-supervised Orthologous Groups 的缩写。构成每个 eggNOG 的蛋白都是被假定为来自于一个祖先蛋白，并且因此或者是直系同源（orthologs）或者是旁系同源（paralogs）。Orthologs 是指来自于不同物种的由垂直家系（物种形成）进化而来的蛋白，并且典型的保留与原始蛋白有相同的功能。Paralogs 是那些在一定物种中的来源于基因复制的蛋白，可能会进化出新的与原来有关的功能。相似的 eggNOG 进一步被归类为更高级别的分类目录，如能量产生与转换、碳水化合物转运和代谢等等。通过 eggNOG 分析，可以得到每一个蛋白所属的 eggNOG，从而推断出该蛋白质的功能，并通过进一步的归类分析，可以获得该物种在基因组 eggNOG 注释的概述性结果。</p>
+            <p class="load_character">eggNOG 包括来自原始 COG/KOG（COG，原核；KOG，真核）的功能分类，对于细菌，通过比对将其某个蛋白序列注释到某一个 eggNOG（COG）中，COG 按照功能一共可以分为二十五类。使用 diamond blastp 将基因编码蛋白序列与 eggNOG（COG）数据库中的蛋白序列进行比对，序列比对的临界值选取为 1e-6，选取一个最佳 hits 的 eggNOG 编号赋值给相应的蛋白编码基因。细菌 eggNOG 注释的具体结果见文件“*.eggNOG_annotation.xls”，eggNOG 注释的统计结果见文件“*.eggNOG_summary.xls”，* 代表样品名。进一步利用 eggNOG 编号与 eggNOG 分类目录之间的对应关系，将每一个蛋白归类到 eggNOG 分类目录上。以 chr 序列为例，eggNOG 分类目录的数据统计结果如下。</p>
+            
+            @@figure-eggNOG@@
+            <b class="tuming">图 细菌 eggNOG（ COG）功能分类图（chr）</b>
+            
+            <br>
+            <b class="tuming">表 细菌 eggNOG（ COG）分类注释结果统计（chr）</b>
+            @@table_eggNOG@@
+            <p class="load_character biaozhu" style="text-indent:9em">COG categories：COG 分类目录缩写；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">categories function：COG 分类目录描述；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">ORF number：归类至该 COG 分类目录中蛋白编码基因的数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">%：归类至该 COG 分类目录中蛋白编码基因的数量占所有蛋白编码基因数量的百分比。</p>
+            
+            <br><h4 class="target">结果目录：7_Annotation/2_eggNOG</h4><br>
+            
+            <!-- 7.3 蛋白编码基因的 KEGG 注释 -->
+            <h3 id="chapter7_3" class="target">7.3 蛋白编码基因的 KEGG 注释</h3> 
+            <p class="load_character">KEGG（Kyoto Encyclopedia of Genes and Genomes），又称京都基因与基因组百科全书，是基因组破译方面的数据库。KEGG 注释的主要目的包括两个：KO（KEGG Ortholog）注释，即将分子网络的相关信息进行跨物种注释；KEGG Pathway 注释，即代谢通路注释，获得物种内分子间相互作用和反应的网络。</p>
+            <p class="load_character">蛋白编码基因的 KO 及 Pathway 注释主要采用 KEGG 的 KAAS 自动化注释系统完成（Moriya Y 等，2007），其中基因集选择“For Prokaryotes”，基因KO的判别规则选取 bi-directional best hit（BBH），KO注释的结果见“*.kegg.xls”文件，* 代表样品名。KO 注释完成后，将 KO 映射到相应的 KEGG Pathway通路上，统计结果见“*.kegg.summary”文件，* 代表样品名。结果如下，详细通路图见“map”目录内文件。</p>
+            
+            @@figure-KEGG@@
+            <b class="tuming">图 KEGG 统计图（chr）</b>
+            @@figure-KEGG_pathway@@
+            <b class="tuming">图 KEGG 代谢通路图（chr）</b>
+            
+            <br><h4 class="target">结果目录：7_Annotation/3_KEGG</h4><br>
+            
+            <!-- 7.4 蛋白编码基因的 Swiss-Prot 注释 -->
+            <h3 id="chapter7_4" class="target">7.4 蛋白编码基因的 Swiss-Prot 注释</h3> 
+            <p class="load_character">Swiss-Prot 数据库为二级数据库，Swiss-Prot 数据库中的所有序列条目都经过有经验的分子生物学家和蛋白质化学家通过计算机工具并查阅有关文献资料仔细核实。Swiss-Prot 数据库的每个条目都有详细的注释，包括结构域、功能位点、跨膜区域、二硫键位置、翻译后修饰、突变体等。该数据库中还包括了与核酸序列数据库 EMBL/GenBank/DDBJ、蛋白质结构数据库 PDB 以及 Prosite、PRINTTS 等十多个二级数据库的交叉引用代码。</p>
+            <p class="load_character">蛋白编码基因的 Swiss-Prot 的注释采用 diamond 软件来完成。使用 diamond blastp 将基因编码蛋白序列与数据库中的蛋白序列进行比对，序列比对的临界值选取 1e-6；序列的功能判别规则为：E-value < 1e-6，选取一个最佳 hits 的 Swiss-Prot 名称赋值给相应的蛋白编码基因。SwissProt 的注释结果见“*.SwissProt.xls”，*代表样品名。</p>
+            
+            <br><h4 class="target">结果目录：7_Annotation/4_SwissProt</h4><br>
+            
+            <!-- 7.5 蛋白编码基因的 GO 注释 -->
+            <h3 id="chapter7_5" class="target">7.5 蛋白编码基因的 GO 注释</h3> 
+            <p class="load_character">GO 是Gene Ontology 的缩写。GO 的产生主要是为了解决同一基因在不同数据库中定义的混乱性以及不同物种的同一基因在功能定义上的混乱性。它是一个国际标准化的基因功能分类体系，提供了一套动态更新的标准词汇表（controlled vocabulary）来全面描述生物体中基因和基因产物的属性。GO 总共有三个 ontology，分别描述基因的分子功能（molecular function）、所处的细胞位置（cellular component）、参与的生物学过程（biological process）。GOSlim 是缩减版的 GO 术语，它提供了基因组 GO 注释的概述性结果。</p>
+            <p class="load_character">蛋白编码基因的 GO 注释采用 BLAST2GO 软件来完成（Conesa A 和 Gotz S，2008），GO 注释采用 BLAST2GO 的默认参数，GOSlim 注释结果采用 map2slim 完成（GOSlim 采用 Generic 文件）。GO 注释的具体结果见“*.go_annotation”，* 代表样品名称。以 chr 序列为例，GOSlim 的分析结果见下图。</p>
+            
+            @@figure-GO@@
+            <b class="tuming">图 GOSlim 注释图（chr）</b>
+            
+            <br><h4 class="target">结果目录：7_Annotation/5_GO</h4><br>
+
+            <!-- 7.6 TCDB数据库注释 -->
+            <h3 id="chapter7_6" class="target">7.6 TCDB数据库注释</h3> 
+            <p class="load_character">TCDB，全称是Transporter Classification Database，转运蛋白分类数据库，是膜转运蛋白，包括离子通道（ion channels）的分类系统（TC system）。TCDB数据库转移系统以5个级别进行分类，第一级，二级统计结果如下图：</p>
+            
+            @@figure-TCDB@@
+            <b class="tuming">图 TCDB功能一级分类图（chr）</b>
+            @@figure-TCDBsubclass@@
+            <b class="tuming">图 TCDB功能二级分类图（chr）</b>
+
+            <p class="load_character biaozhu" style="text-indent:9em">横坐标表示TCDB分类类型，纵坐标表示注释上的基因个数。</p>
+            <br><h4 class="target">结果目录：7_Annotation/6_TCDB</h4><br>
+            
+            <!-- 7.7 Pfam数据库注释 -->
+            <h3 id="chapter7_7" class="target">7.7 Pfam数据库注释</h3> 
+            <p class="load_character">蛋白质一般由一个或多个功能区构成，这些区通常被称为域。结构域的不同组合方式产生的蛋白质在自然界中各种不同。因此蛋白结构域的鉴别对分析蛋白质的功能来说尤其重要。</p>
+            <p class="load_character">Pfam数据库有两个组成部分：Pfam-A和Pfam-B，其中Pfam-A经过人工筛选，质量较高。详见http://pfam.xfam.org/。</p>
+
+            <br><h4 class="target">结果目录：7_Annotation/7_Pfam</h4><br>
+            
+            <!-- 7.8 病原与宿主互作数据库（PHI）注释 -->
+            <h3 id="chapter7_8" class="target">7.8 PHI数据库注释</h3> 
+            <p class="load_character">PHI全称为Pathogen Host Interactions Database，病原与宿主互作数据库，主要来源于真菌、卵菌和细菌病原，感染的宿主包括动物、植物、真菌以及昆虫。该数据库对寻找药物干预的靶基因研究有重要作用，同时该数据库还包括抗真菌化合物和相应的靶基因。数据库中的每个基因都包含核酸和氨基酸序列，以及感染宿主过程中预测的蛋白功能的详细描述。</p>
+            <p class="load_character">病原体PHI表型突变类型基因数目的统计情况如下图所示：</p>
+
+            @@figure-PHI@@
+            <b class="tuming">图 病原体PHI表型突变类型分布图（chr）</b>
+            <p class="load_character biaozhu" style="text-indent:9em">横坐标表示表型突变类型，纵坐标表示注释上的基因个数。</p>
+            <br><h4 class="target">结果目录：7_Annotation/8_PHI</h4><br>
+
+            <!-- 7.9 MEROPS蛋白酶数据库注释 -->
+            <h3 id="chapter7_9" class="target">7.9 MEROPS蛋白酶数据库注释</h3> 
+            <p class="load_character">蛋白酶，也称多肽酶、蛋白水解酶。是水解蛋白质或多肽中氨基酸之间肽键的酶，可在肽链中的特定位置将肽链切断。MEROPS是一个关于蛋白酶及其抑制剂的数据库。采用 BLAST 软件（Stephen F.A 等，1990），将基因编码蛋白序列与MEROPS数据库进行比对，序列比对筛选统计结果见“*.MEROPS.xls”文件，蛋白酶序列文件见*fa文件。</p>
+            <br><h4 class="target">结果目录：7_Annotation/9_MEROPS</h4><br>
+            
+            <!-- 7.9 真菌毒力因子数据库（DFVF）注释 -->
+            <!-- <h3 id="chapter7_9" class="target">7.9 真菌毒力因子数据库（DFVF）注释</h3>  -->
+            <!-- <p class="load_character">DFVF数据库全称为database of fungal virulence factors（真菌毒力因子数据库），是一个综合的已知真菌毒力因子数据库，收集了来自85个属的228个真菌菌株所产生的2058个致病基因。每个基因详细描述引起的疾病和作用的宿主，更与Pfam功能域注释和GO注释信息进行了关联。</p> -->
+            <!-- <p class="load_character">使用Diamond软件，把目标物种的氨基酸序列，与DFVF数据库进行比对，把目标物种的基因和其相对应的功能注释信息结合起来，得到注释结果。</p> -->
+            <!-- <br><h4 class="target">结果目录：7_Annotation/9_DFVF</h4><br> -->
+
+        </div>
+        
+        <!-- 8 基因组圈图绘制 -->
+        <div>
+            <h2 id="chapter8" class="target">8 基因组圈图绘制</h2>
+            <p class="load_character">首先将基因组序列，基因预测及非编码 RNA 的预测信息整合成标准的 GBK（GenBank）格式文件，然后采用 cgview 绘制该基因组的圈图（Stothard P 和 Wishart DS，2005)，最后采用 Photoshop CS 对该图进行编辑，结果如下所示。</p>
+            
+            @@figure-cgview@@
+            <p class="load_character">从内到外，第一圈代表刻度；第二圈代表 GC Skew；第三圈代表 GC 含量；第四圈和第七圈代表每一个 CDS 所属的 COG；第五圈和第六圈代表 CDS、tRNA 及 rRNA 在基因组上的位置。</p>
+             
+            <br><h4 class="target">结果目录：8_GenomicGraph</h4><br>
+        </div>
+
+
+        <!-- 9 甲基化分析 -->
+        <!-- <div> -->
+            <!-- <h2 id="chapter9" class="target">9 甲基化分析</h2> -->
+            
+            <!-- 9.1 表观修饰 -->
+            <!-- <h3 id="chapter9_1" class="target">9.1 表观修饰</h3>  -->
+            <!-- <p class="load_character">使用SMRT Link v6.0.0.47841，对最终的基因组组装结果进行甲基化位点检测和可能的甲基化转移酶识别的核苷酸基序（motif）的预测。能够预测到的修饰类型包括m6A，m4C和m5C，以及未知类型(modified_base)。结果统计如下:</p> -->
+
+            <!-- <b class="tuming">表 ? 样品基因组修饰位点各类型统计信息</b> -->
+            <!-- @@table?@@ -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">Type: 修饰位点类型；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">Number: 修饰位点个数；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">Percent: 修饰位点占所有中的百分比；</p> -->
+            
+            <!-- <b class="tuming">表 ? 样品基因组基序motif统计信息</b> -->
+            <!-- @@table?@@ -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">motifString: 甲基转移酶识别的核苷酸motif序列；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">centerPos: 修饰碱基所在的位置；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">modificationType: 修饰类型；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">fraction: 修饰的motif占基因组中全部此motif的比例；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">nDetected: 修饰的motif个数,；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">meanScore: 平均得分；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">objectiveScore: 全部motif的总得分值；</p> -->
+            <!-- <br><h4 class="target">结果目录：9_Modifications</h4><br> -->
+
+
+            <!-- 9.2 甲基化motif在GR/IGR上的分布统计 -->
+            <!-- <br> -->
+            <!-- <h3 id="chapter9_2" class="target">9.2 甲基化motif在GR/IGR上的分布统计</h3>  -->
+            
+            <!-- <br> -->
+            <!-- <b class="tuming">表 ? 甲基化motif在GR/IGR上的分布统计信息</b> -->
+            <!-- @@table?@@ -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m4C in genome: m4C甲基化类型在基因组上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m4C in GR(%): m4C甲基化类型在基因区域上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m5C in genome: m5C甲基化类型在基因组上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m5C in GR(%): m5C甲基化类型在基因区域上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m6A in genome: m6A甲基化类型在基因组上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">m6A in GR(%): m6A甲基化类型在基因区域上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">modified base in genome: 未知类型甲基化类型在基因组上的数量；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">modified base in GR(%): 未知类型甲基化类型在基因区域上的数量；</p> -->
+            <!-- <br><h4 class="target">结果目录：9_Modifications</h4><br> -->
+
+            <!-- 9.3 motif基因注释 -->
+            <!-- <h3 id="chapter9_3" class="target">9.3 motif基因注释</h3>  -->
+            <!-- <p class="load_character">样品各motif位点上的基因在NR，SwissProt，KEGG，GO等各大数据库的注释情况展示。</p> -->
+            <!-- <br><h4 class="target">结果目录：8_Modifications</h4><br> -->
+
+            <!-- 9.4 OG注释分布图 -->
+            <!-- <h3 id="chapter9_4" class="target">9.4 COG注释分布图</h3>  -->
+            <!-- <p class="load_character">甲基转移酶识别的核苷酸motif序列的COG注释和绘图分析。</p> -->
+            <!-- <br><h4 class="target">结果目录：9_Modifications</h4><br> -->
+
+            <!-- 9.5 甲基化圈图 -->
+            <!-- <h3 id="chapter9_5" class="target">9.5 甲基化圈图</h3>  -->
+            <!-- <p class="load_character">表观修饰分布圈图如下所示：</p> -->
+
+            <!-- @@figure?@@ -->
+            <!-- <b class="tuming">图 ？ 表观修饰分布圈图（chr）</b> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">图中各圈从外至内依次代表：</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">反义链修饰位点分布情况；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">正义链修饰位点分布情况；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">GC含量：以窗口2000bp，步长2000bp来统计，向内的红色部分表示该区域GC含量低于全基因组平均GC含量，向外的绿色部分与之相反，且峰值越高表示与平均GC含量差值越大；</p> -->
+            <!-- <p class="load_character biaozhu" style="text-indent:9em">GC偏好性：以窗口2000bp，步长2000bp来统计，具体算法为G-C/G+ C，向内的粉色部分表示该区域G的含量低于C的含量，向外的浅绿色部分与之相反。</p> -->
+            <!-- <br><h4 class="target">结果目录：9_Modifications</h4><br> -->
+
+        <!-- </div> -->
+
+
+        <!-- 9 参考文献 -->
+        <div>
+            <h2 id="chapter9">9 参考文献</h2>
+		<p>[1]	Anders K et al: Hidden Markov Models in Computational Biology: Applications to Protein Modeling. Journal of Molecular Biology 1994, 235(5):1501-1531</p>
+		<p>[2]	Buchfink B et al: Fast and sensitive protein alignment using DIAMOND. Nature Methods 2015, 12(1):59-60.</p>
+		<p>[3]	Chen L et al: VFDB 2016: hierarchical and refined dataset for big data analysis—10 years on. Nucleic Acids Research 2016, 44(Database issue):D694-D697.</p>
+		<p>[4]	Chen Y et al: Secreted protein prediction system combining CJ-SPHMM, TMHMM, and PSORT. Mammalian genome : official journal of the International Mammalian Genome Society 2003, 14(12):859-865.</p>
+		<p>[5]	Chen-Shan Chin et al.: Phased diploid genome assembly with single-molecule real-time sequencing. Nature Methods 13, 1050-1054 (2016).</p>
+		<p>[6]	Claire B et al. IslandViewer 4: expanded prediction of genomic islands for larger-scale datasets. Nucleic Acids Research, 2017 45(Web Server issue):W30-35</p>
+		<p>[7]	Conesa A, Gotz S: Blast2GO: A comprehensive suite for functional analysis in plant genomics.International journal of plant genomics 2008, 2008:619832.</p>
+		<p>[8]	David A et al: PHASTER: a better, faster version of the PHAST phage search tool. Nucleic Acids Research 2016, 44(Web Server issue):W16–21.</p>
+		<p>[9]	Ibtissem G et al: CRISPRFinder: a web tool to identify clustered regularly interspaced short palindromic repeats. Nucleic Acids Research 2007, 35(Web Server issue):W52-57.</p>
+		<p>[10]	John Besemer et al: GeneMarkS: a self-training method for prediction of gene starts in microbial genomes. Implications for finding sequence motifs in regulatory regions. Nucleic Acids Research (2001) 29:2607-2618.</p>
+		<p>[11]	Kalvari I et al: Rfam 13.0: shifting to a genome-centric resource for non-coding RNA families. Nucleic Acids Research 2018, 46(D1):D335-D342.</p>
+		<p>[12]	Lowe TM, Eddy SR: tRNAscan-SE: a program for improved detection of transfer RNA genes in genomic sequence. Nucleic acids research 1997, 25(5):955-964.</p>
+		<p>[13]	Luo et al.: SOAPdenovo2: an empirically improved memory-efficient short-read de novo assembler. GigaScience 2012, 1:18.</p>
+		<p>[14]	McArthur AG et al: The comprehensive antibiotic resistance database. Antimicrobial agents and chemotherapy 2013, 57(7):3348-3357.</p>
+		<p>[15]	Mikkel S: AdapterRemoval v2: rapid adapter trimming, identification, and read merging. BMC Research Notes 2016 9:88.</p>
+		<p>[16]	Moriya Y et al: KAAS: an automatic genome annotation and pathway reconstruction server. Nucleic acids research 2007, 35(Web Server issue):W182-185.</p>
+		<p>[17]	Patel R, Jain M: NGS QC Toolkit: a toolkit for quality control of next generation sequencing data. Plos One 2012, 7(2):e30619.</p>
+		<p>[18]	Petersen TN et al: SignalP 4.0: discriminating signal peptides from transmembrane regions. Nature methods 2011, 8(10):785-786.</p>
+		<p>[19]	Sergey K et al: Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Genome Research. 2017 27: 722-736.</p>
+		<p>[20]	Stephen F.Altschul, WarrenGish, WebbMiller, Eugene W.Myers, David J.Lipman Basic local alignment search tool. Journal of Molecular Biology. 1990, 215(3):403-410.</p>
+		<p>[21]	Stothard P, Wishart DS: Circular genome visualization and exploration using CGView. Bioinformatics 2005, 21(4):537-539.</p>
+		<p>[22]	Vincent L et al: The carbohydrate-active enzymes database (CAZy) in 2013. Nucleic Acids Research 2014, 42(Database issue):D490-495.</p>
+		<p>[23]	Walker B J et al: Pilon: an integrated tool for comprehensive microbial variant detection and genome assembly improvement. PLOS ONE 2014, 9(11).</p>
+        <p>[24]	Marçais G, Kingsford C. A fast, lock-free approach for efficient parallel counting of occurrences of k-mers. Bioinformatics. 2011 Mar 15;27(6):764-70.</p>
+        <p>[25] Vurture GW, Sedlazeck FJ, Nattestad M, Underwood CJ, Fang H, Gurtowski J, Schatz MC. GenomeScope: fast reference-free genome profiling from short reads. Bioinformatics. 2017 Jul 15;33(14):2202-2204.</p>
+        </div>
+        
+        <!-- 10 附录 -->
+        <div>
+            <h2 id="chapter10">10 附录</h2>
+            
+            <!-- 10.1 文件打开或浏览方法 -->
+            <h3 id="chapter10_1" class="target">10.1 文件打开或浏览方法</h3> 
+            <div>
+            <p class="load_character">对于一般文本文档，均为 Linux 系统下的文件，Unix/Linux 用户可以使用 more/less 命令查看文件内容。Windows 用户可以使用写字板或其它文本编辑器查看内容，推荐使用 Notepad++（<a href="https://notepad-plus-plus.org/" target="_blank">https://notepad-plus-plus.org/</a>）。建议 Windows 用户不要打开较大的文件，打开时可能会导致 Windows 系统死机，这些文件需要在 Unix/Linux 系统下打开。对于 Linux 下生成的表格文件，建议 Windows 用户使用 Excel 等办公软件打开，打开时请用“Tab分割”方式，以便于阅读。</p>
+            <p class="load_character">对于一般图像文件（png、jpg、tiff 等），Windows 用户可以直接使用图片浏览器查看。对于后缀名为 svg 格式的文本格式描述的图像文件，Windows 用户可以使用 Adobe Illustrator 软件查看和编辑。</p>
+            </div>
+            <br>
+            
+            <!-- 10.2 主要软件和数据库 -->
+            <h3 id="chapter10_2" class="target">10.2 主要软件和数据库</h3> 
+            
+            <br>
+            <div align="center" style="padding-bottom:15px">
+                <table id="table_fulu1">
+                    <thead>
+                        <tr><th width="100px">软件 / 数据库</th><th width="150px">版本 / 更新日期</th><th width="230px">描述</th><th width="470px">网址</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Fastp</td><td>&emsp;v0.20.0</td><td>下机数据质控</td><td><a href="https://github.com/OpenGene/fastp" target="_blank"><font color="blue">https://github.com/OpenGene/fastp</font></a></td></tr>
+
+                        <tr><td>jellyfish</td><td>&emsp;v2.3.0</td><td>基因组大小评估</td><td><a href="https://genome.umd.edu/jellyfish.html#Release" target="_blank"><font color="blue">https://genome.umd.edu/jellyfish.html#Release</font></a></td></tr>
+
+                        <tr><td>GenomeScope</td><td>&emsp;v2.0</td><td>基因组大小评估</td><td><a href="http://qb.cshl.edu/genomescope/genomescope2.0/" target="_blank"><font color="blue">http://qb.cshl.edu/genomescope/genomescope2.0/</font></a></td></tr>
+
+                        <tr><td>Flye</td><td>&emsp;v2.9.1</td><td>基因组组装</td><td><a href="https://github.com/fenderglass/Flye" target="_blank"><font color="blue">https://github.com/fenderglass/Flye</font></a></td></tr>
+
+                        <tr><td>Unicycler</td><td>&emsp;v0.4.8</td><td>基因组组装</td><td><a href="https://github.com/rrwick/Unicycler" target="_blank"><font color="blue">https://github.com/rrwick/Unicycler</font></a></td></tr>
+
+
+                        <tr><td>NECAT</td><td>&emsp;vLinux-amd64</td><td>基因组组装</td><td><a href="https://github.com/xiaochuanle/NECAT/releases/" target="_blank"><font color="blue">https://github.com/xiaochuanle/NECAT/releases/</font></a></td></tr>
+
+
+                        <tr><td>wtdbg2</td><td>&emsp;v2.5</td><td>基因组组装</td><td><a href="https://github.com/ruanjue/wtdbg2" target="_blank"><font color="blue">https://github.com/ruanjue/wtdbg2</font></a></td></tr>
+
+                        <tr><td>circlator</td><td>&emsp;v1.5.5</td><td>基因组组装</td><td><a href="https://pypi.org/project/circlator/" target="_blank"><font color="blue">https://pypi.org/project/circlator/</font></a></td></tr>
+
+                        <tr><td>Pilon</td><td>&emsp;v1.18</td><td>拼装序列碱基校正</td><td><a href="https://github.com/broadinstitute/pilon" target="_blank"><font color="blue">https://github.com/broadinstitute/pilon</font></a></td></tr>
+
+                        <tr><td>picard</td><td>&emsp;v1.18</td><td>拼装序列碱基校正</td><td><a href="https://github.com/broadinstitute/picard/releases/latest" target="_blank"><font color="blue">https://github.com/broadinstitute/picard/releases/latest</font></a></td></tr>
+
+                        <tr><td>GeneMarkS</td><td>&emsp;v4.32</td><td>蛋白编码基因预测</td><td><a href="http://topaz.gatech.edu/GeneMark/" target="_blank"><font color="blue">http://topaz.gatech.edu/GeneMark/</font></a></td></tr>
+
+                        <tr><td>Barrnap</td><td>&emsp;v0.9</td><td>rRNA 预测</td><td><a href="http://www.vicbioinformatics.com/software.barrnap.shtml" target="_blank"><font color="blue">http://www.vicbioinformatics.com/software.barrnap.shtml</font></a></td></tr>
+                        <tr><td>tRNAscan-SE</td><td>&emsp;v1.3.1</td><td>tRNA 预测</td><td><a href="http://lowelab.ucsc.edu/tRNAscan-SE/" target="_blank"><font color="blue">http://lowelab.ucsc.edu/tRNAscan-SE/</font></a></td></tr>
+                        <tr><td>Rfam</td><td>&emsp;v14.1</td><td>ncRNA 注释数据库</td><td><a href="http://rfam.xfam.org/" target="_blank"><font color="blue">http://rfam.xfam.org/</font></a></td></tr>
+
+                        <tr><td>CRISPRCasFinder</td><td>&emsp;v4.2.20 </td><td>CRISPRs 预测</td><td><a href="https://github.com/dcouvin/crisprcasfinder" target="_blank"><font color="blue">https://github.com/dcouvin/crisprcasfinder</font></a></td></tr>
+                        
+                        <tr><td>RepeatMasker</td><td>&emsp;v4.0.7 </td><td>重复序列预测</td><td><a href="http://www.repeatmasker.org/" target="_blank"><font color="blue">http://www.repeatmasker.org/</font></a></td></tr>
+
+                        <tr><td>TRF</td><td>&emsp;v4.10.0 </td><td>重复序列预测</td><td><a href="https://tandem.bu.edu/trf/home" target="_blank"><font color="blue">https://tandem.bu.edu/trf/home</font></a></td></tr>
+
+                        
+                        <tr><td>CARD</td><td>&emsp;-</td><td>抗生素抗性数据库</td><td><a href="https://card.mcmaster.ca/" target="_blank"><font color="blue">https://card.mcmaster.ca/</font></a></td></tr>
+
+                        <tr><td> IslandViewer</td><td>&emsp;-</td><td>基因岛预测</td><td><a href="http://www.pathogenomics.sfu.ca/islandviewer/" target="_blank"><font color="blue">http://www.pathogenomics.sfu.ca/islandviewer/</font></a></td></tr>
+
+                        <tr><td>PhiSpy</td><td>&emsp;v4.2.21</td><td>原噬菌体预测</td><td><a href="https://github.com/linsalrob/PhiSpy" target="_blank"><font color="blue">https://github.com/linsalrob/PhiSpy</font></a></td></tr>
+                        <tr><td>EFFECTIVET3</td><td>&emsp;v1.0.1</td><td>T3SS预测</td><td><a href="https://effectivedb.org/method/effectivet3" target="_blank"><font color="blue">https://effectivedb.org/method/effectivet3</font></a></td></tr>
+
+                        <tr><td>CAZy</td><td>&emsp;V6</td><td>碳水化合物活性酶</td><td><a href="http://www.cazy.org/" target="_blank"><font color="blue">http://www.cazy.org/</font></a></td></tr>
+                        <tr><td>mvirdb</td><td>&emsp;v6</td><td>病原体生物攻防因子</td><td><a href=" target="_blank"><font color="blue">-</font></a></td></tr>
+
+
+                        <tr><td> signalp</td><td>&emsp;v4.1</td><td>信号肽预测</td><td><a href="http://www.cbs.dtu.dk/services/SignalP-4.1/" target="_blank"><font color="blue">http://www.cbs.dtu.dk/services/SignalP-4.1/</font></a></td></tr>
+
+                        <tr><td> TMHMM</td><td>&emsp;v2.0</td><td>跨膜螺旋预测</td><td><a href="http://www.cbs.dtu.dk/services/TMHMM/" target="_blank"><font color="blue">http://www.cbs.dtu.dk/services/TMHMM/</font></a></td></tr>
+
+
+                        <tr><td>diamond</td><td>&emsp;v2.0.11</td><td>蛋白编码基因注释</td><td><a href="http://github.com/bbuchfink/diamond" target="_blank"><font color="blue">http://github.com/bbuchfink/diamond</font></a></td></tr>
+                        <tr><td>diamond</td><td>&emsp;v0.8.36</td><td>蛋白编码基因注释</td><td><a href="http://github.com/bbuchfink/diamond" target="_blank"><font color="blue">http://github.com/bbuchfink/diamond</font></a></td></tr>
+			            <tr><td>Blast</td><td>&emsp;v2.12.0</td><td>蛋白编码基因注释</td><td><a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" target="_blank"><font color="blue">https://blast.ncbi.nlm.nih.gov/Blast.cgi</font></a></td></tr>
+
+                        <tr><td>Blast</td><td>&emsp;v2.5.0</td><td>蛋白编码基因注释</td><td><a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" target="_blank"><font color="blue">https://blast.ncbi.nlm.nih.gov/Blast.cgi</font></a></td></tr>
+
+                        <tr><td>hmmscan</td><td>&emsp;v3.2.1</td><td>蛋白编码基因注释</td><td><a href="http://hmmer.org/" target="_blank"><font color="blue">http://hmmer.org/</font></a></td></tr>
+
+                        <tr><td>NR</td><td>&emsp;v20210703</td><td>Refseq 非冗余蛋白库</td><td><a href="ftp://ftp.ncbi.nih.gov/blast/db/" target="_blank"><font color="blue">ftp://ftp.ncbi.nih.gov/blast/db/</font></a></td></tr>
+
+                        <tr><td>eggNOG（COG）</td><td>&emsp;v20171128</td><td>同源聚类基因注释数据库</td><td><a href="http://eggnogdb.embl.de/#/app/home/" target="_blank"><font color="blue">http://eggnogdb.embl.de/#/app/home/</font></a></td></tr>
+
+                        <tr><td>KEGG</td><td>&emsp;在线版</td><td>代谢途径注释数据库</td><td><a href="http://www.genome.jp/kegg/" target="_blank"><font color="blue">http://www.genome.jp/kegg/</font></a></td></tr>
+
+                        <tr><td>KAAS</td><td>&emsp;v2.1</td><td>KEGG 注释</td><td><a href="https://www.genome.jp/tools/kaas/" target="_blank"><font color="blue">https://www.genome.jp/tools/kaas/</font></a></td></tr>
+
+
+                        <tr><td>Swiss-prot</td><td>&emsp;Release_2021_03</td><td>蛋白注释数据库</td><td><a href="http://www.uniprot.org/" target="_blank"><font color="blue">http://www.uniprot.org/</font></a></td></tr>
+                        <tr><td>GO</td><td>&emsp;-</td><td>分子功能、细胞组分和生物学过程注释数据库</td><td><a href="http://www.geneontology.org/" target="_blank"><font color="blue">http://www.geneontology.org/</font></a></td></tr>
+
+                        <tr><td>BLAST2GO</td><td>&emsp;v1.0</td><td>GO 注释</td><td><a href="https://www.blast2go.com/" target="_blank"><font color="blue">https://www.blast2go.com/</font></a></td></tr>
+                        <tr><td>map2slim</td><td>&emsp;v0.14</td><td>GOSlim 注释</td><td><a href="https://metacpan.org/pod/distribution/go-perl/scripts/map2slim" target="_blank"><font color="blue">https://metacpan.org/pod/distribution/go-perl/scripts/map2slim</font></a></td></tr>
+
+						<tr><td>TCDB</td><td>&emsp;v20200629</td><td>TCDB数据库</td><td><a href="http://www.tcdb.org/" target="_blank"><font color="blue">http://www.tcdb.org/</font></a></td></tr>
+						<tr><td>Pfam</td><td>&emsp;v20211115</td><td>Pfam数据库</td><td><a href="http://pfam.xfam.org/" target="_blank"><font color="blue">http://pfam.xfam.org/</font></a></td></tr>
+						<tr><td>PHI</td><td>&emsp;v20200630</td><td>PHI数据库</td><td><a href="http://www.phi-base.org/" target="_blank"><font color="blue">http://www.phi-base.org/</font></a></td></tr>
+
+                        <tr><td>MEROPS</td><td>&emsp;-</td><td>MEROPS蛋白酶注释数据库</td><td><a href="https://www.ebi.ac.uk/merops/" target="_blank"><font color="blue">https://www.ebi.ac.uk/merops/</font></a></td></tr>
+                        <tr><td style="border-bottom:solid 1px">CGView</td><td style="border-bottom:solid 1px">&emsp;-</td><td style="border-bottom:solid 1px">基因组圈图绘制</td><td style="border-bottom:solid 1px"><a href="http://stothard.afns.ualberta.ca/cgview_server/" target="_blank"><font color="blue">http://stothard.afns.ualberta.ca/cgview_server/</font></a></td></tr>
+
+
+                        
+                    </tbody>
+                </table>
+            </div>
+            <br>
+            
+            <!-- 10.3 交付文档列表 -->
+            <h3 id="chapter10_3" class="target">10.3 交付文档列表</h3> 
+            
+            <br>
+            <div align="center" style="padding-bottom:15px">
+                <table id="table_fulu2">
+                    <thead>
+                        <tr><th width="350px">目录 / 文件</th><th>描述</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Sample name/</td><td>样品名称</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 1_RawData/</td><td>原始数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- illumina/</td><td>二代测序数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.fastq.gz</td><td>二代原始测序数据文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.summary</td><td>二代原始测序数据统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- QC/</td><td>二代数据质控</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- pacbio/</td><td>三代测序数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.bam</td><td>三代原始测序数据文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.summary</td><td>三代原始测序数据统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- reads_length.pdf</td><td>三代测序数据序列长度分布</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 2_HQData/</td><td>高质量数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- Hqdata</td><td>高质量数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.fq.gz</td><td>高质量数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.summary</td><td>高质量数据统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- Survey</td><td>基因组大小评估</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- kmer_summary.xls</td><td>基因组大小评估</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- linear_plot.png</td><td>K-mer分布曲线图</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 3_Assembly/</td><td>基因组序列拼装</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|--*.fasta</td><td>拼装得到的序列文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|--*.summary</td><td>拼装得到的序列结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|--*.xls</td><td>质粒序列比对结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|--*.nt.xls</td><td>物种鉴定统计</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 4_FunctionElements/</td><td>功能元件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 1_gene/</td><td>蛋白编码基因预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.gene.fna</td><td>预测 ORF 的核苷酸序列</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.protein.faa</td><td>预测 ORF 的蛋白序列</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.gff3</td><td>预测 ORF 的 GFF3 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.CDS.summary.xls</td><td>预测 ORF 的统计结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.genelength.png</td><td>预测 ORF 的长度分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 2_ncRNA/</td><td>非编码 RNA 预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.ncRNA.gff3</td><td>预测得到的 ncRNA 的 GFF3 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.rRNA.gff3</td><td>预测得到的 rRNA 的 GFF3 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.tRNA.gff3</td><td>预测得到的 tRNA 的 GFF3 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.ncRNA.summary</td><td>ncRNA 的预测结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.rRNA.summary</td><td>rRNA 的预测结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.tRNA.summary</td><td>tRNA 的预测结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.rRNA.fas</td><td>rRNA 的核酸序列</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 3_CRISPRs/</td><td>CRISPR 预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.CRISPRs.gff3</td><td>预测得到的 CRISPR 的 GFF3 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.CRISPRs.xls</td><td>预测得到的 CRISPR 的具体预测结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 4_Repeats/</td><td>重复序列预测结果</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- RepeatMasker</td><td>同源预测结果</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- TRF</td><td>从头预测结果</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 5_SubSystem/</td><td>亚系统分析</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 1_VFs/</td><td>致病毒力因子预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.STD</td><td>致病菌毒力因子数据库注释结果功能描述</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.summary</td><td>致病菌毒力因子数据库注释结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 2_CARD/</td><td>抗生素抗性（CARD）预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.results</td><td>CARD 数据库注释结果功能描述</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.stat.xls</td><td>CARD 数据库注释结果统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 3_prophag/</td><td>原噬菌体预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.prophage_tbl.tsv</td><td>预测的原噬菌体结果的tsv格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.prophage.tbl</td><td>预测的原噬菌体的结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.prophage.gff3</td><td>预测的原噬菌体的GFF3格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.report.txt</td><td>预测的原噬菌体的结果统计结题报告表格</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- prophage.vfs.card.png</td><td>原噬菌体上card和vfs分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 4_Islandview/</td><td>基因岛预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.xls</td><td>预测的基因岛的结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.svg</td><td>预测的基因岛圈图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- island.gene.png</td><td>基因岛上基因分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- island.vfs.card.png</td><td>基因岛上card和vfs分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 5_CAZy/</td><td>碳水化合物活性酶（CAZy）预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.cazy.parse.anno.xls</td><td>CAZy 注释的 hmm 比对结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.cazy.class.stat.xls</td><td>CAZy 注释的统计结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- CAZy.pdf</td><td>CAZy 功能分类统计图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 6_Mvirdb/</td><td>病原体生物攻防因子（MvirDB）注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.mvirdb.xls</td><td>MvirDB 注释的结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 6_SubcellularLocations/</td><td>蛋白编码基因的亚细胞定位分析</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 1_Signal/</td><td>信号肽预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- signalp.xls</td><td>预测的信号肽结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 2_Tmhmm/</td><td>跨膜螺旋预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tmhmm_final.txt</td><td>预测的跨膜螺旋结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 3_Secretory_Protein/</td><td>分泌蛋白预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- secretory_protein.xls</td><td>预测的分泌蛋白结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 4_T3SS/</td><td>T3SS效应蛋白预测</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- T3SS.txt</td><td>T3SS预测结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 5_antiSMASH/</td><td>次级代谢产物基因簇分析</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- antiSMASH.pdf</td><td>antiSMASH分析教程</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 7_Annotation/</td><td>基因注释结果</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 1_NR/</td><td>NR 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- blastnr.xls</td><td>NR 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- nr.species.png</td><td>NR 注释物种统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 2_eggNOG/</td><td>eggNOG 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.eggNOG_annotation.xls</td><td>eggNOG 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.eggNOG_summary.xls</td><td>eggNOG 功能分类统计文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|--  eggNOG.pdf</td><td>eggNOG 功能分类统计图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 3_KEGG/</td><td>KEGG 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.kegg.summary.xls</td><td>KEGG 功能代谢分类描述文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.kegg.xls</td><td>KEGG 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- KEGG.pdf</td><td>KEGG 功能代谢通路图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- map/</td><td>kegg pathway 代谢通路图所在文件夹</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 4_swissprot/</td><td>Swiss-Prot 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.SwissProt.xls</td><td>SwissProt 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 5_GO/</td><td>GO 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.go_annotation.xls</td><td>GO 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *.go_summary.xls</td><td>GO 数据库分类功能描述文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- GO.pdf</td><td>基因所对应的 GO 的二级分类统计图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 6_TCDB/</td><td>TCDB 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tcdb.xls</td><td>TCDB 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tcdb.pdf</td><td>TCDB功能一级分类图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tcdb.png</td><td>TCDB功能一级分类图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tcdb.subclass.pdf</td><td>TCDB功能二级分类图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- tcdb.subclass.png</td><td>TCDB功能二级分类图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 7_Pfam/</td><td>Pfam 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- pfam.xls</td><td>Pfam 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 8_PHI/</td><td>PHI 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- phi.xls</td><td>PHI 数据库注释结果文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- phi.pdf</td><td>病原体PHI表型突变类型分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- phi.png</td><td>病原体PHI表型突变类型分布图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- 9_MEROPS/</td><td>MEROPS 数据库注释</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *MEROPS.fa</td><td>蛋白酶MEROPS预测序列</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|&emsp;&emsp;|-- *MEROPS.xls</td><td>蛋白酶MEROPS预测结果</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 8_GenomicGraph/</td><td>基因组圈图</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- *.gbf</td><td>基因组预测生成的 genebank 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- *.tbl</td><td>基因组预测生成的 tbl 格式文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- *_cog.xml </td><td>绘制基因组圈图的 xml 文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- *_circle.svg</td><td>基因组圈图</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- 10.4 文件打开或浏览方法 -->
+            <h3 id="chapter10_4" class="target">10.4 测序数据上传NCBI教程</h3> 
+            <p class="paragraph"><a href="./src/Appendix/原始数据上传SRA教程.pdf" target="_blank" style="color:#0072BB">原始数据上传SRA教程</a></p>
+            <p class="paragraph"><a href="./src/Appendix/细菌基因组上传NCBI教程.pdf" target="_blank" style="color:#0072BB">细菌基因组上传NCBI教程</a></p>
+
+
+            <br>
+
+            <h3 id="chapter10_5" class="target">10.5 材料方法描述</h3> 
+            <p class="paragraph"><a href="./src/Appendix/细菌完成图建库测序英文版本-Nanopore.pdf" target="_blank" style="color:#0072BB">细菌完成图建库测序英文版本-Nanopore</a></p>
+            <p class="paragraph"><a href="./src/Appendix/细菌完成图建库测序英文版本-Pacbio.pdf" target="_blank" style="color:#0072BB">细菌完成图建库测序英文版本-Pacbio</a></p>
+            <p class="paragraph"><a href="./src/Appendix/细菌完成图材料方法描述.pdf" target="_blank" style="color:#0072BB">细菌完成图材料方法描述</a></p>
+
+            <br>
+
+
+            <h3 id="chapter10_6" class="target">10.6 结题报告解读文件</h3> 
+            <p class="paragraph"><a href="./src/Appendix/细菌完成图结题报告文件解读.pdf" target="_blank" style="color:#0072BB">细菌完成图结题报告文件解读</a></p>
+            <p class="paragraph"><a href="./src/Appendix/结题报告解读视频链接.pdf" target="_blank" style="color:#0072BB">结题报告解读视频链接</a></p>
+            <br>
+        </div>
+
+    </div>
+</div>
+
+<script type="text/javascript">
+$(document).ready(function($){
+	$('#table_sample').tableScroll({
+		width:800,
+		height:100
+	});
+    $('#table_rawdata_summary').tableScroll({
+		width:800,
+		height:100
+	});
+    $('#table_cleandata_summary').tableScroll({
+		width:800,
+		height:100
+	});
+    $('#table_pacbio_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_genome_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_plasmids_summary').tableScroll({
+        width:950,
+        height:300
+        });
+    $('#table_gene_summary').tableScroll({
+		width:800,
+		height:600
+	});
+    $('#table_ncRNA_summary').tableScroll({
+		width:800,
+		height:500
+	});
+    $('#table_CRISPRs_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_repeatsmask').tableScroll({
+		width:950,
+		height:300
+	});
+    $('#table_repeatstrf').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_prophage_summary').tableScroll({
+        width:950,
+        height:300
+        });
+    $('#table_VFDB_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_CARD_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_CAZy_summary').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_signalp').tableScroll({
+		width:800,
+		height:600
+	});
+    $('#table_secretory_protein').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_gene_annoation').tableScroll({
+		width:800,
+		height:300
+	});
+    $('#table_eggNOG').tableScroll({
+		width:800,
+		height:600
+	});
+    $('#table_t3ss').tableScroll({
+		width:950,
+		height:600
+	});
+    $('#table_mvirdb').tableScroll({
+		width:950,
+		height:600
+	});
+    $('#table_antismash').tableScroll({
+		width:1000,
+		height:600
+	});
+    $('#table_nt_summary').tableScroll({
+		width:950,
+		height:600
+	});
+    $('#table_survey').tableScroll({
+		width:600,
+		height:600
+	});
+    $('#table_fulu1').tableScroll({
+		width:1000,
+		height:400
+	});
+    $('#table_fulu2').tableScroll({
+		width:800,
+		height:400
+	});
+    
+	var a = $("h3");
+	for(let i = 0; i < a.length; i++) {
+		$(a[i]).addClass("target");
+	}
+	var b = $("h4");
+	for(let i = 0; i < b.length; i++) {
+		$(b[i]).addClass("target");
+	}
+	var c = $("h2");
+	for(let i = 0; i < c.length; i++) {
+		$(c[i]).addClass("target");
+	}
+});
+
+window.onload = function(){
+	var obj = document.getElementById("imgSelect");
+	if(window.event) obj.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj.dispatchEvent(e);
+	}
+	var obj2 = document.getElementById("imgSelect2");
+	if(window.event) obj2.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj2.dispatchEvent(e);
+	}
+	var obj3 = document.getElementById("imgSelect3");
+	if(window.event) obj3.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj3.dispatchEvent(e);
+	}
+	var obj4 = document.getElementById("imgSelect4");
+	if(window.event) obj4.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj4.dispatchEvent(e);
+	}
+	var obj5 = document.getElementById("imgSelect5");
+	if(window.event) obj5.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj5.dispatchEvent(e);
+	}
+}
+
+function js_open(name)
+{
+	window.open(name);
+}
+
+</script>
+
+</body>
+</html>

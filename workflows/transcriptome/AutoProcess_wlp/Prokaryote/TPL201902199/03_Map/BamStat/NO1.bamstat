@@ -1,0 +1,22 @@
+
+#==================================================
+#All numbers are READ count
+#==================================================
+
+Total records:                          31345510
+
+QC failed:                              0
+Optical/PCR duplicate:                  0
+Non primary hits                        0
+Unmapped reads:                         1400962
+mapq < mapq_cut (non-unique):           1565003
+
+mapq >= mapq_cut (unique):              28379545
+Read-1:                                 14219574
+Read-2:                                 14159971
+Reads map to '+':                       14195382
+Reads map to '-':                       14184163
+Non-splice reads:                       28379545
+Splice reads:                           0
+Reads mapped in proper pairs:           28000230
+Proper-paired reads map to different chrom:0

@@ -1,0 +1,3 @@
+WGBS_methyl_all_level.R   #对所有胞嘧啶位点进行统计分析
+BS_methyl_happen_level.R  #只针对发生甲基化的位点进行分析
+genomic_region_methyl_bin3.pl #对不同region计算甲基化水平，genomic_region_methyl_bin3.pl -CX F1_CK_1.cx.txt -bed ../../05_DMR_Analysis/DMR_result/DMR_region.bed -bin 1 -o  F1_CK_1.txt #还是建议F1_CK_1.cx.txt 去一下重再进行分析，可能一些区域是重合的,计算总的甲基化水平可能会有一点点误差，针对每一个区域没什么影响

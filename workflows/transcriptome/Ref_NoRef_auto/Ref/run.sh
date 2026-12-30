@@ -1,0 +1,1 @@
+python3 ~/work/R_D_test/NoRef_test/NoRef_auto/project_info_process2.py -j ~/work/R_D_test/NoRef_test/TPA2021122256_2/TPA2021122256.json -x ~/work/R_D_test/NoRef_test/TPA2021122256_2/TPA2021122256.xlsx  -o ~/work/R_D_test/NoRef_test/TPA2021122256_2

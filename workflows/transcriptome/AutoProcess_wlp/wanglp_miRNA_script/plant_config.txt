@@ -1,0 +1,33 @@
+Data=/Business/psn_company/t10/work/Tnj202008055/TPL202106104/data
+contrast=/Business/psn_company/t10/work/Tnj202008055/TPL202106104/contrast.txt
+ProgramDirectory=/Business/psn_company/t10/work/Tnj202008055/TPL202106104
+
+ProgramID=Tnj202008055
+Adaptor=AGATCGGAA
+#Adaptor=TGGAATTC
+
+#Plant for psRob_tar, Animal for miranda, when predict smRNA target acoss long RNA
+Kind=Plant
+
+# reference miRNA base 
+#Mature=/home/R05/Database/miRBase22/Viridiplantae/Viridiplantae_mature.fa
+Mature=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/miRBase22/Viridiplantae/Viridiplantae_mature.fa
+#Mature=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/miRBase22/Metazoa/Metazoa_mature.fa
+# miRNA family info.
+#Family=/home/R05/Database/miRBase22/Viridiplantae/Viridiplantae_mature_unique_family
+Family=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/miRBase22/Viridiplantae/Viridiplantae_mature_unique_family
+#Family=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/miRBase22/Metazoa/Metazoa_mature_unique_family
+
+# 参考基因组序列，若无则给none
+#NoSpaceGenome=
+NoSpaceGenome=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Fagopyrum_tataricum_mbkbase/DNA/FtChromosomeV2.fasta
+
+#UTR或gene用于靶基因预测，优先给UTR，若没有3‘UTR,则给gene序列,对于植物直接给gene（cDNA序列）即可
+#UTR=/Business/psn_company/Work/Transcriptome/T10/Tnj202008070/TPL202009344/Anser_brachyrhynchus/DNA/UTR3.fa
+gene=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Fagopyrum_tataricum_mbkbase/GTF/FtChromosomeV2.IGDBv2.Coreset.gene.fasta
+#gene=none
+gene_mRNA=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Fagopyrum_tataricum_mbkbase/GTF/gene_mRNA
+#Annotation=/Business/psn_company/Work/Transcriptome/T10/Tnj202008070/TPL202009344/Annotation.result.xls
+#gene_mRNA=/Business/psn_company/Work/Transcriptome/T10/Tnj202008070/TPL202009344/Anser_brachyrhynchus/GTF/gene_mRNA
+Annotation=/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Fagopyrum_tataricum_mbkbase/Annotation/Annotation.xls
+Short=fta

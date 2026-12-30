@@ -1,0 +1,8 @@
+Gene_Read_No.	26968370
+Exon_Read_No.	26333952
+Inter_Read_No.	2976178
+mRNA_Read_No.	26333952
+rRNA_Read_No.	99770
+tRNA_Read_No.	6529
+sRNA_Read_No.	0
+ncRNA_Read_No.	0

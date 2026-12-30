@@ -1,0 +1,8 @@
+## event_id：事件编号
+## event_type：事件类型，ES为跳过外显子，IR为内含子保留，Alt5 为外显子5‘端可变，Alt3 为外显子3’端可变
+## retained_isoform_id：保留了事件区域的 isoform 的 ID
+## retained_start：retained_isoform 上发生可变剪切事件的区域第一个碱基的位点，位点以0为开始（即序列第一个碱基位点为0）
+## retained_end：retained_isoform 上发生可变剪切事件的区域最后一个碱基的位点
+## spliced_isoform_id：剪切掉事件区域的 isoform 的 ID
+## site_before_spliced： spliced_isoform 上被剪切掉的区域的前一个碱基的位点
+## site_after_spliced：spliced_isoform 上被剪切掉的区域的后一个碱基的位点

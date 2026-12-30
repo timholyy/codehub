@@ -1,0 +1,7 @@
+Category	
+Mapped to Genome	
+Mapped Confidently to Genome	
+Mapped Confidently to Intergenic Regions	
+Mapped Confidently to Intronic Regions	
+Mapped Confidently to Exonic Regions	
+Mapped Confidently to Transcriptome	

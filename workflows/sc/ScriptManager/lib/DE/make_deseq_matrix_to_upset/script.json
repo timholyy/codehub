@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "change DESeq result to the format that upset plot accepts.", 
+        "name": "make_deseq_matrix_to_upset", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

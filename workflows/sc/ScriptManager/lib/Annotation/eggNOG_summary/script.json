@@ -1,0 +1,25 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {
+            "Annotation-eggNOGClassBarplot": "*"
+        }, 
+        "description": "eggNOG annotation summary and plot.", 
+        "name": "eggNOG_summary", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

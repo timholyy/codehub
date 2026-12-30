@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Small RNA只建库测序结题报告</title>
+    <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="static/css/report.css">
+    <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="static/js/tables.js" type="text/javascript"></script>
+    <script src="static/js/base.js" type="text/javascript"></script>
+</head>
+
+<body data-spy="scroll" data-target=".scrollspy">
+    <div id="sidebar" class="fixed-column bg-blue d-print-none">
+        <ul class="nav justify-content-center">
+            <li class="mb-3"><a class="active" data-toggle="pill" href="#partS0_tab_pane">项目概况</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partS2_chr1_tab_pane">基本分析</a></li></ul>
+    </div>
+        
+    <div id="frontpage" class="d-none d-print-block">
+        <img src="static/icon/page_bg.jpg">
+        <div id="pageTitle">
+            <p id="project_name"></p>
+            <p id="client"></p>
+            <p id="date"></p>
+        </div>
+    </div>
+
+    <div id="print-catalog" class="d-none d-print-block">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h1 class="text-center"><b>目录</b></h1>
+        <ul>
+                <li><a href="#partS0_tab_pane">项目概况</a></li>
+                <ul>
+                        <li><a href="#partS1_ch1">1&nbsp;项目概况</a></li>
+                        <li><a href="#partS1_chr2">1&nbsp;实验流程</a></li>
+                </ul>
+                <li><a href="#partS2_chr1_tab_pane">基本分析</a></li>
+                <ul>
+                        <li><a href="#partS2_chr1">2&nbsp;数据整理</a></li>
+                        <ul>
+                                <li><a href="#partS2_chr1_1">2.1&nbsp;数据过滤</a></li>
+                                <li><a href="#partS1_chr2_2">2.2&nbsp;序列长度统计</a></li>
+                        </ul>
+                </ul>
+        </ul>
+</div>
+
+        <div id="report_title" class="d-print-none">
+            <h1>Small RNA只建库测序结题报告</h1>
+            <a href="Small RNA只建库测序结题报告.pdf">pdf 报告</a>
+        </div>
+
+
+        <div id="floatbar" class="d-print-none">
+                <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-earphone"></span><p>联系方式</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p><a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">售后满意度<br>反馈</a></p></div>
+                <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div>
+        </div>
+
+        <div class="float_tips" class="d-print-none">
+                <p><b>联系电话：</b><br>021-64502808</p>
+                <p><b>邮箱：</b><br>market@personalbio.cn</p>
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+
+        <div class="tab-content">
+            <div id="partS0_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partS1_ch1">1&nbsp;项目概况</a>
+                            <a class="nav-link " href="#partS1_chr2">2&nbsp;实验流程</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">项目概况</h1>
+                        </div>
+                        <div id="partS1_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;项目概况</h2>
+                                
+                                        
+                                        
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><table class="nohead_table three-line-table table-sm" id="miRNA_project_info"></table></div></div>
+
+                                        
+                                        </div>
+                        <div id="partS1_chr2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;实验流程</h2>
+                                
+                                        
+                                        
+<p class="paragraph">派森诺生物从样本提取到上机测序，有严格的样本提取、检测、质控流程，通过各环节对样本质量控制，确保数据的真实可信。操作流程如下：</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/miRNA_experiment_flow.png"></div></div></div>
+
+                                        
+                                        </div>
+                </div>                
+            </div>
+            <div id="partS2_chr1_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partS2_chr1">1&nbsp;数据整理</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS2_chr1_1">1.1&nbsp;数据过滤</a>
+                                    <a class="nav-link" href="#partS1_chr2_2">1.2&nbsp;序列长度统计</a>
+                            </nav>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">基本分析</h1>
+                        </div>
+                        <div id="partS2_chr1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;数据整理</h2>
+                                
+                            <div id="partS2_chr1_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;数据过滤</h3>
+<p class="paragraph"></p>
+<p class="paragraph">本项目采用  Single-End 模式测序，下机后的原始数据以 <a data-toggle="tooltip" href="#" title="FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值，以四行为一个单位展示一条read的信息。第一行为序列名称，以@开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。
+查看详细信息请点击该词跳转至附录-常用术语-FASTQ格式。" data-template-id="Appendix_template_4" data-macro-id="8">FASTQ</a> 格式保存，然后采用公司自主开发的脚本进行接头去除，根据序列质量进行质量剪切，以 5 个碱基长度为窗口对原始序列进行搜索，当窗口中碱基的平均测序质量低于20时，将从窗口最前端开始的部分截断并舍弃。过滤序列用于后续分析。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-6 col-6 offset-xl-2 offset-lg-3 offset-3"><b class="tablename col-12">表1 样品序列统计表</b><table class="onehead_table three-line-table table-sm" id="read_count_summary"></table><p class="tablenote col-12">注：Sample：样品编号；<br>Flag：在对每个样本进行去重时对序列统一命名的标签；<br>Raw Reads：原始数据的序列数量；<br>Clean Reads（≥18 nt）：过滤后的序列数量（核苷酸长度 ≥ 18 nt）。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS2_chr1_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS2_chr1_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >数据过滤统计表：<a target='_blank' href='./result/Cleandata'>./result/Cleandata/Reads_count.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS1_chr2_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;序列长度统计</h3>
+<p class="paragraph">对序列长度在 18 nt -36nt 的 Clean Reads（Total Reads）数进行统计。并对单样品内完全相同的序列进行去重处理并统计序列丰度，这些序列称为 Unique Reads，用于后续分析。统计去重前后的序列长度分布，如下图所示，左下角为不同长度的 Total Reads 分布情况，右上角为不同长度的 Unique Reads 分布情况。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS1_chr2_2_img0_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS1_chr2_2_img0_0_samples" src="./images/Cleandata/samples_length_distribution.png" replace="samples"></div></div></div><b class="imgname col-12">图1 序列长度分布图</b><p class="imgnote col-12">注：横轴为不同的序列长度，纵轴为对应长度的序列丰度（*10000）。大图为去重前不同长度的 Total Reads 分布情况，右上角小图为去重后不同长度的 Unique Reads 分布情况。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS1_chr2_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS1_chr2_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples序列长度统计图（png格式）：<a target='_blank' href='./images/Cleandata'>./images/Cleandata/samples_length_distribution.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                </div>                
+            </div> 
+        </div>           
+</body>
+</html>

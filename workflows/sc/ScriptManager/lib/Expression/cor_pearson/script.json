@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "use pheatmap to calculate Pearson correlation coefficient between samples and plot.", 
+        "name": "cor_pearson", 
+        "package": {
+            "r": [
+                "pheatmap"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS", 
+            "plot"
+        ], 
+        "updateDescription": "also print the calculated correlation to txt", 
+        "version": "v1.1.0"
+    }
+}

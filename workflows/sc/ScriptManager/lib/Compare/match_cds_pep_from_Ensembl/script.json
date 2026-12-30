@@ -1,0 +1,20 @@
+{
+    "main": {
+        "category": "Compare", 
+        "dependency": {}, 
+        "description": "create cds.fa and pep.fa with matched id.", 
+        "name": "match_cds_pep_from_Ensembl", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

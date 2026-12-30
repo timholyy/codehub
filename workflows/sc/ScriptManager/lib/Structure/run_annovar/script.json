@@ -1,0 +1,41 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "use annovar to annotate snp and indel in vcf, and plot", 
+        "name": "run_annovar", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"convert2annovar.pl":"convert2annovar.pl",
+		"annotate_variation.pl":"annotate_variation.pl"
+	    }, 
+            "240": {
+		"convert2annovar.pl":"convert2annovar.pl",
+                "annotate_variation.pl":"annotate_variation.pl"
+	    }, 
+            "yz1": {
+		"convert2annovar.pl":"convert2annovar.pl",
+                "annotate_variation.pl":"annotate_variation.pl"
+	    }, 
+            "yz2": {
+		"convert2annovar.pl":"/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/software/annovar/convert2annovar.pl",
+                "annotate_variation.pl":"/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/software/annovar/annotate_variation.pl"
+	    },
+            "yz3": {
+		"convert2annovar.pl":"/Business/psn_company/t01/public/software/annovar/convert2annovar.pl",
+                "annotate_variation.pl":"/Business/psn_company/t01/public/software/annovar/annotate_variation.pl"
+	    }
+        }, 
+        "provider": "lixl", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "mRNA", 
+            "NGS",
+            "TGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+	    "PerlPackage-gtf_parser":"*"
+	}, 
+        "description": "find cis target gene of lncRNA.", 
+        "name": "findCisTarget", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["lncRNA", "NGS"], 
+        "updateDescription": "find all target genes in 10kb of lncRNA's upstream and downstream.", 
+        "version": "v2.0.0"
+    }
+}

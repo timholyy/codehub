@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "heatmap and trend plot with DE genes from DESeq result.", 
+        "name": "heatmap", 
+        "package": {
+            "r": [
+                "pheatmap"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "CircRNA",
+            "NGS",
+            "plot"
+	], 
+        "updateDescription": "add a outfile prefix_cluster.txt containing all genes of all clustes.", 
+        "version": "v2.1.0"
+    }
+}

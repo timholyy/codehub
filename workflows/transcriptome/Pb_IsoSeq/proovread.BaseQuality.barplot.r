@@ -1,0 +1,6 @@
+library("ggplot2")
+df=read.table("proovread.baseQuality.txt",header=T,stringsAsFactors = F,quote="",sep="\t")
+colnames(df)=c("quality","number")
+p=ggplot(df,aes(quality,number))
+p+geom_col()+xlab("Quality")+ylab("Number of bases")+theme_light()
+ggsave("proovread.baseQuality.pdf")

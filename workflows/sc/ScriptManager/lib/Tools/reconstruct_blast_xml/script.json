@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "reconstruct blast xml and print sequences without blast result", 
+        "name": "reconstruct_blast_xml", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

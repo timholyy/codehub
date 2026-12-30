@@ -1,0 +1,12 @@
+NR,plant,/opt/Databases/NCBI/Splited_nr/Viridiplantae/Vir
+NR,animal,/opt/Databases/NCBI/Splited_nr/Metazoe/Met
+NR,fungi,/opt/Databases/NCBI/Splited_nr/Fungi/Fgi
+eggNOG,plant,/home/gaoxp/Shengli/Database/eggNOG_split/Viridiplantae/vir.fa
+eggNOG,animal,/home/gaoxp/Shengli/Database/eggNOG_split/Animal/animal.fa
+eggNOG,fungi,/home/gaoxp/Shengli/Database/eggNOG_split/Fugi/fugi.fa
+eggNOG,member,/home/gaoxp/GaoXP/Database/eggNOG/all.members.txt
+eggNOG,funccat,/home/gaoxp/GaoXP/Database/eggNOG/all.funccat.txt
+swissprot,all,/opt/Databases/swissprot/uniprot_sprot.fasta
+b2g,pro,/home/gaoxp/Shengli/bin/b2g/b2g4pipe/
+trinity,pro,/opt/bin/trinityrnaseq_r20140717/Trinity
+parafly,pro,/opt/bin/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly

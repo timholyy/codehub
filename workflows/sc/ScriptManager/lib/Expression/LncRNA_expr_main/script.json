@@ -1,0 +1,41 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {
+            "Expression-PCA": "*", 
+            "Expression-boxplot": "*", 
+            "Expression-cor_pearson": "*", 
+            "Expression-density": "*", 
+            "Expression-lncRNA_length": "*", 
+            "Expression-lncRNA_stat_expr": "*", 
+            "PerlPackage-Command_or_log": "*", 
+            "PerlPackage-optparse": "*", 
+            "Tools-write_excel": "*"
+        }, 
+        "description": "gathering lncRNA-expression-related commands.", 
+        "name": "LncRNA_expr_main", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "stringtie": "stringtie"
+            }, 
+            "240": {
+                "stringtie": "stringtie"
+            }, 
+            "yz1": {
+                "stringtie": "stringtie"
+            }, 
+            "yz2": {
+                "stringtie": "stringtie"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

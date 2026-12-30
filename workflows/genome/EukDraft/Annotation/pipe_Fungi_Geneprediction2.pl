@@ -1,0 +1,221 @@
+#!/usr/bin/perl -w
+#use strict;
+use Getopt::Long;
+
+
+my ($asm,$project,$sample,%hash)= &parse_Params();
+my $script_dir="/PERSONALBIO/Work/Genome/G08/Script/Fungi/";
+open(OUT,">log_predict_${project}");
+print OUT "\n>>>>>>>>>>>New Record\n";
+
+
+`mkdir -p PBS_log`;
+
+#dir
+my $pwd=$ENV{'PWD'};
+my $dir_Func="5_FunctionalElements";
+my $dir_busco="$pwd/$dir_Func/1_BUSCO/";
+my $dir_RNA="$pwd/$dir_Func/2_RNA/";
+my $dir_repeat="$pwd/$dir_Func/3_RepeatSequence/";
+my $dir_augustus="$pwd/$dir_Func/4_Augustus/";
+my $dir_exonerate="$pwd/$dir_Func/5_Exonerate/";
+my $dir_snap="$pwd/$dir_Func/6_SNAP/";
+my $dir_glimmer="$pwd/$dir_Func/7_Glimmer/";
+my $dir_genemark="$pwd/$dir_Func/8_GeneMark/";
+my $dir_pasa="$pwd/$dir_Func/9_PASA/";
+my $dir_evm="$pwd/$dir_Func/10_evm/";
+my $dir_final="$pwd/$dir_Func/10_Final_result/";
+
+
+
+
+#2_RNA
+if ($hash{"2_RNA"} eq "T") {
+	`mkdir -p $dir_RNA`;
+	my $cmd_RNA="echo \"cd  $dir_RNA\;python /PERSONALBIO/Work/Genome/G08/Script/Fungi/all_ncRNA_running_euk.py $asm ${sample} && touch RNA.Done\" |qsub -N  RNA-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=6 -q Batch1";
+	system("$cmd_RNA");
+	&LOG(OUT,$cmd_RNA);
+}
+
+#3_RepeatSequence
+if ($hash{"3_RepeatSequence"} eq "T") {
+	`mkdir -p $dir_repeat`;
+	my $cmd_repeat="echo \"cd  $dir_repeat\;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/repeat_Mask.sh $asm && touch RepeatSequence.Done\" |qsub -N  RepeatSequence-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch1";
+	system("$cmd_repeat");
+	&LOG(OUT,$cmd_repeat);
+}
+
+#5_Exonerate
+if ($hash{"5_Exonerate"} eq "T") {
+	`mkdir -p $dir_exonerate`;
+	`mkdir -p $dir_exonerate/ref/`;
+	my $all_ref=$hash{"exonerate_ref"};
+	my $cmd_exonerate="echo \"cd  $dir_exonerate\;cp $all_ref $dir_exonerate/ref/all.faa \;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/Exonerate.sh ${asm} ${project} ${sample} && touch Exonerate.Done\" |qsub -N  Exonerate-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=10 -q Batch1";
+	system("$cmd_exonerate");
+	&LOG(OUT,$cmd_exonerate);
+
+
+}
+#8_GeneMark
+if ($hash{"8_GeneMark"} eq "T") {
+	`mkdir -p $dir_genemark`;
+	my $cmd_genemark="echo \"cd  $dir_genemark\;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/Genemark.sh $asm && touch GeneMark.Done\" |qsub -N  GeneMark-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch1";
+	system("$cmd_genemark");
+	&LOG(OUT,$cmd_genemark);
+}
+
+
+
+#1_BUSCO
+
+if ($hash{"1_BUSCO"} eq "T") {
+	`mkdir -p $dir_busco`;
+	my $buscodb=$hash{'buscoDB'};
+	my $cmd_busco="echo \"cd  $dir_busco\;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/Busco_V3.0.sh $asm $buscodb $sample geno && touch Busco.Done\" |qsub -N  Busco-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch2";
+	system("$cmd_busco");
+	&LOG(OUT,$cmd_busco);
+
+	#wait busco
+	&wait("$dir_busco/Busco.Done",30);
+}
+
+
+#4_Augustus (after busco)
+if ($hash{"4_Augustus"} eq "T" && -e "$dir_busco/Busco.Done" ) {
+	`mkdir -p $dir_augustus`;
+	my $cmd_augustus="echo \"cd  $dir_augustus\;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/Augustus.sh $sample $asm && touch Augustus.Done\" |qsub -N  Augustus-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch2";
+	system("$cmd_augustus");
+	&LOG(OUT,$cmd_augustus);
+
+	#wait Augustus
+	&wait("$dir_augustus/Augustus.Done",30);
+}
+
+
+#6_SNAP (after Augustus)
+if ($hash{"6_SNAP"} eq "T" && -e "$dir_augustus/Augustus.Done" && -e "$dir_augustus/Augustus_Train_times_4/gene_predicition_R4.gff3" ) {
+	`mkdir -p $dir_snap`;
+	my $cmd_snap="echo \"cd  $dir_snap\;sh /PERSONALBIO/Work/Genome/G08/Script/Fungi/SNAP.sh $asm $sample $dir_augustus && touch Snap.Done\" |qsub -N  Snap-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch2";
+	system("$cmd_snap");
+	&LOG(OUT,$cmd_snap);
+	&wait("$dir_snap/Snap.Done",60);
+}
+
+#7_Glimmer (after Augustus && Snap)
+if ($hash{"7_Glimmer"} eq "T" && -e "$dir_augustus/Augustus.Done" && -e "$dir_augustus/Augustus_Train_times_4/gene_predicition_R4.gff3" ) {
+	`mkdir -p $dir_glimmer`;
+	my $cmd_glimmer="echo \"cd  $dir_glimmer\;perl /PERSONALBIO/Work/Genome/G08/Script/Fungi/GlimmerHMM_Train_Prediction.pl $asm $dir_augustus/gene.list $dir_augustus/Augustus_Train_times_4/gene_predicition_R4.gff3 Glimmer_${sample}.gff3 \;perl /PERSONALBIO/Work/Mg/Mg02/software/EVidenceModeler-1.1.1/EvmUtils/misc/glimmerHMM_to_GFF3.pl Glimmer_${sample}.gff3>glimmerHMM.evm.gff3 && touch Glimmer.Done\" |qsub -N  Glimmer-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch2";
+	system("$cmd_glimmer");
+	&LOG(OUT,$cmd_glimmer);
+}
+
+#10_evm (after all)
+if($hash{"10_evm"} eq "T"){
+	&wait("$dir_augustus/Augustus.Done",30);
+	&wait("$dir_genemark/GeneMark.Done",30);	
+	&wait("$dir_snap/Snap.Done",30);
+	&wait("$dir_glimmer/Glimmer.Done",30);
+	&wait("$dir_exonerate/Exonerate.Done",30);
+
+	`mkdir -p $dir_evm`;
+	open(WEIGHT,">$dir_evm/weight.txt");
+	#需要改进，暂时这样 
+	print WEIGHT "ABINITIO_PREDICTION\tAugustus\t$hash{'Augustus'}\n";
+	print WEIGHT "ABINITIO_PREDICTION\tGeneMark.hmm\t$hash{'GeneMark.hmm'}\n";
+	print WEIGHT "ABINITIO_PREDICTION\tGlimmerHMM\t$hash{'GlimmerHMM'}\n";
+	print WEIGHT "ABINITIO_PREDICTION\tSnap\t$hash{'snap'}\n";
+	print WEIGHT "PROTEIN\texonerate\t$hash{'exonerate'}\n";
+	#script_gen 需要改进
+	my $cmd_evm="echo \"cd  $dir_evm\;perl $script_dir/EVM_process_bashscript_gene.pl ${sample} ${asm}\;/PERSONALBIO/Work/Genome/G08/software/bin/ParaFly -c  ${sample}_command.list -CPU 10\;python $script_dir/EVM_to_protein_raw.py ${sample} ${asm} && touch EVM.Done\" |qsub -N  EVM-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=8 -q Batch1";
+	system("$cmd_evm");
+	&LOG(OUT,$cmd_evm);
+	&wait("$dir_evm/EVM.Done",60);
+}
+
+#Annotation
+
+if($hash{"anno"} eq "T" && -e "$dir_final/${sample}.protein_final.faa" ){
+	my $protein_file="$dir_final/${sample}.protein_final.faa";
+	my $cmd_anno="echo \"perl $script_dir/Fungi_Annotation.pl -i $protein_file -p  ${project}   -s ${sample}\" |qsub -N  Anno-${sample}-${project} -e \$(pwd)/PBS_log -o \$(pwd)/PBS_log -d \$(pwd) -l nodes=1:ppn=1 -q Batch3";
+	system("$cmd_anno");
+	&LOG(OUT,$cmd_anno);
+}
+
+close(OUT);
+###########################SUB####################################
+sub parse_Params {
+	my($config,$asm,$project,%hash,%switch,$sample);
+	GetOptions(
+		"c=s"=>\$config,
+		"a=s"=>\$asm,
+		#"b=s"=>\$buscoDB,
+		#"e=s"=>\$refprotein,
+		"i=s"=>\$project,
+		"s=s"=>\$sample,
+		);
+	my $usage=<<"USAGE";
+Usage:
+	perl pipe_Fungi_geneprediction.pl -c config.txt -a asm.fasta  -i Mg202101011 -s Sample 
+	-c    <file>    	 config 
+	-a    <file>         Assembly  [fasta format]
+	-i    <string>       projectID
+	-s    <string>       Sample name
+
+USAGE
+	unless ( $config && -f $config && $asm && -e $asm && $project && $sample){
+	print $usage;
+	exit;
+	}
+	open(CONFIG,$config);
+	while(<CONFIG>){
+		chomp;
+		if(/^$/ or /^#/){next;}
+		$_=~s/[\s\t]//g;
+		my ($key,$value)=$_=~/(\S+)=(\S+)/;
+		if($key eq "exonerate_ref" || $key eq "buscoDB" ){
+			$value=get_realpath($value);		
+		}
+		$hash{$key}=$value;		
+	}
+	$asm=get_realpath($asm);
+	if( (! -e $hash{"exonerate_ref"} ) && $hash{"5_Exonerate"} eq "T"){
+		print "exonerate_ref in config file deos not exists! please check.";
+		exit;
+	}
+	if(! -e $hash{"buscoDB"}){
+		print "buscoDB in config file deos not exists! please check.";
+		exit;
+	}
+	return($asm,$project,$sample,%hash);
+}
+
+
+
+sub get_realpath {
+	my $realpath=`realpath $_[0]`;
+	chomp($realpath);
+	return $realpath;
+}
+
+sub LOG {
+	my $OUT=$_[0];
+	my $info=$_[1];
+	my $nowtime=&GetTime();
+	print $OUT "[$nowtime]\t$info\n";
+}
+
+
+sub GetTime {
+	my ($sec, $min, $hour, $day, $mon, $year, $wday, $yday, $isdst)=localtime(time());
+	return sprintf("%4d-%02d-%02d:%02d:%02d:%02d", $year+1900, $mon+1, $day, $hour, $min, $sec);
+}
+
+sub wait {
+	my $file=$_[0];
+	my $time=$_[1];
+	$time||=60;
+	$file=get_realpath($file);
+	while( ! -e $file){
+		sleep ($time);
+	}
+}

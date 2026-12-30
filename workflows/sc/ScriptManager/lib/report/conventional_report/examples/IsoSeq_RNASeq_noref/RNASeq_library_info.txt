@@ -1,0 +1,7 @@
+Sample	Lib. Name	Lib. Insert Size	Sequencing Platform	Sequencing Mode
+jeh-1	R7g2736	380bp	Illumina HiSeq	Paired-end,2×150bp
+jeh-2	R7g2737	380bp	Illumina HiSeq	Paired-end,2×150bp
+jeh-3	R7g2738	380bp	Illumina HiSeq	Paired-end,2×150bp
+jeq-1	R7g2733	380bp	Illumina HiSeq	Paired-end,2×150bp
+jeq-2	R7g2734	380bp	Illumina HiSeq	Paired-end,2×150bp
+jeq-3	R7g2735	380bp	Illumina HiSeq	Paired-end,2×150bp

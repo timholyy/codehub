@@ -1,0 +1,1 @@
+perl -0x3E -ne 'chomp $_;@a=split "\n",$_;shift @a;print ">",$_ if length(join("",@a))>300' $1 

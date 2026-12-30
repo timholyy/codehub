@@ -1,0 +1,31 @@
+---
+title: "My Code Library"
+author: "ZGX"
+output:
+  html_document:
+    toc: false
+    toc_float:
+      collapsed: false
+      smooth_scroll: false
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+********
+
+## 基础统计
+#### Root Path is:
+```{r echo=FALSE}
+root
+```
+
+********
+
+```{r echo=FALSE}
+# load(file="/tmp/res_kable.RData")
+res_kable_styling
+```
+
+********

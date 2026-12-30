@@ -1,0 +1,28 @@
+{
+    "201": {
+        "active": 0, 
+        "owner": "T01", 
+        "password": "123456"
+    }, 
+    "240": {
+        "active": 0, 
+        "owner": "R01", 
+        "password": "123456"
+    }, 
+    "yz1": {
+        "active": 0, 
+        "owner": "shenl", 
+        "password": "123456"
+    }, 
+    "yz2": {
+        "active": 0, 
+        "owner": "T01", 
+        "password": "123456"
+    },
+    "yz3": {
+        "active": 1,
+        "owner": "t01",
+        "password": "123456"
+    }
+
+}

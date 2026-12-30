@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "use misa and primer3 to do SSR analysis.", 
+        "name": "SSR", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

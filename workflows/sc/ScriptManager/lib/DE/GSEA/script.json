@@ -1,0 +1,21 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {
+	}, 
+        "description": "calculate differential expression genes for case and control.", 
+        "name": "GSEA", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {},
+            "240": {},
+            "yz1": {},
+            "yz2": {}
+        }, 
+        "provider": "shenlk", 
+        "scriptType": "pythonScript", 
+        "tag": ["mRNA", "NGS"],
+	"updateDescription":"add writing up-regulated and down-regulated genes into different files.", 
+        "version": "v1.1.0"
+    }
+}

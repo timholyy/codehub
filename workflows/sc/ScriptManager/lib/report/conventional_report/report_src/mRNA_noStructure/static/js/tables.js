@@ -1,0 +1,120 @@
+var tables = function(){ /*
+[pdf]
+项目名称:
+委托单位:
+制定日期:
+
+[project_info]
+项目编号	T202105024
+开题单号	TPL202105637
+项目类型	有参考基因组转录组测序
+物种名	小鼠(<i>Mus musculus</i>)
+样本形式	原样
+样本数目	6
+测序平台	Illumina
+数据量	10G
+分析项目	标准生物信息分析
+分析者工号	PN120191393
+完成日期	2021年6月20日
+技术支持	张学栋（025-58185663-823，transsupport@personalbio.cn）
+
+[library_info]
+Sample	Lib. Name	Lib. Insert Size	Sequencing Platform	Sequencing Mode
+Control_1	LRA40178	380bp	Illumina	Paired-end,2×150bp
+Control_2	LRA40179	380bp	Illumina	Paired-end,2×150bp
+Control_3	LRA40180	380bp	Illumina	Paired-end,2×150bp
+BN_GDY_1	LRA40181	380bp	Illumina	Paired-end,2×150bp
+BN_GDY_2	LRA40182	380bp	Illumina	Paired-end,2×150bp
+BN_GDY_3	LRA40183	380bp	Illumina	Paired-end,2×150bp
+
+[rawdata_info]
+Sample	Reads No.	Bases (bp)	Q30 (bp)	N (%)	Q20 (%)	Q30 (%)
+Control_1	74116810	11117521500	10338779929	0.000901	97.37	92.99
+Control_2	72583494	10887524100	10071447954	0.000908	97.13	92.5
+Control_3	71345662	10701849300	9953568528	0.000808	97.36	93
+BN_GDY_1	77827230	11674084500	10862562868	0.000804	97.35	93.04
+BN_GDY_2	77187794	11578169100	10802745083	0.000889	97.49	93.3
+BN_GDY_3	82785586	12417837900	11558434777	0.000803	97.37	93.07
+
+[cleandata_info]
+Sample	Clean Reads No.	Clean Data (bp)	Clean Reads %	Clean Data %
+Control_1	69039704	10355955600	93.14	93.14
+Control_2	67995854	10199378100	93.67	93.67
+Control_3	66461718	9969257700	93.15	93.15
+BN_GDY_1	71733240	10759986000	92.16	92.16
+BN_GDY_2	72459312	10868896800	93.87	93.87
+BN_GDY_3	74523222	11178483300	90.01	90.01
+
+[map_stat]
+Sample	Clean_Reads	Total_Mapped	Multiple_Mapped	Uniquely_Mapped
+Control_1	69039704	64113963 (92.87%)	3683028 (5.74%)	60430935 (94.26%)
+Control_2	67995854	63270635 (93.05%)	3694887 (5.84%)	59575748 (94.16%)
+Control_3	66461718	61746318 (92.91%)	3545872 (5.74%)	58200446 (94.26%)
+BN_GDY_1	71733240	66616883 (92.87%)	3918011 (5.88%)	62698872 (94.12%)
+BN_GDY_2	72459312	67375301 (92.98%)	4065190 (6.03%)	63310111 (93.97%)
+BN_GDY_3	74523222	69068449 (92.68%)	4542653 (6.58%)	64525796 (93.42%)
+
+[map_event_stat]
+Sample	Map_Events	Mapped_to_Gene	Mapped_to_InterGene	Mapped_to_Exon
+Control_1	60430935	58805683 (97.31%)	1625252 (2.69%)	50907259 (86.57%)
+Control_2	59575748	58064701 (97.46%)	1511047 (2.54%)	50595281 (87.14%)
+Control_3	58200446	56603286 (97.26%)	1597160 (2.74%)	49095841 (86.74%)
+BN_GDY_1	62698872	61049000 (97.37%)	1649872 (2.63%)	52517866 (86.03%)
+BN_GDY_2	63310111	61593834 (97.29%)	1716277 (2.71%)	53841732 (87.41%)
+BN_GDY_3	64525796	62966594 (97.58%)	1559202 (2.42%)	57657413 (91.57%)
+
+[mRNA_DESeq_exam]
+id	baseMean	baseMean_Control	baseMean_BN_GDY	foldChange(BN_GDY/Control)(BN_GDY/Control)	log2FoldChange	pval	padj
+ENSMUSG00000026678	1040.06404770799	1455.05180977399	625.076285641987	0.429590397704861	-1.21896634862735	5.22534136746659e-13	1.54565597649662e-08
+ENSMUSG00000041797	219.479717762479	318.885670411173	120.073765113784	0.376541739736879	-1.40911829805468	2.21940129866888e-11	3.28249452073128e-07
+ENSMUSG00000038412	831.608827965506	533.445678416835	1129.77197751418	2.11787633347621	1.08261835028898	3.95422224086065e-10	3.8988631294886e-06
+ENSMUSG00000053475	76.8016039173946	34.0063454301457	119.596862404644	3.51689841680618	1.81430366431025	5.81758447778038e-10	4.30210372131859e-06
+
+[mRNA_DE_stat]
+Control	Treat	Up-regulated	Down-regulated	Total
+Control	BN_GDY	312	500	812
+
+[mRNA_GO_enrichment_exam]
+GO.ID	Term	Up	Down	DEG	Total	Pvalue	FDR
+GO:0030334	regulation of cell migration	37	38	75	933	1.96488034032808e-16	1.63026121837021e-12
+GO:2000145	regulation of cell motility	37	39	76	986	1.19089922196082e-15	3.42579893329676e-12
+
+[mRNA_KEGG_enrichment_exam]
+Pathway	Level1	Level2	Up_number	Down_number	DEG_number	total_number	Pvalue	FDR
+cGMP-PKG signaling pathway	Environmental Information Processing	Signal transduction	3	13	16	165	4.71923854444419e-05	0.012175635444666
+Pathways in cancer	Human Diseases	Cancers: Overview	15	17	32	529	0.000197965729740322	0.0255375791365016
+
+[TFs_family_exam]
+GeneID	Symbol	Family	Description
+ENSMUSG00000037029	Zfp146	zf-C2H2	zinc finger protein 146 [Source:MGI Symbol;Acc:MGI:1347092]
+ENSMUSG00000032035	Ets1	ETS	E26 avian leukemia oncogene 1, 5' domain [Source:MGI Symbol;Acc:MGI:95455]
+ENSMUSG00000021485	Mxd3	bHLH	Max dimerization protein 3 [Source:MGI Symbol;Acc:MGI:104987]
+ENSMUSG00000097200	Rhox6	Homeobox	-
+
+[database_info]
+Genome	Mus_musculus.GRCm39.dna.primary_assembly.fa
+Path	ftp://ftp.ensembl.org/pub/release-103/fasta/mus_musculus/dna/
+Genebuild by	Ensembl
+Database version	103.39
+Bases	2,728,222,451
+
+[annotation_summary]
+Database	Number	Percentage
+Ensembl	53700	100
+EC	3751	6.98
+KEGG	16092	29.96
+GO	21976	40.92
+
+[genebiotype_stat]
+Sample	TR_C_gene	snRNA	TR_J_pseudogene	TR_V_gene	scaRNA	IG_C_gene	polymorphic_pseudogene	TEC	processed_pseudogene	IG_V_gene	transcribed_unitary_pseudogene	Mt_tRNA	vault_RNA	IG_D_pseudogene	snoRNA	Mt_rRNA	ribozyme	lncRNA	protein_coding	TR_D_gene	transcribed_unprocessed_pseudogene	rRNA	misc_RNA	IG_LV_gene	miRNA	pseudogene	IG_D_gene	Y_RNA	IG_pseudogene	translated_unprocessed_pseudogene	unprocessed_pseudogene	TR_J_gene	TR_V_pseudogene	IG_J_gene	unitary_pseudogene	IG_C_pseudogene	transcribed_processed_pseudogene	scRNA	IG_V_pseudogene
+Control_1	148	530	2	54	66	247	3234	23813	353107	9	1358	171	0	0	1516	5054	4	195113	21507121	6	12265	187934	7	0	788	4990	0	18	0	94	6057	37	0	3	144	0	61627	0	0
+Control_2	184	457	0	39	50	276	3207	19892	373402	9	1013	212	0	0	1407	5406	2	180043	21302257	7	11256	207534	9	0	762	4968	0	5	0	95	6182	17	0	1	108	0	64126	0	0
+Control_3	446	482	1	125	70	694	6200	23399	355717	95	1338	131	0	0	1353	5695	6	190867	20814808	1	11904	197554	13	0	827	4725	0	14	0	78	6649	72	0	7	145	0	61652	0	3
+BN_GDY_1	200	478	1	60	95	282	4109	25150	419243	38	958	211	0	0	1629	8688	4	213732	22297852	3	13172	286053	8	0	955	6775	0	17	0	46	5784	38	0	3	126	0	70638	0	0
+BN_GDY_2	98	491	1	24	71	184	2057	22133	410577	10	1011	341	0	0	1403	8812	5	202736	22789322	2	12734	255763	17	0	888	5924	0	11	0	65	6181	20	0	8	96	0	68861	0	0
+BN_GDY_3	246	320	4	41	47	465	4964	16327	500881	34	1094	290	0	0	1236	8678	3	187461	24264211	2	9788	232331	7	0	807	6269	0	9	0	53	5794	17	1	1	92	0	91498	0	0
+
+[replace_obj]
+samples=Control_1,Control_2,Control_3,BN_GDY_1,BN_GDY_2,BN_GDY_3
+mRNA_de_pairs=Control_vs_BN_GDY
+*/ };

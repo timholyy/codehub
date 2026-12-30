@@ -1,0 +1,262 @@
+####venn 图需要自己手动画一下的一定不要忘记给############
+./report/Noref_mRNA_readme.pdf
+
+###结果目录
+./
+├── images
+│   ├── Annotation
+│   │   ├── Annotation.upset.png
+│   │   ├── eggNOG.catogery.png
+│   │   ├── GO_level2.png
+│   │   ├── KEGG.png
+│   │   ├── NR_Evalue.png
+│   │   ├── NR_Identity.png
+│   │   └── NR_Species.png
+│   ├── DE
+│   │   ├── all_cluster_plots.png
+│   │   ├── all.png
+│   │   ├── DEG_stat.png
+│   │   ├── Y_vs_H.MA.png
+│   │   └── Y_vs_H.Volcano.png
+│   ├── Enrichment
+│   │   ├── Y_vs_H.GO_enrichment_pvalue_barplot.png
+│   │   ├── Y_vs_H.GO.richfactor.png
+│   │   ├── Y_vs_H.KEGG_enrichment_pvalue_barplot.png
+│   │   └── Y_vs_H.KEGG.richfactor.png
+│   ├── Expression
+│   │   ├── allsample.UpSet.png
+│   │   ├── Density.png
+│   │   ├── hy_1.fpkm_distribution.png
+│   │   ├── hy_1.geneBodyCoverage.png
+│   │   ├── hy_1.saturation.png
+│   │   ├── hy_2.fpkm_distribution.png
+│   │   ├── hy_2.geneBodyCoverage.png
+│   │   ├── hy_2.saturation.png
+│   │   ├── hy_3.fpkm_distribution.png
+│   │   ├── hy_3.geneBodyCoverage.png
+│   │   ├── hy_3.saturation.png
+│   │   ├── PCA.png
+│   │   ├── samples_correlation.png
+│   │   ├── violin_plot.png
+│   │   ├── yy_1.fpkm_distribution.png
+│   │   ├── yy_1.geneBodyCoverage.png
+│   │   ├── yy_1.saturation.png
+│   │   ├── yy_2.fpkm_distribution.png
+│   │   ├── yy_2.geneBodyCoverage.png
+│   │   ├── yy_2.saturation.png
+│   │   ├── yy_3.fpkm_distribution.png
+│   │   ├── yy_3.geneBodyCoverage.png
+│   │   └── yy_3.saturation.png
+│   ├── PPI
+│   │   └── Y_vs_H.PPI.png
+│   ├── RNASeq_Pretreat
+│   │   └── Assembly
+│   │       ├── Transcript.distribution.png
+│   │       └── Unigene.distribution.png
+│   ├── Structure
+│   │   ├── Indel_Stat.png
+│   │   ├── Snp_Stat.png
+│   │   └── Ts_Tv_Stat.png
+│   └── TF
+│       └── TF.count.png
+├── Noref_mRNA_readme.pdf
+├── report.html
+├── result
+│   ├── 1_RNASeq_Pretreat
+│   │   ├── Assembly
+│   │   │   ├── Transcript.distribution.pdf
+│   │   │   ├── Transcript.fasta.gz
+│   │   │   ├── Unigene.distribution.pdf
+│   │   │   └── Unigene.fasta.gz
+│   │   └── FastQC
+│   │       ├── hy_1_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── hy_1_R2_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── hy_2_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── hy_2_R2_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── hy_3_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── hy_3_R2_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── yy_1_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── yy_1_R2_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── yy_2_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── yy_2_R2_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       ├── yy_3_R1_fastqc
+│   │       │   ├── per_base_quality.png
+│   │       │   ├── per_base_sequence_content.png
+│   │       │   └── per_sequence_quality.png
+│   │       └── yy_3_R2_fastqc
+│   │           ├── per_base_quality.png
+│   │           ├── per_base_sequence_content.png
+│   │           └── per_sequence_quality.png
+│   ├── 2_Annotation
+│   │   ├── Annotation.upset.pdf
+│   │   ├── Annotation.xlsx
+│   │   ├── eggNOG
+│   │   │   ├── eggNOG.catogery.pdf
+│   │   │   └── eggNOG.catogery.xlsx
+│   │   ├── GO
+│   │   │   ├── GO_level2.pdf
+│   │   │   └── GO_level2.xlsx
+│   │   ├── KEGG
+│   │   │   ├── KEGG_level2.xlsx
+│   │   │   └── KEGG.pdf
+│   │   ├── NR
+│   │   │   ├── evalue_identity.stat.xlsx
+│   │   │   ├── NR_evalue_distribution.pdf
+│   │   │   ├── NR_identity_distribution.pdf
+│   │   │   ├── NR_species_distribution.pdf
+│   │   │   ├── NR.xlsx
+│   │   │   └── species.stat.xlsx
+│   │   ├── Pfam
+│   │   │   └── Unigene.pfam.xlsx
+│   │   └── Swissprot
+│   │       └── Swissprot.xlsx
+│   ├── 3_Expression
+│   │   ├── allsample.UpSet.pdf
+│   │   ├── cor_pearson.xlsx
+│   │   ├── density.pdf
+│   │   ├── Expression.xlsx
+│   │   ├── hy_1.fpkm_distribution.pdf
+│   │   ├── hy_1.geneBodyCoverage.curves.pdf
+│   │   ├── hy_1.saturation.pdf
+│   │   ├── hy_2.fpkm_distribution.pdf
+│   │   ├── hy_2.geneBodyCoverage.curves.pdf
+│   │   ├── hy_2.saturation.pdf
+│   │   ├── hy_3.fpkm_distribution.pdf
+│   │   ├── hy_3.geneBodyCoverage.curves.pdf
+│   │   ├── hy_3.saturation.pdf
+│   │   ├── PCA.pdf
+│   │   ├── PCA.xlsx
+│   │   ├── samples_correlation.pdf
+│   │   ├── violin_plot.pdf
+│   │   ├── yy_1.fpkm_distribution.pdf
+│   │   ├── yy_1.geneBodyCoverage.curves.pdf
+│   │   ├── yy_1.saturation.pdf
+│   │   ├── yy_2.fpkm_distribution.pdf
+│   │   ├── yy_2.geneBodyCoverage.curves.pdf
+│   │   ├── yy_2.saturation.pdf
+│   │   ├── yy_3.fpkm_distribution.pdf
+│   │   ├── yy_3.geneBodyCoverage.curves.pdf
+│   │   └── yy_3.saturation.pdf
+│   ├── 4_DEG
+│   │   ├── DESeq
+│   │   │   ├── DEG_stat.pdf
+│   │   │   ├── DEG_stat.xlsx
+│   │   │   └── Y_vs_H
+│   │   │       ├── Y_vs_H.DESeq.Down.xlsx
+│   │   │       ├── Y_vs_H.DESeq.Up.xlsx
+│   │   │       └── Y_vs_H.DESeq.xlsx
+│   │   ├── heatmap
+│   │   │   ├── all.heatmap.xlsx
+│   │   │   ├── all.pdf
+│   │   │   ├── Y_vs_H.heatmap.xlsx
+│   │   │   └── Y_vs_H.pdf
+│   │   ├── trend
+│   │   │   ├── all_cluster_plots.pdf
+│   │   │   └── all_cluster.xlsx
+│   │   ├── Venn
+│   │   │   └── DEG_UpSet.pdf
+│   │   └── V_MA
+│   │       ├── Y_vs_H.MA.pdf
+│   │       └── Y_vs_H.Volcano.pdf
+│   ├── 5_Enrichment
+│   │   └── Y_vs_H
+│   │       ├── GO_enrichment_pvalue_barplot.pdf
+│   │       ├── GO_enrichment.xlsx
+│   │       ├── GO.richfactor.pdf
+│   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │       ├── KEGG_enrichment.xlsx
+│   │       ├── KEGG.richfactor.pdf
+│   │       ├── topGO_BP_top10.pdf
+│   │       ├── topGO_CC_top10.pdf
+│   │       └── topGO_MF_top10.pdf
+│   ├── 6_Structure
+│   │   ├── ORF
+│   │   │   ├── Unigene.fa.transdecoder.cds.gz
+│   │   │   └── Unigene.fa.transdecoder.pep.gz
+│   │   ├── SNP
+│   │   │   ├── Indel_Stat.pdf
+│   │   │   ├── indel.xlsx
+│   │   │   ├── result.stat.xlsx
+│   │   │   ├── Snp_Stat.pdf
+│   │   │   ├── snp.xlsx
+│   │   │   └── Ts_Tv_Stat.pdf
+│   │   └── SSR
+│   │       ├── Misa.xlsx
+│   │       ├── SSR.primer.xlsx
+│   │       └── statistics.xlsx
+│   ├── 7_PPI
+│   │   ├── Y_vs_H.attributes.txt
+│   │   ├── Y_vs_H.attributes.xlsx
+│   │   ├── Y_vs_H.network.txt
+│   │   ├── Y_vs_H.network.xlsx
+│   │   └── Y_vs_H.PPI.pdf
+│   └── 8_TF
+│       ├── TF.count.pdf
+│       ├── TF.detail.xlsx
+│       └── TF.family.count.xlsx
+├── static
+│   ├── css
+│   │   ├── bootstrap.min.css
+│   │   └── report.css
+│   ├── fonts
+│   │   ├── glyphicons-halflings-regular.eot
+│   │   ├── glyphicons-halflings-regular.svg
+│   │   ├── glyphicons-halflings-regular.ttf
+│   │   ├── glyphicons-halflings-regular.woff
+│   │   └── glyphicons-halflings-regular.woff2
+│   ├── icon
+│   │   ├── blast_orf.png
+│   │   ├── boxplot_exam.png
+│   │   ├── CircRNA_library.png
+│   │   ├── DAG_exam.png
+│   │   ├── KO_exam.png
+│   │   ├── LncRNA_library.png
+│   │   ├── logo.png
+│   │   ├── mRNA_library.png
+│   │   ├── page_bg.jpg
+│   │   ├── phred_range.png
+│   │   ├── RNASeq_noref.png
+│   │   ├── transdecoder _orf.png
+│   │   ├── trinity_theory.jpg
+│   │   ├── 图片20.png
+│   │   ├── 图片5.png
+│   │   └── 未标题-1.png
+│   └── js
+│       ├── base.js
+│       ├── bootstrap.min.js
+│       ├── jquery-3.1.0.min.js
+│       ├── tables.js
+│       └── tables.js.bak
+└── 珠芽魔芋无参转录组分析报告.pdf
+
+54 directories, 201 files

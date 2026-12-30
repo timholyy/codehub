@@ -1,0 +1,13 @@
+output_dir: /home/data/wd/victor/chip/genome
+species: homo_sapiens
+build: GRCh38
+release: 111
+black_list: /home/data/wd/victor/chip/genome/hg38-blacklist.v2.bed
+gtf_flavor: chr_patch_hapl_scaff
+warpper_mirror: https://jihulab.com/NshimaBio/sws/-/raw/v3.3.6/
+
+# species: mus_musculus 
+# build: GRCm39
+# release: 111
+# black_list: /home/data/wd/victor/chip/genome/mm10-blacklist.v2.bed
+# gtf_flavor: ""

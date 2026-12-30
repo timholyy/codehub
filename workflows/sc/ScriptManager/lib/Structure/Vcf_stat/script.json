@@ -1,0 +1,27 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "summarize snp and indel found by varscan and plot.", 
+        "name": "Vcf_stat", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "plot", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

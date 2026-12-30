@@ -1,0 +1,82 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {
+            "Annotation-GO_level2": "*", 
+            "Annotation-NR_tophit_stat": "*", 
+            "Annotation-blastXmlParser": "*", 
+            "Annotation-correctBlastXml2.26Bug": "*", 
+            "Annotation-eggNOGClassBarplot": "*", 
+            "Annotation-eggNOG_summary": "*", 
+            "Annotation-kegg_level2": "*", 
+            "Annotation-mergeAnnotation": "*", 
+            "Enrichment-creat_gaf": "*", 
+            "PerlPackage-Command_or_log": "*", 
+            "PerlPackage-optparse": "*"
+        }, 
+        "description": "use blast and b2g to annotate sequences and merge annotation.", 
+        "name": "novel_unigene_annotation", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "blast2go": "/PERSONALBIO/Work/Transcriptome/Datum/software/b2g4pipe", 
+                "blastx": "blastx", 
+                "eggNOG_animal": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/eggNOG/animal.fa", 
+                "eggNOG_fungi": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/eggNOG/fugi.fa", 
+                "eggNOG_plant": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/eggNOG/vir.fa", 
+                "gene_ontology_edit.obo": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Work/Shenl/bin/Trans_noref_new/New_pipeline/Enrichment/gene_ontology_edit.obo", 
+                "nr_animal": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/NR/Met", 
+                "nr_fungi": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/NR/Fgi", 
+                "nr_plant": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/NR/Vir", 
+                "nr_rho": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/NR/rho/merge_vir_rho.fa", 
+                "swissprot": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Database/swissprot/uniprot_sprot.fasta"
+            }, 
+            "240": {
+                "blast2go": "/home/R01/bin/Trans_noref_new/Annotation/b2g4pipe", 
+                "blastx": "blastx", 
+                "eggNOG_animal": "/home/R01/Database/eggNOG/animal.fa", 
+                "eggNOG_fungi": "/home/R01/Database/eggNOG/fugi.fa", 
+                "eggNOG_plant": "/home/R01/Database/eggNOG/vir.fa", 
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo", 
+                "nr_animal": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Metazoa.fa", 
+                "nr_fungi": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Fungi.fa", 
+                "nr_plant": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Viridiplantae.fa", 
+                "nr_rho": "/home/transcriptome/Database/NR/rho/merge_vir_rho.fa", 
+                "swissprot": "/YZGROUP/personalbio/transcriptome/Database/swissport/uniprot_sprot.fasta"
+            }, 
+            "yz1": {
+                "blast2go": "/home/R01/bin/Trans_noref_new/Annotation/b2g4pipe", 
+                "blastx": "blastx", 
+                "eggNOG_animal": "/home/R01/Database/eggNOG/animal.fa", 
+                "eggNOG_fungi": "/home/R01/Database/eggNOG/fugi.fa", 
+                "eggNOG_plant": "/home/R01/Database/eggNOG/vir.fa", 
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo", 
+                "nr_animal": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Metazoa.fa", 
+                "nr_fungi": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Fungi.fa", 
+                "nr_plant": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Viridiplantae.fa", 
+                "nr_rho": "/home/transcriptome/Database/NR/rho/merge_vir_rho.fa", 
+                "swissprot": "/YZGROUP/personalbio/transcriptome/Database/swissport/uniprot_sprot.fasta"
+            }, 
+            "yz2": {
+                "blast2go": "/home/R01/bin/Trans_noref_new/Annotation/b2g4pipe", 
+                "blastx": "blastx", 
+                "eggNOG_animal": "/home/R01/Database/eggNOG/animal.fa", 
+                "eggNOG_fungi": "/home/R01/Database/eggNOG/fugi.fa", 
+                "eggNOG_plant": "/home/R01/Database/eggNOG/vir.fa", 
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo", 
+                "nr_animal": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Metazoa.fa", 
+                "nr_fungi": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Fungi.fa", 
+                "nr_plant": "/YZGROUP/personalbio/transcriptome/Database/Split_NR/Viridiplantae.fa", 
+                "nr_rho": "/home/transcriptome/Database/NR/rho/merge_vir_rho.fa", 
+                "swissprot": "/YZGROUP/personalbio/transcriptome/Database/swissport/uniprot_sprot.fasta"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

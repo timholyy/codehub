@@ -1,0 +1,16 @@
+## EventID：差异可变剪切事件编号
+## GeneID/GeneName：发生差异可变剪切事件的基因ID/基因名称
+## Chr：染色体编号
+## Strand：正负链信息
+## Novel：该事件是在结构注释文件中已存在的事件还是由测序数据预测到的事件，
+## 1stES/1stEE：互斥外显子中第一个外显子的起始位点/终止位点
+## 2ndES/2ndEE：互斥外显子中第二个外显子的起始位点/终止位点
+## UpstreamES/UpstreamEE：该事件上游的外显子起始位点/终止位点
+## DownstreamES/DownstreamEE：该事件下游的外显子起始位点/终止位点
+## IJC1/IJC2：分组 1/2 中属于包含可变剪切区域的转录本的 reads 数目
+## SJC1/SJC2：分组 1/2 中属于跳过可变剪切区域的转录本的 reads 数目
+## IncFormLen/SkipFormLen：表示包含/跳过可变剪切区域的转录本的有效长度，即该转录本特有的 reads 的无重复的碱基数目
+## PValue：P 值
+## FDR：FDR 值
+## IncLevel1/IncLevel2：分组 1/2 通过计算得到的可变剪切事件表达水平
+## IncLevelDiff：两组的可变剪切事件表达水平的差异

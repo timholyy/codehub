@@ -1,0 +1,46 @@
+from snakemake.utils import min_version
+from snakemake.utils import validate
+from pathlib import Path
+
+configfile: "config/config.yaml"
+
+container: "mambaorg/micromamba:1.5.6"
+min_version("8.4.12")
+
+# =====================================================
+# validate config.yaml file
+# =====================================================
+validate(config, schema="workflow/config.schema.yaml")
+
+# =====================================================
+# constance
+# =====================================================
+OUT_DIR = f'{config["output_dir"]}/{config["species"]}_{config["build"]}_{config["release"]}'
+
+# =====================================================
+# SnakeMake rules
+# =====================================================
+include: "workflow/ref.smk"
+rule all:
+    input: 
+        Path(OUT_DIR).joinpath("sorted.complement"),
+        Path(OUT_DIR).joinpath("gene_info.csv"),
+        # f"{OUT_DIR}/STAR",
+        multiext(
+            f"{OUT_DIR}/genome",
+            ".amb",
+            ".ann",
+            ".bwt",
+            ".pac",
+            ".sa",
+        ),
+        multiext(
+            f"{OUT_DIR}/genome",
+            ".1.bt2l",
+            ".2.bt2l",
+            ".3.bt2l",
+            ".4.bt2l",
+            ".rev.1.bt2l",
+            ".rev.2.bt2l",
+        )
+

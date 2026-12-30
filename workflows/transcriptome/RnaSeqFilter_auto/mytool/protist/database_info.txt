@@ -1,0 +1,4 @@
+Genome	GCA_000332585.1_MicAerD1.0_genomic.fna
+Genebuild by	NCBI
+Database version	GCA_000332585.1
+Base Pairs	4,858,867

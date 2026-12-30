@@ -1,0 +1,2 @@
+less /Business/psn_company/Work/Transcriptome/T12/2022/Nov/Doing/YFnj20224149/TPA202211500/Filtered_Data/test2/final_jiqushuju.txt|awk '{print "/Business/psn_company/Work/Transcriptome/T04/hudabang/software/miniconda3/bin/fastp -i "$1"_dup.R1.fastq.gz -I  "$1"_dup.R2.fastq.gz -o Fastp_dedup/"$1"_dup.R1.fastq.gz -O  Fastp_dedup/"$1"_dup.R2.fastq.gz -A -D -L -Q -G --dup_calc_accuracy 6"}' > fastp.sh
+

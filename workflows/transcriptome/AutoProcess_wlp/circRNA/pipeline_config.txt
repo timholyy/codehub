@@ -1,0 +1,9 @@
+Project_ID=Tnj201812024
+ProgramDirectory=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/Results
+bamData=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/bamData.txt
+contrasts=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/mRNA_contrast.txt
+venn_list=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/circRNA/venn_list
+DEmiRNA_list=None
+#i.e. /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/AutoProcess_wlp/miRNA/help/TPL201902133/09_DESeq/tmp_contrast_dir/list_file
+
+linux_sys=YZ2

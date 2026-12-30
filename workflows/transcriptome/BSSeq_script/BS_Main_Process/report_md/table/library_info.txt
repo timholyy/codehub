@@ -1,0 +1,8 @@
+E35_0h	LBS00335	380 bp	Illumina	Paired-end, 2×150 bp
+E36_0h	LBS00336	380 bp	Illumina	Paired-end, 2×150 bp
+E35_2h	LBS00337	380 bp	Illumina	Paired-end, 2×150 bp
+E36_2h	LBS00338	380 bp	Illumina	Paired-end, 2×150 bp
+E35_6h	LBS00339	380 bp	Illumina	Paired-end, 2×150 bp
+E36_6h	LBS00340	380 bp	Illumina	Paired-end, 2×150 bp
+E35_24h	LBS00341	380 bp	Illumina	Paired-end, 2×150 bp
+E36_24h	LBS00342	380 bp	Illumina	Paired-end, 2×150 bp

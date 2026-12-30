@@ -1,0 +1,2779 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="renderer" content="webkit">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>建库测序报告</title>
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+        <link type="text/css" rel="stylesheet" href="static/css/report.css">
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap-table.css">
+        <link type="text/css" rel="stylesheet" href="static/css/table.css">
+        <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+        <script src="static/js/tables.js" type="text/javascript"></script>
+        <script src="static/js/base.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap-table.js"></script>
+        <script src="static/js/tableExport.js"></script>
+        <script src="static/js/bootstrap-table-export.js"></script>
+        <script src="static/js/tableList.js"></script>
+    </head>
+    <body data-spy="scroll" data-target=".scrollspy">
+        <div id="slide-nav" class="d-print-none">
+            <a href="http://www.personalbio.cn/" class="slide-nav-logo">
+                <img src="./static/icon/logo.png" alt="" align="left">
+            </a>
+            <h2 class="slide-nav-title">建库测序报告</h2>
+        </div>
+        <div id="sidebar" class="fixed-column fixed-column-top bg-blue d-print-none bg-color">
+            <ul class="nav justify-content-center">
+            
+                
+                <li class="mb-3 justify-item1">
+                    <a class="active" data-toggle="pill" href="#part1_tab_pane">项目整体流程概况</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item2">
+                    <a class="" data-toggle="pill" href="#part2_tab_pane">项目分析结果</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item3">
+                    <a class="" data-toggle="pill" href="#part3_tab_pane">参考文献</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item4">
+                    <a class="" data-toggle="pill" href="#part4_tab_pane">附录</a>
+                </li>
+                
+            
+            </ul>
+        </div>
+        <div id="frontpage" class="d-none d-print-block">
+            <img src="static/icon/page_bg.jpg">
+            <div id="pageTitle">
+                <p>项目名称：建库测序报告</p>
+                <p>委托单位：XXXXXXXX</p>
+                <p>制定日期：2020年XX月XX日</p>
+            </div>
+        </div>
+        
+        <div id="floatbar" class="d-print-none">
+            <div id="floatbar_goTop">
+                <span class="glyphicon glyphicon-chevron-up"></span>
+                <p>返回顶部</p>
+            </div>
+            <div class="floatbar-wrap">
+                <div class="floatbar-file float-mouse">
+                    <a href="">
+                        <span class="glyphicon glyphicon-save-file"></span>
+                        <p>文件下载</p>
+                    </a>
+                </div>
+                <div class="float_btn float-mouse">
+                    <span class="glyphicon glyphicon-envelope"></span>
+                    <p>联系方式</p>
+                </div>
+                <!-- <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div> -->
+                <div class="floatbar-info float-mouse">
+                    <a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">
+                        <span class="glyphicon glyphicon-info-sign"></span>
+                        <p>信息反馈</p>
+                    </a>
+                </div>
+                <!-- <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div> -->
+                <!-- <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div> -->
+            </div>
+            <div class="packup packup-active">
+                <i class="glyphicon glyphicon-plus"></i>
+            </div>
+        </div>
+        <div class="float_tips tel-box">
+            <div class="tel-left">
+                <p class="tel-left-p">
+                    <b>版权所有：</b>
+                    <br>派森诺生物基因组事业部
+                </p>
+                <p class="tel-left-p">
+                    <b>邮箱：</b>
+                    <br>microsupport@personalbio.cn
+                </p>
+            </div>
+            <div class="tel-left-border">
+                <div></div>
+            </div>
+            <img src="static/icon/2Dplot_1.jpg" alt="" class="tel-right">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+        <div class="tab-content">
+            
+            <div id="part1_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part1_ch1">1.1 &nbsp;项目信息</a>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch2">1.2 &nbsp;分析项目及基本要求</a>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch3">1.3 &nbsp;实验建库流程</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch3_1">1.3.1 &nbsp;概述</a>
+                            
+                            <a class="nav-link" href="#part1_ch3_2">1.3.2 &nbsp;基因组总DNA提取</a>
+                            
+                            <a class="nav-link" href="#part1_ch3_3">1.3.3 &nbsp;测序文库制备</a>
+                            
+                            <a class="nav-link" href="#part1_ch3_4">1.3.4 &nbsp;上机进行高通量测序</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch4">1.4 &nbsp;分析流程</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id1">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">项目整体流程概况</h1>
+                    </div>
+                    
+                    
+                    <div id="part1_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.1 &nbsp;项目信息</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">项目信息</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable1"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable1').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['项目编号', 'Mgnj202004007'],
+                                            columns: [
+                                            
+                                            {field:"项目编号",title:"项目编号",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Mgnj202004007",title:"Mgnj202004007",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'项目编号': '开题单号', 'Mgnj202004007': 'MgPL202005289'},
+                                            
+                                            {'项目编号': '项目类型', 'Mgnj202004007': 'TDNA插入分析'},
+                                            
+                                            {'项目编号': '样本数目', 'Mgnj202004007': '21'},
+                                            
+                                            {'项目编号': '测序平台', 'Mgnj202004007': 'Illumina NovaSeq'},
+                                            
+                                            {'项目编号': '完成日期', 'Mgnj202004007': '2020年10月29日'},
+                                            
+                                            {'项目编号': '技术支持', 'Mgnj202004007': '王维洁(021-64502808-8021，microsupport@personalbio.cn)'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable1').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                    <div id="part1_ch2" class="mar-bot-80">
+                        
+                        <h2 class="chapter-title base-item1">1.2 &nbsp;分析项目及基本要求</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">分析项目</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable2"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable2').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['序号', '分析项目', '类型', '分析', '备注'],
+                                            columns: [
+                                            
+                                            {field:"序号",title:"序号",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"分析项目",title:"分析项目",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"类型",title:"类型",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"分析",title:"分析",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"备注",title:"备注",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'序号': '1', '分析项目': '下机数据统计', '类型': 'A', '分析': '√'},
+                                            
+                                            {'序号': '2', '分析项目': '数据质控', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '3', '分析项目': '高质量数据获取', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '4', '分析项目': 'TDNA检测', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable2').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                    <div id="part1_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.3 &nbsp;实验建库流程</h2>
+                        
+                        
+                        <div id="part1_ch3_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.1 &nbsp;概述</h3>
+                            
+<p class="paragraph">从DNA提取到上机测序，需要严谨、可靠的样本检测、质控流程，在每一环节都对样本质量严格控制，才能确保测序数据的真实可信。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./static/icon/liabary.png">
+                                        <b class="imgname col-12">实验建库流程图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <div id="part1_ch3_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.2 &nbsp;基因组总DNA提取</h3>
+                            
+<p class="paragraph">对于各种不同来源的基因组样本，根据过往项目经验，选用最合适的基因组总DNA提取方法，并通过0.8%琼脂糖凝胶电泳检测DNA提取质量，同时采用紫外分光光度计对DNA进行定量。</p>
+
+                        </div>
+                        
+                        <div id="part1_ch3_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.3 &nbsp;测序文库制备</h3>
+                            
+<p class="paragraph">以Illumina HiSeq测序为例，采用Illumina公司的TruSeq DNA PCR-free prep kit试剂的标准建库流程制备测序文库。</p>
+
+<p class="paragraph">1) 首先对提取的DNA采用超声随机打断，进行序列末端修复，通过试剂盒中的End Repair Mix2切除DNA序列5’端的突出碱基，同时添加一个磷酸基团、补齐3’端的缺失碱基；</p>
+
+<p class="paragraph">2) 在DNA序列的3’端添加A碱基以防止DNA片段自连，同时保证目标序列能与测序接头相连（测序接头3’端有一个突出的T碱基）；</p>
+
+<p class="paragraph">3) 在序列5’端添加含有文库特异性标签（即Index序列）的测序接头，使DNA分子能被固定在Flow Cell上；</p>
+
+<p class="paragraph">4) 采用BECKMAN AMPure XP Beads，通过磁珠筛选去除接头自连片段，纯化添加接头后的文库体系；</p>
+
+<p class="paragraph">5) 对上述连上接头的DNA片段进行PCR扩增，从而富集测序文库模板，并采用BECKMAN AMPure XP Beads再次纯化文库富集产物；</p>
+
+<p class="paragraph">6) 通过2%琼脂糖凝胶电泳，对文库做最终的片段选择与纯化。文库插入片段在~450bp。</p>
+
+                        </div>
+                        
+                        <div id="part1_ch3_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.4 &nbsp;上机进行高通量测序</h3>
+                            
+<p class="paragraph">1) 上机测序前，需要先对文库在Agilent Bioanalyzer上进行质检，采用Agilent High Sensitivity DNA Kit。合格的文库有且只有单一的峰，且无接头二聚体。</p>
+
+<p class="paragraph">2) 之后，采用Quant-iT PicoGreen dsDNA Assay Kit在Promega QuantiFluor荧光定量系统上对文库进行定量，合格的文库浓度应在2nM以上。</p>
+
+<p class="paragraph">3) 将合格的各上机测序文库（Index序列不可重复）梯度稀释后，根据所需测序量按相应比例混合，并经NaOH变性为单链进行上机测序；</p>
+
+<p class="paragraph">4) 使用测序仪进行双端测序。</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part1_ch4" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.4 &nbsp;分析流程</h2>
+                        
+                        
+<p class="paragraph">首先对高通量测序的原始下机数据根据序列质量进行初步评估与过滤，获得高质量数据。将高质量数据比对到参考基因组，统计比对信息。鉴定变异位点，统计变异的信息，绘制具备论文发表水准的变异位点分布图，全方位、客观地呈现以上分析结果。最后，对变异的信息做注释，并以图表的形式展示相应的注释结果。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./static/icon/analysis.png">
+                                        <b class="imgname col-12">分析流程图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part2_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part2_ch1">2.1 &nbsp;测序概述</a>
+                        
+                    
+                        <a class="nav-link " href="#part2_ch2">2.2 &nbsp;下机数据统计</a>
+                        
+                    
+                        <a class="nav-link " href="#part2_ch3">2.3 &nbsp; 数据质控</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part2_ch3_1">2.3.1 &nbsp;碱基质量分布</a>
+                            
+                            <a class="nav-link" href="#part2_ch3_2">2.3.2 &nbsp;Base content分布</a>
+                            
+                            <a class="nav-link" href="#part2_ch3_3">2.3.3 &nbsp;GC分布</a>
+                            
+                            <a class="nav-link" href="#part2_ch3_4">2.3.4 &nbsp; Sequence base quality</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part2_ch4">2.4 &nbsp;TDNA检测</a>
+                        
+                    
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id2">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">项目分析结果</h1>
+                    </div>
+                    
+                    
+                    <div id="part2_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.1 &nbsp;测序概述</h2>
+                        
+                        
+<p class="paragraph">本项目构建插入片段为400的文库，利用第二代测序技术（Next-Generation Sequencing，NGS），基于Illumina NovaSeq测序平台，对这些文库进行双末端（Paired-end，PE）测序。每个样本构建1个文库，文库的基本情况见表1。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 1 测序概述</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable3"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable3').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Insert Size', 'Sequencing platform', 'Sequencing Mode'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Insert Size",title:"Insert Size",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Sequencing platform",title:"Sequencing platform",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Sequencing Mode",title:"Sequencing Mode",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B2', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B3', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B4', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B5', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B6', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B7', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B8', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B9', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B10', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B11', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B12', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B13', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B14', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B15', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B16', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B17', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B18', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B19', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B20', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            {'Sample': 'B21', 'Insert Size': '400', 'Sequencing platform': 'Illumina NovaSeq', 'Sequencing Mode': 'Paired-end, 2x150bp'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable3').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注:</p>
+
+<p class="paragraph">Sample：			样本名</p>
+
+<p class="paragraph">Insert Size：		文库插入片段长度</p>
+
+<p class="paragraph">Sequencing Platform：测序平台</p>
+
+<p class="paragraph">Sequencing Mode：	测序模式</p>
+
+                        
+                    </div>
+                    
+                    <div id="part2_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.2 &nbsp;下机数据统计</h2>
+                        
+                        
+<p class="paragraph">分别对每个样品的下机数据进行统计，结果见表2。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 2 测序数据统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable4"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable4').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Reads_Num', 'Total_Bases(Gb)', 'N(%)', 'GC(%)', 'Q20(%)', 'Q30(%)'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Reads_Num",title:"Reads_Num",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total_Bases(Gb)",title:"Total_Bases(Gb)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"N(%)",title:"N(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"GC(%)",title:"GC(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q20(%)",title:"Q20(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q30(%)",title:"Q30(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'Reads_Num': '7698920', 'Total_Bases(Gb)': '1154838000', 'N(%)': '0.0006', 'GC(%)': '35.33', 'Q20(%)': '97.87', 'Q30(%)': '93.66'},
+                                            
+                                            {'Sample': 'B2', 'Reads_Num': '7691858', 'Total_Bases(Gb)': '1161470558', 'N(%)': '0.1626', 'GC(%)': '35.52', 'Q20(%)': '98.20', 'Q30(%)': '94.26'},
+                                            
+                                            {'Sample': 'B3', 'Reads_Num': '7474182', 'Total_Bases(Gb)': '1128601482', 'N(%)': '0.1628', 'GC(%)': '35.69', 'Q20(%)': '97.93', 'Q30(%)': '93.61'},
+                                            
+                                            {'Sample': 'B4', 'Reads_Num': '7833168', 'Total_Bases(Gb)': '1182808368', 'N(%)': '0.1624', 'GC(%)': '35.21', 'Q20(%)': '98.17', 'Q30(%)': '94.15'},
+                                            
+                                            {'Sample': 'B5', 'Reads_Num': '8434228', 'Total_Bases(Gb)': '1273568428', 'N(%)': '0.1547', 'GC(%)': '35.36', 'Q20(%)': '97.98', 'Q30(%)': '93.69'},
+                                            
+                                            {'Sample': 'B6', 'Reads_Num': '7777590', 'Total_Bases(Gb)': '1174416090', 'N(%)': '0.1624', 'GC(%)': '35.03', 'Q20(%)': '97.72', 'Q30(%)': '93.07'},
+                                            
+                                            {'Sample': 'B7', 'Reads_Num': '7811250', 'Total_Bases(Gb)': '1179498750', 'N(%)': '0.1553', 'GC(%)': '35.30', 'Q20(%)': '98.33', 'Q30(%)': '94.61'},
+                                            
+                                            {'Sample': 'B8', 'Reads_Num': '6657878', 'Total_Bases(Gb)': '1005339578', 'N(%)': '0.1434', 'GC(%)': '38.94', 'Q20(%)': '98.27', 'Q30(%)': '94.41'},
+                                            
+                                            {'Sample': 'B9', 'Reads_Num': '7715440', 'Total_Bases(Gb)': '1165031440', 'N(%)': '0.1543', 'GC(%)': '35.22', 'Q20(%)': '98.12', 'Q30(%)': '94.02'},
+                                            
+                                            {'Sample': 'B10', 'Reads_Num': '7074026', 'Total_Bases(Gb)': '1068177926', 'N(%)': '0.1634', 'GC(%)': '35.05', 'Q20(%)': '98.16', 'Q30(%)': '94.15'},
+                                            
+                                            {'Sample': 'B11', 'Reads_Num': '7811188', 'Total_Bases(Gb)': '1179489388', 'N(%)': '0.1580', 'GC(%)': '35.02', 'Q20(%)': '97.91', 'Q30(%)': '93.51'},
+                                            
+                                            {'Sample': 'B12', 'Reads_Num': '7960016', 'Total_Bases(Gb)': '1201962416', 'N(%)': '0.1569', 'GC(%)': '35.05', 'Q20(%)': '98.22', 'Q30(%)': '94.32'},
+                                            
+                                            {'Sample': 'B13', 'Reads_Num': '7879222', 'Total_Bases(Gb)': '1189762522', 'N(%)': '0.1590', 'GC(%)': '35.02', 'Q20(%)': '98.16', 'Q30(%)': '94.11'},
+                                            
+                                            {'Sample': 'B14', 'Reads_Num': '7833602', 'Total_Bases(Gb)': '1182873902', 'N(%)': '0.1591', 'GC(%)': '34.89', 'Q20(%)': '97.88', 'Q30(%)': '93.46'},
+                                            
+                                            {'Sample': 'B15', 'Reads_Num': '8363568', 'Total_Bases(Gb)': '1262898768', 'N(%)': '0.1589', 'GC(%)': '35.21', 'Q20(%)': '97.98', 'Q30(%)': '93.70'},
+                                            
+                                            {'Sample': 'B16', 'Reads_Num': '8208428', 'Total_Bases(Gb)': '1239472628', 'N(%)': '0.1592', 'GC(%)': '35.20', 'Q20(%)': '97.68', 'Q30(%)': '92.97'},
+                                            
+                                            {'Sample': 'B17', 'Reads_Num': '8543740', 'Total_Bases(Gb)': '1290104740', 'N(%)': '0.1584', 'GC(%)': '35.24', 'Q20(%)': '98.22', 'Q30(%)': '94.34'},
+                                            
+                                            {'Sample': 'B18', 'Reads_Num': '8107948', 'Total_Bases(Gb)': '1224300148', 'N(%)': '0.1614', 'GC(%)': '34.80', 'Q20(%)': '98.11', 'Q30(%)': '94.02'},
+                                            
+                                            {'Sample': 'B19', 'Reads_Num': '8225414', 'Total_Bases(Gb)': '1242037514', 'N(%)': '0.1582', 'GC(%)': '35.23', 'Q20(%)': '98.02', 'Q30(%)': '93.81'},
+                                            
+                                            {'Sample': 'B20', 'Reads_Num': '7742288', 'Total_Bases(Gb)': '1169085488', 'N(%)': '0.1581', 'GC(%)': '35.23', 'Q20(%)': '98.15', 'Q30(%)': '94.10'},
+                                            
+                                            {'Sample': 'B21', 'Reads_Num': '8388310', 'Total_Bases(Gb)': '1266634810', 'N(%)': '0.1540', 'GC(%)': '35.58', 'Q20(%)': '98.11', 'Q30(%)': '93.99'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable4').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注:</p>
+
+<p class="paragraph">Sample：		样品名</p>
+
+<p class="paragraph">Reads Num.：	Reads总数</p>
+
+<p class="paragraph">Total Bases(bp)：碱基总数</p>
+
+<p class="paragraph">N(%)：		模糊碱基所占百分比</p>
+
+<p class="paragraph">GC(%)：		GC含量</p>
+
+<p class="paragraph">Q20(%)：		碱基识别准确率在99%以上的碱基所占百分比</p>
+
+<p class="paragraph">Q30(%)：		碱基识别准确率在99.9%以上的碱基所占百分比</p>
+
+<p class="paragraph"><strong>结果目录：1_RawData</strong></p>
+
+                        
+                    </div>
+                    
+                    <div id="part2_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.3 &nbsp; 数据质控</h2>
+                        
+                        
+                        <div id="part2_ch3_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.3.1 &nbsp;碱基质量分布</h3>
+                            
+<p class="paragraph">采用FastQC（<a href="http://www.bioinformatics.babraham.ac.uk/projects/fastqc）对数据进行质量控制。以样品R" target="_blank">http://www.bioinformatics.babraham.ac.uk/projects/fastqc）对数据进行质量控制。以</a>其中一个样品R1为例，具体结果分别见图1、2、3、4。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/qc1.png">
+                                        <b class="imgname col-12">图1 单碱基质量分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是reads碱基位置（5’->3’），纵坐标是所有reads在该位点碱基Q值统计。红线代表中位数，蓝线代表平均数，黄线代表25%-75%区间，触须是10%-90%区间。一般而言，reads的5’端和3’端的碱基质量较低，中间部分的碱基质量较高。从图中可知，本次测序过滤后的数据平均质量很高。</p>
+
+                        </div>
+                        
+                        <div id="part2_ch3_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.3.2 &nbsp;Base content分布</h3>
+                            
+<p class="paragraph">Base content分布主要用于检测测序数据是否存在AT、GC分离现象。通常，这种现象由建库或测序引入，并影响后续的生物信息分析结果。Base content分布结果见图2。结果显示，建库和测序表现出较好的均一度，可以进行后续信息分析。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/qc2.png">
+                                        <b class="imgname col-12">图3 base content分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是reads中碱基位置（5’->3’），纵坐标是该位点某碱基所占的比例统计。对基于Illumina测序平台的基因组测序中，基因组片段化过程中前几个位置的核苷酸组成表现出一定的偏好性，而这种偏好性与测序的物种和实验室环境无关，但会影响基因组测序的均一化程度。除此之外，其余位置四种碱基的出现频率应该是接近的。因此，好的建库和测序样品的四条线应该平行且接近，当部分位置的碱基出现Bias时，则四条线在某些位置纷乱交织，往往提示有overrepresented sequence的污染，当所有位置的碱基比例一致地表现出Bias时，即四条线平行但分开，往往代表文库有Bias（建库过程或本身特点、或者是测序中的系统误差）。</p>
+
+                        </div>
+                        
+                        <div id="part2_ch3_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.3.3 &nbsp;GC分布</h3>
+                            
+<p class="paragraph">GC content分布主要用来检测测序数据的GC分布是否正常。曲线形状的偏差往往提示存在不均一的序列组分，这通常是由于文库的内源或外源污染，通过不同的峰值，大致能够判断污染性质和来源。GC content分布结果见图3。GC content分布结果显示理论分布与实际分布一致，可以进行后续分析。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/qc3.png">
+                                        <b class="imgname col-12">图3 GC content分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是GC比，纵坐标为对应的 reads 数量。红色表示的是实际分布曲线，蓝色的是理论分布曲线（峰值与物种特性有关）。</p>
+
+                        </div>
+                        
+                        <div id="part2_ch3_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.3.4 &nbsp; Sequence base quality</h3>
+                            
+<p class="paragraph">Sequence base quality 主要用来检测测序数据的平均质量分布情况。峰尖代表测序质量，峰宽表示测序整体质量分布，较大峰宽或者前拖尾峰表示测序数据的部分数据质量偏低，峰尖对应的值较低表明整体测序结果较差。本次测序的峰值在Q36左右，表示测序质量较高。Sequence base quality结果见图4。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/qc4.png">
+                                        <b class="imgname col-12">图4 Sequence base quality分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">碱基质量分布图，横坐标表示reads平均质量，纵坐标为对应平均质量值的reads数目。</p>
+
+<p class="paragraph"><strong>结果目录</strong>：<strong>1_RawData\fastQC</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part2_ch4" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.4 &nbsp;高质量数据获取</h2>
+                        
+                        
+<p class="paragraph">测序数据包含一些带接头、低质量的 reads，这些序列会对后续的信息分析造成很大的干扰，为了保证后续信息分析质量，需要对下机数据进行进一步过滤，，即将原始下机数据（rawdata）过滤生成高质量序列（high quality data）。数据过滤的标准主要包括以下几点：</p>
+
+<p class="paragraph">(1) 接头污染去除，采用AdapterRemoval（version 2）（Schubert M等，2016）去除 3' 端的接头污染；</p>
+
+<p class="paragraph">(2) 质量过滤，采用滑动窗口法进行质量过滤，窗口大小设置为 5 bp，步长设置为 1 bp。每一次往前移动一个碱基，取 5 个碱基计算窗口的平均 Q 值，若最后一个碱基的 Q 值 ≤ 2，则仅保留该位置之前的碱基；若窗口的平均 Q 值 ≤ 20，则仅保留该窗口倒数第二个碱基及之前的碱基；</p>
+
+<p class="paragraph">(3) 长度过滤，若双末端中任意一条 reads 的长度 ≤ 50 bp，则去除该双末端 reads。</p>
+
+<p class="paragraph">数据过滤的基本情况见表3。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 3 高质量数据统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable5"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable5').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'HQ_Reads', 'HQ_Reads(%)', 'HQ_Data(bp)', 'HQ_Data(%)'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"HQ_Reads",title:"HQ_Reads",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"HQ_Reads(%)",title:"HQ_Reads(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"HQ_Data(bp)",title:"HQ_Data(bp)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"HQ_Data(%)",title:"HQ_Data(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'HQ_Reads': '7631714', 'HQ_Reads(%)': '99.12', 'HQ_Data(bp)': '1144272328', 'HQ_Data(%)': '99.08'},
+                                            
+                                            {'Sample': 'B2', 'HQ_Reads': '7660048', 'HQ_Reads(%)': '99.58', 'HQ_Data(bp)': '1156360793', 'HQ_Data(%)': '99.56'},
+                                            
+                                            {'Sample': 'B3', 'HQ_Reads': '7439114', 'HQ_Reads(%)': '99.53', 'HQ_Data(bp)': '1123085121', 'HQ_Data(%)': '99.51'},
+                                            
+                                            {'Sample': 'B4', 'HQ_Reads': '7794694', 'HQ_Reads(%)': '99.50', 'HQ_Data(bp)': '1176729762', 'HQ_Data(%)': '99.48'},
+                                            
+                                            {'Sample': 'B5', 'HQ_Reads': '8385370', 'HQ_Reads(%)': '99.42', 'HQ_Data(bp)': '1265760305', 'HQ_Data(%)': '99.38'},
+                                            
+                                            {'Sample': 'B6', 'HQ_Reads': '7739288', 'HQ_Reads(%)': '99.50', 'HQ_Data(bp)': '1168294781', 'HQ_Data(%)': '99.47'},
+                                            
+                                            {'Sample': 'B7', 'HQ_Reads': '7777124', 'HQ_Reads(%)': '99.56', 'HQ_Data(bp)': '1173999117', 'HQ_Data(%)': '99.53'},
+                                            
+                                            {'Sample': 'B8', 'HQ_Reads': '6599786', 'HQ_Reads(%)': '99.12', 'HQ_Data(bp)': '995900439', 'HQ_Data(%)': '99.06'},
+                                            
+                                            {'Sample': 'B9', 'HQ_Reads': '7678010', 'HQ_Reads(%)': '99.51', 'HQ_Data(bp)': '1159147966', 'HQ_Data(%)': '99.49'},
+                                            
+                                            {'Sample': 'B10', 'HQ_Reads': '7040654', 'HQ_Reads(%)': '99.52', 'HQ_Data(bp)': '1062859441', 'HQ_Data(%)': '99.50'},
+                                            
+                                            {'Sample': 'B11', 'HQ_Reads': '7768496', 'HQ_Reads(%)': '99.45', 'HQ_Data(bp)': '1172701532', 'HQ_Data(%)': '99.42'},
+                                            
+                                            {'Sample': 'B12', 'HQ_Reads': '7923738', 'HQ_Reads(%)': '99.54', 'HQ_Data(bp)': '1196118344', 'HQ_Data(%)': '99.51'},
+                                            
+                                            {'Sample': 'B13', 'HQ_Reads': '7837726', 'HQ_Reads(%)': '99.47', 'HQ_Data(bp)': '1183148619', 'HQ_Data(%)': '99.44'},
+                                            
+                                            {'Sample': 'B14', 'HQ_Reads': '7796472', 'HQ_Reads(%)': '99.52', 'HQ_Data(bp)': '1176985759', 'HQ_Data(%)': '99.50'},
+                                            
+                                            {'Sample': 'B15', 'HQ_Reads': '8317496', 'HQ_Reads(%)': '99.44', 'HQ_Data(bp)': '1255602241', 'HQ_Data(%)': '99.42'},
+                                            
+                                            {'Sample': 'B16', 'HQ_Reads': '8165620', 'HQ_Reads(%)': '99.47', 'HQ_Data(bp)': '1232703817', 'HQ_Data(%)': '99.45'},
+                                            
+                                            {'Sample': 'B17', 'HQ_Reads': '8505600', 'HQ_Reads(%)': '99.55', 'HQ_Data(bp)': '1284043006', 'HQ_Data(%)': '99.53'},
+                                            
+                                            {'Sample': 'B18', 'HQ_Reads': '8068206', 'HQ_Reads(%)': '99.50', 'HQ_Data(bp)': '1218036829', 'HQ_Data(%)': '99.48'},
+                                            
+                                            {'Sample': 'B19', 'HQ_Reads': '8185694', 'HQ_Reads(%)': '99.51', 'HQ_Data(bp)': '1235777019', 'HQ_Data(%)': '99.49'},
+                                            
+                                            {'Sample': 'B20', 'HQ_Reads': '7702092', 'HQ_Reads(%)': '99.48', 'HQ_Data(bp)': '1162738819', 'HQ_Data(%)': '99.45'},
+                                            
+                                            {'Sample': 'B21', 'HQ_Reads': '8339872', 'HQ_Reads(%)': '99.42', 'HQ_Data(bp)': '1259069558', 'HQ_Data(%)': '99.40'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable5').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注:</p>
+
+<p class="paragraph">Sample：		     样品名</p>
+
+<p class="paragraph">HQ Reads：	    高质量 reads数</p>
+
+<p class="paragraph">HQ Reads%：	 高质量reads 占下机reads 的百分比</p>
+
+<p class="paragraph">HQ Data(bp)：	高质量 reads 碱基数</p>
+
+<p class="paragraph">HQ Data %：	   高质量序列碱基占下机碱基的百分比</p>
+
+<p class="paragraph"><strong>结果目录：2_HQData</strong></p>
+
+                        
+                    </div>
+                    
+                    <div id="part2_ch5" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.5 &nbsp;比对分析</h2>
+                        
+                        
+                        <div id="part2_ch5_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.5.1 &nbsp;参考基因组整理</h3>
+                            
+<p class="paragraph">根据项目提供参考基因组序列信息对其进行统计，具体的统计结果如表4。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 4 参考基因组基本信息统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable6"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable6').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Taxa', 'Num'],
+                                            columns: [
+                                            
+                                            {field:"Taxa",title:"Taxa",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Num",title:"Num",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Taxa': 'Min sequence length', 'Num': '15128'},
+                                            
+                                            {'Taxa': 'Max sequence length', 'Num': '5416249'},
+                                            
+                                            {'Taxa': 'Total sequence number', 'Num': '2'},
+                                            
+                                            {'Taxa': 'N20', 'Num': '5416249'},
+                                            
+                                            {'Taxa': 'N20 Number', 'Num': '1'},
+                                            
+                                            {'Taxa': 'N50', 'Num': '5416249'},
+                                            
+                                            {'Taxa': 'N50 Number', 'Num': '1'},
+                                            
+                                            {'Taxa': 'N90', 'Num': '5416249'},
+                                            
+                                            {'Taxa': 'N90 Number', 'Num': '1'},
+                                            
+                                            {'Taxa': 'Total sequence length', 'Num': '5431377'},
+                                            
+                                            {'Taxa': 'GC content', 'Num': '0.352867606133767'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable6').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph"><strong>结果目录：0_Refenrence</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch5_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.5.2 &nbsp; 序列比对</h3>
+                            
+<p class="paragraph">采用bwa（0.7.12-r1039）(Li,H.,and R. Durbin等，2009)mem程序将经过过滤后得到的高质量数据比对到参考基因组上，比对的参数均按照bwamem的默认参数。采用picard 1.107软件http://www.psc.edu/index.php/user-resources/software/picard对sam文件进行排序并转换为bam文件，采用 “FixMateInformation” 命令确保所有的Paired-end reads信息之间的一致性。测序数据的生成过程涉及到文库的扩增和簇的形成，这两个步骤容易产生一些 Duplicates（即PCR Duplicates和Optical Duplicates），这些Duplicates 不能作为变异检测的证据。采用Picard软件包中的 “MarkDuplicates” 去除Duplicates，即如果多个Paired Reads比对后具有相同的染色体坐标，则仅保留分值最高的Paired Reads。InDel附近的 reads 最容易出现 Mapping 错误，为了尽量减少由于 Mapping 错误导致的 SNP，需要对InDel附近的 reads 重新进行比对，以提高 SNP Calling 的准确性，采用GATK程序中的IndelRealigner命令对所有InDel附近的 reads 进行重新比对，以提高 SNP 预测的准确率。</p>
+
+                        </div>
+                        
+                        <div id="part2_ch5_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.5.3 &nbsp;序列比对结果概述</h3>
+                            
+<p class="paragraph">序列比对结果统计见表5。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 5 序列比对结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable7"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable7').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Total_reads', 'Mapped_reads', 'Mapping_rate', 'Dup.nums', 'Dup.rate'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total_reads",title:"Total_reads",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Mapped_reads",title:"Mapped_reads",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Mapping_rate",title:"Mapping_rate",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Dup.nums",title:"Dup.nums",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Dup.rate",title:"Dup.rate",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'Total_reads': '7654675', 'Mapped_reads': '6098461', 'Mapping_rate': '79.67', 'Dup.nums': '801042', 'Dup.rate': '10.46'},
+                                            
+                                            {'Sample': 'B2', 'Total_reads': '7691384', 'Mapped_reads': '6518984', 'Mapping_rate': '84.76', 'Dup.nums': '1047280', 'Dup.rate': '13.61'},
+                                            
+                                            {'Sample': 'B3', 'Total_reads': '7467364', 'Mapped_reads': '5994927', 'Mapping_rate': '80.28', 'Dup.nums': '911906', 'Dup.rate': '12.21'},
+                                            
+                                            {'Sample': 'B4', 'Total_reads': '7825784', 'Mapped_reads': '6220390', 'Mapping_rate': '79.49', 'Dup.nums': '992831', 'Dup.rate': '12.68'},
+                                            
+                                            {'Sample': 'B5', 'Total_reads': '8420353', 'Mapped_reads': '6904405', 'Mapping_rate': '82.00', 'Dup.nums': '1247938', 'Dup.rate': '14.82'},
+                                            
+                                            {'Sample': 'B6', 'Total_reads': '7761146', 'Mapped_reads': '6323507', 'Mapping_rate': '81.48', 'Dup.nums': '1002206', 'Dup.rate': '12.91'},
+                                            
+                                            {'Sample': 'B7', 'Total_reads': '7808775', 'Mapped_reads': '6295335', 'Mapping_rate': '80.62', 'Dup.nums': '1046407', 'Dup.rate': '13.40'},
+                                            
+                                            {'Sample': 'B8', 'Total_reads': '6614979', 'Mapped_reads': '3467412', 'Mapping_rate': '52.42', 'Dup.nums': '501458', 'Dup.rate': '7.58'},
+                                            
+                                            {'Sample': 'B9', 'Total_reads': '7708624', 'Mapped_reads': '6055132', 'Mapping_rate': '78.55', 'Dup.nums': '999180', 'Dup.rate': '12.96'},
+                                            
+                                            {'Sample': 'B10', 'Total_reads': '7064231', 'Mapped_reads': '6021745', 'Mapping_rate': '85.24', 'Dup.nums': '913122', 'Dup.rate': '12.92'},
+                                            
+                                            {'Sample': 'B11', 'Total_reads': '7790731', 'Mapped_reads': '6387465', 'Mapping_rate': '81.99', 'Dup.nums': '1069365', 'Dup.rate': '13.72'},
+                                            
+                                            {'Sample': 'B12', 'Total_reads': '7946572', 'Mapped_reads': '6498195', 'Mapping_rate': '81.77', 'Dup.nums': '1103548', 'Dup.rate': '13.88'},
+                                            
+                                            {'Sample': 'B13', 'Total_reads': '7860451', 'Mapped_reads': '6438655', 'Mapping_rate': '81.91', 'Dup.nums': '1067501', 'Dup.rate': '13.58'},
+                                            
+                                            {'Sample': 'B14', 'Total_reads': '7816190', 'Mapped_reads': '6260023', 'Mapping_rate': '80.09', 'Dup.nums': '1015722', 'Dup.rate': '12.99'},
+                                            
+                                            {'Sample': 'B15', 'Total_reads': '8339562', 'Mapped_reads': '7541365', 'Mapping_rate': '90.43', 'Dup.nums': '1381722', 'Dup.rate': '16.56'},
+                                            
+                                            {'Sample': 'B16', 'Total_reads': '8196220', 'Mapped_reads': '6405175', 'Mapping_rate': '78.15', 'Dup.nums': '1099615', 'Dup.rate': '13.41'},
+                                            
+                                            {'Sample': 'B17', 'Total_reads': '8538847', 'Mapped_reads': '6774023', 'Mapping_rate': '79.33', 'Dup.nums': '1180116', 'Dup.rate': '13.82'},
+                                            
+                                            {'Sample': 'B18', 'Total_reads': '8093905', 'Mapped_reads': '6389602', 'Mapping_rate': '78.94', 'Dup.nums': '993301', 'Dup.rate': '12.27'},
+                                            
+                                            {'Sample': 'B19', 'Total_reads': '8217689', 'Mapped_reads': '6508546', 'Mapping_rate': '79.20', 'Dup.nums': '1118287', 'Dup.rate': '13.60'},
+                                            
+                                            {'Sample': 'B20', 'Total_reads': '7731431', 'Mapped_reads': '6015946', 'Mapping_rate': '77.81', 'Dup.nums': '998337', 'Dup.rate': '12.91'},
+                                            
+                                            {'Sample': 'B21', 'Total_reads': '8348383', 'Mapped_reads': '3623374', 'Mapping_rate': '43.40', 'Dup.nums': '742158', 'Dup.rate': '8.88'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable7').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Sample：		样本名</p>
+
+<p class="paragraph">Total reads：	总 reads 数量</p>
+
+<p class="paragraph">Mapped reads：	比对至参考基因组上的reads数量（包括单端比对和双端比对）</p>
+
+<p class="paragraph">Mapping rate：	比对率，比对至参考基因组上的reads数量占总 reads 数量的百分比</p>
+
+<p class="paragraph">Dup. nums：	重复序列 reads 数量</p>
+
+<p class="paragraph">Dup. rate：	重复序列 reads 数量占总 reads 数量的百分比</p>
+
+<p class="paragraph"><strong>结果目录：3_Mapping</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch5_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.5.4 &nbsp;比对深度和覆盖率统计</h3>
+                            
+<p class="paragraph">分别统计每一个样品的平均覆盖深度和覆盖度，结果见表6和图5。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 6 比对测序深度和覆盖度结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable8"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable8').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample_ID', 'Avg.Depth(X)', 'Coverage>=4(%)', 'Coverage>=10(%)', 'Coverage>=20(%)'],
+                                            columns: [
+                                            
+                                            {field:"Sample_ID",title:"Sample_ID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Avg.Depth(X)",title:"Avg.Depth(X)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Coverage>=4(%)",title:"Coverage>=4(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Coverage>=10(%)",title:"Coverage>=10(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Coverage>=20(%)",title:"Coverage>=20(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample_ID': 'B1', 'Avg.Depth(X)': '142.38', 'Coverage>=4(%)': '88.71%', 'Coverage>=10(%)': '88.50%', 'Coverage>=20(%)': '88.30%'},
+                                            
+                                            {'Sample_ID': 'B2', 'Avg.Depth(X)': '141.77', 'Coverage>=4(%)': '82.02%', 'Coverage>=10(%)': '81.35%', 'Coverage>=20(%)': '80.93%'},
+                                            
+                                            {'Sample_ID': 'B3', 'Avg.Depth(X)': '131.25', 'Coverage>=4(%)': '80.12%', 'Coverage>=10(%)': '79.40%', 'Coverage>=20(%)': '78.98%'},
+                                            
+                                            {'Sample_ID': 'B4', 'Avg.Depth(X)': '134.04', 'Coverage>=4(%)': '82.90%', 'Coverage>=10(%)': '82.07%', 'Coverage>=20(%)': '81.54%'},
+                                            
+                                            {'Sample_ID': 'B5', 'Avg.Depth(X)': '145.42', 'Coverage>=4(%)': '82.52%', 'Coverage>=10(%)': '81.87%', 'Coverage>=20(%)': '81.43%'},
+                                            
+                                            {'Sample_ID': 'B6', 'Avg.Depth(X)': '144.54', 'Coverage>=4(%)': '90.00%', 'Coverage>=10(%)': '89.77%', 'Coverage>=20(%)': '89.64%'},
+                                            
+                                            {'Sample_ID': 'B7', 'Avg.Depth(X)': '134.80', 'Coverage>=4(%)': '83.36%', 'Coverage>=10(%)': '82.65%', 'Coverage>=20(%)': '82.14%'},
+                                            
+                                            {'Sample_ID': 'B8', 'Avg.Depth(X)': '76.51', 'Coverage>=4(%)': '81.60%', 'Coverage>=10(%)': '80.85%', 'Coverage>=20(%)': '80.38%'},
+                                            
+                                            {'Sample_ID': 'B9', 'Avg.Depth(X)': '129.95', 'Coverage>=4(%)': '81.88%', 'Coverage>=10(%)': '80.98%', 'Coverage>=20(%)': '80.52%'},
+                                            
+                                            {'Sample_ID': 'B10', 'Avg.Depth(X)': '138.38', 'Coverage>=4(%)': '88.48%', 'Coverage>=10(%)': '88.19%', 'Coverage>=20(%)': '88.03%'},
+                                            
+                                            {'Sample_ID': 'B11', 'Avg.Depth(X)': '144.48', 'Coverage>=4(%)': '90.01%', 'Coverage>=10(%)': '89.78%', 'Coverage>=20(%)': '89.64%'},
+                                            
+                                            {'Sample_ID': 'B12', 'Avg.Depth(X)': '146.52', 'Coverage>=4(%)': '90.11%', 'Coverage>=10(%)': '89.79%', 'Coverage>=20(%)': '89.65%'},
+                                            
+                                            {'Sample_ID': 'B13', 'Avg.Depth(X)': '145.92', 'Coverage>=4(%)': '90.26%', 'Coverage>=10(%)': '89.79%', 'Coverage>=20(%)': '89.64%'},
+                                            
+                                            {'Sample_ID': 'B14', 'Avg.Depth(X)': '143.01', 'Coverage>=4(%)': '92.10%', 'Coverage>=10(%)': '91.50%', 'Coverage>=20(%)': '91.38%'},
+                                            
+                                            {'Sample_ID': 'B15', 'Avg.Depth(X)': '168.21', 'Coverage>=4(%)': '90.06%', 'Coverage>=10(%)': '89.80%', 'Coverage>=20(%)': '89.69%'},
+                                            
+                                            {'Sample_ID': 'B16', 'Avg.Depth(X)': '136.10', 'Coverage>=4(%)': '83.04%', 'Coverage>=10(%)': '81.99%', 'Coverage>=20(%)': '81.46%'},
+                                            
+                                            {'Sample_ID': 'B17', 'Avg.Depth(X)': '143.48', 'Coverage>=4(%)': '84.50%', 'Coverage>=10(%)': '82.11%', 'Coverage>=20(%)': '81.57%'},
+                                            
+                                            {'Sample_ID': 'B18', 'Avg.Depth(X)': '145.82', 'Coverage>=4(%)': '89.96%', 'Coverage>=10(%)': '88.56%', 'Coverage>=20(%)': '88.36%'},
+                                            
+                                            {'Sample_ID': 'B19', 'Avg.Depth(X)': '138.23', 'Coverage>=4(%)': '84.51%', 'Coverage>=10(%)': '82.05%', 'Coverage>=20(%)': '81.53%'},
+                                            
+                                            {'Sample_ID': 'B20', 'Avg.Depth(X)': '128.66', 'Coverage>=4(%)': '83.34%', 'Coverage>=10(%)': '82.30%', 'Coverage>=20(%)': '81.78%'},
+                                            
+                                            {'Sample_ID': 'B21', 'Avg.Depth(X)': '59.60', 'Coverage>=4(%)': '56.77%', 'Coverage>=10(%)': '47.01%', 'Coverage>=20(%)': '45.29%'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable8').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Sample_ID：	样本名；</p>
+
+<p class="paragraph">Avg. Depth (×)：平均测序深度，比对至参考基因组的碱基总数除以基因组大小；</p>
+
+<p class="paragraph">Coverage ≥ 4(% )：参考基因组中至少被 4 条序列覆盖的位点占基因的百分比；</p>
+
+<p class="paragraph">Coverage ≥ 10 (% )：参考基因组中至少被 10 条序列覆盖的位点占基因的百分比；</p>
+
+<p class="paragraph">Coverage ≥ 20 (% )：参考基因组中至少被20条序列覆盖的位点占基因的百分比。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig5_dep_cov.png">
+                                        <b class="imgname col-12">图5 测序深度及覆盖图概述</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">左图为样品的测序深度分布图，横坐标代表测序深度，纵坐标代表在该测序深度下的碱基占所有碱基的比例。右图为在不同测序深度的累积碱基比例，横坐标代表测序深度，纵坐标代表超过该测序深度的碱基占所有碱基的比例。如测序深度为 1，纵坐标为 95，则代表 95% 的碱基其测序深度大于 1 ×。</p>
+
+<p class="paragraph"><strong>结果目录：3_Mapping</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part2_ch6" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.6 &nbsp;SNP分析</h2>
+                        
+                        
+                        <div id="part2_ch6_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.6.1 &nbsp;SNP检测</h3>
+                            
+<p class="paragraph">SNP(单核苷酸多态性)主要是指在基因组水平上由单个核苷酸的变异所引起的DNA序列多态性，包括单个碱基的转换、颠换等。采用GATK软件（Zhu P Fau He等，2015）来进行SNP的检测，具体操作步骤如下：</p>
+
+<p class="paragraph">(1) InDel附近的alignments 通常不可靠，需要利用已知的InDel信息进行 realignment。分两步：第一步利用GATK 软件包中的RealignerTargetCreator命令，输出一个包含所有可能的InDels的文件；第二步利用IndelRealigner命令对所有InDels附近的reads 进行重新比对，以提高SNP预测的准确率。</p>
+
+<p class="paragraph">(2) 采用UnifiedGenotyper程序获得样品的SNP位点，stand_call_conf设置为30，stand_emit_conf设置为10；</p>
+
+<p class="paragraph">为了保证 SNP 位点的可靠性，进一步对获得的SNP位点进行过滤，过滤标准如下：</p>
+
+<p class="paragraph">(1) Fisher test of strand bias (FS) ≤ 60；</p>
+
+<p class="paragraph">(2) HaplotypeScore≤ 13.0；</p>
+
+<p class="paragraph">(3) Mapping Quality (MQ)≥ 40；</p>
+
+<p class="paragraph">(4) Quality Depth(QD) ≥ 2；</p>
+
+<p class="paragraph">(5) ReadPosRankSum≥ -8.0；</p>
+
+<p class="paragraph">(6) MQRankSum> -12.5；</p>
+
+<p class="paragraph">(7) alternative allele called in ≥ 4 reads。</p>
+
+<p class="paragraph">按照上面的方法和过滤条件对每个样本得到的SNP 结果进行统计，结果见表7。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 7 每个样本的SNP数目和类型统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable9"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable9').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Total', 'Heter', 'Homo', 'Ts', 'Tv'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total",title:"Total",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Heter",title:"Heter",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Homo",title:"Homo",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Ts",title:"Ts",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Tv",title:"Tv",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'Total': '128523', 'Heter': '2890', 'Homo': '125633', 'Ts': '90998', 'Tv': '37634'},
+                                            
+                                            {'Sample': 'B2', 'Total': '290628', 'Heter': '1479', 'Homo': '289149', 'Ts': '196909', 'Tv': '93794'},
+                                            
+                                            {'Sample': 'B3', 'Total': '294220', 'Heter': '1782', 'Homo': '292438', 'Ts': '199496', 'Tv': '94837'},
+                                            
+                                            {'Sample': 'B4', 'Total': '315969', 'Heter': '3366', 'Homo': '312603', 'Ts': '212886', 'Tv': '103311'},
+                                            
+                                            {'Sample': 'B5', 'Total': '311763', 'Heter': '2858', 'Homo': '308905', 'Ts': '211768', 'Tv': '100175'},
+                                            
+                                            {'Sample': 'B6', 'Total': '84551', 'Heter': '4475', 'Homo': '80076', 'Ts': '59339', 'Tv': '25361'},
+                                            
+                                            {'Sample': 'B7', 'Total': '316127', 'Heter': '3327', 'Homo': '312800', 'Ts': '213161', 'Tv': '103164'},
+                                            
+                                            {'Sample': 'B8', 'Total': '302330', 'Heter': '1869', 'Homo': '300461', 'Ts': '205464', 'Tv': '96965'},
+                                            
+                                            {'Sample': 'B9', 'Total': '311454', 'Heter': '2793', 'Homo': '308661', 'Ts': '210658', 'Tv': '100980'},
+                                            
+                                            {'Sample': 'B10', 'Total': '126165', 'Heter': '2439', 'Homo': '123726', 'Ts': '89418', 'Tv': '36847'},
+                                            
+                                            {'Sample': 'B11', 'Total': '84723', 'Heter': '4526', 'Homo': '80197', 'Ts': '59475', 'Tv': '25396'},
+                                            
+                                            {'Sample': 'B12', 'Total': '85077', 'Heter': '4710', 'Homo': '80367', 'Ts': '59716', 'Tv': '25505'},
+                                            
+                                            {'Sample': 'B13', 'Total': '84984', 'Heter': '4675', 'Homo': '80309', 'Ts': '59598', 'Tv': '25536'},
+                                            
+                                            {'Sample': 'B14', 'Total': '62370', 'Heter': '3996', 'Homo': '58374', 'Ts': '43305', 'Tv': '19168'},
+                                            
+                                            {'Sample': 'B15', 'Total': '69530', 'Heter': '1114', 'Homo': '68416', 'Ts': '48693', 'Tv': '20866'},
+                                            
+                                            {'Sample': 'B16', 'Total': '314683', 'Heter': '3370', 'Homo': '311313', 'Ts': '212129', 'Tv': '102802'},
+                                            
+                                            {'Sample': 'B17', 'Total': '316150', 'Heter': '4293', 'Homo': '311857', 'Ts': '212940', 'Tv': '103452'},
+                                            
+                                            {'Sample': 'B18', 'Total': '128714', 'Heter': '3690', 'Homo': '125024', 'Ts': '91120', 'Tv': '37724'},
+                                            
+                                            {'Sample': 'B19', 'Total': '315750', 'Heter': '4616', 'Homo': '311134', 'Ts': '212680', 'Tv': '103309'},
+                                            
+                                            {'Sample': 'B20', 'Total': '316999', 'Heter': '3653', 'Homo': '313346', 'Ts': '213569', 'Tv': '103670'},
+                                            
+                                            {'Sample': 'B21', 'Total': '262015', 'Heter': '7340', 'Homo': '254675', 'Ts': '163887', 'Tv': '98408'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable9').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Sample：		样本名</p>
+
+<p class="paragraph">Heter：	杂合 SNPs 数量，杂合SNP 表示该位点的一个等位基因上有与参考基因序列碱基不同的SNP</p>
+
+<p class="paragraph">Homo：	纯合 SNPs 数量，纯合SNP 表示该位点的两个等位基因上都出现与参考基因序列碱基不同的SNP，且两者相同</p>
+
+<p class="paragraph">Ts：	转换(transitions) 数量，嘌呤和嘌呤之间的替换，或嘧啶和嘧啶之间的替换</p>
+
+<p class="paragraph">Tv：	颠换(transversions) 数量，嘌呤和嘧啶之间的替换</p>
+
+<p class="paragraph"><strong>结果目录：4_SNP\1_Detection</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch6_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.6.2 &nbsp;SNP注释</h3>
+                            
+<p class="paragraph">采用 ANNOVAR（Wang K, Li M等，2010）软件对SNP 位点进行注释。其中一个样本的SNP注释结果见表8。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 8 SNP注释结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable10"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable10').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Type', 'B1', 'B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B9', 'B10', 'B11', 'B12', 'B13', 'B14', 'B15', 'B16', 'B17', 'B18', 'B19', 'B20', 'B21'],
+                                            columns: [
+                                            
+                                            {field:"Type",title:"Type",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B1",title:"B1",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B2",title:"B2",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B3",title:"B3",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B4",title:"B4",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B5",title:"B5",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B6",title:"B6",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B7",title:"B7",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B8",title:"B8",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B9",title:"B9",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B10",title:"B10",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B11",title:"B11",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B12",title:"B12",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B13",title:"B13",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B14",title:"B14",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B15",title:"B15",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B16",title:"B16",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B17",title:"B17",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B18",title:"B18",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B19",title:"B19",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B20",title:"B20",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B21",title:"B21",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Type': 'exonic', 'B1': '109220', 'B2': '259915', 'B3': '264426', 'B4': '284336', 'B5': '279301', 'B6': '70367', 'B7': '283592', 'B8': '270811', 'B9': '279439', 'B10': '107534', 'B11': '70504', 'B12': '70703', 'B13': '70665', 'B14': '52287', 'B15': '58126', 'B16': '283243', 'B17': '284380', 'B18': '109470', 'B19': '284071', 'B20': '285272', 'B21': '244597'},
+                                            
+                                            {'Type': 'synonymous', 'B1': '80768', 'B2': '198182', 'B3': '202366', 'B4': '214568', 'B5': '210263', 'B6': '49841', 'B7': '214202', 'B8': '206545', 'B9': '211497', 'B10': '79931', 'B11': '49919', 'B12': '50053', 'B13': '50014', 'B14': '36642', 'B15': '40809', 'B16': '213916', 'B17': '214556', 'B18': '80918', 'B19': '214311', 'B20': '215290', 'B21': '193760'},
+                                            
+                                            {'Type': 'nonsynonymous', 'B1': '28213', 'B2': '61291', 'B3': '61654', 'B4': '69252', 'B5': '68486', 'B6': '20330', 'B7': '68873', 'B8': '63780', 'B9': '67452', 'B10': '27389', 'B11': '20384', 'B12': '20450', 'B13': '20448', 'B14': '15506', 'B15': '17193', 'B16': '68826', 'B17': '69311', 'B18': '28309', 'B19': '69236', 'B20': '69487', 'B21': '50392'},
+                                            
+                                            {'Type': 'stopgain', 'B1': '163', 'B2': '388', 'B3': '363', 'B4': '421', 'B5': '422', 'B6': '129', 'B7': '407', 'B8': '381', 'B9': '424', 'B10': '138', 'B11': '129', 'B12': '129', 'B13': '131', 'B14': '94', 'B15': '110', 'B16': '411', 'B17': '423', 'B18': '166', 'B19': '423', 'B20': '421', 'B21': '399'},
+                                            
+                                            {'Type': 'stoploss', 'B1': '30', 'B2': '54', 'B3': '43', 'B4': '59', 'B5': '71', 'B6': '24', 'B7': '70', 'B8': '51', 'B9': '66', 'B10': '31', 'B11': '27', 'B12': '27', 'B13': '28', 'B14': '16', 'B15': '14', 'B16': '60', 'B17': '57', 'B18': '29', 'B19': '63', 'B20': '56', 'B21': '46'},
+                                            
+                                            {'Type': 'unknown', 'B1': '46', 'B2': '0', 'B3': '0', 'B4': '36', 'B5': '59', 'B6': '43', 'B7': '40', 'B8': '54', 'B9': '0', 'B10': '45', 'B11': '45', 'B12': '44', 'B13': '44', 'B14': '29', 'B15': '0', 'B16': '30', 'B17': '33', 'B18': '48', 'B19': '38', 'B20': '18', 'B21': '0'},
+                                            
+                                            {'Type': 'splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'exonic;splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA', 'B1': '17', 'B2': '6', 'B3': '13', 'B4': '11', 'B5': '20', 'B6': '3', 'B7': '13', 'B8': '17', 'B9': '10', 'B10': '25', 'B11': '3', 'B12': '3', 'B13': '3', 'B14': '5', 'B15': '3', 'B16': '15', 'B17': '14', 'B18': '16', 'B19': '12', 'B20': '11', 'B21': '62'},
+                                            
+                                            {'Type': 'ncRNA_exonic', 'B1': '17', 'B2': '6', 'B3': '13', 'B4': '11', 'B5': '20', 'B6': '3', 'B7': '13', 'B8': '17', 'B9': '10', 'B10': '25', 'B11': '3', 'B12': '3', 'B13': '3', 'B14': '5', 'B15': '3', 'B16': '15', 'B17': '14', 'B18': '16', 'B19': '12', 'B20': '11', 'B21': '62'},
+                                            
+                                            {'Type': 'ncRNA_splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA_exonic;splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA_intronic', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'intronic', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'intergenic', 'B1': '67', 'B2': '73', 'B3': '34', 'B4': '42', 'B5': '72', 'B6': '46', 'B7': '49', 'B8': '32', 'B9': '124', 'B10': '77', 'B11': '48', 'B12': '50', 'B13': '52', 'B14': '52', 'B15': '40', 'B16': '36', 'B17': '45', 'B18': '84', 'B19': '53', 'B20': '59', 'B21': '92'},
+                                            
+                                            {'Type': 'UTR5', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'UTR3', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'UTR5;UTR3', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'upstream', 'B1': '3169', 'B2': '5400', 'B3': '5212', 'B4': '5661', 'B5': '5626', 'B6': '2289', 'B7': '5862', 'B8': '5544', 'B9': '5524', 'B10': '3074', 'B11': '2296', 'B12': '2315', 'B13': '2310', 'B14': '1662', 'B15': '1815', 'B16': '5574', 'B17': '5649', 'B18': '3163', 'B19': '5586', 'B20': '5627', 'B21': '3688'},
+                                            
+                                            {'Type': 'downstream', 'B1': '2054', 'B2': '2589', 'B3': '2247', 'B4': '2664', 'B5': '2494', 'B6': '1684', 'B7': '2797', 'B8': '2621', 'B9': '2692', 'B10': '1809', 'B11': '1697', 'B12': '1727', 'B13': '1724', 'B14': '1344', 'B15': '1298', 'B16': '2707', 'B17': '2750', 'B18': '2174', 'B19': '2727', 'B20': '2709', 'B21': '623'},
+                                            
+                                            {'Type': 'upstream;downstream', 'B1': '14105', 'B2': '22720', 'B3': '22401', 'B4': '23483', 'B5': '24430', 'B6': '10311', 'B7': '24012', 'B8': '23404', 'B9': '23849', 'B10': '13746', 'B11': '10323', 'B12': '10423', 'B13': '10380', 'B14': '7123', 'B15': '8277', 'B16': '23356', 'B17': '23554', 'B18': '13937', 'B19': '23540', 'B20': '23561', 'B21': '13233'},
+                                            
+                                            {'Type': 'Total', 'B1': '128632', 'B2': '290703', 'B3': '294333', 'B4': '316197', 'B5': '311943', 'B6': '84700', 'B7': '316325', 'B8': '302429', 'B9': '311638', 'B10': '126265', 'B11': '84871', 'B12': '85221', 'B13': '85134', 'B14': '62473', 'B15': '69559', 'B16': '314931', 'B17': '316392', 'B18': '128844', 'B19': '315989', 'B20': '317239', 'B21': '262295'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable10').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">exonic:		外显子区域</p>
+
+<p class="paragraph">synonymous:		同义突变</p>
+
+<p class="paragraph">nonsynonymous:	非同义突变</p>
+
+<p class="paragraph">stopgain:			导致获得终止密码子的SNP</p>
+
+<p class="paragraph">stoploss:			导致丢失终止密码子的SNP</p>
+
+<p class="paragraph">unknown:			由于注释用的基因结构注释数据库的错误导致的未知功能的位点</p>
+
+<p class="paragraph">Splicing: 			splicing junction 2 bp的区域</p>
+
+<p class="paragraph">ncRNA:			非编码 RNA 区域</p>
+
+<p class="paragraph">ncRNA_exonic:			非编码区外显子区域</p>
+
+<p class="paragraph">ncRNA_splicing:			非编码 RNA 的splicing junction 2 bp区域</p>
+
+<p class="paragraph">ncRNA_intronic:			非编码区内含子区域</p>
+
+<p class="paragraph">Intronic:			内含子区域</p>
+
+<p class="paragraph">Intergenic: 		基因间区域</p>
+
+<p class="paragraph">UTR 5’:			5’ UTR 区域</p>
+
+<p class="paragraph">UTR 3’:			3’ UTR 区域</p>
+
+<p class="paragraph">UTR 5’; UTR 3’:		5’ UTR 和3’ UTR 之间的区域</p>
+
+<p class="paragraph">Upstream:			转录起始位点上游 1 kb 的区域</p>
+
+<p class="paragraph">Downstream:		转录终止位点下游 1 kb 的区域</p>
+
+<p class="paragraph">upstream;downstream:	转录起始位点上游和下游的区域</p>
+
+<p class="paragraph"><strong>结果目录：4_SNP\2_Annotation</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch6_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.6.3 &nbsp;SNP突变的碱基偏好性统计</h3>
+                            
+<p class="paragraph">为更加深入的研究突变的特征，根据突变前后碱基的类型可以看出不同类型的 SNP突变位点前后不同碱基的偏好性，其中一个样本的碱基偏好性统计如下图6。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig6_position_pref_SNP.png">
+                                        <b class="imgname col-12">图6突变碱基偏好性统计</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为突变位点前后的碱基位置，0为SNP突变位点，负数代表突变位点前的碱基，正数代表突变位点后的碱基，纵坐标为不同碱基对应的数量。</p>
+
+<p class="paragraph"><strong>结果目录：4_SNP\1_Detection\stat_result</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch6_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.6.4 &nbsp;突变频谱分析</h3>
+                            
+<p class="paragraph">基因组SNP 突变可以分成6类。以T:A>C:G为例，此种类型SNP突变包括T>C和A>G。由于测序数据既可比对到参考基因组的正链，也可比对到参考基因组的负链，当T>C类型突变出现在参考基因组正链上，A>G类型突变即在参考基因组负链的相同位置，所以将T>C和A>G划分成一类。其中一个样本的SNP 频谱分析如图7所示。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig7_position_pref_SNP.png">
+                                        <b class="imgname col-12">图7SNP突变频谱分析</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph"><strong>结果目录：4_SNP\1_Detection\stat_result</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part2_ch7" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.7 &nbsp;InDel分析</h2>
+                        
+                        
+                        <div id="part2_ch7_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.7.1 &nbsp;Indel检测与统计</h3>
+                            
+<p class="paragraph">InDel是Insertion和Deletion的总称，对检测到的InDel进行统计，结果见表9。插入缺失片段的长度分布见图8。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 9 INDEL检测结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable11"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable11').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Total', 'Heter', 'Homo', 'Insertion', 'Deletion'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total",title:"Total",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Heter",title:"Heter",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Homo",title:"Homo",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Insertion",title:"Insertion",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Deletion",title:"Deletion",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'Total': '2692', 'Heter': '122', 'Homo': '2570', 'Insertion': '1374', 'Deletion': '1319'},
+                                            
+                                            {'Sample': 'B2', 'Total': '4615', 'Heter': '65', 'Homo': '4550', 'Insertion': '2286', 'Deletion': '2330'},
+                                            
+                                            {'Sample': 'B3', 'Total': '4536', 'Heter': '68', 'Homo': '4468', 'Insertion': '2217', 'Deletion': '2320'},
+                                            
+                                            {'Sample': 'B4', 'Total': '4929', 'Heter': '102', 'Homo': '4827', 'Insertion': '2403', 'Deletion': '2526'},
+                                            
+                                            {'Sample': 'B5', 'Total': '5002', 'Heter': '76', 'Homo': '4926', 'Insertion': '2584', 'Deletion': '2420'},
+                                            
+                                            {'Sample': 'B6', 'Total': '2056', 'Heter': '130', 'Homo': '1926', 'Insertion': '986', 'Deletion': '1070'},
+                                            
+                                            {'Sample': 'B7', 'Total': '4995', 'Heter': '92', 'Homo': '4903', 'Insertion': '2441', 'Deletion': '2555'},
+                                            
+                                            {'Sample': 'B8', 'Total': '4553', 'Heter': '80', 'Homo': '4473', 'Insertion': '2215', 'Deletion': '2340'},
+                                            
+                                            {'Sample': 'B9', 'Total': '4943', 'Heter': '114', 'Homo': '4829', 'Insertion': '2445', 'Deletion': '2498'},
+                                            
+                                            {'Sample': 'B10', 'Total': '2724', 'Heter': '113', 'Homo': '2611', 'Insertion': '1351', 'Deletion': '1374'},
+                                            
+                                            {'Sample': 'B11', 'Total': '2052', 'Heter': '126', 'Homo': '1926', 'Insertion': '984', 'Deletion': '1068'},
+                                            
+                                            {'Sample': 'B12', 'Total': '2047', 'Heter': '128', 'Homo': '1919', 'Insertion': '986', 'Deletion': '1061'},
+                                            
+                                            {'Sample': 'B13', 'Total': '2056', 'Heter': '128', 'Homo': '1928', 'Insertion': '990', 'Deletion': '1066'},
+                                            
+                                            {'Sample': 'B14', 'Total': '1485', 'Heter': '105', 'Homo': '1380', 'Insertion': '699', 'Deletion': '786'},
+                                            
+                                            {'Sample': 'B15', 'Total': '1700', 'Heter': '61', 'Homo': '1639', 'Insertion': '823', 'Deletion': '877'},
+                                            
+                                            {'Sample': 'B16', 'Total': '4942', 'Heter': '107', 'Homo': '4835', 'Insertion': '2419', 'Deletion': '2523'},
+                                            
+                                            {'Sample': 'B17', 'Total': '4960', 'Heter': '143', 'Homo': '4817', 'Insertion': '2432', 'Deletion': '2529'},
+                                            
+                                            {'Sample': 'B18', 'Total': '2741', 'Heter': '167', 'Homo': '2574', 'Insertion': '1409', 'Deletion': '1333'},
+                                            
+                                            {'Sample': 'B19', 'Total': '4952', 'Heter': '177', 'Homo': '4775', 'Insertion': '2426', 'Deletion': '2527'},
+                                            
+                                            {'Sample': 'B20', 'Total': '4953', 'Heter': '127', 'Homo': '4826', 'Insertion': '2426', 'Deletion': '2527'},
+                                            
+                                            {'Sample': 'B21', 'Total': '3755', 'Heter': '143', 'Homo': '3612', 'Insertion': '1979', 'Deletion': '1778'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable11').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Sample：		样本名</p>
+
+<p class="paragraph">Total：	总InDel数量</p>
+
+<p class="paragraph">Heter：		杂合InDel数量</p>
+
+<p class="paragraph">Homo：		纯合InDel数量</p>
+
+<p class="paragraph">Insertion：		插入</p>
+
+<p class="paragraph">Deletion：		缺失</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig8_Length_InDels.png">
+                                        <b class="imgname col-12">INDEL 长度分布</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为插入缺失的长度（+为插入，-为缺失），纵坐标为相应长度InDel的数量。</p>
+
+<p class="paragraph"><strong>结果目录：5_indel\1_Detection</strong></p>
+
+                        </div>
+                        
+                        <div id="part2_ch7_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.7.2 &nbsp;INDEL注释</h3>
+                            
+<p class="paragraph">采用 ANNOVAR（Wang K, Li M等，2010）软件对INDEL位点进行注释。其中一个样本的InDel的注释结果见表10。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 10 INDEL注释结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable12"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable12').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Type', 'B1', 'B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B9', 'B10', 'B11', 'B12', 'B13', 'B14', 'B15', 'B16', 'B17', 'B18', 'B19', 'B20', 'B21'],
+                                            columns: [
+                                            
+                                            {field:"Type",title:"Type",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B1",title:"B1",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B2",title:"B2",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B3",title:"B3",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B4",title:"B4",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B5",title:"B5",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B6",title:"B6",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B7",title:"B7",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B8",title:"B8",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B9",title:"B9",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B10",title:"B10",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B11",title:"B11",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B12",title:"B12",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B13",title:"B13",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B14",title:"B14",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B15",title:"B15",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B16",title:"B16",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B17",title:"B17",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B18",title:"B18",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B19",title:"B19",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B20",title:"B20",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"B21",title:"B21",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Type': 'exonic', 'B1': '493', 'B2': '1125', 'B3': '1100', 'B4': '1207', 'B5': '1216', 'B6': '404', 'B7': '1181', 'B8': '1088', 'B9': '1242', 'B10': '485', 'B11': '405', 'B12': '404', 'B13': '402', 'B14': '285', 'B15': '358', 'B16': '1191', 'B17': '1212', 'B18': '530', 'B19': '1197', 'B20': '1222', 'B21': '1222'},
+                                            
+                                            {'Type': 'frameshift_deletion', 'B1': '121', 'B2': '367', 'B3': '351', 'B4': '375', 'B5': '389', 'B6': '123', 'B7': '382', 'B8': '340', 'B9': '385', 'B10': '123', 'B11': '121', 'B12': '120', 'B13': '123', 'B14': '75', 'B15': '106', 'B16': '376', 'B17': '377', 'B18': '136', 'B19': '370', 'B20': '384', 'B21': '435'},
+                                            
+                                            {'Type': 'frameshift_insertion', 'B1': '142', 'B2': '381', 'B3': '371', 'B4': '402', 'B5': '403', 'B6': '109', 'B7': '389', 'B8': '354', 'B9': '401', 'B10': '139', 'B11': '110', 'B12': '112', 'B13': '109', 'B14': '62', 'B15': '96', 'B16': '393', 'B17': '402', 'B18': '153', 'B19': '398', 'B20': '404', 'B21': '441'},
+                                            
+                                            {'Type': 'frameshift_substitution', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'nonframeshift_deletion', 'B1': '100', 'B2': '169', 'B3': '174', 'B4': '194', 'B5': '170', 'B6': '94', 'B7': '180', 'B8': '186', 'B9': '203', 'B10': '110', 'B11': '96', 'B12': '94', 'B13': '93', 'B14': '74', 'B15': '71', 'B16': '188', 'B17': '194', 'B18': '102', 'B19': '193', 'B20': '197', 'B21': '141'},
+                                            
+                                            {'Type': 'nonframeshift_insertion', 'B1': '101', 'B2': '152', 'B3': '144', 'B4': '168', 'B5': '170', 'B6': '60', 'B7': '164', 'B8': '145', 'B9': '188', 'B10': '86', 'B11': '59', 'B12': '60', 'B13': '59', 'B14': '55', 'B15': '58', 'B16': '166', 'B17': '169', 'B18': '107', 'B19': '167', 'B20': '169', 'B21': '162'},
+                                            
+                                            {'Type': 'nonframeshift_substitution', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'stopgain', 'B1': '10', 'B2': '27', 'B3': '28', 'B4': '39', 'B5': '34', 'B6': '8', 'B7': '37', 'B8': '24', 'B9': '33', 'B10': '10', 'B11': '8', 'B12': '8', 'B13': '8', 'B14': '7', 'B15': '16', 'B16': '39', 'B17': '40', 'B18': '11', 'B19': '40', 'B20': '38', 'B21': '32'},
+                                            
+                                            {'Type': 'stoploss', 'B1': '19', 'B2': '29', 'B3': '32', 'B4': '29', 'B5': '50', 'B6': '10', 'B7': '29', 'B8': '38', 'B9': '32', 'B10': '16', 'B11': '11', 'B12': '10', 'B13': '10', 'B14': '12', 'B15': '11', 'B16': '29', 'B17': '30', 'B18': '21', 'B19': '29', 'B20': '30', 'B21': '11'},
+                                            
+                                            {'Type': 'unknown', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '1', 'B9': '0', 'B10': '1', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'exonic;splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA', 'B1': '2', 'B2': '2', 'B3': '2', 'B4': '3', 'B5': '5', 'B6': '0', 'B7': '3', 'B8': '4', 'B9': '2', 'B10': '1', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '3', 'B17': '3', 'B18': '2', 'B19': '3', 'B20': '3', 'B21': '11'},
+                                            
+                                            {'Type': 'ncRNA_exonic', 'B1': '2', 'B2': '2', 'B3': '2', 'B4': '3', 'B5': '5', 'B6': '0', 'B7': '3', 'B8': '4', 'B9': '2', 'B10': '1', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '3', 'B17': '3', 'B18': '2', 'B19': '3', 'B20': '3', 'B21': '9'},
+                                            
+                                            {'Type': 'ncRNA_exonic;splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA_splicing', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA_intronic', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'ncRNA_UTR5', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '2'},
+                                            
+                                            {'Type': 'intronic', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'intergenic', 'B1': '10', 'B2': '13', 'B3': '4', 'B4': '10', 'B5': '6', 'B6': '17', 'B7': '2', 'B8': '12', 'B9': '11', 'B10': '11', 'B11': '17', 'B12': '13', 'B13': '15', 'B14': '8', 'B15': '12', 'B16': '7', 'B17': '9', 'B18': '12', 'B19': '8', 'B20': '8', 'B21': '1'},
+                                            
+                                            {'Type': 'UTR5', 'B1': '2', 'B2': '3', 'B3': '10', 'B4': '7', 'B5': '9', 'B6': '4', 'B7': '6', 'B8': '6', 'B9': '9', 'B10': '2', 'B11': '4', 'B12': '4', 'B13': '4', 'B14': '0', 'B15': '3', 'B16': '7', 'B17': '8', 'B18': '1', 'B19': '8', 'B20': '7', 'B21': '16'},
+                                            
+                                            {'Type': 'UTR3', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'UTR5;UTR3', 'B1': '0', 'B2': '0', 'B3': '0', 'B4': '0', 'B5': '0', 'B6': '0', 'B7': '0', 'B8': '0', 'B9': '0', 'B10': '0', 'B11': '0', 'B12': '0', 'B13': '0', 'B14': '0', 'B15': '0', 'B16': '0', 'B17': '0', 'B18': '0', 'B19': '0', 'B20': '0', 'B21': '0'},
+                                            
+                                            {'Type': 'upstream', 'B1': '304', 'B2': '469', 'B3': '475', 'B4': '512', 'B5': '521', 'B6': '225', 'B7': '547', 'B8': '478', 'B9': '518', 'B10': '286', 'B11': '221', 'B12': '225', 'B13': '224', 'B14': '164', 'B15': '178', 'B16': '525', 'B17': '517', 'B18': '299', 'B19': '513', 'B20': '525', 'B21': '437'},
+                                            
+                                            {'Type': 'downstream', 'B1': '270', 'B2': '384', 'B3': '348', 'B4': '351', 'B5': '364', 'B6': '217', 'B7': '366', 'B8': '366', 'B9': '380', 'B10': '246', 'B11': '216', 'B12': '217', 'B13': '217', 'B14': '194', 'B15': '163', 'B16': '365', 'B17': '368', 'B18': '273', 'B19': '364', 'B20': '353', 'B21': '112'},
+                                            
+                                            {'Type': 'upstream;downstream', 'B1': '1613', 'B2': '2621', 'B3': '2601', 'B4': '2841', 'B5': '2884', 'B6': '1193', 'B7': '2892', 'B8': '2602', 'B9': '2784', 'B10': '1696', 'B11': '1194', 'B12': '1188', 'B13': '1198', 'B14': '834', 'B15': '986', 'B16': '2847', 'B17': '2847', 'B18': '1627', 'B19': '2862', 'B20': '2837', 'B21': '1960'},
+                                            
+                                            {'Type': 'Total', 'B1': '2694', 'B2': '4617', 'B3': '4540', 'B4': '4931', 'B5': '5005', 'B6': '2060', 'B7': '4997', 'B8': '4556', 'B9': '4946', 'B10': '2727', 'B11': '2057', 'B12': '2051', 'B13': '2060', 'B14': '1485', 'B15': '1700', 'B16': '4945', 'B17': '4964', 'B18': '2744', 'B19': '4955', 'B20': '4955', 'B21': '3759'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable12').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">exonic:				外显子区域</p>
+
+<p class="paragraph">Frameshift deletion:			移码缺失导致蛋白编码基因的读框改变，长度为3的非整数倍</p>
+
+<p class="paragraph">frameshift insertion:			移码插入导致蛋白编码基因的读框改变，长度为 3 的非整数倍</p>
+
+<p class="paragraph">frameshift substitution: 移码替换，不改变蛋白编码基因的读框，长度为 3 的整数倍</p>
+
+<p class="paragraph">nonframeshift substitution: 非移码替换，不改变蛋白编码基因的读框，长度为 3 的整数倍</p>
+
+<p class="paragraph">nonframeshift deletion: 		非移码缺失，不改变蛋白编码基因的读框，长度为 3 的整数倍</p>
+
+<p class="paragraph">nonframeshift insertion: 		非移码插入，不改变蛋白编码基因的读框，长度为 3 的整数倍</p>
+
+<p class="paragraph">Stopgain:					导致获得终止密码子的InDel</p>
+
+<p class="paragraph">Stoploss: 					导致丢失终止密码子的InDel</p>
+
+<p class="paragraph">Unknown: 				由于注释用的基因结构注释数据库的错误导致的未知功能的位点</p>
+
+<p class="paragraph">Splicing: 					splicing junction 2 bp的区域</p>
+
+<p class="paragraph">ncRNA:				非编码 RNA 区域</p>
+
+<p class="paragraph">ncRNA_exonic:					非编码区外显子区域</p>
+
+<p class="paragraph">ncRNA_splicing:					非编码 RNA 的splicing junction 2 bp区域</p>
+
+<p class="paragraph">ncRNA_exonic;splicing:			非编码 RNA 的exon和splicing之间的区域</p>
+
+<p class="paragraph">ncRNA_intronic:					非编码区内含子区域</p>
+
+<p class="paragraph">ncRNA_UTR5: 					非编码区 5’ UTR 区域</p>
+
+<p class="paragraph">Intronic: 					内含子区域</p>
+
+<p class="paragraph">Intergenic: 				基因间区域</p>
+
+<p class="paragraph">UTR 5’: 					5’ UTR 区域</p>
+
+<p class="paragraph">UTR 3’: 					3’ UTR 区域</p>
+
+<p class="paragraph">UTR5;UTR3:				5’ UTR 和3’ UTR 之间的区域</p>
+
+<p class="paragraph">Upstream: 					转录起始位点上游 1 kb 的区域</p>
+
+<p class="paragraph">Downstream: 				转录终止位点下游 1 kb 的区域</p>
+
+<p class="paragraph">upstream;downstream:			转录起始位点上游和下游的区域</p>
+
+<p class="paragraph"><strong>结果目录：5_indel\2_Annotation</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part2_ch8" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.8 &nbsp;CNV分析</h2>
+                        
+                        
+                        <div id="part2_ch8_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.8.1 &nbsp; CNV检测与统计</h3>
+                            
+<p class="paragraph">拷贝数变异（Copy Number Variation，CNV）是一种复杂的现象，一般是由基因组发生重排导致的，一般指长度为1 kb以上的基因组大片段的拷贝数增加或者减少。采用CNVnator （version 0.2.7）（Abyzov A, et al. 2011）来检测全基因组中存在的CNV，其中bin_size设置为100，同时对CNVnator获得的结果进行筛选，将基因组中多拷贝区域去除，同时设置Read Depth值(将染色体正常区域的的Read Depth定义为1)，保留RD值<=0.05或>=1.8的区域。</p>
+
+<p class="paragraph">对每个样本获得CNV区域的个数进行统计，结果见表11，分别将基因与这些区域对应起来，具体结果见“<i>_CNV”(</i>为样品名)。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 11 各样本的CNV类型和结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable13"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable13').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'deletion', 'duplication'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"deletion",title:"deletion",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"duplication",title:"duplication",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'deletion': '90', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B2', 'deletion': '212', 'duplication': '1'},
+                                            
+                                            {'Sample': 'B3', 'deletion': '246', 'duplication': '1'},
+                                            
+                                            {'Sample': 'B4', 'deletion': '239', 'duplication': '4'},
+                                            
+                                            {'Sample': 'B5', 'deletion': '199', 'duplication': '2'},
+                                            
+                                            {'Sample': 'B6', 'deletion': '120', 'duplication': '12'},
+                                            
+                                            {'Sample': 'B7', 'deletion': '255', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B8', 'deletion': '232', 'duplication': '0'},
+                                            
+                                            {'Sample': 'B9', 'deletion': '217', 'duplication': '2'},
+                                            
+                                            {'Sample': 'B10', 'deletion': '136', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B11', 'deletion': '118', 'duplication': '14'},
+                                            
+                                            {'Sample': 'B12', 'deletion': '117', 'duplication': '12'},
+                                            
+                                            {'Sample': 'B13', 'deletion': '122', 'duplication': '13'},
+                                            
+                                            {'Sample': 'B14', 'deletion': '97', 'duplication': '4'},
+                                            
+                                            {'Sample': 'B15', 'deletion': '107', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B16', 'deletion': '253', 'duplication': '5'},
+                                            
+                                            {'Sample': 'B17', 'deletion': '228', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B18', 'deletion': '110', 'duplication': '6'},
+                                            
+                                            {'Sample': 'B19', 'deletion': '239', 'duplication': '4'},
+                                            
+                                            {'Sample': 'B20', 'deletion': '263', 'duplication': '3'},
+                                            
+                                            {'Sample': 'B21', 'deletion': '23', 'duplication': '2'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable13').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Deletion：拷贝数缺失的数目；</p>
+
+<p class="paragraph">Duplication：拷贝数增加的数目。</p>
+
+<p class="paragraph"><strong>结果目录：6_CNV</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part2_ch9" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.9 &nbsp;SV分析</h2>
+                        
+                        
+                        <div id="part2_ch9_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">2.9.1 &nbsp;SV检测与统计</h3>
+                            
+<p class="paragraph">生物的染色体结构是相对稳定的，但在自然或人为条件影响下，染色体结构可能发生变异。染色体结构变异主要包括缺失(Deletion, DEL)，插入 (Insertion, INS)，倒位(Inversion, INV)，染色体内易位(intra-chromosomal translocation, ITX)，染色体间易位(Inter-chromosomal translocation, CTX)等。采用BreakDancer（v1.1）（<a href="#_ENREF_2" target="_blank">Chen et al., 2009</a>）软件检测基因组中存在的染色体结构变异，该软件检测染色体结构变异的原理是基于Pair-end mapping，利用pair end read插入片段长度异常来进行检测。</p>
+
+<p class="paragraph">对每个样本检测到的各种类型的结构变异数量进行统计，结果见表12。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表 12 各样本的SV类型和结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable14"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable14').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'CTX', 'DEL', 'INS', 'INV', 'ITX'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"CTX",title:"CTX",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"DEL",title:"DEL",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"INS",title:"INS",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"INV",title:"INV",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"ITX",title:"ITX",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'B1', 'CTX': '0', 'DEL': '128', 'INS': '0', 'INV': '50', 'ITX': '49'},
+                                            
+                                            {'Sample': 'B2', 'CTX': '0', 'DEL': '212', 'INS': '60', 'INV': '111', 'ITX': '89'},
+                                            
+                                            {'Sample': 'B3', 'CTX': '0', 'DEL': '204', 'INS': '78', 'INV': '80', 'ITX': '62'},
+                                            
+                                            {'Sample': 'B4', 'CTX': '0', 'DEL': '257', 'INS': '118', 'INV': '107', 'ITX': '97'},
+                                            
+                                            {'Sample': 'B5', 'CTX': '0', 'DEL': '187', 'INS': '94', 'INV': '102', 'ITX': '72'},
+                                            
+                                            {'Sample': 'B6', 'CTX': '0', 'DEL': '171', 'INS': '55', 'INV': '40', 'ITX': '56'},
+                                            
+                                            {'Sample': 'B7', 'CTX': '0', 'DEL': '266', 'INS': '121', 'INV': '98', 'ITX': '90'},
+                                            
+                                            {'Sample': 'B8', 'CTX': '0', 'DEL': '202', 'INS': '20', 'INV': '41', 'ITX': '60'},
+                                            
+                                            {'Sample': 'B9', 'CTX': '0', 'DEL': '237', 'INS': '74', 'INV': '95', 'ITX': '81'},
+                                            
+                                            {'Sample': 'B10', 'CTX': '0', 'DEL': '145', 'INS': '36', 'INV': '34', 'ITX': '46'},
+                                            
+                                            {'Sample': 'B11', 'CTX': '0', 'DEL': '155', 'INS': '28', 'INV': '34', 'ITX': '57'},
+                                            
+                                            {'Sample': 'B12', 'CTX': '0', 'DEL': '166', 'INS': '58', 'INV': '33', 'ITX': '60'},
+                                            
+                                            {'Sample': 'B13', 'CTX': '0', 'DEL': '163', 'INS': '43', 'INV': '35', 'ITX': '57'},
+                                            
+                                            {'Sample': 'B14', 'CTX': '0', 'DEL': '120', 'INS': '39', 'INV': '21', 'ITX': '65'},
+                                            
+                                            {'Sample': 'B15', 'CTX': '0', 'DEL': '130', 'INS': '27', 'INV': '27', 'ITX': '39'},
+                                            
+                                            {'Sample': 'B16', 'CTX': '0', 'DEL': '238', 'INS': '67', 'INV': '107', 'ITX': '89'},
+                                            
+                                            {'Sample': 'B17', 'CTX': '0', 'DEL': '249', 'INS': '74', 'INV': '111', 'ITX': '96'},
+                                            
+                                            {'Sample': 'B18', 'CTX': '0', 'DEL': '146', 'INS': '58', 'INV': '55', 'ITX': '57'},
+                                            
+                                            {'Sample': 'B19', 'CTX': '0', 'DEL': '251', 'INS': '69', 'INV': '105', 'ITX': '92'},
+                                            
+                                            {'Sample': 'B20', 'CTX': '0', 'DEL': '266', 'INS': '75', 'INV': '105', 'ITX': '95'},
+                                            
+                                            {'Sample': 'B21', 'CTX': '0', 'DEL': '85', 'INS': '52', 'INV': '43', 'ITX': '52'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable14').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">DEL：	缺失变异数量</p>
+
+<p class="paragraph">INS：	插入变异数量</p>
+
+<p class="paragraph">INV：	倒置变异数量</p>
+
+<p class="paragraph">ITX：	染色体内易位变异数量</p>
+
+<p class="paragraph">CTX：	染色体间易位变异数量</p>
+
+<p class="paragraph"><strong>结果目录：7_SV</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part3_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part3_ch1">3.1 &nbsp;参考文献</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id3">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">参考文献</h1>
+                    </div>
+                    
+                    
+                    <div id="part3_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.1 &nbsp;参考文献</h2>
+                        
+                        
+<p class="paragraph">[1] Lindgreen S. <i>AdapterRemoval: easy cleaning of next-generation sequencing reads.</i> BMC Res Notes. 2012, 5:337.</p>
+
+<p class="paragraph">[2] Li H. and Durbin R. <i>Fast and accurate short read alignment with Burrows-Wheeler Transform</i>. Bioinformatics. 2009, 25:1754-60.</p>
+
+<p class="paragraph">[3] McKenna A, Hanna M, Banks E, Sivachenko A, Cibulskis K, Kernytsky A, Garimella K, Altshuler D, Gabriel S, Daly M, DePristo MA. <i>The Genome Analysis Toolkit: a MapReduce framework for analyzing next-generation DNA sequencing data</i>. GENOME RESEARCH. 2010, 20:1297-303.</p>
+
+<p class="paragraph">[4] Wang K, Li M, Hakonarson H. <i>ANNOVAR: Functional annotation of genetic variants from next-generation sequencing data.</i> Nucleic Acids Research. 2010, 38:e164.</p>
+
+<p class="paragraph">[5] Abyzov A, Urban AE, Snyder M, Gerstein M. <i>CNVnator: an approach to discover, genotype, and characterize typical and atypical CNVs from family and population genome sequencing.</i> Genome Res. 2011, 21(6):974-84.</p>
+
+<p class="paragraph">[6] Ken Chen, John W Wallis, Michael D McLellan, David E Larson, Joelle M Kalicki, Craig S Pohl, Sean D McGrath, Michael C Wendl, Qunyuan Zhang, Devin P Locke, Xiaoqi Shi, Robert S Fulton, Timothy J Ley, Richard K Wilson, Li Ding, Elaine R Mardis. <i>BreakDancer: an algorithm for high-resolution mapping of genomic structural variation.</i> Nature Methods. 2009, 677–681.</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part4_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part4_ch1">4.1 &nbsp;名词解释</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part4_ch1_1">4.1.1 &nbsp;质量值（Q值）</a>
+                            
+                            <a class="nav-link" href="#part4_ch1_2">4.1.2 &nbsp;SNP</a>
+                            
+                            <a class="nav-link" href="#part4_ch1_3">4.1.3 &nbsp;InDel</a>
+                            
+                            <a class="nav-link" href="#part4_ch1_4">4.1.4 &nbsp;CNV</a>
+                            
+                            <a class="nav-link" href="#part4_ch1_5">4.1.5 &nbsp;SV</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part4_ch2">4.2 &nbsp;文件格式介绍</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part4_ch2_1">4.2.1 &nbsp;Fastq格式</a>
+                            
+                            <a class="nav-link" href="#part4_ch2_2">4.2.2 &nbsp;sam/bam格式</a>
+                            
+                            <a class="nav-link" href="#part4_ch2_3">4.2.3 &nbsp; VCF格式</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part4_ch3">4.3 &nbsp;软件列表</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id4">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">附录</h1>
+                    </div>
+                    
+                    
+                    <div id="part4_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">4.1 &nbsp;名词解释</h2>
+                        
+                        
+                        <div id="part4_ch1_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.1.1 &nbsp;质量值（Q值）</h3>
+                            
+<p class="paragraph">质量值，简称 Q 值，是碱基读取错误率 p 的取整映射结果。目前，Q 值与 p 值的对应关系有两种计算方式：标准 Sanger 变体计算方式以及早期 Solexa管道（如Illumina Genome Analyzer 软件）计算方式。以标准 Sanger 变体方式为例，Q 值被称为 Phred quality score，它与 p 值之间的对应关系用以下公式计算得到：</p>
+
+<p class="paragraph">Qphred = -10 log10<strong>p</strong></p>
+
+<p class="paragraph">测序错误率与 Q 值的简明对应方式如下：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">碱基错误率与质量值对应表</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable15"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable15').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['测序错误率', 'Q 值'],
+                                            columns: [
+                                            
+                                            {field:"测序错误率",title:"测序错误率",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q 值",title:"Q 值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'测序错误率': '5%', 'Q 值': '13'},
+                                            
+                                            {'测序错误率': '1%', 'Q 值': '20'},
+                                            
+                                            {'测序错误率': '0.1%', 'Q 值': '30'},
+                                            
+                                            {'测序错误率': '0.01%', 'Q 值': '40'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable15').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">不同测序平台得到的 FASTQ 文件中碱基的质量编码采用不同的方案，Q 值与碱基质量的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码表转换成对应的字符，参考信息如下所示（http://en.wikipedia.org/wiki/FASTQ_format）。!<a href="./static/icon/phred_range.png" target="_blank">img</a></p>
+
+<p class="paragraph">如果FASTQ 文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII值减去偏移值 33，即可得到碱基的 Q 值。如字符 I 在 ASCII 码表中对应的值为73，减去 33 后得到40，则该字符对应位置的碱基的 Q 值为 40，换算为测序错误率为 0.01%。</p>
+
+                        </div>
+                        
+                        <div id="part4_ch1_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.1.2 &nbsp;SNP</h3>
+                            
+<p class="paragraph">SNP(Single Nucleotide Polymorphism)，即单核苷酸多态性，主要是指在基因组水平上由单个核苷酸的变异所引起的DNA序列多态性，包括单个碱基的转换、颠换等。</p>
+
+                        </div>
+                        
+                        <div id="part4_ch1_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.1.3 &nbsp;InDel</h3>
+                            
+<p class="paragraph">InDel是Insertion和Deletion的总称。主要指一些小片段大小的插入和缺失序列。</p>
+
+                        </div>
+                        
+                        <div id="part4_ch1_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.1.4 &nbsp;CNV</h3>
+                            
+<p class="paragraph">CNV（Copy Number Variation），即拷贝数变异，一般指长度为1 kb以上的基因组大片段的拷贝数增加或者减少</p>
+
+                        </div>
+                        
+                        <div id="part4_ch1_5" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.1.5 &nbsp;SV</h3>
+                            
+<p class="paragraph">SV（Structural Variation），即染色体结构变异，主要包括大片段的缺失(Deletion, DEL)，插入 (Insertion, INS)，倒位(Inversion, INV)，染色体内易位(intra-chromosomal translocation, ITX)，染色体间易位(Inter-chromosomal translocation, CTX)等。</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part4_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">4.2 &nbsp;文件格式介绍</h2>
+                        
+                        
+                        <div id="part4_ch2_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.2.1 &nbsp;Fastq格式</h3>
+                            
+<p class="paragraph">样品经过 DNA 抽提、纯化、建库和测序，得到下机数据。下机数据以双端（Paired-end） FASTQ 格式保存，见图 1。FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本工具（如写字板、UltraEdit等工具）打开，其中第一行为序列名称（以 @ 开头）；第二行为原始序列；第三行为“+”号；不代表任何意义；第四行为第二行序列所对应的碱基质量信息。</p>
+
+<p class="paragraph">@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:0:6</p>
+
+<p class="paragraph">ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC+</p>
+
+<p class="paragraph">ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEG</p>
+
+                        </div>
+                        
+                        <div id="part4_ch2_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.2.2 &nbsp;sam/bam格式</h3>
+                            
+<p class="paragraph">Sam格式文件是一种记录序列比对结果的文本格式文件，以TAB为分割符的文本格式，主要用于测序数据mapping到基因组上的结果表示。bam文件sam文件的二进制文件，占用的磁盘空间比sam文本文件小，需要一些工具才能查看其中的内容，如samtools。主流的比对软件，如bwa和bowtie等，输出的结果文件就是sam/bam格式的。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./static/icon/sam.png">
+                                        <b class="imgname col-12">sam格式文件部分示例图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">sam/bam格式文件包括两部分，以#开头的为注释信息，称为sam/bam文件的头部区，其余为比对结果部分。注释信息部分，都以@开头，用不同的tag表示不同的信息。主要有以下几种tag：</p>
+
+<p class="paragraph"><strong>@HD VN:1.0 SO:unsorted（排序类型）</strong></p>
+
+<p class="paragraph">头部区第一行：VN是格式版本；SO表示比对排序的类型，有unknown（default），unsorted，queryname和coordinate几种。</p>
+
+<p class="paragraph"><strong>@SQ SN:contig1 LN:9401（序列ID及长度）</strong></p>
+
+<p class="paragraph">参考序列名，这些参考序列决定了比对结果sort的顺序，SN是参考序列名；LN是参考序列长度；每个参考序列为一行。</p>
+
+<p class="paragraph"><strong>@RG ID:sample01（样品基本信息）</strong></p>
+
+<p class="paragraph">Read Group。1个sample的测序结果为1个Read Group；该sample可以有多个library的测序结果，可以利用bwa mem -R 加上去这些信息。</p>
+
+<p class="paragraph">例如：@RG ID:ZX1_ID SM:ZX1 LB:PE400 PU:Illumina PL:Miseq</p>
+
+<p class="paragraph">ID：样品的ID号  SM：样品名  LB：文库名  PU：测序仪 PL：测序平台</p>
+
+<p class="paragraph">这些信息可以在形成sam文件时加入，ID是必须要有的后面是否添加看分析要求</p>
+
+<p class="paragraph"><strong>@PG ID:bowtie2 PN:bowtie2 VN:2.0.0-beta7（比对所使用的软件及版本）</strong></p>
+
+<p class="paragraph">例如：@PG ID:bwa PN:bwa VN:0.7.12-r1039 CL:bwa sampe -a 400 -f ZX1.sam -r @RG ID:ZX1_ID SM:ZX1 LB:PE400 PU:Illumina PL:Miseq ../0_Reference/Reference_Sequence.fa ZX_HQ_clean_R1.fq.sai ZX_HQ_clean_R2.fq.sai ../2_HQData/ZX_HQ_clean_R1.fq ../2_HQData/ZX_HQ_clean_R2.fq</p>
+
+<p class="paragraph">这里的ID是bwa，PN是bwa，VN是0.7.12-r1039版本。CL可以认为是运行程序@RG是上面RG表示的内容，后面是程序内容</p>
+
+<p class="paragraph">比对结果部分包括11个必须字段和一些可选字段。每个字段的内容如下：</p>
+
+<p class="paragraph">QNAME：比对片段的编号。</p>
+
+<p class="paragraph">FLAG：模板比对的情况，数字表示，每一个数字表示一种比对情况，此处的值是符合情况的数字相加总和。</p>
+
+<p class="paragraph">RNAME：参考序列编号，如果第一部分注释中对SQ-SN进行了定义，这里必须与其保持一致，没有mapping上的序列，是“*”。</p>
+
+<p class="paragraph">POS：比对上的位置（从1开始计数的，没比对上的为0）。</p>
+
+<p class="paragraph">MAPQ：mapping的质量。</p>
+
+<p class="paragraph">CIGAR：比对信息表达，数字加字母表示。如3S6M1P1I60M:前三个碱基被剪切去除了，然后又6个比对上了，接着有一个缺口，一个碱基插入，后面60个比对上了。</p>
+
+<p class="paragraph">RNEXT：另一个片段比对上的参考序列的编号。如果没有另外的片段，此处是“*”，如果是同一片段，用“=”。</p>
+
+<p class="paragraph">PNEXT：另一个片段比对上的位置。若不可用，此处为“0”。</p>
+
+<p class="paragraph">TLEN：template的(比对好的片段)的长度，最左边的为正，最右边的为负。单片段比对上或者不可用时，为“0”。</p>
+
+<p class="paragraph">SEQ: 片段的序列信息</p>
+
+<p class="paragraph">QUAL：测序质量信息。</p>
+
+<p class="paragraph">template（参考序列和比对上的序列共同组成的序列为template）的一些信息</p>
+
+                        </div>
+                        
+                        <div id="part4_ch2_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">4.2.3 &nbsp; VCF格式</h3>
+                            
+<p class="paragraph">VCF格式文件是用于描述变异(包括SNP、INDEL和SV等)结果的文本文件。主流的变异检测的软件，如GATK和SAMtools，输出的结果文件就是VCF格式的。不过二者输出的结果格式上有一点细微的差别。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./static/icon/vcf.png">
+                                        <b class="imgname col-12">VCF格式文件部分示例图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">VCF格式文件包括两部分，以#开头的为表头部分，其余为主体部分。表头部分是对主体部分一些字段的说明。主体部分包括下面几列，其中前9列格式是固定的，后面几列是每个样本的信息。每一列的内容如下：</p>
+
+<p class="paragraph">CHROM 和 POS：代表参考序列名和variant的位置；如果是INDEL的话，位置是INDEL的第一个碱基位置。</p>
+
+<p class="paragraph">ID：variant的ID。比如在dbSNP中有该SNP的id，则会在此行给出；若没有，则用’.'表示其为一个novel variant。</p>
+
+<p class="paragraph">REF 和 ALT：参考序列的碱基和 Variant的碱基。</p>
+
+<p class="paragraph">QUAL：Phred格式(Phred_scaled)的质量值，表示在该位点存在variant的可能性；该值越高，则variant的可能性越大；计算方法：Phred值 = -10 * log (1-p) p为variant存在的概率; 通过计算公式可以看出值为10的表示错误概率为0.1，该位点为variant的概率为90%。</p>
+
+<p class="paragraph">FILTER：使用上一个QUAL值来进行过滤的话，是不够的。GATK能使用其它的方法来进行过滤，过滤结果中通过则该值为”PASS”;若variant不可靠，则该项不为”PASS”或”.”。</p>
+
+<p class="paragraph">INFO：这一行是variant的详细信息，内容很多，后面单独说明。</p>
+
+<p class="paragraph">FORMAT 和XXX：这两行合起来提供了XXX这个sample的基因型的信息。’ XXX′代表样品名称。</p>
+
+<p class="paragraph"><strong>VCF文件中INFO列的信息</strong></p>
+
+<p class="paragraph">该列信息最多了，都是以 “TAG=Value”,并使用”;”分隔的形式。其中很多的注释信息在VCF文件的头部注释中给出。以下是这些TAG的解释</p>
+
+<p class="paragraph">AC(Allele Count) 表示Alternative allele的数目；</p>
+
+<p class="paragraph">AF(Allele Frequency) 表示Alternative allele的频率；</p>
+
+<p class="paragraph">AN(Allele Number) 表示Allele的总数目。</p>
+
+<p class="paragraph">对于1个diploid sample而言：若基因型为0/1，则表示sample为杂合子，Alternative allele数为1(双倍体的sample在该位点只有1个等位基因发生了突变)，Allele的频率为0.5(双倍体的 sample在该位点只有50%的等位基因发生了突变)，总的Allele为2。若基因型1/1，则表示sample为纯合的，Alternative allele数为2，Alternative allele的频率为1，总的Allele为2。</p>
+
+<p class="paragraph">DP：reads覆盖度。是一些reads被过滤掉后的覆盖度。</p>
+
+<p class="paragraph">Dels：Fraction of Reads Containing Spanning Deletions。进行SNP和INDEL calling的结果中，有该TAG并且值为0表示该位点为SNP，没有则为INDEL。</p>
+
+<p class="paragraph">FS：使用Fisher’s精确检验来检测strand bias而得到的Fhred格式的p值。该值越小越好。一般进行filter的时候，可以设置 FS < 10～20。</p>
+
+<p class="paragraph">HaplotypeScore：Consistency of the site with at most two segregating haplotypes</p>
+
+<p class="paragraph">InbreedingCoeff：Inbreeding coefficient as estimated from the genotype likelihoods per-sample when compared against the Hard-Weinberg expectation</p>
+
+<p class="paragraph">MLEAC：Maximum likelihood expectation (MLE) for the allele counts (not necessarily the same as the AC), for each ALT allele, in the same order as listed</p>
+
+<p class="paragraph">MLEAF：Maximum likelihood expectation (MLE) for the allele frequency (not necessarily the same as the AF), for each ALT alle in the same order as listed</p>
+
+<p class="paragraph">MQ：RMS Mapping Quality</p>
+
+<p class="paragraph">MQ0：Total Mapping Quality Zero Reads</p>
+
+<p class="paragraph">MQRankSum：Z-score From Wilcoxon rank sum test of Alt vs. Ref read mapping qualities</p>
+
+<p class="paragraph">QD：Variant Confidence/Quality by Depth</p>
+
+<p class="paragraph">RPA：Number of times tandem repeat unit is repeated, for each allele (including reference)</p>
+
+<p class="paragraph">RU：Tandem repeat unit (bases)</p>
+
+<p class="paragraph">ReadPosRankSum：Z-score from Wilcoxon rank sum test of Alt vs. Ref read position bias</p>
+
+<p class="paragraph">STR：Variant is a short tandem repeat</p>
+
+<p class="paragraph"><strong>VCF文件中FORMAT列信息</strong></p>
+
+<p class="paragraph">FORMAT与后面每一列样品的数据一一对应，前者为格式，后者为格式对应的数据。</p>
+
+<p class="paragraph">GT：样品的基因型（genotype）。两个数字中间用’/'分开，这两个数字表示双倍体的sample的基因型。0 表示样品中有ref的allele； 1 表示样品中variant的allele； 2表示有第二个variant的allele。因此： 0/0 表示sample中该位点为纯合的，和ref一致； 0/1 表示sample中该位点为杂合的，有ref和variant两个基因型； 1/1 表示sample中该位点为纯合的，和variant一致。</p>
+
+<p class="paragraph">AD 和 DP：AD(Allele Depth)为sample中每一种allele的reads覆盖度,在diploid中则是用逗号分割的两个值，前者对应ref基因型，后者对应variant基因型； DP（Depth）为sample中该位点的覆盖度。</p>
+
+<p class="paragraph">GQ：基因型的质量值(Genotype Quality)。Phred格式(Phred_scaled)的质量值，表示在该位点该基因型存在的可能性；该值越高，则Genotype的可能性越大；计算方法：Phred值 = -10 * log (1-p) p为基因型存在的概率。</p>
+
+<p class="paragraph">PL：指定的三种基因型的质量值(provieds the likelihoods of the given genotypes)。这三种指定的基因型为(0/0,0/1,1/1)，这三种基因型的概率总和为1。和之前不一致，该值越大，表明为该种基因型的可能性越小。 Phred值 = -10 * log (p) p为基因型存在的概率。</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part4_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">4.3 &nbsp;软件列表</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">软件列表</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable16"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable16').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['软件', '功能'],
+                                            columns: [
+                                            
+                                            {field:"软件",title:"软件",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"功能",title:"功能",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'软件': 'fastqc', '功能': '数据质量评估'},
+                                            
+                                            {'软件': 'AdapterRemoval', '功能': '去接头、低质量数据'},
+                                            
+                                            {'软件': 'BWA', '功能': '序列比对'},
+                                            
+                                            {'软件': 'Picard-tools', '功能': '格式转化'},
+                                            
+                                            {'软件': 'GATK', '功能': '变异检测'},
+                                            
+                                            {'软件': 'ANNOVAR', '功能': '变异注释'},
+                                            
+                                            {'软件': 'CNVnator', '功能': '鉴定CNV'},
+                                            
+                                            {'软件': 'BreakDancer', '功能': '鉴定SV'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable16').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+        <div class="carousel-img-zoom">
+            <img src="./result/img/1.png" alt="">
+        </div>
+        <script src="static/js/main.js"></script>
+    </body>
+</html>

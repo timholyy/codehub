@@ -1,0 +1,124 @@
+diamond v0.9.19.120 | by Benjamin Buchfink <buchfink@gmail.com>
+Licensed under the GNU AGPL <https://www.gnu.org/licenses/agpl.txt>
+Check http://github.com/bbuchfink/diamond for updates.
+
+#CPU threads: 60
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Database file: /PERSONALBIO/work/singlecell/s02/software/script/genome/enrich/swissprot.gz
+Opening the database file...  [0.241188s]
+Loading sequences...  [3.55131s]
+Masking sequences...  [54.3942s]
+Writing sequences...  [0.174811s]
+Hashing sequences...  [0.090038s]
+Loading sequences...  [9e-06s]
+Writing trailer...  [0.004034s]
+Closing the input file...  [2.1e-05s]
+Closing the database file...  [0.922374s]
+Database hash = 22ccfdf385f29acaf2c80feaf12068a6
+Processed 482697 sequences, 183502227 letters.
+Total time = 59.3957s
+diamond v0.9.19.120 | by Benjamin Buchfink <buchfink@gmail.com>
+Licensed under the GNU AGPL <https://www.gnu.org/licenses/agpl.txt>
+Check http://github.com/bbuchfink/diamond for updates.
+
+#CPU threads: 48
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Temporary directory: ./
+Opening the database...  [0.005141s]
+#Target sequences to report alignments for: 1
+Opening the input file...  [0.038723s]
+Opening the output file...  [0.014121s]
+Loading query sequences...  [0.120088s]
+Masking queries...  [2.04225s]
+Building query seed set...  [0.033421s]
+Algorithm: Double-indexed
+Building query histograms...  [0.149751s]
+Allocating buffers...  [0.000115s]
+Loading reference sequences...  [0.381061s]
+Building reference histograms...  [4.81414s]
+Allocating buffers...  [0.000112s]
+Initializing temporary storage...  [11.3465s]
+Processing query chunk 0, reference chunk 0, shape 0, index chunk 0.
+Building reference index...  [6.85024s]
+Building query index...  [0.178882s]
+Building seed filter...  [0.46348s]
+Searching alignments...  [1.10884s]
+Processing query chunk 0, reference chunk 0, shape 0, index chunk 1.
+Building reference index...  [7.46805s]
+Building query index...  [0.200348s]
+Building seed filter...  [0.455016s]
+Searching alignments...  [0.892358s]
+Processing query chunk 0, reference chunk 0, shape 0, index chunk 2.
+Building reference index...  [7.79899s]
+Building query index...  [0.211161s]
+Building seed filter...  [0.456979s]
+Searching alignments...  [0.866247s]
+Processing query chunk 0, reference chunk 0, shape 0, index chunk 3.
+Building reference index...  [6.53145s]
+Building query index...  [0.173388s]
+Building seed filter...  [0.456854s]
+Searching alignments...  [0.891593s]
+Processing query chunk 0, reference chunk 0, shape 1, index chunk 0.
+Building reference index...  [6.54426s]
+Building query index...  [0.173825s]
+Building seed filter...  [0.455889s]
+Searching alignments...  [0.813231s]
+Processing query chunk 0, reference chunk 0, shape 1, index chunk 1.
+Building reference index...  [7.39981s]
+Building query index...  [0.199046s]
+Building seed filter...  [0.455106s]
+Searching alignments...  [0.798029s]
+Processing query chunk 0, reference chunk 0, shape 1, index chunk 2.
+Building reference index...  [7.74256s]
+Building query index...  [0.209767s]
+Building seed filter...  [0.455654s]
+Searching alignments...  [0.80595s]
+Processing query chunk 0, reference chunk 0, shape 1, index chunk 3.
+Building reference index...  [6.46569s]
+Building query index...  [0.171248s]
+Building seed filter...  [0.456764s]
+Searching alignments...  [0.805208s]
+Deallocating buffers...  [0.031982s]
+Computing alignments...  [16.9805s]
+Deallocating reference...  [0.021185s]
+Loading reference sequences...  [0.002239s]
+Deallocating buffers...  [0.000823s]
+Deallocating queries...  [0.000953s]
+Loading query sequences...  [0.005088s]
+Closing the input file...  [1.4e-05s]
+Closing the output file...  [0.023027s]
+Closing the database file...  [9e-06s]
+Deallocating taxonomy...  [1e-06s]
+Total time = 105.059s
+Reported 2314 pairwise alignments, 2317 HSPs.
+2314 queries aligned.
+diamond v0.9.19.120 | by Benjamin Buchfink <buchfink@gmail.com>
+Licensed under the GNU AGPL <https://www.gnu.org/licenses/agpl.txt>
+Check http://github.com/bbuchfink/diamond for updates.
+
+#CPU threads: 48
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Database file: /PERSONALBIO/work/singlecell/s02/software/script/genome/enrich/KOBAS_3.0/seq_pep/acb.pep.fasta
+Opening the database file...  [0.038853s]
+Loading sequences...  [0.00701s]
+Masking sequences...  [0.366272s]
+Writing sequences...  [0.000841s]
+Hashing sequences...  [0.000422s]
+Loading sequences...  [1.1e-05s]
+Writing trailer...  [3.1e-05s]
+Closing the input file...  [1.4e-05s]
+Closing the database file...  [0.037828s]
+Database hash = 75101f5a7b688fae82bd287807934c1d
+Processed 3803 sequences, 1121966 letters.
+Total time = 0.451356s
+diamond v0.9.19.120 | by Benjamin Buchfink <buchfink@gmail.com>
+Licensed under the GNU AGPL <https://www.gnu.org/licenses/agpl.txt>
+Check http://github.com/bbuchfink/diamond for updates.
+
+#CPU threads: 48
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Temporary directory: ./
+Opening the database...  [0.027863s]
+#Target sequences to report alignments for: 25
+Opening the input file...  [0.00019s]
+Warning: configuration file does not exist. Please create the file or provide the options through command line parameters.

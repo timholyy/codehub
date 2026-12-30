@@ -1,0 +1,103 @@
+~~NOCACHE~~
+===== #title# Blast2GO Annotation Results=====
+
+==== Introduction ====
+
+  * The following analysis was performed by Blast2GO Gene Ontology Functional Annotation Suit.
+  * Input data: **#fastaseq#** FASTA formatted nucleotide cDNA sequences. {{:arrayannot:#name#:#name#.fasta|Download FASTA file}}
+
+==== BLAST results ====
+
+BLAST was performed using default Blast2GO parameters:\\
+(**BLASTX** against NCBI **nr** (non-redundant) database, **20** hits per query, E-Value cutoff **1e-3**, minimal alignment length **33 aa**):
+  * **#blastwseq#** sequences with BLAST results.
+  * **#blastwoseq#**  without BLAST result (possible reasons: erroneous format, sequence length, connection problems).
+  * **#noblast#** sequences without sequence alignments (singletons).
+{{:arrayannot:#name#:#name#_evalue_dist.png?200&direct&nocache| E-value distribution}} 
+{{:arrayannot:#name#:#name#_sim_dist.png?200&direct&nocache| Sequence similarity distribution}} 
+{{:arrayannot:#name#:#name#_species_dist.png?200&direct&nocache| Species distribution}} 
+{{:arrayannot:#name#:#name#_seq_length.png?200&direct&nocache| Sequence length distribution}} 
+
+==== Gene Ontology Mapping Results ====
+
+Sequences without any Gene Ontology term: **#nomapping#**\\ \\
+{{:arrayannot:#name#:#name#_ec_dist_seq.png?200&direct&nocache| Evidence code distribution for sequences}}
+{{:arrayannot:#name#:#name#_ec_dist_hit.png?200&direct&nocache| Evidence code distribution for hits}} 
+{{:arrayannot:#name#:#name#_db_dist.png?200&direct&nocache| Distribution of source databases }} 
+
+==== InterProScan Results====  
+
+[[http://www.ebi.ac.uk/interpro/|InterPro]] is an integrated database of predictive protein "signatures" used for the classification and automatic annotation of proteins and genomes. InterPro classifies sequences at superfamily, family and subfamily levels, predicting the occurrence of functional domains, repeats and important sites. InterProScan allows to query sequences against the InterPro database, obtaining in-depth annotation results, including GO-terms. \\
+
+The following results were obtained:
+
+  * **#ipswithout#**  sequences without InterProScan result
+  * **#ipswithseq#** sequences with InterProScan result
+  * **#ipswithgo#** sequences with GO terms over InterProScan
+
+{{:arrayannot:#name#:#name#_ips_results.png?200&direct&nocache |ips}} 
+
+
+==== Annex Results==== 
+
+Annex [[http://bioinformatics.oxfordjournals.org/cgi/content/full/22/16/2020|(Myhre et al., 2006)]] is a set of relationships beteween the three GO categories, consisting of over 6000 manually reviewed relations between molecular function terms involved in biological processes and molecular function terms acting in cellular components. As it is performed to augment and complete previous functional annotations, Annex is run after BLAST and InterProScan results are annotated, usually achieving between 10% and 15% extra annotations and confirming around 30% of GO terms.\\
+The following results were obtained using Annex:
+
+  * Total original annotations: **#annexoriginal#**
+  * New annotations found: **#annexnew#**
+  * Original annotations replaced by new because they are more specific: **#annexreplaced#**
+  * Confirmed annotations: **#annexconfirmed#**
+
+{{:arrayannot:#name#:#name#_annex.png?200&direct&nocache | Annex}} 
+
+==== Annotation Results ====
+
+Annotations were assigned using the following parameters:
+  * Annotation rule cutoff: 55
+  * E-Value: 1e-6
+  * GO weight: 5
+  * Evidence codes: gradual (default)
+
+The following results were obtained:
+  * Successfully annotated sequences: **#annotseq#**
+  * Mapped sequences without assigned annotation: **#notannotseq#**
+  * Assigned Gene Ontology terms: **#goterms#**
+  * Assigned enzyme codes: **#ezcodes#**
+  * Sequences with enzyme codes assigned: **#ezcodesseq#**
+  * Average graph level of GO terms: **#gographlevel#** (minimal distance from a term to the root)
+{{:arrayannot:#name#:#name#_data_stat.png?200&direct&nocache | data_dist}}
+{{:arrayannot:#name#:#name#_level_stat.png?200&direct&nocache | level_dist}}
+{{:arrayannot:#name#:#name#_annot_stat.png?200&direct&nocache |annot_dist }}\\
+\\
+\\
+\\
+{{:arrayannot:#name#:#name#_go_count_bp.png?200&direct&nocache| Direct GO Count Biological Process}}
+{{:arrayannot:#name#:#name#_go_count_mf.png?200&direct&nocache| Direct GO Count Molecular Function}}
+{{:arrayannot:#name#:#name#_go_count_cc.png?200&direct&nocache| Direct GO Count Cellular Component}}
+
+
+==== Download Blast2GO Annotation ==== 
+  * {{:arrayannot:#name#:#name#.dat| Blast2GO project file (.dat)}}
+  * {{:arrayannot:#name#:#name#.annot| Annotation file (.annot) as text}}
+\\ 
+
+==== Summary of functional information (GO-Slim) ==== 
+To summarize the new functional information, a GO-Slim (goslim_generic.obo) analysis was performed, with results shown as a Blast2GO combined GO graphs for the three Gene Ontology categories.
+  * Download:
+    * As Blast2GO project file {{:arrayannot:#name#:#name#_goslim.dat | (.dat)}}
+    * As text {{:arrayannot:#name#:#name#_goslim.annot|(.annot)}}
+    * As images: 
+       * Biological process: {{:arrayannot:#name#:#name#_graph_goslim_bp.png?linkonly|(.png)}},{{:arrayannot:#name#:#name#_graph_goslim_bp_highres.jpg?linkonly|(.jpg)}},{{:arrayannot:#name#:#name#_graph_goslim_bp.svg|(.svg)}}
+       * Molecular function: {{:arrayannot:#name#:#name#_graph_goslim_mf.png?linkonly|(.png)}},{{:arrayannot:#name#:#name#_graph_goslim_mf_highres.jpg?linkonly|(.jpg)}},{{:arrayannot:#name#:#name#_graph_goslim_mf.svg|(.svg)}}
+       * Cellular component: {{:arrayannot:#name#:#name#_graph_goslim_cc.png?linkonly|(.png)}},{{:arrayannot:#name#:#name#_graph_goslim_cc_highres.jpg?linkonly|(.jpg)}},{{:arrayannot:#name#:#name#_graph_goslim_cc.svg|(.svg)}} \\
+ 
+{{:arrayannot:#name#:#name#_graph_goslim_bp.png?600&direct&nocache| Biological process}}\\ \\
+{{:arrayannot:#name#:#name#_graph_goslim_mf.png?300&direct&nocache| Molecular function}} 
+{{:arrayannot:#name#:#name#_graph_goslim_cc.png?300&direct&nocache| Cellular component}} 
+
+====Reference:  Blast2GO====
+
+A. Conesa, S. G&Ouml;tz, J. M. Garcia-Gomez, J. Terol, M. Talon and M. Robles.\\
+**Blast2GO: a universal tool for annotation, visualization and analysis in functional genomics research** \\
+Bioinformatics, Vol. 21, September, 2005, pp. 3674-3676. \\
+

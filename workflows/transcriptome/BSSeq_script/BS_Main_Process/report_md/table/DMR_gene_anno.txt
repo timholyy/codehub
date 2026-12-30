@@ -1,0 +1,4 @@
+chr	start	end	strand	gene_id	description
+chr01	2983	10815	+	Os01g0100100	protein_coding
+chr01	11218	12435	+	Os01g0100200	protein_coding
+chr01	11372	12284	-	Os01g0100300	protein_coding

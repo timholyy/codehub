@@ -1,0 +1,58 @@
+samples:
+    - E35_0h
+    - E36_0h
+    - E35_2h
+    - E36_2h
+    - E35_6h
+    - E36_6h
+    - E35_24h
+    - E36_24h
+contrast:
+     - E35_0h_vs_E36_0h
+     - E35_2h_vs_E36_2h
+     - E35_6h_vs_E36_6h
+     - E35_24h_vs_E36_24h
+     - E35_0h_vs_E35_2h
+     - E35_0h_vs_E35_6h
+     - E35_0h_vs_E35_24h
+     - E36_0h_vs_E36_2h
+     - E36_0h_vs_E36_6h
+     - E36_0h_vs_E36_24h
+     - E35_2h_vs_E35_6h
+     - E35_2h_vs_E35_24h
+     - E35_6h_vs_E35_24h
+     - E36_2h_vs_E36_6h
+     - E36_2h_vs_E36_24h
+     - E36_6h_vs_E36_24h
+
+Work_dir: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/test2
+#Filter
+raw_fastq:  /Business/psn_company/t10/work/Tnj202204064/TPL202204921/test2/config/raw_fastq.txt
+lamda_phage_ref: /Business/psn_company/t01/public/Database/lamda_phage/Ref/
+
+genome_ref: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq 
+
+group: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/test2/config/group.txt
+contrast_file: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/test2/config/contrast.txt
+chr_list: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/chr_list
+
+
+GTF_bed: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/GTF.bed
+exon_bed: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/exon.bed
+intron_bed: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/intron.bed
+promoter_bed: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/promoter.bed
+
+dmr_infile: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/test2/config/infile.txt
+
+gene_annotation: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/gene_annotation
+gene_promoter: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/gene_promoter
+
+Annotation: /Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Os_Nipponbare_Reference_IRGSP_1.0/DNA/BSSeq/Annotation.xls
+org: dosa
+
+#circos
+GC_rate: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/04_Sample_methylation_analysis/circos/GC.txt
+karyotype: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/04_Sample_methylation_analysis/circos/karyotype.txt
+gene_plus: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/04_Sample_methylation_analysis/circos/genes.plus.txt
+gene_negative: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/04_Sample_methylation_analysis/circos/genes.negative.txt
+genome_sorted_bed: /Business/psn_company/t10/work/Tnj202204064/TPL202204921/04_Sample_methylation_analysis/circos/genome.sorted.bed

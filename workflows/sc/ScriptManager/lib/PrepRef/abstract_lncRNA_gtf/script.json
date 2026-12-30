@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {}, 
+        "description": "abstract lncRNA structure from reference.gtf.", 
+        "name": "abstract_lncRNA_gtf", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+		"NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

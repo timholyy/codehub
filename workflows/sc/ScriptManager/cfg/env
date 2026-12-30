@@ -1,0 +1,20 @@
+#source global definitions
+#if [ -f /etc/bashrc ]; then
+#        . /etc/bashrc
+#fi
+
+SCRIPTMANAGER_BASEDIR=''
+getScriptManagerPath(){
+	local curPath=`pwd`
+	cd $(dirname $BASH_SOURCE)'/..'
+	#envFile=`echo $(pwd)/$(basename $BASH_SOURCE)`
+	SCRIPTMANAGER_BASEDIR=`echo $(pwd)`
+	cd $curPath
+
+}
+
+getScriptManagerPath
+
+export PATH=$PATH:$SCRIPTMANAGER_BASEDIR'/bin'
+export PYTHONPATH=$PYTHONPATH:$SCRIPTMANAGER_BASEDIR'/bin':$SCRIPTMANAGER_BASEDIR'/lib'
+export PERL5LIB=$SCRIPTMANAGER_BASEDIR'/bin':$SCRIPTMANAGER_BASEDIR'/lib':$PERL5LIB

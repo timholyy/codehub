@@ -1,0 +1,14 @@
+#准备 transcripts.fasta,tdn.accs,A8_chromosome.fasta
+#在240做  ssh R09@192.168.34.240  123456
+#可以在 /data/working/R09/Cui/ 下面见目录做
+cp ~R09/Downloads/PASApipeline-v2.5.2/sample_data/mysql.confs/* .
+#/data/working/R09/Cui/pasa_test 改成实际的工作目录
+docker run --rm -it -v /tmp:/tmp -v /data/working/R09/Cui/pasa_test:/data/working/R09/Cui/pasa_test pasapipeline/pasapipeline:latest /bin/bash
+cd /data/working/R09/Cui/pasa_test
+service mysql start
+/usr/local/src/PASApipeline/Launch_PASA_pipeline.pl -c alignAssembly.config -C -R -g A8_chromosome.fasta -t transcripts.fasta --ALIGNERS blat --TDN  tdn.accs --CPU 8 
+/usr/local/src/PASApipeline/scripts/build_comprehensive_transcriptome.dbi -c alignAssembly.config -t transcripts.fasta -min_perID 95 -min_per_alignd 30
+
+#Result gff3
+cp compreh_init_build/compreh_init_build.gff3 transcript_alignments.gff3
+

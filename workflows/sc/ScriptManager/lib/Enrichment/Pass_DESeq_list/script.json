@@ -1,0 +1,42 @@
+{
+    "main": {
+        "category": "Enrichment", 
+        "dependency": {}, 
+        "description": "GO and KEGG enrichment analysis for DE gene list.", 
+        "name": "Pass_DESeq_list", 
+        "package": {
+            "perl": [
+                "GO::TermFinder", 
+                "GO::AnnotationProvider::AnnotationParser", 
+                "GO::OntologyProvider::OboParser", 
+                "GO::TermFinderReport::Html", 
+                "GO::Utils::File", 
+                "GO::Utils::General"
+            ], 
+            "r": [
+                "topGO"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "gene_ontology_edit.obo": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Work/Shenl/bin/Trans_noref_new/New_pipeline/Enrichment/gene_ontology_edit.obo"
+            }, 
+            "240": {
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo"
+            }, 
+            "yz1": {
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo"
+            }, 
+            "yz2": {
+                "gene_ontology_edit.obo": "/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/bin/Trans_ref/Enrichment/gene_ontology_edit.obo"
+            }
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

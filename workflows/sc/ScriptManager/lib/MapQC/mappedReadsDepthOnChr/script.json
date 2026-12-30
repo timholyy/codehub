@@ -1,0 +1,40 @@
+{
+    "main": {
+        "category": "MapQC", 
+        "dependency": {}, 
+        "description": "summary the mapped reads coverage depth on chromosome of tophat bam result and plot.", 
+        "name": "mappedReadsDepthOnChr", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "samtools": "samtools"
+            },
+            "yz3": {
+                "samtools": "samtools"
+            }
+
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

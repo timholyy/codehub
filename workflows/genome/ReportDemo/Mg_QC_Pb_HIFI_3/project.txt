@@ -1,0 +1,17 @@
+#“=”前的勿动，“=”后的自定义修改，“=”前后的空格不影响
+#illumina 可选 Hiseq_PE150 / Miseq_PE250 / Miseq_PE300 / NovaSeq_PE150 / NovaSeq_PE250 等，仿着来
+#pacbio 可选 RSII / Sequel，不想填可以空着
+#linear，用于指定哪些序列是线性的，多序列之间以“|”分隔；环形的序列无需指定（默认）。例如，plasmid1 和 plasmid2 为线性的“linear = plasmid1|plasmid2”；若无线性的，则空着“linear = ”
+
+#样本信息
+pacbio = Sequel
+#项目信息
+项目编号 = MGid
+开题单号 = orderID
+项目类型 = 建库测序
+样品个数 = num
+分析类型 = 标准分析
+单位名称 =organization
+项目联系人 =contacts
+技术支持 = 
+制定日期 = date

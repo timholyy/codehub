@@ -1,0 +1,7 @@
+library(ggplot2)
+argv=commandArgs(TRUE)
+all.gene <- read.table(argv[1],sep=' ',header=T,skip=1)
+df <- data.frame(size=all.gene$size, mean=all.gene$mean, type='Gene')
+ggplot(df, aes(x=size, y=mean, color=type)) + geom_line() + xlab("Number of Subsampled Reads") + ylab("Number of Detected Genes") + labs(title="Rarefaction, Gene Level")
+ggsave(paste(argv[2],'pbgene.rarefaction.png',sep="/"))
+ggsave(paste(argv[2],'pbgene.rarefaction.pdf',sep="/"))

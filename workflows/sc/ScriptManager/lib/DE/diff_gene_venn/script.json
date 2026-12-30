@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {
+		"DE-make_deseq_matrix_to_upset":"*",
+		"DE-plot_upset":"*",
+		"DE-venn_DEGs":"*"
+	}, 
+        "description": "count differential expression genes for case and control.", 
+        "name": "diff_gene_venn", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {},
+            "240": {},
+            "yz1": {},
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["mRNA", "NGS"],
+	"updateDescription": "change DEG_matrix to upset plot, and add a stat bar plot.",
+        "version": "v1.1.0"
+    }
+}

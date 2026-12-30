@@ -1,0 +1,12 @@
+## 该表格是使用 pfam 对潜在的 lncRNA 转录本进行编码潜能预测的结果。
+## seq id： 转录本 ID，使用 StringTie 拼接时为转录本命名，以 MSTRG 开头。
+## alignment start，alignment end：与 Pfam 蛋白库比对的起止位置（HMMER 确定的更可信的位置信息）。
+## envelope start，envelope end：与 Pfam 蛋白库比对的起止位置。
+## hmm acc：Pfa-A蛋白库的蛋白质编号。
+## hmm name：蛋白质名称。
+## type：编码类型。
+## hmm start，hmm end，hmm length：hmmsearch 位点和长度
+## bit score：比对分值。
+## E-value：期望值。
+## significance：显著性。
+## clan：Pfam 条目集合。

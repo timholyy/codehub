@@ -1,0 +1,26 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {
+	    "PerlPackage-gtf_parser":"*"
+	}, 
+        "description": "stat the reads number on different gene biotype.", 
+        "name": "geneBiotypeStat", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "NGS" 
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

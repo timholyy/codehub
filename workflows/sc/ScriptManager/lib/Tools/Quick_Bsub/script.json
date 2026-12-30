@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "quickly submit LSF jobs.", 
+        "name": "Quick_Bsub", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {},
+            "yz3": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "LSF"
+        ], 
+        "updateDescription": "split the quick_qsub method into a perl package, and fix some bugs.", 
+        "version": "v2.1.0"
+    }
+}

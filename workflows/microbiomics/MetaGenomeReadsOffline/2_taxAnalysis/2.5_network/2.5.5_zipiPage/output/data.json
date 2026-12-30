@@ -1,0 +1,3701 @@
+{
+  "plot_data": [
+    {
+      "zi_value": -0.8556, 
+      "pi_value": 0.2709, 
+      "group": "Proteobacteria", 
+      "id": "s_UBA9145 sp002723195", 
+      "size": 22.1795
+    }, 
+    {
+      "zi_value": 1.4429, 
+      "pi_value": 0.5539, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter ubique L", 
+      "size": 23.1795
+    }, 
+    {
+      "zi_value": -1.0591, 
+      "pi_value": 0.6672, 
+      "group": "Proteobacteria", 
+      "id": "s_IMCC9063 sp000750175", 
+      "size": 22.9465
+    }, 
+    {
+      "zi_value": 0.5005, 
+      "pi_value": 0.4916, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter ubique C", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": 0.0848, 
+      "pi_value": 0.5776, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902630925", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": 1.3524, 
+      "pi_value": 0.5035, 
+      "group": "Proteobacteria", 
+      "id": "s_GCA-2732015 sp002732015", 
+      "size": 22.9613
+    }, 
+    {
+      "zi_value": 1.3071, 
+      "pi_value": 0.5106, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902595375", 
+      "size": 22.9613
+    }, 
+    {
+      "zi_value": 0.628, 
+      "pi_value": 0.4877, 
+      "group": "Proteobacteria", 
+      "id": "s_GCA-002724395 sp002724395", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": -1.4816, 
+      "pi_value": 0.5653, 
+      "group": "Proteobacteria", 
+      "id": "s_Sulfuricaulis limicola", 
+      "size": 22.976
+    }, 
+    {
+      "zi_value": 1.0225, 
+      "pi_value": 0.669, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas shioyasakiensis", 
+      "size": 22.9905
+    }, 
+    {
+      "zi_value": 0.628, 
+      "pi_value": 0.5431, 
+      "group": "Proteobacteria", 
+      "id": "s_HIMB11 sp003486095", 
+      "size": 22.9905
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.6618, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_UBA868", 
+      "size": 23.0331
+    }, 
+    {
+      "zi_value": 0.2087, 
+      "pi_value": 0.6653, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudothioglobus singularis", 
+      "size": 23.0881
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.6467, 
+      "group": "Proteobacteria", 
+      "id": "s_BACL14 sp902558495", 
+      "size": 23.1668
+    }, 
+    {
+      "zi_value": 0.1753, 
+      "pi_value": 0.6038, 
+      "group": "Proteobacteria", 
+      "id": "s_Emcibacter nanhaiensis", 
+      "size": 23.1668
+    }, 
+    {
+      "zi_value": -0.0194, 
+      "pi_value": 0.507, 
+      "group": "Proteobacteria", 
+      "id": "s_HTCC2207 sp004211905", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": 0.5828, 
+      "pi_value": 0.3885, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902615435", 
+      "size": 20.9316
+    }, 
+    {
+      "zi_value": 0.3111, 
+      "pi_value": 0.3167, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902599335", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": 0.8347, 
+      "pi_value": 0.2855, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas lipolytica", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": 0.5843, 
+      "pi_value": 0.6343, 
+      "group": "Proteobacteria", 
+      "id": "s_LFER01 sp902633655", 
+      "size": 23.38
+    }, 
+    {
+      "zi_value": -0.0417, 
+      "pi_value": 0.3263, 
+      "group": "Proteobacteria", 
+      "id": "s_Alteromonas macleodii A", 
+      "size": 23.4127
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.0425, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas spongiae", 
+      "size": 20.9905
+    }, 
+    {
+      "zi_value": 0.0209, 
+      "pi_value": 0.6273, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_c_Alphaproteobacteria", 
+      "size": 23.4551
+    }, 
+    {
+      "zi_value": -0.3819, 
+      "pi_value": 0.651, 
+      "group": "Proteobacteria", 
+      "id": "s_Thiobacillus sp018262815", 
+      "size": 23.5165
+    }, 
+    {
+      "zi_value": -1.9198, 
+      "pi_value": 0.0, 
+      "group": "Proteobacteria", 
+      "id": "s_JAGOUU01 sp018061105", 
+      "size": 22.1015
+    }, 
+    {
+      "zi_value": 0.5843, 
+      "pi_value": 0.3184, 
+      "group": "Proteobacteria", 
+      "id": "s_Alteromonas sp001885075", 
+      "size": 23.5364
+    }, 
+    {
+      "zi_value": 1.2618, 
+      "pi_value": 0.4134, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902556265", 
+      "size": 23.5364
+    }, 
+    {
+      "zi_value": 0.2659, 
+      "pi_value": 0.4501, 
+      "group": "Proteobacteria", 
+      "id": "s_UBA5216 sp903893565", 
+      "size": 20.9905
+    }, 
+    {
+      "zi_value": 0.0209, 
+      "pi_value": 0.5003, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacterium sp002337455", 
+      "size": 23.5945
+    }, 
+    {
+      "zi_value": 0.3819, 
+      "pi_value": 0.5799, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_f_Burkholderiaceae", 
+      "size": 23.604
+    }, 
+    {
+      "zi_value": 0.6733, 
+      "pi_value": 0.6217, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudothioglobus sp902511025", 
+      "size": 22.9316
+    }, 
+    {
+      "zi_value": 0.8091, 
+      "pi_value": 0.3939, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902558225", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": 0.2925, 
+      "pi_value": 0.5723, 
+      "group": "Proteobacteria", 
+      "id": "s_Psychrosphaera sp017638545", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": 0.0395, 
+      "pi_value": 0.4793, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Alteromonas E", 
+      "size": 22.8544
+    }, 
+    {
+      "zi_value": -0.3227, 
+      "pi_value": 0.2639, 
+      "group": "Proteobacteria", 
+      "id": "s_Thioglobus sp900180385", 
+      "size": 22.154
+    }, 
+    {
+      "zi_value": 0.8973, 
+      "pi_value": 0.637, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas xiamenensis", 
+      "size": 22.154
+    }, 
+    {
+      "zi_value": -2.5409, 
+      "pi_value": 0.0, 
+      "group": "Proteobacteria", 
+      "id": "s_Shimia sediminis", 
+      "size": 21.9613
+    }, 
+    {
+      "zi_value": 1.5787, 
+      "pi_value": 0.4117, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter ubique N", 
+      "size": 22.2535
+    }, 
+    {
+      "zi_value": -1.2938, 
+      "pi_value": 0.5638, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902629585", 
+      "size": 21.9012
+    }, 
+    {
+      "zi_value": -0.7754, 
+      "pi_value": 0.4875, 
+      "group": "Proteobacteria", 
+      "id": "s_CAJQGY01 sp905478015", 
+      "size": 21.8702
+    }, 
+    {
+      "zi_value": 0.7186, 
+      "pi_value": 0.5074, 
+      "group": "Proteobacteria", 
+      "id": "s_Luminiphilus sp902547755", 
+      "size": 21.8385
+    }, 
+    {
+      "zi_value": 0.0846, 
+      "pi_value": 0.6399, 
+      "group": "Proteobacteria", 
+      "id": "s_Mangrovitalea sediminis", 
+      "size": 21.8385
+    }, 
+    {
+      "zi_value": -0.0058, 
+      "pi_value": 0.3187, 
+      "group": "Proteobacteria", 
+      "id": "s_Magnetovibrio sp002732845", 
+      "size": 22.369
+    }, 
+    {
+      "zi_value": 0.1753, 
+      "pi_value": 0.5679, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_LGRT01", 
+      "size": 22.369
+    }, 
+    {
+      "zi_value": 1.2618, 
+      "pi_value": 0.5443, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902556855", 
+      "size": 21.7729
+    }, 
+    {
+      "zi_value": 1.4882, 
+      "pi_value": 0.5694, 
+      "group": "Proteobacteria", 
+      "id": "s_TMED109 sp002684605", 
+      "size": 22.4341
+    }, 
+    {
+      "zi_value": -0.9808, 
+      "pi_value": 0.4612, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas piratica", 
+      "size": 22.4551
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.5353, 
+      "group": "Proteobacteria", 
+      "id": "s_Psychrobium sp001874365", 
+      "size": 21.7389
+    }, 
+    {
+      "zi_value": -2.4207, 
+      "pi_value": 0.5952, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902560015", 
+      "size": 21.6685
+    }, 
+    {
+      "zi_value": 0.1753, 
+      "pi_value": 0.4669, 
+      "group": "Proteobacteria", 
+      "id": "s_MED-G40 sp902567685", 
+      "size": 21.5561
+    }, 
+    {
+      "zi_value": -0.9565, 
+      "pi_value": 0.5992, 
+      "group": "Proteobacteria", 
+      "id": "s_TMED2 sp002168225", 
+      "size": 21.5165
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.5512, 
+      "group": "Proteobacteria", 
+      "id": "s_TMED112 sp002684055", 
+      "size": 21.5165
+    }, 
+    {
+      "zi_value": 1.2166, 
+      "pi_value": 0.4172, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902531885", 
+      "size": 22.6504
+    }, 
+    {
+      "zi_value": 1.3071, 
+      "pi_value": 0.5734, 
+      "group": "Proteobacteria", 
+      "id": "s_Thalassospira profundimaris C", 
+      "size": 22.6685
+    }, 
+    {
+      "zi_value": 0.1301, 
+      "pi_value": 0.6063, 
+      "group": "Proteobacteria", 
+      "id": "s_UBA4588 sp002387605", 
+      "size": 21.391
+    }, 
+    {
+      "zi_value": 0.7186, 
+      "pi_value": 0.5953, 
+      "group": "Proteobacteria", 
+      "id": "s_LGRT01 sp016778765", 
+      "size": 21.3466
+    }, 
+    {
+      "zi_value": -0.3227, 
+      "pi_value": 0.5043, 
+      "group": "Proteobacteria", 
+      "id": "s_CACLCV01 sp902535975", 
+      "size": 22.7729
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.5647, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902595625", 
+      "size": 22.7895
+    }, 
+    {
+      "zi_value": 0.4017, 
+      "pi_value": 0.5801, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902570425", 
+      "size": 21.2535
+    }, 
+    {
+      "zi_value": -2.6315, 
+      "pi_value": 0.0, 
+      "group": "Proteobacteria", 
+      "id": "s_DT-91 sp013215055", 
+      "size": 21.2535
+    }, 
+    {
+      "zi_value": -1.9524, 
+      "pi_value": 0.5803, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902563435", 
+      "size": 21.2535
+    }, 
+    {
+      "zi_value": 0.5375, 
+      "pi_value": 0.5746, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_HIMB11", 
+      "size": 23.6134
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.6069, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter sp902604605", 
+      "size": 20.9905
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.6072, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Shewanella", 
+      "size": 25.355
+    }, 
+    {
+      "zi_value": 1.5233, 
+      "pi_value": 0.2593, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Vibrio", 
+      "size": 24.6865
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.6677, 
+      "group": "Proteobacteria", 
+      "id": "s_Halomonas sp003202205", 
+      "size": 24.8344
+    }, 
+    {
+      "zi_value": 0.5828, 
+      "pi_value": 0.655, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas phenolica B", 
+      "size": 24.8935
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.3319, 
+      "group": "Proteobacteria", 
+      "id": "s_Nitrosomonas aestuarii", 
+      "size": 20.5945
+    }, 
+    {
+      "zi_value": -0.4353, 
+      "pi_value": 0.5392, 
+      "group": "Proteobacteria", 
+      "id": "s_CAIULK01 sp903899885", 
+      "size": 20.5165
+    }, 
+    {
+      "zi_value": -0.4585, 
+      "pi_value": 0.1087, 
+      "group": "Proteobacteria", 
+      "id": "s_WKFJ01 sp014872785", 
+      "size": 20.4341
+    }, 
+    {
+      "zi_value": -1.371, 
+      "pi_value": 0.481, 
+      "group": "Proteobacteria", 
+      "id": "s_SSA4 sp016712595", 
+      "size": 20.3466
+    }, 
+    {
+      "zi_value": 1.0851, 
+      "pi_value": 0.16, 
+      "group": "Proteobacteria", 
+      "id": "s_Nitrotoga fabula", 
+      "size": 25.4367
+    }, 
+    {
+      "zi_value": -1.5442, 
+      "pi_value": 0.3805, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902582875", 
+      "size": 20.2535
+    }, 
+    {
+      "zi_value": 0.6733, 
+      "pi_value": 0.576, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_f_Pelagibacteraceae", 
+      "size": 25.6663
+    }, 
+    {
+      "zi_value": -0.9112, 
+      "pi_value": 0.4954, 
+      "group": "Proteobacteria", 
+      "id": "s_Nitrosomonas sp009833095", 
+      "size": 25.9069
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.375, 
+      "group": "Proteobacteria", 
+      "id": "s_Paraglaciecola sp002835935", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 0.9599, 
+      "pi_value": 0.583, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_f_Alteromonadaceae", 
+      "size": 26.0048
+    }, 
+    {
+      "zi_value": -0.9182, 
+      "pi_value": 0.5128, 
+      "group": "Proteobacteria", 
+      "id": "s_Nitrosomonas sp000219585", 
+      "size": 26.0609
+    }, 
+    {
+      "zi_value": 1.3976, 
+      "pi_value": 0.5484, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Pelagibacter", 
+      "size": 26.1842
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.2343, 
+      "group": "Proteobacteria", 
+      "id": "s_Halomonas litopenaei", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": -0.1234, 
+      "pi_value": 0.6502, 
+      "group": "Proteobacteria", 
+      "id": "s_TMED109 sp015660425", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 1.9094, 
+      "pi_value": 0.5946, 
+      "group": "Proteobacteria", 
+      "id": "s_Sulfurimicrobium sp003104895", 
+      "size": 26.8405
+    }, 
+    {
+      "zi_value": 1.4607, 
+      "pi_value": 0.3984, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Alteromonas", 
+      "size": 27.2131
+    }, 
+    {
+      "zi_value": -1.2671, 
+      "pi_value": 0.2752, 
+      "group": "Proteobacteria", 
+      "id": "s_Glycocaulis profundi", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 1.586, 
+      "pi_value": 0.2413, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Pseudoalteromonas", 
+      "size": 28.9057
+    }, 
+    {
+      "zi_value": -1.0434, 
+      "pi_value": 0.5307, 
+      "group": "Proteobacteria", 
+      "id": "s_Ketobacter sp002708905", 
+      "size": 29.5981
+    }, 
+    {
+      "zi_value": -2.2693, 
+      "pi_value": 0.6235, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Marinobacter", 
+      "size": 20.5945
+    }, 
+    {
+      "zi_value": 0.2925, 
+      "pi_value": 0.63, 
+      "group": "Proteobacteria", 
+      "id": "s_Alteromonas E flava", 
+      "size": 22.128
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.6675, 
+      "group": "Proteobacteria", 
+      "id": "s_UBA2653 sp003489505", 
+      "size": 24.1984
+    }, 
+    {
+      "zi_value": -1.9198, 
+      "pi_value": 0.6136, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_Acinetobacter", 
+      "size": 24.2353
+    }, 
+    {
+      "zi_value": -1.8909, 
+      "pi_value": 0.4939, 
+      "group": "Proteobacteria", 
+      "id": "s_Alteromonas macleodii", 
+      "size": 24.1858
+    }, 
+    {
+      "zi_value": -2.3068, 
+      "pi_value": 0.6442, 
+      "group": "Proteobacteria", 
+      "id": "s_UBA868 sp018672825", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": -1.2938, 
+      "pi_value": 0.6221, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_o_Enterobacterales", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 0.3564, 
+      "pi_value": 0.5839, 
+      "group": "Proteobacteria", 
+      "id": "s_Kordiimonas sp015485385", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": 0.7638, 
+      "pi_value": 0.4525, 
+      "group": "Proteobacteria", 
+      "id": "s_CACEJU01 sp902559885", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": -1.419, 
+      "pi_value": 0.0768, 
+      "group": "Proteobacteria", 
+      "id": "s_SCRL01 sp004298065", 
+      "size": 24.1015
+    }, 
+    {
+      "zi_value": -0.8556, 
+      "pi_value": 0.3853, 
+      "group": "Proteobacteria", 
+      "id": "s_Alteromonas sp009811415", 
+      "size": 20.806
+    }, 
+    {
+      "zi_value": -1.6808, 
+      "pi_value": 0.4973, 
+      "group": "Proteobacteria", 
+      "id": "s_HIMB11 sp000472185", 
+      "size": 23.7978
+    }, 
+    {
+      "zi_value": 0.7638, 
+      "pi_value": 0.5626, 
+      "group": "Proteobacteria", 
+      "id": "s_Unclassified_g_TMED112", 
+      "size": 24.0745
+    }, 
+    {
+      "zi_value": -1.0017, 
+      "pi_value": 0.4607, 
+      "group": "Proteobacteria", 
+      "id": "s_Pelagibacter A sp902598315", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 0.7095, 
+      "pi_value": 0.6371, 
+      "group": "Proteobacteria", 
+      "id": "s_Pseudoalteromonas phenolica", 
+      "size": 24.4127
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.6608, 
+      "group": "Proteobacteria", 
+      "id": "s_Uliginosibacterium sp016718265", 
+      "size": 24.2714
+    }, 
+    {
+      "zi_value": 1.0225, 
+      "pi_value": 0.6358, 
+      "group": "Acidobacteriota", 
+      "id": "s_GCA-002050365 sp002050365", 
+      "size": 23.369
+    }, 
+    {
+      "zi_value": -0.2295, 
+      "pi_value": 0.6738, 
+      "group": "Acidobacteriota", 
+      "id": "s_WTGL01 sp009845425", 
+      "size": 29.3425
+    }, 
+    {
+      "zi_value": 0.4591, 
+      "pi_value": 0.6445, 
+      "group": "Acidobacteriota", 
+      "id": "s_PSRF01 sp013817595", 
+      "size": 28.2617
+    }, 
+    {
+      "zi_value": 1.126, 
+      "pi_value": 0.5778, 
+      "group": "Acidobacteriota", 
+      "id": "s_Palsa-89 sp003166875", 
+      "size": 21.2535
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.5707, 
+      "group": "Acidobacteriota", 
+      "id": "s_Palsa-360 sp003165465", 
+      "size": 21.391
+    }, 
+    {
+      "zi_value": 0.8544, 
+      "pi_value": 0.5589, 
+      "group": "Acidobacteriota", 
+      "id": "s_3-1-20CM-3-53-8 sp001920415", 
+      "size": 24.8662
+    }, 
+    {
+      "zi_value": 0.9599, 
+      "pi_value": 0.6502, 
+      "group": "Acidobacteriota", 
+      "id": "s_Palsa-295 sp003131705", 
+      "size": 22.6504
+    }, 
+    {
+      "zi_value": 0.0835, 
+      "pi_value": 0.6707, 
+      "group": "Acidobacteriota", 
+      "id": "s_Palsa-189 sp003140295", 
+      "size": 25.632
+    }, 
+    {
+      "zi_value": 0.1885, 
+      "pi_value": 0.6564, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus sp905612485", 
+      "size": 21.7729
+    }, 
+    {
+      "zi_value": -0.2295, 
+      "pi_value": 0.3368, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus sp905612295", 
+      "size": 26.5128
+    }, 
+    {
+      "zi_value": -0.4174, 
+      "pi_value": 0.4139, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus sp905612275", 
+      "size": 26.7602
+    }, 
+    {
+      "zi_value": -0.6678, 
+      "pi_value": 0.484, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus sp905616385", 
+      "size": 28.9252
+    }, 
+    {
+      "zi_value": -1.6068, 
+      "pi_value": 0.5371, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus sp002690535", 
+      "size": 25.4681
+    }, 
+    {
+      "zi_value": -0.48, 
+      "pi_value": 0.5034, 
+      "group": "Thermoproteota", 
+      "id": "s_Nitrosopumilus catalinensis", 
+      "size": 27.7776
+    }, 
+    {
+      "zi_value": 0.5005, 
+      "pi_value": 0.3727, 
+      "group": "Thermoproteota", 
+      "id": "s_B63 sp001593845", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 0.9599, 
+      "pi_value": 0.6516, 
+      "group": "Cyanobacteria", 
+      "id": "s_Oculatella sp015207605", 
+      "size": 21.806
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.435, 
+      "group": "Cyanobacteria", 
+      "id": "s_Pleurocapsa sp002368355", 
+      "size": 21.806
+    }, 
+    {
+      "zi_value": -0.9182, 
+      "pi_value": 0.3916, 
+      "group": "Cyanobacteria", 
+      "id": "s_Fortiea contorta", 
+      "size": 20.9316
+    }, 
+    {
+      "zi_value": -1.7713, 
+      "pi_value": 0.4579, 
+      "group": "Cyanobacteria", 
+      "id": "s_Nostoc sp001712795", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 1.2103, 
+      "pi_value": 0.6437, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Lyngbya", 
+      "size": 22.019
+    }, 
+    {
+      "zi_value": -0.8512, 
+      "pi_value": 0.635, 
+      "group": "Cyanobacteria", 
+      "id": "s_Stigonema sp903903925", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": 0.1461, 
+      "pi_value": 0.552, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_f_Chroococcidiopsidaceae", 
+      "size": 21.9905
+    }, 
+    {
+      "zi_value": -0.3679, 
+      "pi_value": 0.5214, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Synechococcus C", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.5841, 
+      "group": "Cyanobacteria", 
+      "id": "s_JAAUTN01 sp014695345", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": -0.1234, 
+      "pi_value": 0.5558, 
+      "group": "Cyanobacteria", 
+      "id": "s_Limnothrix sp000316605", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": -1.1828, 
+      "pi_value": 0.3753, 
+      "group": "Cyanobacteria", 
+      "id": "s_SIO3C6 sp010692645", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": -0.2274, 
+      "pi_value": 0.5071, 
+      "group": "Cyanobacteria", 
+      "id": "s_Cyanothece sp000022045", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 1.1547, 
+      "pi_value": 0.4444, 
+      "group": "Cyanobacteria", 
+      "id": "s_Xenococcus sp000332055", 
+      "size": 20.5945
+    }, 
+    {
+      "zi_value": -0.7472, 
+      "pi_value": 0.5483, 
+      "group": "Cyanobacteria", 
+      "id": "s_Geminocystis herdmanii", 
+      "size": 21.1015
+    }, 
+    {
+      "zi_value": -0.6848, 
+      "pi_value": 0.5881, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus C sp014279835", 
+      "size": 20.5165
+    }, 
+    {
+      "zi_value": 0.628, 
+      "pi_value": 0.5139, 
+      "group": "Cyanobacteria", 
+      "id": "s_Prochlorococcus A sp003214355", 
+      "size": 20.5165
+    }, 
+    {
+      "zi_value": -1.579, 
+      "pi_value": 0.3711, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus C sp001040845", 
+      "size": 20.4341
+    }, 
+    {
+      "zi_value": -1.9072, 
+      "pi_value": 0.1884, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Cyanobacterium", 
+      "size": 20.4341
+    }, 
+    {
+      "zi_value": -1.732, 
+      "pi_value": 0.6642, 
+      "group": "Cyanobacteria", 
+      "id": "s_JAAUSV01 sp012032525", 
+      "size": 20.4341
+    }, 
+    {
+      "zi_value": 0.1753, 
+      "pi_value": 0.5073, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus E sp002724845", 
+      "size": 20.2535
+    }, 
+    {
+      "zi_value": -0.9808, 
+      "pi_value": 0.4161, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Thermosynechococcus", 
+      "size": 21.4759
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.4367, 
+      "group": "Cyanobacteria", 
+      "id": "s_Nodosilinea sp015295885", 
+      "size": 21.3008
+    }, 
+    {
+      "zi_value": -2.0989, 
+      "pi_value": 0.5541, 
+      "group": "Cyanobacteria", 
+      "id": "s_Rivularia radiosum", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": -0.3548, 
+      "pi_value": 0.6355, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus C sp900473965", 
+      "size": 21.3466
+    }, 
+    {
+      "zi_value": -0.1669, 
+      "pi_value": 0.5508, 
+      "group": "Cyanobacteria", 
+      "id": "s_CCP2 sp003003615", 
+      "size": 21.3466
+    }, 
+    {
+      "zi_value": -0.1234, 
+      "pi_value": 0.5919, 
+      "group": "Cyanobacteria", 
+      "id": "s_Pantanalinema sp016743235", 
+      "size": 20.2535
+    }, 
+    {
+      "zi_value": 0.5843, 
+      "pi_value": 0.6489, 
+      "group": "Cyanobacteria", 
+      "id": "s_Moorea producens A", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": 0.0846, 
+      "pi_value": 0.6345, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Nostoc", 
+      "size": 21.4341
+    }, 
+    {
+      "zi_value": 0.9599, 
+      "pi_value": 0.4635, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_f_Nostocaceae", 
+      "size": 21.4759
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.6313, 
+      "group": "Cyanobacteria", 
+      "id": "s_UBA999 sp012031145", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": 0.2925, 
+      "pi_value": 0.5773, 
+      "group": "Cyanobacteria", 
+      "id": "s_JA-3-3Ab sp000013205", 
+      "size": 19.806
+    }, 
+    {
+      "zi_value": -1.2671, 
+      "pi_value": 0.5761, 
+      "group": "Cyanobacteria", 
+      "id": "s_Vulcanococcus sp010030955", 
+      "size": 22.8385
+    }, 
+    {
+      "zi_value": 1.0851, 
+      "pi_value": 0.611, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus E sp003210735", 
+      "size": 22.5754
+    }, 
+    {
+      "zi_value": -0.2774, 
+      "pi_value": 0.5573, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Synechococcus E", 
+      "size": 25.8019
+    }, 
+    {
+      "zi_value": -0.6052, 
+      "pi_value": 0.5492, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_o_Cyanobacteriales", 
+      "size": 25.5065
+    }, 
+    {
+      "zi_value": -0.6396, 
+      "pi_value": 0.6722, 
+      "group": "Cyanobacteria", 
+      "id": "s_Gloeomargarita lithophora", 
+      "size": 25.3662
+    }, 
+    {
+      "zi_value": 0.7638, 
+      "pi_value": 0.6167, 
+      "group": "Cyanobacteria", 
+      "id": "s_SIO2C1 sp010672925", 
+      "size": 22.6504
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.4617, 
+      "group": "Cyanobacteria", 
+      "id": "s_Oxynema aestuarii", 
+      "size": 22.7042
+    }, 
+    {
+      "zi_value": 1.5787, 
+      "pi_value": 0.4897, 
+      "group": "Cyanobacteria", 
+      "id": "s_Crocosphaera sp003013815", 
+      "size": 22.7729
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.5689, 
+      "group": "Cyanobacteria", 
+      "id": "s_FACHB-1406 sp014698145", 
+      "size": 24.0745
+    }, 
+    {
+      "zi_value": -0.1416, 
+      "pi_value": 0.4982, 
+      "group": "Cyanobacteria", 
+      "id": "s_Vulcanococcus sp014217875", 
+      "size": 22.8544
+    }, 
+    {
+      "zi_value": 0.9449, 
+      "pi_value": 0.6198, 
+      "group": "Cyanobacteria", 
+      "id": "s_Merismopedia glauca", 
+      "size": 23.1015
+    }, 
+    {
+      "zi_value": 1.0225, 
+      "pi_value": 0.5945, 
+      "group": "Cyanobacteria", 
+      "id": "s_RCC1774 sp003231495", 
+      "size": 24.9796
+    }, 
+    {
+      "zi_value": 1.6693, 
+      "pi_value": 0.5097, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_c_Cyanobacteriia", 
+      "size": 24.8974
+    }, 
+    {
+      "zi_value": -0.5943, 
+      "pi_value": 0.6577, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus E sp000012505", 
+      "size": 24.8344
+    }, 
+    {
+      "zi_value": -1.3186, 
+      "pi_value": 0.6484, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus E sp014279755", 
+      "size": 23.2292
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.5442, 
+      "group": "Cyanobacteria", 
+      "id": "s_PXDR01 sp003566335", 
+      "size": 23.3008
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.6532, 
+      "group": "Cyanobacteria", 
+      "id": "s_Nodularia sp903911355", 
+      "size": 24.806
+    }, 
+    {
+      "zi_value": 0.5843, 
+      "pi_value": 0.6385, 
+      "group": "Cyanobacteria", 
+      "id": "s_Cyanobacterium stanieri B", 
+      "size": 23.4019
+    }, 
+    {
+      "zi_value": -0.5426, 
+      "pi_value": 0.05, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus A lividus", 
+      "size": 23.585
+    }, 
+    {
+      "zi_value": -1.7869, 
+      "pi_value": 0.6634, 
+      "group": "Cyanobacteria", 
+      "id": "s_Microcoleus sp003542015", 
+      "size": 23.6227
+    }, 
+    {
+      "zi_value": 1.3355, 
+      "pi_value": 0.3322, 
+      "group": "Cyanobacteria", 
+      "id": "s_DVEB01 sp015295905", 
+      "size": 23.6504
+    }, 
+    {
+      "zi_value": -0.3313, 
+      "pi_value": 0.6656, 
+      "group": "Cyanobacteria", 
+      "id": "s_Aurora vandensis", 
+      "size": 23.7042
+    }, 
+    {
+      "zi_value": -0.0417, 
+      "pi_value": 0.658, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_f_Cyanobiaceae", 
+      "size": 24.3745
+    }, 
+    {
+      "zi_value": 0.3564, 
+      "pi_value": 0.5951, 
+      "group": "Cyanobacteria", 
+      "id": "s_Desertifilum sp001746915", 
+      "size": 23.878
+    }, 
+    {
+      "zi_value": 0.2206, 
+      "pi_value": 0.6035, 
+      "group": "Cyanobacteria", 
+      "id": "s_Acaryochloris marina A", 
+      "size": 24.019
+    }, 
+    {
+      "zi_value": 0.0209, 
+      "pi_value": 0.4053, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Limnospira", 
+      "size": 22.6134
+    }, 
+    {
+      "zi_value": 1.3355, 
+      "pi_value": 0.4821, 
+      "group": "Cyanobacteria", 
+      "id": "s_Spirulina A subsalsa", 
+      "size": 24.1604
+    }, 
+    {
+      "zi_value": -0.1043, 
+      "pi_value": 0.6652, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus E sp002690325", 
+      "size": 26.2399
+    }, 
+    {
+      "zi_value": -2.1788, 
+      "pi_value": 0.1528, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Microcystis", 
+      "size": 22.4341
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.6589, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Prochlorococcus A", 
+      "size": 22.391
+    }, 
+    {
+      "zi_value": -0.3548, 
+      "pi_value": 0.6708, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus C sp000230675", 
+      "size": 27.6458
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.6668, 
+      "group": "Cyanobacteria", 
+      "id": "s_Synechococcus C sp003210755", 
+      "size": 22.369
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.4568, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Chroococcus", 
+      "size": 22.3008
+    }, 
+    {
+      "zi_value": -0.1868, 
+      "pi_value": 0.4812, 
+      "group": "Cyanobacteria", 
+      "id": "s_Unclassified_g_Amazonocrinis", 
+      "size": 22.5561
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.6342, 
+      "group": "Cyanobacteria", 
+      "id": "s_UBA2883 sp902765215", 
+      "size": 22.1795
+    }, 
+    {
+      "zi_value": 0.7638, 
+      "pi_value": 0.4757, 
+      "group": "Bacteroidota", 
+      "id": "s_JAAEZH01 sp018222965", 
+      "size": 21.1015
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.5844, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA6168 sp016124585", 
+      "size": 21.1015
+    }, 
+    {
+      "zi_value": -1.1456, 
+      "pi_value": 0.0, 
+      "group": "Bacteroidota", 
+      "id": "s_Unclassified_g_LD21", 
+      "size": 22.3239
+    }, 
+    {
+      "zi_value": 1.5787, 
+      "pi_value": 0.558, 
+      "group": "Bacteroidota", 
+      "id": "s_AM-2324 sp900299495", 
+      "size": 23.4234
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.6275, 
+      "group": "Bacteroidota", 
+      "id": "s_GCA-002733185 sp905181835", 
+      "size": 21.8702
+    }, 
+    {
+      "zi_value": -1.0923, 
+      "pi_value": 0.3809, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA952 sp002167775", 
+      "size": 20.5945
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.5838, 
+      "group": "Bacteroidota", 
+      "id": "s_Xanthomarina arctica", 
+      "size": 21.9012
+    }, 
+    {
+      "zi_value": -0.5943, 
+      "pi_value": 0.5701, 
+      "group": "Bacteroidota", 
+      "id": "s_Maribacter A sp002749285", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 0.3111, 
+      "pi_value": 0.3941, 
+      "group": "Bacteroidota", 
+      "id": "s_Sediminibacterium sp902168225", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": -0.7304, 
+      "pi_value": 0.42, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA3478 sp002691645", 
+      "size": 22.0745
+    }, 
+    {
+      "zi_value": -1.3186, 
+      "pi_value": 0.4348, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA974 sp905480095", 
+      "size": 20.2535
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.5838, 
+      "group": "Bacteroidota", 
+      "id": "s_JAGNRR01 sp017988595", 
+      "size": 21.9316
+    }, 
+    {
+      "zi_value": 0.6469, 
+      "pi_value": 0.6456, 
+      "group": "Bacteroidota", 
+      "id": "s_Sediminibacterium sp903929425", 
+      "size": 22.3466
+    }, 
+    {
+      "zi_value": -0.3227, 
+      "pi_value": 0.5191, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA724 sp902586905", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": 1.586, 
+      "pi_value": 0.3622, 
+      "group": "Bacteroidota", 
+      "id": "s_MS024-2A sp000173095", 
+      "size": 24.5414
+    }, 
+    {
+      "zi_value": 0.0835, 
+      "pi_value": 0.2709, 
+      "group": "Bacteroidota", 
+      "id": "s_Flavobacterium sp002862805", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.5479, 
+      "group": "Bacteroidota", 
+      "id": "s_Sediminibacterium sp012270485", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": -0.1234, 
+      "pi_value": 0.6016, 
+      "group": "Bacteroidota", 
+      "id": "s_Arachidicoccus sp001659705", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": -0.0194, 
+      "pi_value": 0.573, 
+      "group": "Bacteroidota", 
+      "id": "s_Balneola vulgaris", 
+      "size": 20.806
+    }, 
+    {
+      "zi_value": 0.5843, 
+      "pi_value": 0.3886, 
+      "group": "Bacteroidota", 
+      "id": "s_GCA-2698995 sp002698995", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": 0.9599, 
+      "pi_value": 0.6477, 
+      "group": "Bacteroidota", 
+      "id": "s_MS024-2A sp902546725", 
+      "size": 23.9088
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.6623, 
+      "group": "Bacteroidota", 
+      "id": "s_GCA-2712715 sp002712715", 
+      "size": 23.9539
+    }, 
+    {
+      "zi_value": 0.8124, 
+      "pi_value": 0.6632, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA10438 sp016873895", 
+      "size": 24.1984
+    }, 
+    {
+      "zi_value": 0.3339, 
+      "pi_value": 0.6624, 
+      "group": "Bacteroidota", 
+      "id": "s_Unclassified_c_Bacteroidia", 
+      "size": 26.7708
+    }, 
+    {
+      "zi_value": -1.2938, 
+      "pi_value": 0.4887, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA4417 sp903864265", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": -0.8556, 
+      "pi_value": 0.3284, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA6168 sp002698985", 
+      "size": 22.369
+    }, 
+    {
+      "zi_value": 0.5375, 
+      "pi_value": 0.5153, 
+      "group": "Bacteroidota", 
+      "id": "s_JABWBR01 sp016787505", 
+      "size": 22.7895
+    }, 
+    {
+      "zi_value": -0.1669, 
+      "pi_value": 0.5244, 
+      "group": "Bacteroidota", 
+      "id": "s_Unclassified_g_UBA3478", 
+      "size": 21.632
+    }, 
+    {
+      "zi_value": 1.2618, 
+      "pi_value": 0.5982, 
+      "group": "Bacteroidota", 
+      "id": "s_MS024-2A sp002714815", 
+      "size": 22.5165
+    }, 
+    {
+      "zi_value": 1.4429, 
+      "pi_value": 0.6165, 
+      "group": "Bacteroidota", 
+      "id": "s_GCA-002715885 sp902579065", 
+      "size": 22.5165
+    }, 
+    {
+      "zi_value": -0.4353, 
+      "pi_value": 0.6411, 
+      "group": "Bacteroidota", 
+      "id": "s_RGVD01 sp010027395", 
+      "size": 22.632
+    }, 
+    {
+      "zi_value": 1.6486, 
+      "pi_value": 0.6073, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA2475 sp005787585", 
+      "size": 21.4341
+    }, 
+    {
+      "zi_value": 1.0851, 
+      "pi_value": 0.2022, 
+      "group": "Bacteroidota", 
+      "id": "s_Flavobacterium sp002862755", 
+      "size": 22.6865
+    }, 
+    {
+      "zi_value": -0.2774, 
+      "pi_value": 0.6388, 
+      "group": "Bacteroidota", 
+      "id": "s_HXMU1420-13 sp017643365", 
+      "size": 21.3466
+    }, 
+    {
+      "zi_value": -0.5774, 
+      "pi_value": 0.0, 
+      "group": "Bacteroidota", 
+      "id": "s_Unclassified_g_Flavobacterium", 
+      "size": 22.7042
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.5621, 
+      "group": "Bacteroidota", 
+      "id": "s_Cryptobacteroides sp905235775", 
+      "size": 21.806
+    }, 
+    {
+      "zi_value": 0.8091, 
+      "pi_value": 0.4194, 
+      "group": "Bacteroidota", 
+      "id": "s_MS024-2A sp902512755", 
+      "size": 23.2891
+    }, 
+    {
+      "zi_value": -0.8206, 
+      "pi_value": 0.5421, 
+      "group": "Bacteroidota", 
+      "id": "s_JADCRZ01 sp015069695", 
+      "size": 25.1668
+    }, 
+    {
+      "zi_value": -0.1416, 
+      "pi_value": 0.4341, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA8316 sp018647605", 
+      "size": 21.2535
+    }, 
+    {
+      "zi_value": 0.9449, 
+      "pi_value": 0.6396, 
+      "group": "Bacteroidota", 
+      "id": "s_MED-G13 sp902519075", 
+      "size": 22.9012
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.4964, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA10329 sp003456455", 
+      "size": 20.5165
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.6569, 
+      "group": "Bacteroidota", 
+      "id": "s_UBA8403 sp011524725", 
+      "size": 25.1181
+    }, 
+    {
+      "zi_value": 0.1885, 
+      "pi_value": 0.6322, 
+      "group": "Others", 
+      "id": "s_S143-66 sp015494735", 
+      "size": 24.217
+    }, 
+    {
+      "zi_value": -0.8512, 
+      "pi_value": 0.5468, 
+      "group": "Others", 
+      "id": "s_PHBI01 sp002841945", 
+      "size": 20.5165
+    }, 
+    {
+      "zi_value": -0.6432, 
+      "pi_value": 0.5179, 
+      "group": "Others", 
+      "id": "s_Salinadaptatus halalkaliphilus", 
+      "size": 20.154
+    }, 
+    {
+      "zi_value": 0.3819, 
+      "pi_value": 0.2208, 
+      "group": "Others", 
+      "id": "s_Entotheonella factor", 
+      "size": 25.6435
+    }, 
+    {
+      "zi_value": 0.5005, 
+      "pi_value": 0.6561, 
+      "group": "Others", 
+      "id": "s_GCA-001730085 sp001730085", 
+      "size": 25.0813
+    }, 
+    {
+      "zi_value": -4.2823, 
+      "pi_value": 0.6639, 
+      "group": "Others", 
+      "id": "s_Unclassified_g_CAG-83", 
+      "size": 20.5945
+    }, 
+    {
+      "zi_value": 0.7095, 
+      "pi_value": 0.6212, 
+      "group": "Others", 
+      "id": "s_Cumulibacter manganitolerans", 
+      "size": 25.1148
+    }, 
+    {
+      "zi_value": -0.1234, 
+      "pi_value": 0.5917, 
+      "group": "Others", 
+      "id": "s_Acidibacillus A sulfuroxidans", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": -0.9565, 
+      "pi_value": 0.4961, 
+      "group": "Others", 
+      "id": "s_Unclassified_g_AAA164-E04", 
+      "size": 20.047
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.4571, 
+      "group": "Others", 
+      "id": "s_GCA-2701545 sp002701545", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 0.3819, 
+      "pi_value": 0.6089, 
+      "group": "Others", 
+      "id": "s_Brocadia sapporoensis", 
+      "size": 27.8544
+    }, 
+    {
+      "zi_value": 0.2206, 
+      "pi_value": 0.5212, 
+      "group": "Others", 
+      "id": "s_MGIIb-N1 sp011523055", 
+      "size": 20.3466
+    }, 
+    {
+      "zi_value": -1.4544, 
+      "pi_value": 0.5215, 
+      "group": "Others", 
+      "id": "s_Microbacterium arborescens", 
+      "size": 25.9705
+    }, 
+    {
+      "zi_value": -0.3819, 
+      "pi_value": 0.5926, 
+      "group": "Others", 
+      "id": "s_Sulfurospirillum deleyianum", 
+      "size": 20.2535
+    }, 
+    {
+      "zi_value": -0.2274, 
+      "pi_value": 0.5192, 
+      "group": "Others", 
+      "id": "s_Unclassified_g_Gimesia", 
+      "size": 20.6685
+    }, 
+    {
+      "zi_value": 0.7084, 
+      "pi_value": 0.6639, 
+      "group": "Others", 
+      "id": "s_SW10 sp002420315", 
+      "size": 25.2323
+    }, 
+    {
+      "zi_value": 1.3071, 
+      "pi_value": 0.4915, 
+      "group": "Others", 
+      "id": "s_TMED88 sp002171515", 
+      "size": 24.6458
+    }, 
+    {
+      "zi_value": -0.1043, 
+      "pi_value": 0.6661, 
+      "group": "Others", 
+      "id": "s_Arthrobacter D sp002929295", 
+      "size": 25.3522
+    }, 
+    {
+      "zi_value": -0.9112, 
+      "pi_value": 0.5774, 
+      "group": "Others", 
+      "id": "s_SZAS-17 sp018239895", 
+      "size": 22.0745
+    }, 
+    {
+      "zi_value": -0.9112, 
+      "pi_value": 0.3868, 
+      "group": "Others", 
+      "id": "s_Clostridium AM sp019207025", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": 0.9163, 
+      "pi_value": 0.6371, 
+      "group": "Others", 
+      "id": "s_Actinomarina sp002724835", 
+      "size": 21.6685
+    }, 
+    {
+      "zi_value": -0.0058, 
+      "pi_value": 0.4503, 
+      "group": "Others", 
+      "id": "s_SCUS01 sp004297725", 
+      "size": 21.3466
+    }, 
+    {
+      "zi_value": 0.7186, 
+      "pi_value": 0.633, 
+      "group": "Others", 
+      "id": "s_Solirubrobacter sp003344625", 
+      "size": 21.4341
+    }, 
+    {
+      "zi_value": 0.2206, 
+      "pi_value": 0.6039, 
+      "group": "Others", 
+      "id": "s_UBA9312 sp016783665", 
+      "size": 21.4341
+    }, 
+    {
+      "zi_value": -0.7754, 
+      "pi_value": 0.6627, 
+      "group": "Others", 
+      "id": "s_JACPZP01 sp016195405", 
+      "size": 22.632
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.655, 
+      "group": "Others", 
+      "id": "s_Marinisoma sp002710515", 
+      "size": 22.6134
+    }, 
+    {
+      "zi_value": 0.3965, 
+      "pi_value": 0.3726, 
+      "group": "Others", 
+      "id": "s_OACT-916 sp003260275", 
+      "size": 22.5754
+    }, 
+    {
+      "zi_value": -1.2312, 
+      "pi_value": 0.5116, 
+      "group": "Others", 
+      "id": "s_Unclassified_f_Lachnospiraceae", 
+      "size": 21.5945
+    }, 
+    {
+      "zi_value": -1.3639, 
+      "pi_value": 0.6405, 
+      "group": "Others", 
+      "id": "s_MGIIb-O3 sp002172375", 
+      "size": 21.7729
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.4438, 
+      "group": "Others", 
+      "id": "s_Unclassified_f_Atopobiaceae", 
+      "size": 21.3008
+    }, 
+    {
+      "zi_value": 0.628, 
+      "pi_value": 0.6295, 
+      "group": "Others", 
+      "id": "s_Ruminiclostridium D cellulosi", 
+      "size": 21.8385
+    }, 
+    {
+      "zi_value": -0.1868, 
+      "pi_value": 0.3335, 
+      "group": "Others", 
+      "id": "s_GCA-002715585 sp002715585", 
+      "size": 21.9012
+    }, 
+    {
+      "zi_value": -0.1868, 
+      "pi_value": 0.6101, 
+      "group": "Others", 
+      "id": "s_Unclassified_d_Bacteria", 
+      "size": 30.336
+    }, 
+    {
+      "zi_value": -0.8659, 
+      "pi_value": 0.5, 
+      "group": "Others", 
+      "id": "s_JAAYBS01 sp012718855", 
+      "size": 21.9613
+    }, 
+    {
+      "zi_value": -0.5774, 
+      "pi_value": 0.3226, 
+      "group": "Others", 
+      "id": "s_Desulfosporosinus sp002404215", 
+      "size": 21.9905
+    }, 
+    {
+      "zi_value": 0.8544, 
+      "pi_value": 0.2766, 
+      "group": "Others", 
+      "id": "s_ARS21 sp002686215", 
+      "size": 21.9905
+    }, 
+    {
+      "zi_value": -0.9182, 
+      "pi_value": 0.6722, 
+      "group": "Others", 
+      "id": "s_TMED108 sp002724735", 
+      "size": 22.1795
+    }, 
+    {
+      "zi_value": -0.5037, 
+      "pi_value": 0.4879, 
+      "group": "Others", 
+      "id": "s_SKZA01 sp007128275", 
+      "size": 22.7729
+    }, 
+    {
+      "zi_value": -0.9182, 
+      "pi_value": 0.6245, 
+      "group": "Others", 
+      "id": "s_AAA164-E04 sp000383715", 
+      "size": 22.8702
+    }, 
+    {
+      "zi_value": 0.0395, 
+      "pi_value": 0.1694, 
+      "group": "Others", 
+      "id": "s_Gemmata sp017939745", 
+      "size": 20.7389
+    }, 
+    {
+      "zi_value": -1.4092, 
+      "pi_value": 0.0, 
+      "group": "Others", 
+      "id": "s_Paenibacillus S piri", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": -0.4353, 
+      "pi_value": 0.6373, 
+      "group": "Others", 
+      "id": "s_PALSA-747 sp903899145", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": 0.2925, 
+      "pi_value": 0.5723, 
+      "group": "Others", 
+      "id": "s_Leucobacter sp016522535", 
+      "size": 20.8702
+    }, 
+    {
+      "zi_value": -1.6694, 
+      "pi_value": 0.5861, 
+      "group": "Others", 
+      "id": "s_Unclassified_g_Staphylococcus", 
+      "size": 23.6685
+    }, 
+    {
+      "zi_value": -0.9182, 
+      "pi_value": 0.6676, 
+      "group": "Others", 
+      "id": "s_CAG-492 sp017528375", 
+      "size": 20.9905
+    }, 
+    {
+      "zi_value": 0.3564, 
+      "pi_value": 0.3537, 
+      "group": "Others", 
+      "id": "s_GCA-2705055 sp002705055", 
+      "size": 20.9905
+    }, 
+    {
+      "zi_value": -1.1456, 
+      "pi_value": 0.57, 
+      "group": "Others", 
+      "id": "s_Nocardioides antri", 
+      "size": 23.5265
+    }, 
+    {
+      "zi_value": -0.5393, 
+      "pi_value": 0.4558, 
+      "group": "Others", 
+      "id": "s_XYC2-FULL-46-14 sp001771585", 
+      "size": 21.047
+    }, 
+    {
+      "zi_value": 1.6486, 
+      "pi_value": 0.4865, 
+      "group": "Others", 
+      "id": "s_Gordonia sediminis", 
+      "size": 23.217
+    }, 
+    {
+      "zi_value": 0.9449, 
+      "pi_value": 0.6339, 
+      "group": "Others", 
+      "id": "s_Unclassified_g_Exiguobacterium", 
+      "size": 22.9165
+    }, 
+    {
+      "zi_value": -0.48, 
+      "pi_value": 0.4438, 
+      "group": "Others", 
+      "id": "s_UBA2166 sp002726235", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": -0.3227, 
+      "pi_value": 0.6644, 
+      "group": "Others", 
+      "id": "s_Nitronauta litoralis", 
+      "size": 21.154
+    }, 
+    {
+      "zi_value": 0.7721, 
+      "pi_value": 0.5306, 
+      "group": "Others", 
+      "id": "s_AAA164-E04 sp002690655", 
+      "size": 23.154
+    }, 
+    {
+      "zi_value": -0.3679, 
+      "pi_value": 0.4415, 
+      "group": "Others", 
+      "id": "s_Thermoclostridium sp012521105", 
+      "size": 21.2046
+    }, 
+    {
+      "zi_value": 0.7721, 
+      "pi_value": 0.6097, 
+      "group": "Others", 
+      "id": "s_UBA9630 sp903842445", 
+      "size": 22.976
+    }, 
+    {
+      "zi_value": 0.6044, 
+      "pi_value": 0.5822, 
+      "group": "Others", 
+      "id": "s_MGIIa-L1 sp002727485", 
+      "size": 22.9465
+    }, 
+    {
+      "zi_value": -2.7227, 
+      "pi_value": 0.05, 
+      "group": "Others", 
+      "id": "s_JACPCA01 sp016180035", 
+      "size": 22.9465
+    }, 
+    {
+      "zi_value": 1.0225, 
+      "pi_value": 0.4375, 
+      "group": "Others", 
+      "id": "Unclassified", 
+      "size": 31.8037
+    }
+  ], 
+  "line": [
+    0.62, 
+    2.5
+  ], 
+  "words": [
+    "Module hubs", 
+    "Network hubs", 
+    "Peripherals", 
+    "Connectors"
+  ], 
+  "table_data": [
+    [
+      "id", 
+      "Zi", 
+      "Pi", 
+      "module"
+    ], 
+    [
+      "s_UBA9145 sp002723195", 
+      -0.8556, 
+      0.2709, 
+      "module_3"
+    ], 
+    [
+      "s_Pelagibacter ubique L", 
+      1.4429, 
+      0.5539, 
+      "module_6"
+    ], 
+    [
+      "s_IMCC9063 sp000750175", 
+      -1.0591, 
+      0.6672, 
+      "module_4"
+    ], 
+    [
+      "s_Pelagibacter ubique C", 
+      0.5005, 
+      0.4916, 
+      "module_4"
+    ], 
+    [
+      "s_Pelagibacter A sp902630925", 
+      0.0848, 
+      0.5776, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-2732015 sp002732015", 
+      1.3524, 
+      0.5035, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter A sp902595375", 
+      1.3071, 
+      0.5106, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-002724395 sp002724395", 
+      0.628, 
+      0.4877, 
+      "module_6"
+    ], 
+    [
+      "s_Sulfuricaulis limicola", 
+      -1.4816, 
+      0.5653, 
+      "module_3"
+    ], 
+    [
+      "s_Pseudoalteromonas shioyasakiensis", 
+      1.0225, 
+      0.669, 
+      "module_3"
+    ], 
+    [
+      "s_HIMB11 sp003486095", 
+      0.628, 
+      0.5431, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_UBA868", 
+      0.9163, 
+      0.6618, 
+      "module_4"
+    ], 
+    [
+      "s_Pseudothioglobus singularis", 
+      0.2087, 
+      0.6653, 
+      "module_3"
+    ], 
+    [
+      "s_BACL14 sp902558495", 
+      0.8124, 
+      0.6467, 
+      "module_4"
+    ], 
+    [
+      "s_Emcibacter nanhaiensis", 
+      0.1753, 
+      0.6038, 
+      "module_6"
+    ], 
+    [
+      "s_HTCC2207 sp004211905", 
+      -0.0194, 
+      0.507, 
+      "module_4"
+    ], 
+    [
+      "s_Pelagibacter A sp902615435", 
+      0.5828, 
+      0.3885, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902599335", 
+      0.3111, 
+      0.3167, 
+      "module_6"
+    ], 
+    [
+      "s_Pseudoalteromonas lipolytica", 
+      0.8347, 
+      0.2855, 
+      "module_3"
+    ], 
+    [
+      "s_LFER01 sp902633655", 
+      0.5843, 
+      0.6343, 
+      "module_3"
+    ], 
+    [
+      "s_Alteromonas macleodii A", 
+      -0.0417, 
+      0.3263, 
+      "module_3"
+    ], 
+    [
+      "s_Pseudoalteromonas spongiae", 
+      -0.6396, 
+      0.0425, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_c_Alphaproteobacteria", 
+      0.0209, 
+      0.6273, 
+      "module_3"
+    ], 
+    [
+      "s_Thiobacillus sp018262815", 
+      -0.3819, 
+      0.651, 
+      "module_1"
+    ], 
+    [
+      "s_JAGOUU01 sp018061105", 
+      -1.9198, 
+      0.0, 
+      "module_3"
+    ], 
+    [
+      "s_Alteromonas sp001885075", 
+      0.5843, 
+      0.3184, 
+      "module_3"
+    ], 
+    [
+      "s_Pelagibacter sp902556265", 
+      1.2618, 
+      0.4134, 
+      "module_6"
+    ], 
+    [
+      "s_UBA5216 sp903893565", 
+      0.2659, 
+      0.4501, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacterium sp002337455", 
+      0.0209, 
+      0.5003, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_f_Burkholderiaceae", 
+      0.3819, 
+      0.5799, 
+      "module_1"
+    ], 
+    [
+      "s_Pseudothioglobus sp902511025", 
+      0.6733, 
+      0.6217, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902558225", 
+      0.8091, 
+      0.3939, 
+      "module_6"
+    ], 
+    [
+      "s_Psychrosphaera sp017638545", 
+      0.2925, 
+      0.5723, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Alteromonas E", 
+      0.0395, 
+      0.4793, 
+      "module_6"
+    ], 
+    [
+      "s_Thioglobus sp900180385", 
+      -0.3227, 
+      0.2639, 
+      "module_6"
+    ], 
+    [
+      "s_Pseudoalteromonas xiamenensis", 
+      0.8973, 
+      0.637, 
+      "module_3"
+    ], 
+    [
+      "s_Shimia sediminis", 
+      -2.5409, 
+      0.0, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter ubique N", 
+      1.5787, 
+      0.4117, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902629585", 
+      -1.2938, 
+      0.5638, 
+      "module_3"
+    ], 
+    [
+      "s_CAJQGY01 sp905478015", 
+      -0.7754, 
+      0.4875, 
+      "module_6"
+    ], 
+    [
+      "s_Luminiphilus sp902547755", 
+      0.7186, 
+      0.5074, 
+      "module_6"
+    ], 
+    [
+      "s_Mangrovitalea sediminis", 
+      0.0846, 
+      0.6399, 
+      "module_4"
+    ], 
+    [
+      "s_Magnetovibrio sp002732845", 
+      -0.0058, 
+      0.3187, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_LGRT01", 
+      0.1753, 
+      0.5679, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter A sp902556855", 
+      1.2618, 
+      0.5443, 
+      "module_6"
+    ], 
+    [
+      "s_TMED109 sp002684605", 
+      1.4882, 
+      0.5694, 
+      "module_6"
+    ], 
+    [
+      "s_Pseudoalteromonas piratica", 
+      -0.9808, 
+      0.4612, 
+      "module_3"
+    ], 
+    [
+      "s_Psychrobium sp001874365", 
+      0.3965, 
+      0.5353, 
+      "module_3"
+    ], 
+    [
+      "s_Pelagibacter sp902560015", 
+      -2.4207, 
+      0.5952, 
+      "module_3"
+    ], 
+    [
+      "s_MED-G40 sp902567685", 
+      0.1753, 
+      0.4669, 
+      "module_6"
+    ], 
+    [
+      "s_TMED2 sp002168225", 
+      -0.9565, 
+      0.5992, 
+      "module_6"
+    ], 
+    [
+      "s_TMED112 sp002684055", 
+      0.7084, 
+      0.5512, 
+      "module_4"
+    ], 
+    [
+      "s_Pelagibacter sp902531885", 
+      1.2166, 
+      0.4172, 
+      "module_6"
+    ], 
+    [
+      "s_Thalassospira profundimaris C", 
+      1.3071, 
+      0.5734, 
+      "module_6"
+    ], 
+    [
+      "s_UBA4588 sp002387605", 
+      0.1301, 
+      0.6063, 
+      "module_6"
+    ], 
+    [
+      "s_LGRT01 sp016778765", 
+      0.7186, 
+      0.5953, 
+      "module_6"
+    ], 
+    [
+      "s_CACLCV01 sp902535975", 
+      -0.3227, 
+      0.5043, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter A sp902595625", 
+      -0.6396, 
+      0.5647, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902570425", 
+      0.4017, 
+      0.5801, 
+      "module_6"
+    ], 
+    [
+      "s_DT-91 sp013215055", 
+      -2.6315, 
+      0.0, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902563435", 
+      -1.9524, 
+      0.5803, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_HIMB11", 
+      0.5375, 
+      0.5746, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter sp902604605", 
+      -0.6396, 
+      0.6069, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Shewanella", 
+      0.3965, 
+      0.6072, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Vibrio", 
+      1.5233, 
+      0.2593, 
+      "module_3"
+    ], 
+    [
+      "s_Halomonas sp003202205", 
+      0.3965, 
+      0.6677, 
+      "module_4"
+    ], 
+    [
+      "s_Pseudoalteromonas phenolica B", 
+      0.5828, 
+      0.655, 
+      "module_6"
+    ], 
+    [
+      "s_Nitrosomonas aestuarii", 
+      0.6044, 
+      0.3319, 
+      "module_4"
+    ], 
+    [
+      "s_CAIULK01 sp903899885", 
+      -0.4353, 
+      0.5392, 
+      "module_4"
+    ], 
+    [
+      "s_WKFJ01 sp014872785", 
+      -0.4585, 
+      0.1087, 
+      "module_6"
+    ], 
+    [
+      "s_SSA4 sp016712595", 
+      -1.371, 
+      0.481, 
+      "module_4"
+    ], 
+    [
+      "s_Nitrotoga fabula", 
+      1.0851, 
+      0.16, 
+      "module_3"
+    ], 
+    [
+      "s_Pelagibacter A sp902582875", 
+      -1.5442, 
+      0.3805, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_f_Pelagibacteraceae", 
+      0.6733, 
+      0.576, 
+      "module_6"
+    ], 
+    [
+      "s_Nitrosomonas sp009833095", 
+      -0.9112, 
+      0.4954, 
+      "module_6"
+    ], 
+    [
+      "s_Paraglaciecola sp002835935", 
+      -0.6396, 
+      0.375, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_f_Alteromonadaceae", 
+      0.9599, 
+      0.583, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosomonas sp000219585", 
+      -0.9182, 
+      0.5128, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Pelagibacter", 
+      1.3976, 
+      0.5484, 
+      "module_6"
+    ], 
+    [
+      "s_Halomonas litopenaei", 
+      0.3965, 
+      0.2343, 
+      "module_3"
+    ], 
+    [
+      "s_TMED109 sp015660425", 
+      -0.1234, 
+      0.6502, 
+      "module_4"
+    ], 
+    [
+      "s_Sulfurimicrobium sp003104895", 
+      1.9094, 
+      0.5946, 
+      "module_1"
+    ], 
+    [
+      "s_Unclassified_g_Alteromonas", 
+      1.4607, 
+      0.3984, 
+      "module_3"
+    ], 
+    [
+      "s_Glycocaulis profundi", 
+      -1.2671, 
+      0.2752, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Pseudoalteromonas", 
+      1.586, 
+      0.2413, 
+      "module_3"
+    ], 
+    [
+      "s_Ketobacter sp002708905", 
+      -1.0434, 
+      0.5307, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Marinobacter", 
+      -2.2693, 
+      0.6235, 
+      "module_6"
+    ], 
+    [
+      "s_Alteromonas E flava", 
+      0.2925, 
+      0.63, 
+      "module_4"
+    ], 
+    [
+      "s_UBA2653 sp003489505", 
+      0.6044, 
+      0.6675, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Acinetobacter", 
+      -1.9198, 
+      0.6136, 
+      "module_3"
+    ], 
+    [
+      "s_Alteromonas macleodii", 
+      -1.8909, 
+      0.4939, 
+      "module_4"
+    ], 
+    [
+      "s_UBA868 sp018672825", 
+      -2.3068, 
+      0.6442, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_o_Enterobacterales", 
+      -1.2938, 
+      0.6221, 
+      "module_3"
+    ], 
+    [
+      "s_Kordiimonas sp015485385", 
+      0.3564, 
+      0.5839, 
+      "module_6"
+    ], 
+    [
+      "s_CACEJU01 sp902559885", 
+      0.7638, 
+      0.4525, 
+      "module_6"
+    ], 
+    [
+      "s_SCRL01 sp004298065", 
+      -1.419, 
+      0.0768, 
+      "module_3"
+    ], 
+    [
+      "s_Alteromonas sp009811415", 
+      -0.8556, 
+      0.3853, 
+      "module_3"
+    ], 
+    [
+      "s_HIMB11 sp000472185", 
+      -1.6808, 
+      0.4973, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_TMED112", 
+      0.7638, 
+      0.5626, 
+      "module_6"
+    ], 
+    [
+      "s_Pelagibacter A sp902598315", 
+      -1.0017, 
+      0.4607, 
+      "module_6"
+    ], 
+    [
+      "s_Pseudoalteromonas phenolica", 
+      0.7095, 
+      0.6371, 
+      "module_3"
+    ], 
+    [
+      "s_Uliginosibacterium sp016718265", 
+      0.7084, 
+      0.6608, 
+      "module_4"
+    ], 
+    [
+      "s_GCA-002050365 sp002050365", 
+      1.0225, 
+      0.6358, 
+      "module_3"
+    ], 
+    [
+      "s_WTGL01 sp009845425", 
+      -0.2295, 
+      0.6738, 
+      "module_3"
+    ], 
+    [
+      "s_PSRF01 sp013817595", 
+      0.4591, 
+      0.6445, 
+      "module_3"
+    ], 
+    [
+      "s_Palsa-89 sp003166875", 
+      1.126, 
+      0.5778, 
+      "module_6"
+    ], 
+    [
+      "s_Palsa-360 sp003165465", 
+      0.7084, 
+      0.5707, 
+      "module_4"
+    ], 
+    [
+      "s_3-1-20CM-3-53-8 sp001920415", 
+      0.8544, 
+      0.5589, 
+      "module_6"
+    ], 
+    [
+      "s_Palsa-295 sp003131705", 
+      0.9599, 
+      0.6502, 
+      "module_3"
+    ], 
+    [
+      "s_Palsa-189 sp003140295", 
+      0.0835, 
+      0.6707, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosopumilus sp905612485", 
+      0.1885, 
+      0.6564, 
+      "module_4"
+    ], 
+    [
+      "s_Nitrosopumilus sp905612295", 
+      -0.2295, 
+      0.3368, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosopumilus sp905612275", 
+      -0.4174, 
+      0.4139, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosopumilus sp905616385", 
+      -0.6678, 
+      0.484, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosopumilus sp002690535", 
+      -1.6068, 
+      0.5371, 
+      "module_3"
+    ], 
+    [
+      "s_Nitrosopumilus catalinensis", 
+      -0.48, 
+      0.5034, 
+      "module_3"
+    ], 
+    [
+      "s_B63 sp001593845", 
+      0.5005, 
+      0.3727, 
+      "module_4"
+    ], 
+    [
+      "s_Oculatella sp015207605", 
+      0.9599, 
+      0.6516, 
+      "module_3"
+    ], 
+    [
+      "s_Pleurocapsa sp002368355", 
+      -0.6396, 
+      0.435, 
+      "module_6"
+    ], 
+    [
+      "s_Fortiea contorta", 
+      -0.9182, 
+      0.3916, 
+      "module_3"
+    ], 
+    [
+      "s_Nostoc sp001712795", 
+      -1.7713, 
+      0.4579, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Lyngbya", 
+      1.2103, 
+      0.6437, 
+      "module_3"
+    ], 
+    [
+      "s_Stigonema sp903903925", 
+      -0.8512, 
+      0.635, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_f_Chroococcidiopsidaceae", 
+      0.1461, 
+      0.552, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Synechococcus C", 
+      -0.3679, 
+      0.5214, 
+      "module_6"
+    ], 
+    [
+      "s_JAAUTN01 sp014695345", 
+      0.8124, 
+      0.5841, 
+      "module_4"
+    ], 
+    [
+      "s_Limnothrix sp000316605", 
+      -0.1234, 
+      0.5558, 
+      "module_4"
+    ], 
+    [
+      "s_SIO3C6 sp010692645", 
+      -1.1828, 
+      0.3753, 
+      "module_6"
+    ], 
+    [
+      "s_Cyanothece sp000022045", 
+      -0.2274, 
+      0.5071, 
+      "module_4"
+    ], 
+    [
+      "s_Xenococcus sp000332055", 
+      1.1547, 
+      0.4444, 
+      "module_7"
+    ], 
+    [
+      "s_Geminocystis herdmanii", 
+      -0.7472, 
+      0.5483, 
+      "module_4"
+    ], 
+    [
+      "s_Synechococcus C sp014279835", 
+      -0.6848, 
+      0.5881, 
+      "module_6"
+    ], 
+    [
+      "s_Prochlorococcus A sp003214355", 
+      0.628, 
+      0.5139, 
+      "module_6"
+    ], 
+    [
+      "s_Synechococcus C sp001040845", 
+      -1.579, 
+      0.3711, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Cyanobacterium", 
+      -1.9072, 
+      0.1884, 
+      "module_6"
+    ], 
+    [
+      "s_JAAUSV01 sp012032525", 
+      -1.732, 
+      0.6642, 
+      "module_3"
+    ], 
+    [
+      "s_Synechococcus E sp002724845", 
+      0.1753, 
+      0.5073, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Thermosynechococcus", 
+      -0.9808, 
+      0.4161, 
+      "module_3"
+    ], 
+    [
+      "s_Nodosilinea sp015295885", 
+      0.7084, 
+      0.4367, 
+      "module_4"
+    ], 
+    [
+      "s_Rivularia radiosum", 
+      -2.0989, 
+      0.5541, 
+      "module_4"
+    ], 
+    [
+      "s_Synechococcus C sp900473965", 
+      -0.3548, 
+      0.6355, 
+      "module_3"
+    ], 
+    [
+      "s_CCP2 sp003003615", 
+      -0.1669, 
+      0.5508, 
+      "module_3"
+    ], 
+    [
+      "s_Pantanalinema sp016743235", 
+      -0.1234, 
+      0.5919, 
+      "module_4"
+    ], 
+    [
+      "s_Moorea producens A", 
+      0.5843, 
+      0.6489, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Nostoc", 
+      0.0846, 
+      0.6345, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_f_Nostocaceae", 
+      0.9599, 
+      0.4635, 
+      "module_3"
+    ], 
+    [
+      "s_UBA999 sp012031145", 
+      0.6044, 
+      0.6313, 
+      "module_4"
+    ], 
+    [
+      "s_JA-3-3Ab sp000013205", 
+      0.2925, 
+      0.5773, 
+      "module_4"
+    ], 
+    [
+      "s_Vulcanococcus sp010030955", 
+      -1.2671, 
+      0.5761, 
+      "module_4"
+    ], 
+    [
+      "s_Synechococcus E sp003210735", 
+      1.0851, 
+      0.611, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Synechococcus E", 
+      -0.2774, 
+      0.5573, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_o_Cyanobacteriales", 
+      -0.6052, 
+      0.5492, 
+      "module_3"
+    ], 
+    [
+      "s_Gloeomargarita lithophora", 
+      -0.6396, 
+      0.6722, 
+      "module_6"
+    ], 
+    [
+      "s_SIO2C1 sp010672925", 
+      0.7638, 
+      0.6167, 
+      "module_6"
+    ], 
+    [
+      "s_Oxynema aestuarii", 
+      0.9163, 
+      0.4617, 
+      "module_4"
+    ], 
+    [
+      "s_Crocosphaera sp003013815", 
+      1.5787, 
+      0.4897, 
+      "module_6"
+    ], 
+    [
+      "s_FACHB-1406 sp014698145", 
+      0.3965, 
+      0.5689, 
+      "module_4"
+    ], 
+    [
+      "s_Vulcanococcus sp014217875", 
+      -0.1416, 
+      0.4982, 
+      "module_6"
+    ], 
+    [
+      "s_Merismopedia glauca", 
+      0.9449, 
+      0.6198, 
+      "module_6"
+    ], 
+    [
+      "s_RCC1774 sp003231495", 
+      1.0225, 
+      0.5945, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_c_Cyanobacteriia", 
+      1.6693, 
+      0.5097, 
+      "module_6"
+    ], 
+    [
+      "s_Synechococcus E sp000012505", 
+      -0.5943, 
+      0.6577, 
+      "module_6"
+    ], 
+    [
+      "s_Synechococcus E sp014279755", 
+      -1.3186, 
+      0.6484, 
+      "module_6"
+    ], 
+    [
+      "s_PXDR01 sp003566335", 
+      0.9163, 
+      0.5442, 
+      "module_4"
+    ], 
+    [
+      "s_Nodularia sp903911355", 
+      0.9163, 
+      0.6532, 
+      "module_4"
+    ], 
+    [
+      "s_Cyanobacterium stanieri B", 
+      0.5843, 
+      0.6385, 
+      "module_3"
+    ], 
+    [
+      "s_Synechococcus A lividus", 
+      -0.5426, 
+      0.05, 
+      "module_3"
+    ], 
+    [
+      "s_Microcoleus sp003542015", 
+      -1.7869, 
+      0.6634, 
+      "module_4"
+    ], 
+    [
+      "s_DVEB01 sp015295905", 
+      1.3355, 
+      0.3322, 
+      "module_3"
+    ], 
+    [
+      "s_Aurora vandensis", 
+      -0.3313, 
+      0.6656, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_f_Cyanobiaceae", 
+      -0.0417, 
+      0.658, 
+      "module_3"
+    ], 
+    [
+      "s_Desertifilum sp001746915", 
+      0.3564, 
+      0.5951, 
+      "module_6"
+    ], 
+    [
+      "s_Acaryochloris marina A", 
+      0.2206, 
+      0.6035, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Limnospira", 
+      0.0209, 
+      0.4053, 
+      "module_3"
+    ], 
+    [
+      "s_Spirulina A subsalsa", 
+      1.3355, 
+      0.4821, 
+      "module_3"
+    ], 
+    [
+      "s_Synechococcus E sp002690325", 
+      -0.1043, 
+      0.6652, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Microcystis", 
+      -2.1788, 
+      0.1528, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Prochlorococcus A", 
+      0.6044, 
+      0.6589, 
+      "module_4"
+    ], 
+    [
+      "s_Synechococcus C sp000230675", 
+      -0.3548, 
+      0.6708, 
+      "module_3"
+    ], 
+    [
+      "s_Synechococcus C sp003210755", 
+      0.3965, 
+      0.6668, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Chroococcus", 
+      0.7084, 
+      0.4568, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Amazonocrinis", 
+      -0.1868, 
+      0.4812, 
+      "module_6"
+    ], 
+    [
+      "s_UBA2883 sp902765215", 
+      0.7084, 
+      0.6342, 
+      "module_4"
+    ], 
+    [
+      "s_JAAEZH01 sp018222965", 
+      0.7638, 
+      0.4757, 
+      "module_6"
+    ], 
+    [
+      "s_UBA6168 sp016124585", 
+      0.8124, 
+      0.5844, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_LD21", 
+      -1.1456, 
+      0.0, 
+      "module_1"
+    ], 
+    [
+      "s_AM-2324 sp900299495", 
+      1.5787, 
+      0.558, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-002733185 sp905181835", 
+      0.8124, 
+      0.6275, 
+      "module_4"
+    ], 
+    [
+      "s_UBA952 sp002167775", 
+      -1.0923, 
+      0.3809, 
+      "module_6"
+    ], 
+    [
+      "s_Xanthomarina arctica", 
+      0.8124, 
+      0.5838, 
+      "module_4"
+    ], 
+    [
+      "s_Maribacter A sp002749285", 
+      -0.5943, 
+      0.5701, 
+      "module_6"
+    ], 
+    [
+      "s_Sediminibacterium sp902168225", 
+      0.3111, 
+      0.3941, 
+      "module_6"
+    ], 
+    [
+      "s_UBA3478 sp002691645", 
+      -0.7304, 
+      0.42, 
+      "module_3"
+    ], 
+    [
+      "s_UBA974 sp905480095", 
+      -1.3186, 
+      0.4348, 
+      "module_6"
+    ], 
+    [
+      "s_JAGNRR01 sp017988595", 
+      0.8124, 
+      0.5838, 
+      "module_4"
+    ], 
+    [
+      "s_Sediminibacterium sp903929425", 
+      0.6469, 
+      0.6456, 
+      "module_3"
+    ], 
+    [
+      "s_UBA724 sp902586905", 
+      -0.3227, 
+      0.5191, 
+      "module_6"
+    ], 
+    [
+      "s_MS024-2A sp000173095", 
+      1.586, 
+      0.3622, 
+      "module_3"
+    ], 
+    [
+      "s_Flavobacterium sp002862805", 
+      0.0835, 
+      0.2709, 
+      "module_3"
+    ], 
+    [
+      "s_Sediminibacterium sp012270485", 
+      0.7084, 
+      0.5479, 
+      "module_4"
+    ], 
+    [
+      "s_Arachidicoccus sp001659705", 
+      -0.1234, 
+      0.6016, 
+      "module_4"
+    ], 
+    [
+      "s_Balneola vulgaris", 
+      -0.0194, 
+      0.573, 
+      "module_4"
+    ], 
+    [
+      "s_GCA-2698995 sp002698995", 
+      0.5843, 
+      0.3886, 
+      "module_3"
+    ], 
+    [
+      "s_MS024-2A sp902546725", 
+      0.9599, 
+      0.6477, 
+      "module_3"
+    ], 
+    [
+      "s_GCA-2712715 sp002712715", 
+      0.6044, 
+      0.6623, 
+      "module_4"
+    ], 
+    [
+      "s_UBA10438 sp016873895", 
+      0.8124, 
+      0.6632, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_c_Bacteroidia", 
+      0.3339, 
+      0.6624, 
+      "module_3"
+    ], 
+    [
+      "s_UBA4417 sp903864265", 
+      -1.2938, 
+      0.4887, 
+      "module_3"
+    ], 
+    [
+      "s_UBA6168 sp002698985", 
+      -0.8556, 
+      0.3284, 
+      "module_3"
+    ], 
+    [
+      "s_JABWBR01 sp016787505", 
+      0.5375, 
+      0.5153, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_UBA3478", 
+      -0.1669, 
+      0.5244, 
+      "module_3"
+    ], 
+    [
+      "s_MS024-2A sp002714815", 
+      1.2618, 
+      0.5982, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-002715885 sp902579065", 
+      1.4429, 
+      0.6165, 
+      "module_6"
+    ], 
+    [
+      "s_RGVD01 sp010027395", 
+      -0.4353, 
+      0.6411, 
+      "module_4"
+    ], 
+    [
+      "s_UBA2475 sp005787585", 
+      1.6486, 
+      0.6073, 
+      "module_3"
+    ], 
+    [
+      "s_Flavobacterium sp002862755", 
+      1.0851, 
+      0.2022, 
+      "module_3"
+    ], 
+    [
+      "s_HXMU1420-13 sp017643365", 
+      -0.2774, 
+      0.6388, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_g_Flavobacterium", 
+      -0.5774, 
+      0.0, 
+      "module_7"
+    ], 
+    [
+      "s_Cryptobacteroides sp905235775", 
+      0.6044, 
+      0.5621, 
+      "module_4"
+    ], 
+    [
+      "s_MS024-2A sp902512755", 
+      0.8091, 
+      0.4194, 
+      "module_6"
+    ], 
+    [
+      "s_JADCRZ01 sp015069695", 
+      -0.8206, 
+      0.5421, 
+      "module_6"
+    ], 
+    [
+      "s_UBA8316 sp018647605", 
+      -0.1416, 
+      0.4341, 
+      "module_6"
+    ], 
+    [
+      "s_MED-G13 sp902519075", 
+      0.9449, 
+      0.6396, 
+      "module_6"
+    ], 
+    [
+      "s_UBA10329 sp003456455", 
+      0.7084, 
+      0.4964, 
+      "module_4"
+    ], 
+    [
+      "s_UBA8403 sp011524725", 
+      0.9163, 
+      0.6569, 
+      "module_4"
+    ], 
+    [
+      "s_S143-66 sp015494735", 
+      0.1885, 
+      0.6322, 
+      "module_4"
+    ], 
+    [
+      "s_PHBI01 sp002841945", 
+      -0.8512, 
+      0.5468, 
+      "module_4"
+    ], 
+    [
+      "s_Salinadaptatus halalkaliphilus", 
+      -0.6432, 
+      0.5179, 
+      "module_4"
+    ], 
+    [
+      "s_Entotheonella factor", 
+      0.3819, 
+      0.2208, 
+      "module_1"
+    ], 
+    [
+      "s_GCA-001730085 sp001730085", 
+      0.5005, 
+      0.6561, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_CAG-83", 
+      -4.2823, 
+      0.6639, 
+      "module_4"
+    ], 
+    [
+      "s_Cumulibacter manganitolerans", 
+      0.7095, 
+      0.6212, 
+      "module_3"
+    ], 
+    [
+      "s_Acidibacillus A sulfuroxidans", 
+      -0.1234, 
+      0.5917, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_AAA164-E04", 
+      -0.9565, 
+      0.4961, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-2701545 sp002701545", 
+      0.6044, 
+      0.4571, 
+      "module_4"
+    ], 
+    [
+      "s_Brocadia sapporoensis", 
+      0.3819, 
+      0.6089, 
+      "module_1"
+    ], 
+    [
+      "s_MGIIb-N1 sp011523055", 
+      0.2206, 
+      0.5212, 
+      "module_6"
+    ], 
+    [
+      "s_Microbacterium arborescens", 
+      -1.4544, 
+      0.5215, 
+      "module_6"
+    ], 
+    [
+      "s_Sulfurospirillum deleyianum", 
+      -0.3819, 
+      0.5926, 
+      "module_1"
+    ], 
+    [
+      "s_Unclassified_g_Gimesia", 
+      -0.2274, 
+      0.5192, 
+      "module_4"
+    ], 
+    [
+      "s_SW10 sp002420315", 
+      0.7084, 
+      0.6639, 
+      "module_4"
+    ], 
+    [
+      "s_TMED88 sp002171515", 
+      1.3071, 
+      0.4915, 
+      "module_6"
+    ], 
+    [
+      "s_Arthrobacter D sp002929295", 
+      -0.1043, 
+      0.6661, 
+      "module_3"
+    ], 
+    [
+      "s_SZAS-17 sp018239895", 
+      -0.9112, 
+      0.5774, 
+      "module_6"
+    ], 
+    [
+      "s_Clostridium AM sp019207025", 
+      -0.9112, 
+      0.3868, 
+      "module_6"
+    ], 
+    [
+      "s_Actinomarina sp002724835", 
+      0.9163, 
+      0.6371, 
+      "module_4"
+    ], 
+    [
+      "s_SCUS01 sp004297725", 
+      -0.0058, 
+      0.4503, 
+      "module_6"
+    ], 
+    [
+      "s_Solirubrobacter sp003344625", 
+      0.7186, 
+      0.633, 
+      "module_6"
+    ], 
+    [
+      "s_UBA9312 sp016783665", 
+      0.2206, 
+      0.6039, 
+      "module_6"
+    ], 
+    [
+      "s_JACPZP01 sp016195405", 
+      -0.7754, 
+      0.6627, 
+      "module_6"
+    ], 
+    [
+      "s_Marinisoma sp002710515", 
+      0.6044, 
+      0.655, 
+      "module_4"
+    ], 
+    [
+      "s_OACT-916 sp003260275", 
+      0.3965, 
+      0.3726, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_f_Lachnospiraceae", 
+      -1.2312, 
+      0.5116, 
+      "module_3"
+    ], 
+    [
+      "s_MGIIb-O3 sp002172375", 
+      -1.3639, 
+      0.6405, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_f_Atopobiaceae", 
+      0.6044, 
+      0.4438, 
+      "module_4"
+    ], 
+    [
+      "s_Ruminiclostridium D cellulosi", 
+      0.628, 
+      0.6295, 
+      "module_6"
+    ], 
+    [
+      "s_GCA-002715585 sp002715585", 
+      -0.1868, 
+      0.3335, 
+      "module_6"
+    ], 
+    [
+      "s_Unclassified_d_Bacteria", 
+      -0.1868, 
+      0.6101, 
+      "module_6"
+    ], 
+    [
+      "s_JAAYBS01 sp012718855", 
+      -0.8659, 
+      0.5, 
+      "module_6"
+    ], 
+    [
+      "s_Desulfosporosinus sp002404215", 
+      -0.5774, 
+      0.3226, 
+      "module_7"
+    ], 
+    [
+      "s_ARS21 sp002686215", 
+      0.8544, 
+      0.2766, 
+      "module_6"
+    ], 
+    [
+      "s_TMED108 sp002724735", 
+      -0.9182, 
+      0.6722, 
+      "module_3"
+    ], 
+    [
+      "s_SKZA01 sp007128275", 
+      -0.5037, 
+      0.4879, 
+      "module_6"
+    ], 
+    [
+      "s_AAA164-E04 sp000383715", 
+      -0.9182, 
+      0.6245, 
+      "module_3"
+    ], 
+    [
+      "s_Gemmata sp017939745", 
+      0.0395, 
+      0.1694, 
+      "module_6"
+    ], 
+    [
+      "s_Paenibacillus S piri", 
+      -1.4092, 
+      0.0, 
+      "module_6"
+    ], 
+    [
+      "s_PALSA-747 sp903899145", 
+      -0.4353, 
+      0.6373, 
+      "module_4"
+    ], 
+    [
+      "s_Leucobacter sp016522535", 
+      0.2925, 
+      0.5723, 
+      "module_4"
+    ], 
+    [
+      "s_Unclassified_g_Staphylococcus", 
+      -1.6694, 
+      0.5861, 
+      "module_3"
+    ], 
+    [
+      "s_CAG-492 sp017528375", 
+      -0.9182, 
+      0.6676, 
+      "module_3"
+    ], 
+    [
+      "s_GCA-2705055 sp002705055", 
+      0.3564, 
+      0.3537, 
+      "module_6"
+    ], 
+    [
+      "s_Nocardioides antri", 
+      -1.1456, 
+      0.57, 
+      "module_1"
+    ], 
+    [
+      "s_XYC2-FULL-46-14 sp001771585", 
+      -0.5393, 
+      0.4558, 
+      "module_4"
+    ], 
+    [
+      "s_Gordonia sediminis", 
+      1.6486, 
+      0.4865, 
+      "module_3"
+    ], 
+    [
+      "s_Unclassified_g_Exiguobacterium", 
+      0.9449, 
+      0.6339, 
+      "module_6"
+    ], 
+    [
+      "s_UBA2166 sp002726235", 
+      -0.48, 
+      0.4438, 
+      "module_3"
+    ], 
+    [
+      "s_Nitronauta litoralis", 
+      -0.3227, 
+      0.6644, 
+      "module_6"
+    ], 
+    [
+      "s_AAA164-E04 sp002690655", 
+      0.7721, 
+      0.5306, 
+      "module_3"
+    ], 
+    [
+      "s_Thermoclostridium sp012521105", 
+      -0.3679, 
+      0.4415, 
+      "module_6"
+    ], 
+    [
+      "s_UBA9630 sp903842445", 
+      0.7721, 
+      0.6097, 
+      "module_3"
+    ], 
+    [
+      "s_MGIIa-L1 sp002727485", 
+      0.6044, 
+      0.5822, 
+      "module_4"
+    ], 
+    [
+      "s_JACPCA01 sp016180035", 
+      -2.7227, 
+      0.05, 
+      "module_4"
+    ], 
+    [
+      "Unclassified", 
+      1.0225, 
+      0.4375, 
+      "module_3"
+    ]
+  ]
+}

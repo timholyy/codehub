@@ -1,0 +1,33 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {
+	}, 
+        "description": "obtain new transcripts and stat.", 
+        "name": "obtainNewTranscript", 
+        "package": {"r":["ggplot2"]}, 
+        "pathInEnv": {
+            "201": {
+		"gffread": "gffread"
+	    },
+            "240": {
+		"gffread": "gffread"
+	    },
+            "yz1": {
+		"gffread": "gffread"
+	    },
+            "yz2": {
+		"gffread": "gffread"
+	    },
+            "yz3": {
+                "gffread": "gffread"
+            }
+
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["plot", "NGS"],
+	"updateDescription": "only transcripts with 'j', 'i', 'u', 'x' class_code are considered as new transcirpt, if the transcript is predicted as lncRNA, then skip it in new transcript annotation.", 
+        "version": "v2.0.0"
+    }
+}

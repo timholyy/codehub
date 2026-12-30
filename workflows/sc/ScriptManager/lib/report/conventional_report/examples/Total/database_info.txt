@@ -1,0 +1,4 @@
+Genome	Homo_sapiens.GRCh38.dna.toplevel.fa
+Genebuild by	Ensembl
+Database version	85.38
+Base Pairs	3,099,750,718

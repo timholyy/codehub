@@ -1,0 +1,31 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "violin plot of rpkm/fpkm.", 
+        "name": "violin", 
+        "package": {
+            "r": [
+                "optparse", 
+                "ggplot2", 
+                "reshape2"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS", 
+            "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

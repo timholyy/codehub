@@ -1,0 +1,6 @@
+source("src/module/3.1.亚型间临床特征差异.R",local=TRUE)
+message(crayon::red("------------3.1 end-------------"))
+source("src/module/3.2.亚型间免疫细胞和HALLMARK.R",local=TRUE)
+message(crayon::red("------------3.2 end-------------"))
+source("src/module/3.3.xgene表达PCA分析区分不同亚型.R",local=TRUE)
+message(crayon::red("------------3.3 end-------------"))

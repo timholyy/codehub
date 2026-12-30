@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "use DESeq2 to calculate PCA of rpkm/fpkm and plot.", 
+        "name": "PCA_DESeq", 
+        "package": {
+            "r": [
+                "DESeq2",
+                "ggplot2"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "NGS",
+            "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

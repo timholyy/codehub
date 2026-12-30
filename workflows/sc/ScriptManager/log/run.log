@@ -1,0 +1,313 @@
+[2018-11-12 11:28:16,968] [INFO] root add a new admin user jianj.
+[2018-11-12 11:28:28,767] [INFO] root add a new admin user shenl.
+[2018-11-12 11:28:40,207] [INFO] root add a new admin user wanglp.
+[2018-11-12 11:28:58,017] [INFO] root add a new normal user chenqm.
+[2018-11-12 11:29:15,361] [INFO] root add a new normal user lis.
+[2018-11-12 11:29:29,674] [INFO] root add a new normal user lixl.
+[2018-11-12 11:29:41,847] [INFO] root add a new normal user luzy.
+[2018-11-12 11:30:09,014] [INFO] root add a new normal user tonwh.
+[2018-11-12 11:33:46,894] [INFO] jianj add a new category Annotation.
+[2018-11-12 11:34:55,712] [INFO] jianj add a new category DE.
+[2018-11-12 11:35:20,226] [INFO] jianj add a new category Expression.
+[2018-11-12 11:36:01,803] [INFO] jianj add a new category LncRNA.
+[2018-11-12 11:36:53,211] [INFO] jianj add a new category MapQC.
+[2018-11-12 11:38:04,936] [INFO] jianj add a new category RawdataQC.
+[2018-11-12 11:39:30,415] [INFO] jianj add a new category Structure.
+[2018-11-12 11:40:18,174] [INFO] jianj add a new category Enrichment.
+[2018-11-12 11:46:56,489] [INFO] jianj add a new category IsoSeq.
+[2018-11-12 11:48:01,126] [INFO] jianj add a new category report.
+[2018-11-12 11:48:48,447] [INFO] jianj add a new category Rip.
+[2018-11-12 11:49:54,989] [INFO] jianj add a new category AutoProcess.
+[2018-11-12 11:58:41,191] [INFO] jianj add a new script RNASeq_Filter under category RawdataQC, version v1.0.0.
+[2018-11-12 13:23:08,547] [INFO] jianj add a new script run_fastqc under category RawdataQC, version v1.0.0.
+[2018-11-12 13:34:38,055] [INFO] jianj add a new script tophat_map_stat under category RawdataQC, version v1.0.0.
+[2018-11-12 13:36:58,639] [INFO] jianj remove a script tophat_map_stat version v1.0.0 under category RawdataQC.
+[2018-11-12 13:36:58,787] [INFO] There is no old versions for script tophat_map_stat under category RawdataQC. The name of this script is released now.
+[2018-11-12 13:38:37,239] [INFO] jianj add a new script tophat_map_stat under category MapQC, version v1.0.0.
+[2018-11-12 14:12:17,841] [INFO] jianj add a new script mappedReadsDepthOnChr under category MapQC, version v1.0.0.
+[2018-11-12 14:21:41,447] [INFO] jianj add a new script ReadDistributionPlot under category MapQC, version v1.0.0.
+[2018-11-12 14:51:41,533] [INFO] jianj add a new category PerlPackage.
+[2018-11-12 15:02:34,972] [INFO] jianj add a new category Tools.
+[2018-11-12 15:10:04,571] [INFO] shenl add a new script Quick_Bsub under category Tools, version v1.0.0.
+[2018-11-12 15:24:32,315] [INFO] shenl add a new script Quick_Qsub under category Tools, version v1.0.0.
+[2018-11-12 15:35:32,740] [INFO] jianj add a new script Command_or_log under category PerlPackage, version v1.0.0.
+[2018-11-12 15:42:18,846] [INFO] jianj add a new script optparse under category PerlPackage, version v1.0.0.
+[2018-11-12 15:43:25,608] [INFO] jianj add a new script MapQC_main under category MapQC, version v1.0.0.
+[2018-11-12 15:53:22,173] [INFO] jianj add a new script mRNA_cal_fpkm under category Expression, version v1.0.0.
+[2018-11-12 15:56:32,356] [INFO] jianj add a new script boxplot under category Expression, version v1.0.0.
+[2018-11-12 16:01:09,308] [INFO] jianj add a new script cor_pearson under category Expression, version v1.0.0.
+[2018-11-12 16:03:43,141] [INFO] jianj add a new script density under category Expression, version v1.0.0.
+[2018-11-12 16:06:32,669] [INFO] jianj add a new script PCA under category Expression, version v1.0.0.
+[2018-11-12 16:09:44,620] [INFO] jianj add a new script lncRNA_length under category Expression, version v1.0.0.
+[2018-11-12 16:15:34,964] [INFO] jianj add a new script lncRNA_stat_expr under category Expression, version v1.0.0.
+[2018-11-12 16:32:57,206] [INFO] jianj add a new script write_excel under category Tools, version v1.0.0.
+[2018-11-12 16:58:03,857] [INFO] jianj add a new script mRNA_expr_main under category Expression, version v1.0.0.
+[2018-11-12 17:09:35,367] [INFO] jianj add a new script LncRNA_expr_main under category Expression, version v1.0.0.
+[2018-11-12 17:13:33,551] [INFO] jianj add a new script DEG_stat under category DE, version v1.0.0.
+[2018-11-12 17:18:20,366] [INFO] jianj add a new script venn_DEGs under category DE, version v1.0.0.
+[2018-11-12 17:22:15,231] [INFO] jianj add a new script matrix_DEGs under category DE, version v1.0.0.
+[2018-11-12 17:27:13,596] [INFO] jianj add a new script diff_gene_venn under category DE, version v1.0.0.
+[2018-11-12 17:30:00,502] [INFO] jianj add a new script heatmap under category DE, version v1.0.0.
+[2018-11-12 17:32:40,789] [INFO] jianj add a new script volcano_MA under category DE, version v1.0.0.
+[2018-11-12 17:36:46,932] [INFO] jianj add a new script abstract_DE_lncRNA under category DE, version v1.0.0.
+[2018-11-12 17:50:21,154] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+run_DE_analysis (run_DE_analysis.pl)
+[2018-11-12 17:50:21,155] [INFO] jianj add a new script Run_DESeq under category PerlPackage, version v1.0.0.
+[2018-11-12 17:59:26,755] [INFO] jianj add a new script mRNA_DE_main under category DE, version v1.0.0.
+[2018-11-12 18:11:54,436] [INFO] jianj add a new script LncRNA_DE_main under category DE, version v1.0.0.
+[2018-11-15 09:29:48,579] [INFO] jianj add a new script stat_ASprofile under category Structure, version v1.0.0.
+[2018-11-15 09:38:35,328] [INFO] jianj add a new script add_refgene_id_to_ASprofile_result under category Structure, version v1.0.0.
+[2018-11-15 09:47:27,321] [INFO] jianj add a new script new_transcript_stat under category Structure, version v1.0.0.
+[2018-11-15 09:52:11,373] [INFO] jianj add a new script UTR_search under category Structure, version v1.0.0.
+[2018-11-15 10:25:20,009] [INFO] jianj add a new script variant_stat under category Structure, version v1.0.0.
+[2018-11-15 10:56:16,995] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+summarize_as.pl (summarize_as.pl)
+extract-as (extract-as)
+gffcompare (gffcompare)
+VarScan (/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar)
+[2018-11-15 10:56:17,016] [INFO] jianj add a new script Structure_main under category Structure, version v1.0.0.
+[2018-11-15 11:10:25,820] [INFO] jianj add a new script run_CNCI under category LncRNA, version v1.0.0.
+[2018-11-15 11:16:19,233] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+getorf (getorf)
+[2018-11-15 11:16:19,251] [INFO] jianj add a new script prepare_pfam_orf under category LncRNA, version v1.0.0.
+[2018-11-15 11:25:03,081] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+gffcompare (gffcompare)
+[2018-11-15 11:25:03,084] [INFO] jianj add a new script find_potential_lncRNA under category LncRNA, version v1.0.0.
+[2018-11-15 11:28:06,130] [INFO] jianj add a new script obtain_novel_lncRNA_by_codingpotential under category LncRNA, version v1.0.0.
+[2018-11-15 11:32:15,361] [INFO] shenl add a new script find_neighborgene under category LncRNA, version v1.0.0.
+[2018-11-15 11:40:06,580] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+miranda (miranda)
+[2018-11-15 11:40:06,585] [INFO] jianj add a new script run_miranda under category LncRNA, version v1.0.0.
+[2018-11-15 11:51:12,990] [INFO] jianj add a new script find_DE_lncRNA_targetgene under category LncRNA, version v1.0.0.
+[2018-11-15 13:22:18,821] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+cpc_sh (/YZGROUP/personalbio/transcriptome/software/cpc-0.9-r2/bin/run_predict_local.sh)
+pfam_scan (/YZGROUP/personalbio/transcriptome/software/PfamScan/pfam_scan.pl)
+PfamScan_data_dir (/YZGROUP/personalbio/transcriptome/software/PfamScan/data/)
+[2018-11-15 13:22:18,877] [INFO] jianj add a new script Novel_lnc_main under category LncRNA, version v1.0.0.
+[2018-11-15 13:33:13,493] [INFO] jianj add a new script LncRNA_target_main under category LncRNA, version v1.0.0.
+[2018-11-15 14:02:22,210] [INFO] jianj add a new script Check_config under category PerlPackage, version v1.0.0.
+[2018-11-15 15:33:55,561] [INFO] shenl add a new script enrich under category Enrichment, version v1.0.0.
+[2018-11-15 15:42:43,027] [INFO] shenl add a new script down_all_pathway under category Enrichment, version v1.0.0.
+[2018-11-15 15:47:48,369] [INFO] shenl add a new script richfactor under category Enrichment, version v1.0.0.
+[2018-11-15 15:55:41,342] [INFO] shenl add a new script creat_gaf under category Enrichment, version v1.0.0.
+[2018-11-15 16:14:38,983] [INFO] shenl add a new script Pass_DESeq_result under category Enrichment, version v1.0.0.
+[2018-11-15 16:17:43,621] [INFO] shenl add a new script Pass_DESeq_list under category Enrichment, version v1.0.0.
+[2018-11-15 16:36:21,519] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+tophat (tophat)
+tophat_l (tophat_l)
+[2018-11-15 16:36:21,527] [INFO] jianj add a new script mRNA_lncRNA_auto under category AutoProcess, version v1.0.0.
+[2018-11-15 16:55:59,919] [INFO] jianj add a new script report_common_handle under category report, version v1.0.0.
+[2018-11-16 10:52:43,713] [INFO] jianj add a new script conventional_report under category report, version v1.0.0.
+[2018-11-19 10:32:57,916] [INFO] jianj add a new script roi_summary under category IsoSeq, version v1.0.0.
+[2018-11-19 10:41:45,312] [INFO] jianj add a new script cut_out_bam under category IsoSeq, version v1.0.0.
+[2018-11-19 10:47:36,083] [INFO] jianj add a new script classify_stat under category IsoSeq, version v1.0.0.
+[2018-11-19 10:55:19,484] [INFO] jianj add a new script fasta_length_stat under category IsoSeq, version v1.0.0.
+[2018-11-19 11:29:28,056] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+bax2bam	/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/bax2bam	IsoSeq-pretreat_sequel
+ccs	/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/ccs	IsoSeq-pretreat_sequel
+pbindex	/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbindex	IsoSeq-pretreat_sequel
+pbtranscript	/home/pacbio_smrtlink/smrtlink/smrtcmds/bin/pbtranscript	IsoSeq-pretreat_sequel
+[2018-11-19 11:29:28,059] [INFO] jianj add a new script pretreat_sequel under category IsoSeq, version v1.0.0.
+[2018-11-19 12:00:12,741] [INFO] jianj add a new script mappedIsoformOnChrStat under category MapQC, version v1.0.0.
+[2018-11-19 13:15:31,354] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+tama_collapse	/home/transcriptome/software/tama-master/tama_collapse.py	IsoSeq-further_collapsed
+[2018-11-19 13:15:31,391] [INFO] jianj add a new script further_collapsed under category IsoSeq, version v1.0.0.
+[2018-11-19 14:01:29,129] [INFO] shenl add a new script GO_level2 under category Annotation, version v1.0.0.
+[2018-11-19 14:09:55,202] [INFO] shenl add a new script kegg_level2 under category Annotation, version v1.0.0.
+[2018-11-19 14:13:13,583] [INFO] shenl add a new script eggNOG_stat under category Annotation, version v1.0.0.
+[2018-11-19 14:20:53,285] [INFO] jianj add a new script knownIsoformAnnoSummary under category Annotation, version v1.0.0.
+[2018-11-19 14:27:27,205] [INFO] jianj add a new script collect_novel_unigene under category IsoSeq, version v1.0.0.
+[2018-11-19 14:59:14,554] [INFO] shenl add a new script blastXmlParser under category Annotation, version v1.0.0.
+[2018-11-19 15:09:19,426] [INFO] shenl add a new script eggNOGClassBarplot under category Annotation, version v1.0.0.
+[2018-11-19 16:17:54,336] [INFO] shenl add a new script eggNOG_summary under category Annotation, version v1.0.0.
+[2018-11-19 16:24:08,154] [INFO] shenl add a new script correctBlastXml2.26Bug under category Annotation, version v1.0.0.
+[2018-11-19 16:42:01,464] [INFO] shenl add a new script mergeAnnotation under category Annotation, version v1.0.0.
+[2018-11-19 17:29:04,511] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+nr_animal	/YZGROUP/personalbio/transcriptome/Database/Split_NR/Metazoa.fa	Annotation-novel_unigene_annotation
+swissprot	/YZGROUP/personalbio/transcriptome/Database/swissport/uniprot_sprot.fasta	Annotation-novel_unigene_annotation
+nr_rho	/home/transcriptome/Database/NR/rho/merge_vir_rho.fa	Annotation-novel_unigene_annotation
+blastx	blastx	Annotation-novel_unigene_annotation
+nr_plant	/YZGROUP/personalbio/transcriptome/Database/Split_NR/Viridiplantae.fa	Annotation-novel_unigene_annotation
+gene_ontology_edit.obo	gene_ontology_edit.obo	Annotation-novel_unigene_annotation
+nr_fungi	/YZGROUP/personalbio/transcriptome/Database/Split_NR/Fungi.fa	Annotation-novel_unigene_annotation
+[2018-11-19 17:29:04,541] [INFO] jianj add a new script novel_unigene_annotation under category Annotation, version v1.0.0.
+[2018-11-19 17:36:29,499] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+cd-hit-est	/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est	Annotation-collect_discarded_isoform
+[2018-11-19 17:36:29,503] [INFO] jianj add a new script collect_discarded_isoform under category Annotation, version v1.0.0.
+[2018-11-19 18:00:48,177] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+parafly	/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly	Structure-run_SpliceGrapher
+specified_python	/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin	Structure-run_SpliceGrapher
+[2018-11-19 18:00:50,434] [INFO] jianj add a new script run_SpliceGrapher under category Structure, version v1.0.0.
+[2018-11-19 18:35:12,952] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+fusion_finder.py	fusion_finder.py	Structure-fusion_gene_annotation
+matchAnnot	matchAnnot.py	Structure-fusion_gene_annotation
+[2018-11-19 18:35:12,956] [INFO] jianj add a new script fusion_gene_annotation under category Structure, version v1.0.0.
+[2018-11-19 18:39:37,530] [INFO] jianj add a new script gene_structure_optimize under category Structure, version v1.0.0.
+[2018-11-20 09:50:10,048] [INFO] jianj add a new script SSR under category Structure, version v1.0.0.
+[2018-11-20 10:43:04,881] [INFO] shenl add a new script translate_cds_blast under category Structure, version v1.0.0.
+[2018-11-20 10:46:59,176] [INFO] jianj add a new script merge_isoform_ref_gtf under category IsoSeq, version v1.0.0.
+[2018-11-20 11:21:14,729] [INFO] jianj remove a script merge_isoform_ref_gtf version v1.0.0 under category IsoSeq.
+[2018-11-20 11:21:14,734] [INFO] There is no old versions for script merge_isoform_ref_gtf under category IsoSeq. The name of this script is released now.
+[2018-11-20 11:40:56,707] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+gtfToGenePred	gtfToGenePred	IsoSeq-createDbFileFromIsoform
+[2018-11-20 11:40:56,710] [INFO] jianj add a new script createDbFileFromIsoform under category IsoSeq, version v1.0.0.
+[2018-11-20 11:49:24,235] [INFO] jianj add a new script bowtie_map_stat under category MapQC, version v1.0.0.
+[2018-11-20 11:53:15,059] [INFO] jianj add a new script abstract_unmapped_fastq under category IsoSeq, version v1.0.0.
+[2018-11-20 11:55:51,851] [INFO] jianj add a new script rename_unigene_as_trinity under category IsoSeq, version v1.0.0.
+[2018-11-20 15:11:23,216] [INFO] jianj add a new script rename_isoform_as_trinity under category IsoSeq, version v1.0.0.
+[2018-11-20 15:26:12,659] [INFO] jianj add a new script rename_rsem_geneid_to_isoform under category IsoSeq, version v1.0.0.
+[2018-11-21 15:47:20,823] [INFO] jianj remove a script collect_discarded_isoform version v1.0.0 under category Annotation.
+[2018-11-21 15:47:20,935] [INFO] There is no old versions for script collect_discarded_isoform under category Annotation. The name of this script is released now.
+[2018-11-21 15:47:59,080] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+cd-hit-est	/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est	IsoSeq-collect_discarded_isoform
+[2018-11-21 15:47:59,156] [INFO] jianj add a new script collect_discarded_isoform under category IsoSeq, version v1.0.0.
+[2018-11-21 15:51:15,067] [INFO] jianj rename a script under category Structure from variant_stat to Vcf_stat.
+[2018-11-28 15:39:57,351] [INFO] jianj add a new script NR_tophit_stat under category Annotation, version v1.0.0.
+[2019-01-18 14:32:11,536] [INFO] wanglp add a new script RNA_cal_tpm under category Expression, version v1.0.0.
+[2019-02-06 20:32:48,127] [INFO] Version v1.0.0 of script Quick_Bsub under category Tools is moved to old versions directory.
+[2019-02-06 20:32:48,150] [INFO] shenl add a new script Quick_Bsub under category Tools, version v1.1.0.
+[2019-02-06 21:06:08,315] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+cd-hit-est	/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est	Annotation-collect_discarded_isoform
+[2019-02-06 21:06:08,332] [INFO] jianj add a new script collect_discarded_isoform under category Annotation, version v1.0.0.
+[2019-02-06 21:22:56,145] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+fusion_finder.py	fusion_finder.py	Structure-fusion_gene_annotation
+matchAnnot	matchAnnot.py	Structure-fusion_gene_annotation
+[2019-02-06 21:22:56,174] [INFO] Version v1.0.0 of script fusion_gene_annotation under category Structure is moved to old versions directory.
+[2019-02-06 21:22:56,176] [INFO] jianj add a new script fusion_gene_annotation under category Structure, version v1.0.1.
+[2019-02-06 21:26:12,805] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+parafly	/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly	Structure-run_SpliceGrapher
+specified_python	/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin	Structure-run_SpliceGrapher
+[2019-02-06 21:26:12,806] [INFO] Version v1.0.0 of script run_SpliceGrapher under category Structure is moved to old versions directory.
+[2019-02-06 21:26:12,959] [INFO] jianj add a new script run_SpliceGrapher under category Structure, version v1.0.1.
+[2019-02-06 21:39:52,364] [INFO] Version v1.0.0 of script Quick_Qsub under category Tools is moved to old versions directory.
+[2019-02-06 21:39:52,365] [INFO] shenl add a new script Quick_Qsub under category Tools, version v1.0.1.
+[2019-02-18 11:12:10,061] [INFO] jianj add a new category Interaction.
+[2019-02-18 14:50:24,364] [INFO] Version v1.0.0 of script RNASeq_Filter under category RawdataQC is moved to old versions directory.
+[2019-02-18 14:50:24,381] [INFO] shenl add a new script RNASeq_Filter under category RawdataQC, version v1.1.0.
+[2019-02-18 15:06:36,303] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+run_DE_analysis	run_DE_analysis.pl	DE-runDESeq
+[2019-02-18 15:06:36,344] [INFO] jianj add a new script runDESeq under category DE, version v1.0.0.
+[2019-02-18 15:24:32,135] [INFO] Version v1.0.0 of script DEG_stat under category DE is moved to old versions directory.
+[2019-02-18 15:24:32,161] [INFO] jianj add a new script DEG_stat under category DE, version v1.1.0.
+[2019-02-18 15:29:42,019] [INFO] shenl add a new script add_Annotation under category Annotation, version v1.0.0.
+[2019-02-18 15:33:48,477] [INFO] Version v1.0.0 of script heatmap under category DE is moved to old versions directory.
+[2019-02-18 15:33:48,492] [INFO] shenl add a new script heatmap under category DE, version v2.0.0.
+[2019-02-18 15:33:58,730] [INFO] jianj add a new script run_heatmap under category DE, version v1.0.0.
+[2019-02-18 16:04:07,396] [INFO] shenl add a new script make_deseq_matrix_to_upset under category DE, version v1.0.0.
+[2019-02-18 16:04:22,215] [INFO] shenl add a new script plot_upset under category DE, version v1.0.0.
+[2019-02-18 16:16:47,398] [INFO] Version v1.0.0 of script diff_gene_venn under category DE is moved to old versions directory.
+[2019-02-18 16:16:47,404] [INFO] jianj add a new script diff_gene_venn under category DE, version v1.1.0.
+[2019-02-18 16:18:33,906] [INFO] wanglp add a new script exon_DEXSeq under category DE, version v1.0.0.
+[2019-02-18 16:48:45,090] [INFO] jianj add a new script gtf_parser under category PerlPackage, version v1.0.0.
+[2019-02-18 16:58:37,433] [INFO] wanglp add a new script genome_circlize under category DE, version v1.0.0.
+[2019-02-18 17:27:38,312] [INFO] shenl add a new script exp_distribution under category Expression, version v1.0.0.
+[2019-02-18 17:28:31,062] [INFO] shenl add a new script violin under category Expression, version v1.0.0.
+[2019-02-18 17:30:03,547] [INFO] wanglp add a new script PCA_DESeq under category Expression, version v1.0.0.
+[2019-02-18 17:30:25,298] [INFO] shenl add a new script change_expression_matrix_to_upset under category Expression, version v1.0.0.
+[2019-02-18 17:59:23,448] [INFO] jianj add a new script geneBiotypeStat under category Expression, version v1.0.0.
+[2019-02-18 18:06:01,513] [INFO] wanglp add a new script PROGRAM_Network under category Interaction, version v1.0.0.
+[2019-02-18 18:06:39,279] [INFO] wanglp add a new script network under category Interaction, version v1.0.0.
+[2019-02-19 09:37:48,041] [INFO] jianj rename a script under category LncRNA from find_neighborgene to findCisTarget.
+[2019-02-19 09:39:58,021] [INFO] Version v1.0.0 of script findCisTarget under category LncRNA is moved to old versions directory.
+[2019-02-19 09:39:58,049] [INFO] jianj add a new script findCisTarget under category LncRNA, version v2.0.0.
+[2019-02-19 09:42:01,263] [INFO] wanglp add a new script co_expression under category Interaction, version v1.0.0.
+[2019-02-19 09:42:57,465] [INFO] jianj rename a script under category LncRNA from find_DE_lncRNA_targetgene to findDELncRNACisTarget.
+[2019-02-19 09:49:03,139] [INFO] jianj add a new script findDELncRNATransTarget under category LncRNA, version v1.0.0.
+[2019-02-19 10:12:23,508] [INFO] jianj add a new script compareMrnaAndLncRNA under category LncRNA, version v1.0.0.
+[2019-02-19 10:17:27,613] [INFO] jianj add a new script deLncRNACisTargetNetWork under category LncRNA, version v1.0.0.
+[2019-02-19 10:17:51,836] [INFO] jianj add a new script deLncRNATransTargetNetWork under category LncRNA, version v1.0.0.
+[2019-02-19 11:04:39,003] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+gffcompare	gffcompare	LncRNA-find_potential_lncRNA
+[2019-02-19 11:04:39,017] [INFO] Version v1.0.0 of script find_potential_lncRNA under category LncRNA is moved to old versions directory.
+[2019-02-19 11:04:39,019] [INFO] jianj add a new script find_potential_lncRNA under category LncRNA, version v1.1.0.
+[2019-02-19 11:23:09,804] [INFO] Version v1.0.0 of script obtain_novel_lncRNA_by_codingpotential under category LncRNA is moved to old versions directory.
+[2019-02-19 11:23:09,806] [INFO] jianj add a new script obtain_novel_lncRNA_by_codingpotential under category LncRNA, version v1.1.0.
+[2019-02-19 11:39:11,621] [INFO] lixl add a new script splitBam under category Tools, version v1.0.0.
+[2019-02-19 11:49:50,857] [INFO] lixl add a new script runVarScanParallel under category Structure, version v1.0.0.
+[2019-02-19 11:50:45,495] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+annotate_variation.pl	annotate_variation.pl	Structure-run_annovar
+convert2annovar.pl	convert2annovar.pl	Structure-run_annovar
+[2019-02-19 11:50:45,576] [INFO] lixl add a new script run_annovar under category Structure, version v1.0.0.
+[2019-02-19 13:07:15,295] [INFO] jianj rename a script under category Structure from new_transcript_stat to obtainNewTranscript.
+[2019-02-19 13:16:33,447] [INFO] Version v1.0.0 of script obtainNewTranscript under category Structure is moved to old versions directory.
+[2019-02-19 13:16:33,449] [INFO] jianj add a new script obtainNewTranscript under category Structure, version v2.0.0.
+[2019-02-19 13:57:25,679] [INFO] jianj add a new script mergeNewTranscriptTmpAndAnnotation under category Structure, version v1.0.0.
+[2019-02-19 14:08:50,566] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+rmats	rmats	Structure-rMatsForDiffAS
+[2019-02-19 14:08:50,599] [INFO] jianj add a new script rMatsForDiffAS under category Structure, version v1.0.0.
+[2019-02-19 15:37:01,668] [INFO] shenl add a new script Gene_enrichment under category Enrichment, version v1.0.0.
+[2019-02-22 14:50:47,753] [INFO] Version v1.1.0 of script RNASeq_Filter under category RawdataQC is moved to old versions directory.
+[2019-02-22 14:50:47,796] [INFO] jianj add a new script RNASeq_Filter under category RawdataQC, version v1.2.0.
+[2019-02-23 15:54:27,279] [INFO] Version v1.0.0 of script run_fastqc under category RawdataQC is moved to old versions directory.
+[2019-02-23 15:54:27,281] [INFO] jianj add a new script run_fastqc under category RawdataQC, version v1.1.0.
+[2019-02-23 16:17:02,041] [INFO] jianj set yz2 as current server instead of 240.
+[2019-02-27 14:53:39,206] [INFO] Version v1.0.0 of script cor_pearson under category Expression is moved to old versions directory.
+[2019-02-27 14:53:39,235] [INFO] wanglp add a new script cor_pearson under category Expression, version v1.1.0.
+[2019-02-28 12:01:52,897] [INFO] jianj add a new script deGroupContrast under category PerlPackage, version v1.0.0.
+[2019-02-28 12:07:36,183] [INFO] Version v1.0.0 of script exon_DEXSeq under category DE is moved to old versions directory.
+[2019-02-28 12:07:36,245] [INFO] jianj add a new script exon_DEXSeq under category DE, version v1.2.0.
+[2019-03-04 10:10:14,464] [INFO] wanglp add a new script submiRNA under category DE, version v1.0.0.
+[2019-03-04 10:10:54,261] [INFO] wanglp remove a script submiRNA version v1.0.0 under category DE.
+[2019-03-04 10:10:54,271] [INFO] There is no old versions for script submiRNA under category DE. The name of this script is released now.
+[2019-03-04 15:37:05,872] [INFO] wanglp add a new script venn_list under category DE, version v1.0.0.
+[2019-03-04 15:40:53,747] [INFO] wanglp remove a script venn_list version v1.0.0 under category DE.
+[2019-03-04 15:40:53,756] [INFO] There is no old versions for script venn_list under category DE. The name of this script is released now.
+[2019-03-04 15:41:24,561] [INFO] wanglp add a new script venn_list under category DE, version v1.0.0.
+[2019-03-04 15:41:55,665] [INFO] wanglp remove a script venn_list version v1.0.0 under category DE.
+[2019-03-04 15:41:55,671] [INFO] There is no old versions for script venn_list under category DE. The name of this script is released now.
+[2019-03-04 15:42:51,828] [INFO] wanglp add a new script venn_list under category DE, version v1.0.0.
+[2019-03-04 15:53:28,746] [INFO] wanglp add a new script DEG_count under category DE, version v1.0.0.
+[2019-03-06 10:59:22,570] [INFO] jianj add a new script degPPI under category Interaction, version v1.0.0.
+[2019-03-06 21:37:47,251] [INFO] shenl add a new script split_fa under category Tools, version v1.0.0.
+[2019-03-11 17:15:57,957] [INFO] Version v2.0.0 of script heatmap under category DE is moved to old versions directory.
+[2019-03-11 17:15:57,977] [INFO] shenl add a new script heatmap under category DE, version v2.1.0.
+[2019-03-22 16:32:24,504] [INFO] Version v1.1.0 of script obtain_novel_lncRNA_by_codingpotential under category LncRNA is moved to old versions directory.
+[2019-03-22 16:32:24,540] [INFO] jianj add a new script obtain_novel_lncRNA_by_codingpotential under category LncRNA, version v1.2.0.
+[2019-03-28 10:20:17,575] [INFO] shenl add a new script gydocker_run under category Tools, version v1.0.0.
+[2019-03-29 10:46:49,525] [INFO] jianj add a new script cdhitClstrToTable under category Tools, version v1.0.0.
+[2019-03-29 11:04:14,825] [INFO] Version v1.1.0 of script Quick_Bsub under category Tools is moved to old versions directory.
+[2019-03-29 11:04:14,984] [INFO] jianj add a new script Quick_Bsub under category Tools, version v2.1.0.
+[2019-03-29 13:52:53,357] [INFO] Version v1.0.0 of script mRNA_lncRNA_auto under category AutoProcess is moved to old versions directory.
+[2019-03-29 13:52:53,546] [INFO] jianj add a new script mRNA_lncRNA_auto under category AutoProcess, version v2.0.0.
+[2019-04-08 11:33:22,683] [INFO] jianj add a new category PrepRef.
+[2019-04-08 11:55:39,592] [INFO] wanglp add a new script create_hrds under category PrepRef, version v1.0.0.
+[2019-04-08 16:49:13,302] [INFO] wanglp add a new script gtf2bed under category PrepRef, version v1.0.0.
+[2019-04-08 17:31:47,677] [INFO] jianj add a new script calculate_fasta_basepair under category PrepRef, version v1.0.0.
+[2019-04-08 17:34:29,285] [INFO] jianj add a new script stat_Annotation under category PrepRef, version v1.0.0.
+[2019-04-09 09:42:14,195] [INFO] jianj add a new script ppiProteinIDToGeneID under category PrepRef, version v1.0.0.
+[2019-04-09 11:47:59,192] [INFO] jianj add a new script abstract_lncRNA_gtf under category PrepRef, version v1.0.0.
+[2019-04-09 14:02:03,144] [INFO] jianj add a new script create_cytoband under category PrepRef, version v1.0.0.
+[2019-04-12 17:58:45,025] [INFO] jianj add a new script peak_info_summary under category Rip, version v1.0.0.
+[2019-04-12 18:34:58,716] [INFO] jianj add a new script PeakDisOnChr_plot under category Rip, version v1.0.0.
+[2019-04-15 09:21:09,285] [INFO] jianj add a new script peaks_annotation under category Rip, version v1.0.0.
+[2019-04-16 10:02:28,326] [INFO] jianj add a new script ensemblEggNogIDMapFromEggNOGv4.5 under category PrepRef, version v1.0.0.
+[2019-04-16 10:22:02,260] [INFO] jianj add a new script classify_nereast_locus_annotation under category Rip, version v1.0.0.
+[2019-04-16 10:52:30,894] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+ensembl_eggnog	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/eggNOG.v4.5/Ensembl_EggNOG.v4.5	PrepRef-integrate_annotation_ensembl
+[2019-04-16 10:52:30,920] [INFO] jianj add a new script integrate_annotation_ensembl under category PrepRef, version v1.0.0.
+[2019-04-16 17:30:46,817] [INFO] jianj add a new script dist_to_tss under category Rip, version v1.0.0.
+[2019-04-16 17:35:32,449] [INFO] jianj add a new script peaks_AvgProf under category Rip, version v1.0.0.
+[2019-04-16 17:48:42,775] [INFO] jianj add a new script anno_pie under category Rip, version v1.0.0.
+[2019-04-16 18:06:18,667] [INFO] jianj add a new script diff_peaks under category Rip, version v1.0.0.
+[2019-04-16 18:15:12,302] [INFO] jianj add a new script find_diffpeak_related_gene under category Rip, version v1.0.0.
+[2019-04-16 18:23:33,504] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+fastaFromBed	/home/public/bio_software/bedtools/bedtools2/bin/fastaFromBed	Rip-prepare_motif_fa
+[2019-04-16 18:23:33,510] [INFO] jianj add a new script prepare_motif_fa under category Rip, version v1.0.0.
+[2019-04-17 09:51:28,492] [INFO] jianj add a new category Compare.
+[2019-04-17 09:59:30,890] [INFO] jianj add a new script match_cds_pep_from_Ensembl under category Compare, version v1.0.0.
+[2019-04-17 10:04:13,451] [INFO] jianj add a new script merge_protein under category Compare, version v1.0.0.
+[2019-04-17 10:21:41,113] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+makeblastdb	makeblastdb	Compare-use_orthomcl
+blastp	blastp	Compare-use_orthomcl
+[2019-04-17 10:21:41,127] [INFO] jianj add a new script use_orthomcl under category Compare, version v1.0.0.
+[2019-04-17 11:20:08,560] [INFO] jianj add a new script build_phylogy_tree under category Compare, version v1.0.0.
+[2019-04-17 11:45:22,153] [INFO] jianj add a new script calculate_dN_ds under category Compare, version v1.0.0.
+[2019-04-17 13:11:23,196] [INFO] jianj add a new script DenovoSplice under category Structure, version v1.0.0.
+[2019-04-19 09:25:28,654] [INFO] jianj add a new script reconstruct_blast_xml under category Tools, version v1.0.0.
+[2019-04-19 09:46:10,901] [INFO] jianj add a new script fasta_parser under category PerlPackage, version v1.0.0.
+[2019-04-19 11:54:27,365] [WARNING] The following pathInEnv is not found in enviroment, Please check: 
+gene_ontology_edit.obo	/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/bin/noref_piplibe/Enrichment/gene_ontology_edit.obo	AutoProcess-Rip_auto
+bowtie2	bowtie2	AutoProcess-Rip_auto
+[2019-04-19 11:54:27,452] [INFO] jianj add a new script Rip_auto under category AutoProcess, version v1.0.0.
+[2019-11-05 21:40:54,898] [WARNING] Directory /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/ScriptManager/lib/Tools/split_xml exists before the new script split_xml created, it has been removed now!
+[2019-11-05 21:40:54,923] [INFO] shenl add a new script split_xml under category Tools, version v1.0.0.

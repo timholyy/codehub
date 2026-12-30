@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {}, 
+        "description": "add Annotation to a table file.", 
+        "name": "add_Annotation", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "NGS",
+            "TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

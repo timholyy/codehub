@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Enrichment", 
+        "dependency": {}, 
+        "description": "create annotation.gaf for GOTermFinder.", 
+        "name": "creat_gaf", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "GO", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

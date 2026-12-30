@@ -1,0 +1,4 @@
+	cell_num_raw	cell_num_filter	percent
+A1	10386	9569	92.13
+A2	9778	6885	70.41
+total	20164	16454	81.6

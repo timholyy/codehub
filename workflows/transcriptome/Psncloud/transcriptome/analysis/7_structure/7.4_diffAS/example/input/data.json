@@ -1,0 +1,179 @@
+{
+  "plot_data": {
+    "wrky33Mock_vs_wrky33AB": [
+      {
+        "name": "KnownEventDiff",
+        "data": [
+          15,
+          14,
+          4,
+          15,
+          0
+        ]
+      },
+      {
+        "name": "KnownEventNoDiff",
+        "data": [
+          1961,
+          1312,
+          699,
+          3079,
+          21
+        ]
+      },
+      {
+        "name": "NovelEventDiff",
+        "data": [
+          0,
+          0,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "NovelEventNoDiff",
+        "data": [
+          0,
+          0,
+          2863,
+          181,
+          97
+        ]
+      }
+    ],
+    "Col_0Mock_vs_Col_0AB": [
+      {
+        "name": "KnownEventDiff",
+        "data": [
+          10,
+          12,
+          6,
+          12,
+          0
+        ]
+      },
+      {
+        "name": "KnownEventNoDiff",
+        "data": [
+          1984,
+          1362,
+          698,
+          3183,
+          27
+        ]
+      },
+      {
+        "name": "NovelEventDiff",
+        "data": [
+          0,
+          0,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "NovelEventNoDiff",
+        "data": [
+          0,
+          0,
+          3089,
+          181,
+          92
+        ]
+      }
+    ],
+    "Col_0AB_vs_wrky33AB": [
+      {
+        "name": "KnownEventDiff",
+        "data": [
+          15,
+          16,
+          1,
+          12,
+          0
+        ]
+      },
+      {
+        "name": "KnownEventNoDiff",
+        "data": [
+          1955,
+          1305,
+          708,
+          3129,
+          27
+        ]
+      },
+      {
+        "name": "NovelEventDiff",
+        "data": [
+          0,
+          0,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "NovelEventNoDiff",
+        "data": [
+          0,
+          0,
+          2951,
+          184,
+          104
+        ]
+      }
+    ],
+    "Col_0Mock_vs_wrky33Mock": [
+      {
+        "name": "KnownEventDiff",
+        "data": [
+          8,
+          19,
+          2,
+          14,
+          0
+        ]
+      },
+      {
+        "name": "KnownEventNoDiff",
+        "data": [
+          1988,
+          1343,
+          692,
+          3105,
+          21
+        ]
+      },
+      {
+        "name": "NovelEventDiff",
+        "data": [
+          0,
+          0,
+          8,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "NovelEventNoDiff",
+        "data": [
+          0,
+          0,
+          3015,
+          178,
+          96
+        ]
+      }
+    ]
+  },
+  "categories": [
+    "A3SS",
+    "A5SS",
+    "SE",
+    "RI",
+    "MXE"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+    "plot_data": {
+        "A/C": {
+            "num": 15,
+            "percent": "10%"
+        },
+        "A/G": {
+            "num": 4428,
+            "percent": "10%"
+        },
+        "A/T": {
+            "num": 1558,
+            "percent": "10%"
+        },
+        "A/N": {
+            "num": 2055,
+            "percent": "20%"
+        }
+    },
+    "table_data": [
+        ["Genetype","Number"],
+        ["A/C",15],
+        ["A/G",4428],
+        ["A/T",1558],
+        ["A/N",2055]
+    ]
+}

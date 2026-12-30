@@ -1,0 +1,202 @@
+{
+  "plot_data": {
+    "bar_plot": [
+      [
+        "ncRNA_exonic;splicing", 
+        1
+      ], 
+      [
+        "ncRNA_exonic", 
+        90
+      ], 
+      [
+        "intergenic", 
+        86
+      ], 
+      [
+        "UTR3", 
+        602
+      ], 
+      [
+        "splicing", 
+        130
+      ], 
+      [
+        "ncRNA_intronic", 
+        15
+      ], 
+      [
+        "upstream", 
+        47
+      ], 
+      [
+        "upstream;downstream", 
+        53
+      ], 
+      [
+        "exonic;splicing", 
+        10
+      ], 
+      [
+        "exonic", 
+        751
+      ], 
+      [
+        "downstream", 
+        49
+      ], 
+      [
+        "UTR5", 
+        912
+      ], 
+      [
+        "intronic", 
+        295
+      ], 
+      [
+        "UTR5;UTR3", 
+        7
+      ]
+    ], 
+    "pie_plot": [
+      {
+        "name": "ncRNA_exonic;splicing", 
+        "y": 1
+      }, 
+      {
+        "name": "ncRNA_exonic", 
+        "y": 90
+      }, 
+      {
+        "name": "intergenic", 
+        "y": 86
+      }, 
+      {
+        "name": "UTR3", 
+        "y": 602
+      }, 
+      {
+        "name": "splicing", 
+        "y": 130
+      }, 
+      {
+        "name": "ncRNA_intronic", 
+        "y": 15
+      }, 
+      {
+        "name": "upstream", 
+        "y": 47
+      }, 
+      {
+        "name": "upstream;downstream", 
+        "y": 53
+      }, 
+      {
+        "name": "exonic;splicing", 
+        "y": 10
+      }, 
+      {
+        "name": "exonic", 
+        "y": 751
+      }, 
+      {
+        "name": "downstream", 
+        "y": 49
+      }, 
+      {
+        "name": "UTR5", 
+        "y": 912
+      }, 
+      {
+        "name": "intronic", 
+        "y": 295
+      }, 
+      {
+        "name": "UTR5;UTR3", 
+        "y": 7
+      }
+    ]
+  }, 
+  "table_data": [
+    [
+      "Type", 
+      "Count", 
+      "Percent(%)"
+    ], 
+    [
+      "ncRNA_exonic;splicing", 
+      1, 
+      0.03
+    ], 
+    [
+      "ncRNA_exonic", 
+      90, 
+      2.95
+    ], 
+    [
+      "intergenic", 
+      86, 
+      2.82
+    ], 
+    [
+      "UTR3", 
+      602, 
+      19.75
+    ], 
+    [
+      "splicing", 
+      130, 
+      4.26
+    ], 
+    [
+      "ncRNA_intronic", 
+      15, 
+      0.49
+    ], 
+    [
+      "upstream", 
+      47, 
+      1.54
+    ], 
+    [
+      "upstream;downstream", 
+      53, 
+      1.73
+    ], 
+    [
+      "exonic;splicing", 
+      10, 
+      0.32
+    ], 
+    [
+      "exonic", 
+      751, 
+      24.63
+    ], 
+    [
+      "downstream", 
+      49, 
+      1.6
+    ], 
+    [
+      "UTR5", 
+      912, 
+      29.92
+    ], 
+    [
+      "intronic", 
+      295, 
+      9.67
+    ], 
+    [
+      "UTR5;UTR3", 
+      7, 
+      0.22
+    ], 
+    [
+      "Sum", 
+      "3048", 
+      "100"
+    ]
+  ]
+}

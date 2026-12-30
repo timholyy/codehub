@@ -1,0 +1,21 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+	}, 
+        "description": "merge lncRNA fpkm and readcount", 
+        "name": "Merge_fpkm_read_count", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {},
+            "240": {},
+            "yz1": {},
+            "yz2": {}
+        }, 
+        "provider": "hudb", 
+        "scriptType": "perlScript", 
+        "tag": ["mRNA", "NGS"],
+	"updateDescription":"add writing up-regulated and down-regulated genes into different files.", 
+        "version": "v1.1.0"
+    }
+}

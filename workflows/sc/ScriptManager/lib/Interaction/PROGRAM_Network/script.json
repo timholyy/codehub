@@ -1,0 +1,28 @@
+{
+    "main": {
+        "category": "Interaction", 
+        "dependency": {}, 
+        "description": "create files for network plot.", 
+        "name": "PROGRAM_Network", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+	    "CircRNA",
+            "miRNA",
+            "Total",
+            "ppi",
+            "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

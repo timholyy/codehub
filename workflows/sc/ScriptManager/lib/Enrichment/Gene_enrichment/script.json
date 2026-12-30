@@ -1,0 +1,27 @@
+{
+    "main": {
+        "category": "Enrichment", 
+        "dependency": {}, 
+        "description": "GO and KEGG enrichment for gene list.", 
+        "name": "Gene_enrichment", 
+        "package": {
+	    "perl": ["JSON", "Image::Magick"],
+	    "r": ["ggplot2", "topGO"]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+		"mRNA",
+		"lncRNA",
+		"NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

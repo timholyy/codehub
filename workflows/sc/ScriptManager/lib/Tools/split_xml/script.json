@@ -1,0 +1,20 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "split blast xml output into several files .", 
+        "name": "split_xml", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

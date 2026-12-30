@@ -1,0 +1,2 @@
+Sample	Lib. Name	Sequencing platform
+DYM	LRI00030	pacbio

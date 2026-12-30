@@ -1,0 +1,57 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {
+                "PerlPackage-Command_or_log":"*",
+                "PerlPackage-optparse":"*",
+                "Tools-write_excel":"*",
+		"Structure-variant_stat":"*",
+		"Structure-add_refgene_id_to_ASprofile_result":"*",
+		"Structure-stat_ASprofile":"*",
+		"Structure-UTR_search":"*",
+		"Structure-new_transcript_stat":"*",
+		"Structure-variant_stat":"*"
+	}, 
+        "description": "gathering mRNA structure analysis commands.", 
+        "name": "Structure_main", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "samtools":"samtools",
+		"VarScan":"/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+		"stringtie":"stringtie",
+		"gffcompare":"gffcompare",
+		"extract-as":"extract-as",
+		"summarize_as.pl":"summarize_as.pl"
+},
+            "240": {
+                "samtools":"samtools",
+                "VarScan":"/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "extract-as":"extract-as",
+                "summarize_as.pl":"summarize_as.pl"
+},
+            "yz1": {
+                "samtools":"samtools",
+                "VarScan":"/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "extract-as":"extract-as",
+                "summarize_as.pl":"summarize_as.pl"
+},
+            "yz2": {
+                "samtools":"samtools",
+                "VarScan":"/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar",
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "extract-as":"extract-as",
+                "summarize_as.pl":"summarize_as.pl"
+}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["mRNA", "NGS"], 
+        "version": "v1.0.0"
+    }
+}

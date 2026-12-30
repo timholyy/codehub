@@ -1,0 +1,84 @@
+{
+    "main": {
+        "category": "AutoProcess", 
+        "dependency": {
+            "Tools-write_excel":"*",
+            "Tools-Quick_Bsub":"*",
+            "Tools-Quick_Qsub":"*",
+            "Tools-gydocker_run":"*",
+            "RawdataQC-RNASeq_Filter":"*",
+            "RawdataQC-run_fastqc":"*",
+            "MapQC-tophat_map_stat":"*",
+            "MapQC-mappedReadsDepthOnChr":"*",
+            "PrepRef-calculate_fasta_basepair":"*",
+            "Rip-peak_info_summary":"*",
+            "Rip-PeakDisOnChr_plot":"*",
+            "Rip-prepare_motif_fa":"*",
+            "Rip-peaks_annotation":"*",
+            "Rip-classify_nereast_locus_annotation":"*",
+            "Rip-dist_to_tss":"*",
+            "Rip-peaks_AvgProf":"*",
+            "Enrichment-creat_gaf":"*",
+            "Annotation-GO_level2":"*",
+            "Annotation-kegg_level2":"*",
+            "Rip-anno_pie":"*",
+            "Rip-diff_peaks":"*",
+            "Rip-find_diffpeak_related_gene":"*",
+            "Enrichment-Gene_enrichment":"*"
+        }, 
+        "description": "Chip/Rip auto process", 
+        "name": "Rip_auto", 
+        "package": {
+            "perl":["IniHash", "Log::Log4perl"]
+        }, 
+        "pathInEnv": {
+            "201": {
+                "bowtie2":"bowtie2",
+                "samtools":"samtools",
+                "bamToBed":"bamToBed",
+                "makeTagDirectory":"makeTagDirectory",
+                "findPeaks":"findPeaks",
+                "gene_ontology_edit.obo":"/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Work/Shenl/bin/Trans_noref_new/New_pipeline/Enrichment/gene_ontology_edit.obo"
+            }, 
+            "240": {
+                "bowtie2":"bowtie2",
+                "samtools":"samtools",
+                "bamToBed":"bamToBed",
+                "makeTagDirectory":"makeTagDirectory",
+                "findPeaks":"findPeaks",
+                "gene_ontology_edit.obo":"gene_ontology_edit.obo"
+            }, 
+            "yz1": {
+                "bowtie2":"bowtie2",
+                "samtools":"samtools",
+                "bamToBed":"bamToBed",
+                "makeTagDirectory":"makeTagDirectory",
+                "findPeaks":"findPeaks",
+                "gene_ontology_edit.obo":"/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/New_pipeline/Enrichment/gene_ontology_edit.obo"
+            }, 
+            "yz2": {
+                "bowtie2":"bowtie2",
+                "samtools":"samtools",
+                "bamToBed":"bamToBed",
+                "makeTagDirectory":"makeTagDirectory",
+                "findPeaks":"findPeaks",
+                "gene_ontology_edit.obo":"/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/bin/noref_piplibe/Enrichment/gene_ontology_edit.obo"
+            },
+            "yz3": {
+                "bowtie2":"bowtie2",
+                "samtools":"samtools",
+                "bamToBed":"bamToBed",
+                "makeTagDirectory":"makeTagDirectory",
+                "findPeaks":"findPeaks",
+                "gene_ontology_edit.obo":"/Business/psn_company/t01/public/noref_pipline/New_pipeline/Annotation/Enrichment/gene_ontology_edit.obo"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

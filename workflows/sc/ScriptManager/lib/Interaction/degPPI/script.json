@@ -1,0 +1,26 @@
+{
+    "main": {
+        "category": "Interaction", 
+        "dependency": {
+	    "Interaction-network": "*"
+	}, 
+        "description": "use protein-links info and DESeq result to find interaction between differential expression genes, and plot.", 
+        "name": "degPPI", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "mRNA",
+            "NGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

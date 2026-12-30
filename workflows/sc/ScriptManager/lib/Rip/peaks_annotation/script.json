@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "use ChIPseeker to annotate peaks.", 
+        "name": "peaks_annotation", 
+        "package": {
+	    "r":["ChIPseeker", "GenomicFeatures", "optparse"]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

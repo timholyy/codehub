@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "astract cluster group and members in cdhit clstr result.", 
+        "name": "cdhitClstrToTable", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+		"NGS",
+		"TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

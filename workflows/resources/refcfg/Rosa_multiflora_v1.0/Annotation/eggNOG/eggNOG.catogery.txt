@@ -1,0 +1,28 @@
+Description	Number	Category
+A:RNA processing and modification	913	A
+B:Chromatin structure and dynamics	312	B
+C:Energy production and conversion	1146	C
+D:Cell cycle control, cell division, chromosome partitioning	460	D
+E:Amino acid transport and metabolism	805	E
+F:Nucleotide transport and metabolism	248	F
+G:Carbohydrate transport and metabolism	1635	G
+H:Coenzyme transport and metabolism	343	H
+I:Lipid transport and metabolism	938	I
+J:Translation, ribosomal structure and biogenesis	1179	J
+K:Transcription	2330	K
+L:Replication, recombination and repair	727	L
+M:Cell wall/membrane/envelope biogenesis	279	M
+N:Cell motility	0	N
+O:Posttranslational modification, protein turnover, chaperones	2739	O
+P:Inorganic ion transport and metabolism	986	P
+Q:Secondary metabolites biosynthesis, transport and catabolism	1518	Q
+R:General function prediction only	7516	R
+S:Function unknown	8206	S
+T:Signal transduction mechanisms	4458	T
+U:Intracellular trafficking, secretion, and vesicular transport	954	U
+V:Defense mechanisms	292	V
+W:Extracellular structures	91	W
+X:Undetermined	0	X
+Y:Nuclear structure	65	Y
+Z:Cytoskeleton	348	Z
+

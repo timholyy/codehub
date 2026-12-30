@@ -1,0 +1,60 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {
+            "PerlPackage-Command_or_log": "*", 
+            "PerlPackage-optparse": "*", 
+            "Structure-UTR_search": "*", 
+            "Structure-Vcf_stat": "*", 
+            "Structure-add_refgene_id_to_ASprofile_result": "*", 
+            "Structure-new_transcript_stat": "*", 
+            "Structure-stat_ASprofile": "*", 
+            "Tools-write_excel": "*"
+        }, 
+        "description": "gathering mRNA structure analysis commands.", 
+        "name": "Structure_main", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "VarScan": "/PERSONALBIO/Work/Transcriptome/Datum/local/bin/VarScan.v2.3.7.jar", 
+                "extract-as": "extract-as", 
+                "gffcompare": "gffcompare", 
+                "samtools": "samtools", 
+                "stringtie": "stringtie", 
+                "summarize_as.pl": "summarize_as.pl"
+            }, 
+            "240": {
+                "VarScan": "/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar", 
+                "extract-as": "extract-as", 
+                "gffcompare": "gffcompare", 
+                "samtools": "samtools", 
+                "stringtie": "stringtie", 
+                "summarize_as.pl": "summarize_as.pl"
+            }, 
+            "yz1": {
+                "VarScan": "/YZGROUP/personalbio/transcriptome/work/shenl/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar", 
+                "extract-as": "extract-as", 
+                "gffcompare": "gffcompare", 
+                "samtools": "samtools", 
+                "stringtie": "stringtie", 
+                "summarize_as.pl": "summarize_as.pl"
+            }, 
+            "yz2": {
+                "VarScan": "/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T01/bin/Trans_noref_new/Expression/VarScan.v2.3.7.jar", 
+                "extract-as": "extract-as", 
+                "gffcompare": "gffcompare", 
+                "samtools": "samtools", 
+                "stringtie": "stringtie", 
+                "summarize_as.pl": "summarize_as.pl"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

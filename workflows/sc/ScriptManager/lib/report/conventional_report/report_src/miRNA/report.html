@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Small RNA报告</title>
+    <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="static/css/report.css">
+    <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="static/js/tables.js" type="text/javascript"></script>
+    <script src="static/js/base.js" type="text/javascript"></script>
+</head>
+
+<body data-spy="scroll" data-target=".scrollspy">
+    <div id="sidebar" class="fixed-column bg-blue d-print-none">
+        <ul class="nav justify-content-center">
+            <li class="mb-3"><a class="active" data-toggle="pill" href="#partS0_tab_pane">项目概况</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partS2_chr1_tab_pane">基本分析</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partS3_tab_pane">Small RNA 分析</a></li><li class="mb-3"><a class="" data-toggle="pill" href="#partA_tab_pane">附录</a></li></ul>
+    </div>
+        
+    <div id="frontpage" class="d-none d-print-block">
+        <img src="static/icon/page_bg.jpg">
+        <div id="pageTitle">
+            <p id="project_name"></p>
+            <p id="client"></p>
+            <p id="date"></p>
+        </div>
+    </div>
+
+    <div id="print-catalog" class="d-none d-print-block">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h1 class="text-center"><b>目录</b></h1>
+        <ul>
+                <li><a href="#partS0_tab_pane">项目概况</a></li>
+                <ul>
+                        <li><a href="#partS1_ch1">1&nbsp;项目概况</a></li>
+                        <li><a href="#partS1_chr2">1&nbsp;实验流程</a></li>
+                        <li><a href="#partS1_chr3">1&nbsp;分析流程</a></li>
+                </ul>
+                <li><a href="#partS2_chr1_tab_pane">基本分析</a></li>
+                <ul>
+                        <li><a href="#partS2_chr1">2&nbsp;数据整理</a></li>
+                        <ul>
+                                <li><a href="#partS2_chr1_1">2.1&nbsp;数据过滤</a></li>
+                                <li><a href="#partS1_chr2_2">2.2&nbsp;序列长度统计</a></li>
+                                <li><a href="#partS2_chr1_3">2.3&nbsp;组间序列分布</a></li>
+                        </ul>
+                        <li><a href="#partS2_chr2">2&nbsp;比对分析</a></li>
+                </ul>
+                <li><a href="#partS3_tab_pane">Small RNA 分析</a></li>
+                <ul>
+                        <li><a href="#partS3_chr1">3&nbsp;Small RNA 分类注释</a></li>
+                        <ul>
+                                <li><a href="#partS3_chr1_1">3.1&nbsp;已知 miRNA 分析</a></li>
+                                <li><a href="#partS3_chr1_2">3.2&nbsp;已知 piRNA 注释</a></li>
+                                <li><a href="#partS3_chr1_3">3.3&nbsp;已知 ncRNA 分析</a></li>
+                                <li><a href="#partS3_chr1_4">3.4&nbsp;新的 miRNA 预测</a></li>
+                                <li><a href="#partS3_chr1_4_1">3.5&nbsp;重复序列比对分析</a></li>
+                                <li><a href="#partS3_chr1_4_2">3.6&nbsp;内含子和外显子比对</a></li>
+                                <li><a href="#partS3_chr1_5">3.7&nbsp;Small RNA 分类注释汇总</a></li>
+                        </ul>
+                        <li><a href="#partS3_chr2">3&nbsp;已知 miRNA 特征分析</a></li>
+                        <ul>
+                                <li><a href="#partS3_chr2_1">3.1&nbsp;碱基偏好性</a></li>
+                                <li><a href="#partS_chr2_2">3.2&nbsp;碱基编辑</a></li>
+                                <li><a href="#partS3_chr2_3">3.3&nbsp;保守性分析</a></li>
+                                <li><a href="#partS3_chr2_4">3.4&nbsp;家族分析</a></li>
+                        </ul>
+                        <li><a href="#partS3_chr3">3&nbsp;已知 miRNA 表达量分析</a></li>
+                        <ul>
+                                <li><a href="#partS3_chr3_1">3.1&nbsp;表达定量</a></li>
+                                <li><a href="#partS3_chr3_2">3.2&nbsp;表达密度分析</a></li>
+                                <li><a href="#partS_chr3_3">3.3&nbsp;样品相关性分析</a></li>
+                                <li><a href="#partS_chr3_4">3.4&nbsp;PCA</a></li>
+                                <li><a href="#partS3_chr3_5">3.5&nbsp;差异表达分析</a></li>
+                                <li><a href="#partS3_ch3_8">3.6&nbsp;表达差异分析比较</a></li>
+                                <li><a href="#partS3_chr3_6">3.7&nbsp;聚类分析</a></li>
+                                <li><a href="#partS_chr3_7">3.8&nbsp;趋势分析</a></li>
+                        </ul>
+                        <li><a href="#partS3_chr4">3&nbsp;miRNA 靶基因分析</a></li>
+                        <ul>
+                                <li><a href="#partS3_chr4_1">3.1&nbsp;靶基因预测</a></li>
+                                <li><a href="#partS3_chr4_2">3.2&nbsp;GO 富集分析</a></li>
+                                <li><a href="#partS_chr4_2_2">3.3&nbsp;GO有向无环图</a></li>
+                                <li><a href="#partS3_chr4_3">3.4&nbsp;KEGG 富集分析</a></li>
+                                <li><a href="#partS_ch4_2_3">3.5&nbsp;KO分析</a></li>
+                        </ul>
+                </ul>
+                <li><a href="#partA_tab_pane">附录</a></li>
+                <ul>
+                        <li><a href="#partA_ch1">4&nbsp;数据库介绍</a></li>
+                        <ul>
+                                <li><a href="#partA_ch1_1">4.1&nbsp;GO</a></li>
+                                <li><a href="#partA_ch1_2">4.2&nbsp;KEGG</a></li>
+                                <li><a href="#partA_ch1_3">4.3&nbsp;UniProt</a></li>
+                                <li><a href="#partA_ch1_4">4.4&nbsp;EC</a></li>
+                                <li><a href="#partA_ch1_5">4.5&nbsp;eggNOG</a></li>
+                        </ul>
+                        <li><a href="#partA_ch2">4&nbsp;所用软件介绍</a></li>
+                        <li><a href="#partA_ch3">4&nbsp;参考文献</a></li>
+                        <li><a href="#partA_ch4">4&nbsp;名词解释</a></li>
+                        <li><a href="#partA_ch5">4&nbsp;常用术语</a></li>
+                        <ul>
+                                <li><a href="#partA_ch5_1">4.1&nbsp;FASTQ 格式</a></li>
+                                <li><a href="#partA_ch5_2">4.2&nbsp;质量值</a></li>
+                                <li><a href="#partA_ch5_3">4.3&nbsp;四分位数</a></li>
+                                <li><a href="#partA_ch5_4">4.4&nbsp;Sam / Bam 格式</a></li>
+                                <li><a href="#partA_ch5_5">4.5&nbsp;RPKM / FPKM</a></li>
+                                <li><a href="#partA_ch5_6">4.6&nbsp;GFF /GTF 格式</a></li>
+                                <li><a href="#partA_ch5_8">4.7&nbsp;FASTA 格式</a></li>
+                        </ul>
+                        <li><a href="#partA_ch6">4&nbsp;常见问题</a></li>
+                </ul>
+        </ul>
+</div>
+
+        <div id="report_title" class="d-print-none">
+            <h1>Small RNA报告</h1>
+            <a href="Small RNA报告.pdf">pdf 报告</a>
+        </div>
+
+
+        <div id="floatbar" class="d-print-none">
+                <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-earphone"></span><p>联系方式</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div>
+                <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p><a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">售后满意度<br>反馈</a></p></div>
+                <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div>
+        </div>
+
+        <div class="float_tips" class="d-print-none">
+                <p><b>联系电话：</b><br>021-64502808</p>
+                <p><b>邮箱：</b><br>market@personalbio.cn</p>
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+                <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+
+        <div class="tab-content">
+            <div id="partS0_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partS1_ch1">1&nbsp;项目概况</a>
+                            <a class="nav-link " href="#partS1_chr2">2&nbsp;实验流程</a>
+                            <a class="nav-link " href="#partS1_chr3">3&nbsp;分析流程</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">项目概况</h1>
+                        </div>
+                        <div id="partS1_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;项目概况</h2>
+                                
+                                        
+                                        
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><table class="nohead_table three-line-table table-sm" id="miRNA_project_info"></table></div></div>
+
+                                        
+                                        </div>
+                        <div id="partS1_chr2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;实验流程</h2>
+                                
+                                        
+                                        
+<p class="paragraph">派森诺生物从样本提取到上机测序，有严格的样本提取、检测、质控流程，通过各环节对样本质量控制，确保数据的真实可信。操作流程如下：</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/miRNA_experiment_flow.png"></div></div></div>
+
+                                        
+                                        </div>
+                        <div id="partS1_chr3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;分析流程</h2>
+                                
+                                        
+                                        
+<p class="paragraph">首先对原始数据进行去接头和质量过滤，通过过滤的序列进行去重处理（即合并完全一样的序列，并记录序列相应丰度）。如所测物种有参考基因组，则以参考基因组为基础注释去重后的 small RNA 序列，并给出相应注释的丰度。如所测物种没有参考基因组，则需要与数据库中已知 small RNA 比对并注释及获取丰度信息。</p>
+<p class="paragraph">项目着重分析 miRNA，包括对 miRNA 的特征分析与 miRNA 表达量统计分析。完成统计分析后，对其中的差异 miRNA 进行聚类分析与靶基因预测，并进一步对预测得到的靶基因进行富集分析。</p>
+<p class="paragraph">数据分析流程：</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><img class="img-fluid" alt="" src="static/icon/miRNA_analysis_flow.png"></div></div></div>
+
+                                        
+                                        </div>
+                </div>                
+            </div>
+            <div id="partS2_chr1_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partS2_chr1">1&nbsp;数据整理</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS2_chr1_1">1.1&nbsp;数据过滤</a>
+                                    <a class="nav-link" href="#partS1_chr2_2">1.2&nbsp;序列长度统计</a>
+                                    <a class="nav-link" href="#partS2_chr1_3">1.3&nbsp;组间序列分布</a>
+                            </nav>
+                            <a class="nav-link " href="#partS2_chr2">2&nbsp;比对分析</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">基本分析</h1>
+                        </div>
+                        <div id="partS2_chr1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;数据整理</h2>
+                                
+                            <div id="partS2_chr1_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;数据过滤</h3>
+<p class="paragraph"></p>
+<p class="paragraph">本项目采用 Hiseq Single-End 模式测序，下机后的原始数据以 <a data-toggle="tooltip" href="#" title="FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值，以四行为一个单位展示一条read的信息。第一行为序列名称，以@开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。
+查看详细信息请点击该词跳转至附录-常用术语-FASTQ格式。" data-template-id="Appendix_template_4" data-macro-id="8">FASTQ</a> 格式保存，然后采用公司自主开发的脚本进行接头去除，根据序列质量进行质量剪切，以 5 个碱基长度为窗口对原始序列进行搜索，当窗口中碱基的平均测序质量低于20时，将从窗口最前端开始的部分截断并舍弃。过滤序列用于后续分析。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-6 col-6 offset-xl-2 offset-lg-3 offset-3"><b class="tablename col-12">表1 样品序列统计表</b><table class="onehead_table three-line-table table-sm" id="read_count_summary"></table><p class="tablenote col-12">注：Sample：样品编号；<br>Flag：在对每个样本进行去重时对序列统一命名的标签；<br>Raw Reads：原始数据的序列数量；<br>Clean Reads（≥18 nt）：过滤后的序列数量（核苷酸长度 ≥ 18 nt）。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS2_chr1_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS2_chr1_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >数据过滤统计表：<a target='_blank' href='./result/miRNA/Rawdata'>./result/miRNA/Rawdata/Reads_count.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS1_chr2_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;序列长度统计</h3>
+<p class="paragraph">对序列长度在 18 nt -36nt 的 Clean Reads（Total Reads）数进行统计。并对单样品内完全相同的序列进行去重处理并统计序列丰度，这些序列称为 Unique Reads，用于后续分析。统计去重前后的序列长度分布，如下图所示，左下角为不同长度的 Total Reads 分布情况，右上角为不同长度的 Unique Reads 分布情况。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS1_chr2_2_img0_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS1_chr2_2_img0_0_samples" src="./images/miRNA/Rawdata/samples_length_distribution.png" replace="samples"></div></div></div><b class="imgname col-12">图1 序列长度分布图</b><p class="imgnote col-12">注：横轴为不同的序列长度，纵轴为对应长度的序列丰度（*10000）。大图为去重前不同长度的 Total Reads 分布情况，右上角小图为去重后不同长度的 Unique Reads 分布情况。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS1_chr2_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS1_chr2_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples序列长度统计图（png格式）：<a target='_blank' href='./images/miRNA/Rawdata'>./images/miRNA/Rawdata/samples_length_distribution.png</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS2_chr1_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.3&nbsp;组间序列分布</h3>
+<p class="paragraph">我们在对过滤的序列进行去重处理，即合并完全一样的序列时，记录序列相应丰度。结果示例如下，序列名格式为：（样本标签）_（序列编号）_x（序列数量）。</p>
+<ul>
+	<li class="text-li">&gt;Flag_0_x1035928</li>
+	<li class="text-li">TGGAGTGTGACAATGGTGTTTG</li>
+</ul>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-6 col-8 offset-xl-2 offset-lg-3 offset-2"><b class="tablename col-12">表2 所有序列在不同分组中的分布情况示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>Seq</th><th>BG</th><th>YG</th></tr><tr><td>AGGCAAGATGACTTACAGT</td><td>0</td><td>1</td></tr><tr><td>ACCTTGGAGAAAGGCTGTCTGAGAT</td><td>0</td><td>1</td></tr></tbody></table><p class="tablenote col-12">注：Seq为测到的序列，第二列-最后表示在对应分组下测到的序列数量。</p></div></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS2_chr1_3_img0_0" class="active">Uniq_Reads</a><a data-toggle="pill" href="#partS2_chr1_3_img0_1" class="">Total_Reads</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="仅提供两组、三组、四组、五组的维恩图" id="partS2_chr1_3_img0_0" src="./images/miRNA/SmallRNA_sequence/all.venn_uniq.png"><img class="img-fluid tab-pane" alt="仅提供两组、三组、四组、五组的维恩图" id="partS2_chr1_3_img0_1" src="./images/miRNA/SmallRNA_sequence/all.venn_total.png"></div></div></div><b class="imgname col-12">图2 所有序列和去重序列在组间的分布Venn图</b><p class="imgnote col-12">注：所有序列的 Venn 图 交集为组间共有的序列总数；去重序列的 Venn 交集为组间共有的序列去重后的数量。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS2_chr1_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS2_chr1_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >组间uniq序列分布（png格式）：<a target='_blank' href='./images/miRNA/SmallRNA_sequence'>./images/miRNA/SmallRNA_sequence/all.venn_uniq.png</a></p>
+                    <p class="result-file" >组间序列分布（png格式）：<a target='_blank' href='./images/miRNA/SmallRNA_sequence'>./images/miRNA/SmallRNA_sequence/all.venn_total.png</a></p>
+                    <p class="result-file" >组间序列分布：<a target='_blank' href='./result/miRNA/smallRNA_Sequence'>./result/miRNA/smallRNA_Sequence/all.venn_total.pdf</a></p>
+                    <p class="result-file" >组间uniq序列分布：<a target='_blank' href='./result/miRNA/smallRNA_Sequence'>./result/miRNA/smallRNA_Sequence/all.venn_uniq.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partS2_chr2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;比对分析</h2>
+                                
+                                        
+                                        
+<p class="paragraph">由于测序会产生替换，插入，缺失等错误，故需要对获得的序列做进一步过滤。因此将 Unique Reads 与参考基因组比对，将比对到参考基因组上的序列，进行后续分析。</p>
+<p class="paragraph">基因组比对分析利用 miRDeep2（Mackowiak SD，2011）软件，其中的 mapper.pl 程序调用 Bowtie，进行 Unique Reads 与参考基因组序列间的比对。</p>
+<div class="" component_type="table"><b class="tablename col-12">表3 基因组比对结果示例</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm"><tbody><tr><th>SeqID</th><th>Length</th><th>Q_Start</th><th>Q_End</th><th>Q_Seq</th><th>Chrom</th><th>Length</th><th>R_Start</th><th>R_End</th><th>R_Seq</th><th>Strand</th><th>Mismatch</th><th>Flag</th></tr><tr><td>Flag_9095340_x341616</td><td>20</td><td>1</td><td>20</td><td>cgcgacctcagatcagacgt</td><td>21</td><td>20</td><td>8396926</td><td>8396945</td><td>cgcgacctcagatcagacgt</td><td>+</td><td>0</td><td>mmmmmmmmmmmmmmmmmmmm</td></tr><tr><td>Flag_9095340_x341616</td><td>20</td><td>1</td><td>20</td><td>cgcgacctcagatcagacgt</td><td>21</td><td>20</td><td>8213888</td><td>8213907</td><td>cgcgacctcagatcagacgt</td><td>+</td><td>0</td><td>mmmmmmmmmmmmmmmmmmmm</td></tr><tr><td>Flag_9095340_x341616</td><td>20</td><td>1</td><td>20</td><td>cgcgacctcagatcagacgt</td><td>21</td><td>20</td><td>8258109</td><td>8258128</td><td>cgcgacctcagatcagacgt</td><td>+</td><td>0</td><td>mmmmmmmmmmmmmmmmmmmm</td></tr></tbody></table></div><p class="tablenote col-12">注：第1-5列分别为去重后的序列名，序列长度，比对上的起止位置，碱基序列；第6-11列分别为比对上的染色体序列，及比对长度，比对到染色体上的起止位置，比对到的染色体序列，正负链；第12列为比对错配数；第13列为碱基比对标记，m表示匹配，M表示错配。</p></div>
+<p class="paragraph">对于基因组拼接结果比较完整的物种，我们对比对结果进行整理，获得 small RNA 在基因组上分布情况，如下图所示：</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS2_chr2_img0_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS2_chr2_img0_0_samples" src="./images/miRNA/SmallRNA_sequence/samples_distribution_in_genome_total.png" replace="samples"></div></div></div><b class="imgname col-12">图3 基因组分布图</b><p class="imgnote col-12">注：图中横轴为染色体编号，“+/-”表示序列比对到染色体上的方向，“+”表示序列比对到参考基因组的正链，“-”表示序列比对到参考基因组的负链；纵轴为正/反向比对到各个染色体上的序列丰度。</p></div>
+
+                                        
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS2_chr2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS2_chr2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>samples 基因组分布图（png格式）：<a target='_blank' href='./images/miRNA/SmallRNA_sequence'>./images/miRNA/SmallRNA_sequence/samples_distribution_in_genome_total.png</a></p>
+                    <p class="result-file" replace=samples>samples 基因组分布图：<a target='_blank' href='./result/miRNA/smallRNA_Sequence'>./result/miRNA/smallRNA_Sequence/samples_distribution_in_genome_total.pdf</a></p>
+                    <p class="result-file" >比上参考基因组的uniq序列：<a target='_blank' href='./result/miRNA/smallRNA_Sequence'>./result/miRNA/smallRNA_Sequence/reads_collapsed.fa.gz</a></p>
+                    <p class="result-file" >smallRNA比对结果：<a target='_blank' href='./result/miRNA/smallRNA_Sequence'>./result/miRNA/smallRNA_Sequence/reads_collapsed_vs_genome.arf.gz</a></p>
+                            
+            </div>
+        </div>
+
+                                        </div>
+                </div>                
+            </div>
+            <div id="partS3_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partS3_chr1">1&nbsp;Small RNA 分类注释</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS3_chr1_1">1.1&nbsp;已知 miRNA 分析</a>
+                                    <a class="nav-link" href="#partS3_chr1_2">1.2&nbsp;已知 piRNA 注释</a>
+                                    <a class="nav-link" href="#partS3_chr1_3">1.3&nbsp;已知 ncRNA 分析</a>
+                                    <a class="nav-link" href="#partS3_chr1_4">1.4&nbsp;新的 miRNA 预测</a>
+                                    <a class="nav-link" href="#partS3_chr1_4_1">1.5&nbsp;重复序列比对分析</a>
+                                    <a class="nav-link" href="#partS3_chr1_4_2">1.6&nbsp;内含子和外显子比对</a>
+                                    <a class="nav-link" href="#partS3_chr1_5">1.7&nbsp;Small RNA 分类注释汇总</a>
+                            </nav>
+                            <a class="nav-link " href="#partS3_chr2">2&nbsp;已知 miRNA 特征分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS3_chr2_1">2.1&nbsp;碱基偏好性</a>
+                                    <a class="nav-link" href="#partS_chr2_2">2.2&nbsp;碱基编辑</a>
+                                    <a class="nav-link" href="#partS3_chr2_3">2.3&nbsp;保守性分析</a>
+                                    <a class="nav-link" href="#partS3_chr2_4">2.4&nbsp;家族分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partS3_chr3">3&nbsp;已知 miRNA 表达量分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS3_chr3_1">3.1&nbsp;表达定量</a>
+                                    <a class="nav-link" href="#partS3_chr3_2">3.2&nbsp;表达密度分析</a>
+                                    <a class="nav-link" href="#partS_chr3_3">3.3&nbsp;样品相关性分析</a>
+                                    <a class="nav-link" href="#partS_chr3_4">3.4&nbsp;PCA</a>
+                                    <a class="nav-link" href="#partS3_chr3_5">3.5&nbsp;差异表达分析</a>
+                                    <a class="nav-link" href="#partS3_ch3_8">3.6&nbsp;表达差异分析比较</a>
+                                    <a class="nav-link" href="#partS3_chr3_6">3.7&nbsp;聚类分析</a>
+                                    <a class="nav-link" href="#partS_chr3_7">3.8&nbsp;趋势分析</a>
+                            </nav>
+                            <a class="nav-link " href="#partS3_chr4">4&nbsp;miRNA 靶基因分析</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partS3_chr4_1">4.1&nbsp;靶基因预测</a>
+                                    <a class="nav-link" href="#partS3_chr4_2">4.2&nbsp;GO 富集分析</a>
+                                    <a class="nav-link" href="#partS_chr4_2_2">4.3&nbsp;GO有向无环图</a>
+                                    <a class="nav-link" href="#partS3_chr4_3">4.4&nbsp;KEGG 富集分析</a>
+                                    <a class="nav-link" href="#partS_ch4_2_3">4.5&nbsp;KO分析</a>
+                            </nav>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">Small RNA 分析</h1>
+                        </div>
+                        <div id="partS3_chr1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;Small RNA 分类注释</h2>
+                                
+                            <div id="partS3_chr1_1" class="mar-bot-80">
+                                            <h3 class="section-title">1.1&nbsp;已知 miRNA 分析</h3>
+<p class="paragraph">我们从<a data-toggle="tooltip" href="#" title="miRNA 数据库，点击链接查看详情。" data-template-id="Appendix_template_3" data-macro-id="17">miRBase</a>下载该物种 miRNA 的前体和成熟体序列，然后将去重序列分别与其进行比对，从而对测到的 miRNA 进行注释。每个 miRNA 前体的注释结果保存在一个 PDF 文件中，如下图所示，包含注释到的 miRNA 前体 ID 和成熟体 ID 及对应的序列和序列数量。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="static/icon/known_1.png"></div></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="static/icon/known_2.png"><b class="imgname col-12">图1 已知 miRNA 注释结果示例</b></div></div><p class="imgnote col-12">注：上方的图为 miRNA 前体的二级结构，红色部分为 miRNA 成熟体序列；下方的图中的折线则表示比对到前体序列各个位置的序列丰度；接下来分别是前体序列，二级结构图，各个样本中测到的序列，右侧分别为对应序列的数量，错配数（Mismatch），样本名。</p></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表1 miRNA 注释结果统计表</b><table class="onehead_table three-line-table table-sm" id="miR_annotation_summary"></table><p class="tablenote col-12">注：Sample：样品编号；<br>miRNAs：比对上的miRNA成熟体数量；<br>precusors：比对上的miRNA前体数量；<br>Unique Reads、Total Reads：分别为比对上miRNAs成熟体和前体的去重后序列数量。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >已知miRNA统计表：<a target='_blank' href='./result/miRNA/1_Annotation/miRNA'>./result/miRNA/1_Annotation/miRNA/miR_annotation.summary.xlsx</a></p>
+                    <p class="result-file" >已知miRNA分析结果：<a target='_blank' href='./result/miRNA/1_Annotation/miRNA'>./result/miRNA/1_Annotation/miRNA/known_miRNA_pdfs.tar.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.2&nbsp;已知 piRNA 注释</h3>
+<p class="paragraph">piRNA 是一类长度约为30nt的单链 small RNA，大部分集中在 29-30 bp，通过与 Piwi 亚家族蛋白结合形成 piRNA 复合物（piRC）来调控基因沉默途径，piRC在配子发生过程中发挥重要作用。</p>
+<p class="paragraph">我们根据序列与基因组的比对结果，以及 <a data-toggle="tooltip" href="#" title="piRBase 数据库， 点击词条查看详情。" data-template-id="Appendix_template_3" data-macro-id="18">piRBase</a> 中piRNA在基因组上的注释信息，提取测到的piRNA 。<br></p>
+<p class="paragraph">注：若piRBase数据库中没有该物种的piRNA注释信息，则无法进行piRNA注释。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表2 piRNA 注释结果示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>SeqID</th><th>Chromosome</th><th>Start</th><th>End</th><th>Strand</th><th>piRNA</th></tr><tr><td>Flag_11035874_x163605</td><td>9</td><td>94176353</td><td>94176373</td><td>+</td><td>piR-hsa-11360</td></tr><tr><td>Flag_11359938_x153863</td><td>9</td><td>94176353</td><td>94176373</td><td>+</td><td>piR-hsa-11360</td></tr><tr><td>Flag_12063666_x128930</td><td>9</td><td>94175962</td><td>94175983</td><td>+</td><td>piR-hsa-11361</td></tr><tr><td>Flag_14532445_x38414</td><td>9</td><td>94176353</td><td>94176370</td><td>+</td><td>piR-hsa-11360</td></tr></tbody></table><p class="tablenote col-12">注：SeqID ：序列名；<br>Chromosome，Start，End，Strand ：分别为比对到的染色体编号和起止位置，piRNA 为注释到的 piRNA 名称（来自 piRBase 数据库）。</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表3 piRNA 注释结果统计表</b><table class="onehead_table three-line-table table-sm" id="piR_annotation.summary"></table><p class="tablenote col-12">注：Sample：样品编号；<br>piRNAs：比对上的成熟 piRNA 计数；<br>unique：比对上成熟 piRNAs 的去重后序列计数；<br>total：比对上成熟 piRNAs 的序列总数。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >piRNA注释统计表：<a target='_blank' href='./result/miRNA/1_Annotation/piRNA'>./result/miRNA/1_Annotation/piRNA/piR_annotation.summary.xlsx</a></p>
+                    <p class="result-file" >piRNA注释结果：<a target='_blank' href='./result/miRNA/1_Annotation/piRNA'>./result/miRNA/1_Annotation/piRNA/piR_annotation.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.3&nbsp;已知 ncRNA 分析</h3>
+<p class="paragraph">非编码RNA（Non-coding RNA）为不编码蛋白质的RNA。除了miRNA，ncRNA 还包括 rRNA、tRNA、snRNA、snoRNA 等已知功能 RNA，以及未知功能的 RNA。这些 RNA 的从基因组上转录而来，但不翻译成蛋白，在 RNA  水平行使生物学功能。</p>
+<p class="paragraph">如果该物种存在基因组和对应的 ncRNA 的注释信息，则结合基因组比对结果对各类 ncRNA 进行注释。如果没有 ncRNA 的注释信息，则与 <a data-toggle="tooltip" href="#" title="RNA家族数据库，点击词条查看详情。" data-template-id="Appendix_template_3" data-macro-id="19">Rfam</a> 数据库进行比对，对 ncRNA 进行注释。为了预测高可信度的 miRNA，我们需要先对 ncRNA 进行注释，并去除相关序列，再进行新的 miRNA 注释。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表4 ncRNA 注释结果示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>SeqID</th><th>Chromosome</th><th>Start</th><th>End</th><th>Strand</th><th>ncRNA</th></tr><tr><td>Flag_15264955_x26575</td><td>6</td><td>28982199</td><td>28982231</td><td>+</td><td>tRNA_Glu</td></tr><tr><td>Flag_15264955_x26575</td><td>1</td><td>248874248</td><td>248874280</td><td>+</td><td>tRNA_Glu</td></tr><tr><td>Flag_15264955_x26575</td><td>1</td><td>161454647</td><td>161454679</td><td>-</td><td>tRNA_Glu</td></tr></tbody></table><p class="tablenote col-12">注：SeqID ：序列名；<br>Chromosome，Start，End，Strand：分别为比对到的染色体编号和起止位置，ncRNA 为注释到的 ncRNA 名称（Rfam 数据库）</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表5 ncRNA 统计表（Unique）</b><table class="onehead_table three-line-table table-sm" id="ncRNA_summary_unique"></table><p class="tablenote col-12">注：第一列为样本名，第二列至最后一列分别是注释到各种RNA的去重序列数量。</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表6 ncRNA 统计表（Total）</b><table class="onehead_table three-line-table table-sm" id="ncRNA_summary_total"></table><p class="tablenote col-12">注：第一列为样本名，第二列至最后一列分别是注释到各种RNA的序列总数。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >ncRNA注释（uniq）统计结果表：<a target='_blank' href='./result/miRNA/1_Annotation/ncRNA'>./result/miRNA/1_Annotation/ncRNA/ncRNA_summary_unique.xlsx</a></p>
+                    <p class="result-file" >ncRNA注释（total）统计表：<a target='_blank' href='./result/miRNA/1_Annotation/ncRNA'>./result/miRNA/1_Annotation/ncRNA/ncRNA_summary_total.xlsx</a></p>
+                    <p class="result-file" >ncRNA注释结果：<a target='_blank' href='./result/miRNA/1_Annotation/ncRNA'>./result/miRNA/1_Annotation/ncRNA/ncRNA_annotation.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.4&nbsp;新的 miRNA 预测</h3>
+<p class="paragraph">根据与基因组的比对结果，我们运用 mireap 分析未注释到任何信息的序列，进行新的 miRNA 预测分析，预测结果说明如下。
+</p>
+<p class="paragraph">mireap mmu-m0001 10:3125289:3125372:+ 84(nt) -24.50(kcal/mol)
+CCATAGAGCTGGGGATGTAGCTCAGTGGTAGAGTTCTTGCCTAGCATGCATGAGACCCTAGGTTCCATCCTCACTGCTACAAAA mmu-m0001 1341......(((((((((((.((((.((.(((...((.(.(((...))).).))...))))).)))).))))))))..)))......**********GGGGATGTAGCTCAGTGGTAGAGT*************************
+************************* mmu-m0001-5p 1341----------GGGGATGTAGCTCAGTGGTAGAGT-------------------------------------------------- CB0_13349715_x931 931----------GGGGATGTAGCTCAGTGGTAGAGT-------------------------------------------------- MC1_19748241_x32 32
+//</p>
+<p class="paragraph">每个miRNA的预测结果以 mireap 标记开始，以 // 标记结束。第二行为预测到的新 miRNA 名称（物种简称加数字构成），比对到的基因组序列名称、位置和方向，长度，最小自由能（MFE，Minimum Free Energy）。第三行为新 miRNA 序列。第四行为点括号标记的二级结构。包含星号的第五行（当该 miRNA 包含两个成熟 miRNA 时，也包括第六行）表示预测到的成熟 miRNA 信息，往下面每行表示用于预测该 miRNA 的序列，以及序列名称和拷贝数量。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表7 新miRNA注释结果示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>SeqID</th><th>Novel</th></tr><tr><td>Flag_31525552_x1</td><td>short-m0003-5p</td></tr><tr><td>Flag_28389281_x1</td><td>short-m0003-5p</td></tr></tbody></table><p class="tablenote col-12">注：第一列为去重的序列名，第二列为预测的新miRNA名称。</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表8 新 miRNA 的序列特征示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>Id</th><th>MFE</th><th>Length</th><th>AMFE</th><th>GC_content</th><th>MFEI</th></tr><tr><td>short-m0001</td><td>28.5</td><td>75</td><td>38</td><td>49.33333333</td><td>0.77027027</td></tr><tr><td>short-m0002</td><td>22.7</td><td>74</td><td>30.67567568</td><td>51.35135135</td><td>0.597368421</td></tr></tbody></table><p class="tablenote col-12">注：Id：新miRNA名称；<br>MFE：小自由能；<br>Length：新 miRNA 长度；<br>AMEF：矫正的MFE值；<br>GC_content：GC 含量；<br>MFEI：最小自由能指数。</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表9 新 miRNA 注释结果统计表</b><table class="onehead_table three-line-table table-sm" id="novo_annotation.summary"></table><p class="tablenote col-12">注：Sample：样品编号；<br>Novel miRNA：预测到的新 miRNA 数量；<br>Unique Reads、Total Reads：分别是预测到的新 miRNAs 对应的的测序结果中的去重后序列数量和序列总数。</p></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><img class="img-fluid" alt="" src="static/icon/structure.PNG"><b class="imgname col-12">图2 前体二级结构图</b></div></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >新miRNA预测的最小自由能指数信息表：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/MFEI.xlsx</a></p>
+                    <p class="result-file" >新miRNA预测的gff格式注释：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/mireap.gff</a></p>
+                    <p class="result-file" >新miRNA预测的aln格式注释：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/mireap.aln</a></p>
+                    <p class="result-file" >新miRNA预测结果统计表：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/novo_annotation.summary.xlsx</a></p>
+                    <p class="result-file" >新miRNA预测结果：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/novo_annotation.xlsx</a></p>
+                    <p class="result-file" >新miRNA的成熟体序列：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/novo_mature.fa</a></p>
+                    <p class="result-file" >新miRNA的前体序列：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/novo_precursor.fa</a></p>
+                    <p class="result-file" >新miRNA的二级结构图：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/structure.tar.gz</a></p>
+                    <p class="result-file" >新miRNA二级结构：<a target='_blank' href='./result/miRNA/1_Annotation/novo_RNA'>./result/miRNA/1_Annotation/novo_RNA/structure.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_4_1" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.5&nbsp;重复序列比对分析</h3>
+<p class="paragraph">重复序列比对使用真核生物 DNA 中重复序列数据库，Repbase 数据库（<a href="http://www.girinst.org/education/index.html" target="_blank">http://www.girinst.org/education/index.html</a>）进行比对分析。在Repbase 数据库有注释信息的物种，可直接注释所测的 sRNA。在 Repbase 数据库没有注释信息的物种，分别将 Total 序列以及 Unique 序列在Repbase 数据库进行比对注释，并对结果进行统计分析，以便尽可能地发现并去除测序结果中可能的 repeat 序列。将比对上不同 repeat 类型的统计结果以柱状图的形式展示，见<b>图3</b>，<b>图4</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr1_4_1_img0_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS3_chr1_4_1_img0_0_samples" src="./images/miRNA/1_Annotation/samples_unique_repeat_type.png" replace="samples"></div></div></div><b class="imgname col-12">图3 重复序列类型统计图（Unique）</b><p class="imgnote col-12">注：横坐标为 Unique Reads 数，纵坐标为重复类型。</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr1_4_1_img1_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS3_chr1_4_1_img1_0_samples" src="./images/miRNA/1_Annotation/samples_total_repeat_type.png" replace="samples"></div></div></div><b class="imgname col-12">图4 重复序列类型统计图（Total）</b><p class="imgnote col-12">注：横坐标为 Total Reads 数，纵坐标为重复类型。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_4_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_4_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>重复序列类型统计图（Unique）（png格式）：<a target='_blank' href='./images/miRNA/1_Annotation'>./images/miRNA/1_Annotation/samples_unique_repeat_type.png</a></p>
+                    <p class="result-file" replace=samples>重复序列类型统计图（Total）（png格式）：<a target='_blank' href='./images/miRNA/1_Annotation'>./images/miRNA/1_Annotation/samples_total_repeat_type.png</a></p>
+                    <p class="result-file" replace=samples>重复序列类型统计图（Total）：<a target='_blank' href='./result/miRNA/1_Annotation/repeat'>./result/miRNA/1_Annotation/repeat/samples_total_repeat_type.pdf</a></p>
+                    <p class="result-file" replace=samples>重复序列类型统计图（Unique）：<a target='_blank' href='./result/miRNA/1_Annotation/repeat'>./result/miRNA/1_Annotation/repeat/samples_unique_repeat_type.pdf</a></p>
+                    <p class="result-file" >重复序列比对结果：<a target='_blank' href='./result/miRNA/1_Annotation/repeat'>./result/miRNA/1_Annotation/repeat/repeat_annotation.xlsx</a></p>
+                    <p class="result-file" replace=samples>重复序列类型统计表（Total）：<a target='_blank' href='./result/miRNA/1_Annotation/repeat'>./result/miRNA/1_Annotation/repeat/samples_repeat_type_total.summary.xlsx</a></p>
+                    <p class="result-file" replace=samples>重复序列类型统计表（Unique）：<a target='_blank' href='./result/miRNA/1_Annotation/repeat'>./result/miRNA/1_Annotation/repeat/samples_repeat_type_unique.summary.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_4_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.6&nbsp;内含子和外显子比对</h3>
+<p class="paragraph">由于测序得到的 sRNA 有可能有来自 mRNA 的降解片段，为了去除这些基因来源的序列，将测序结果比对到 mRNA 的外显子和内含子，统计分析以获得来源于 mRNA 降解片段的 sRNA 。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><b class="tablename col-12">表10 内含子、外显子的 sRNA 数量统计</b><table class="onehead_table three-line-table table-sm" id="exon_intron"></table><p class="tablenote col-12">注：Sample：样品名；<br>ExonUniq：去重后外显子数目；<br>ExonTotal：外显子总数目；<br>IntronUniq：去重后内含子数目；<br>IntronTotal：内含子总数。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_4_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_4_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >内含子和外显子统计表：<a target='_blank' href='./result/miRNA/1_Annotation/gene'>./result/miRNA/1_Annotation/gene/exon_intron_annotation.summary.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr1_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">1.7&nbsp;Small RNA 分类注释汇总</h3>
+<p class="paragraph">我们总结所有 small RNA 与各类 RNA 的比对注释情况。small RNA 序列较短，一般很容易匹配到不同的片段，因而存在多种注释结果。为使每个 small RNA 有唯一的注释，按照 known miRNA &gt;piRNA&gt; rRNA &gt; tRNA &gt; snRNA &gt; snoRNA &gt; repeat &gt; gene &gt; novel miRNA 的优先级整理已有的注释结果。</p>
+<div class="row" component_type="table"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><b class="tablename col-12">表11 全部small RNA注释结果示例表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>ID</th><th>Type</th></tr><tr><td>Flag1_0_x1</td><td>known miRNA</td></tr><tr><td>Flag2_1_x1</td><td>known miRNA</td></tr><tr><td>Flag3_2_x1</td><td>known miRNA</td></tr></tbody></table><p class="tablenote col-12">注：第1列为序列名，第2列为最终被注释为的RNA种类。</p></div></div>
+<div class="" component_type="table"><b class="tablename col-12">表12 small RNA分类统计表（Unique）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="all_annotation_uniq_summary"></table></div><p class="tablenote col-12">注：第一列为样本名，第二列至最后一列分别是注释到各种RNA的去重序列数量。</p></div>
+<div class="" component_type="table"><b class="tablename col-12">表13 small RNA分类统计（Total）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="all_annotation_total_summary"></table></div><p class="tablenote col-12">注：第一列为样本名，第二列至最后一列分别是注释到各种RNA的序列总数。</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr1_5_img0_0" class="active">Uniq Reads</a><a data-toggle="pill" href="#partS3_chr1_5_img0_1" class="">Total Reads</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partS3_chr1_5_img0_0" src="./images/miRNA/1_Annotation/composition_uniq.png"><img class="img-fluid tab-pane" alt="" id="partS3_chr1_5_img0_1" src="./images/miRNA/1_Annotation/composition_total.png"></div></div></div><b class="imgname col-12">图5 small RNA分类统计图</b><p class="imgnote col-12">注：横坐标为样本名，对于 Uniq Reads， 纵坐标为注释到各种 RNA 的去重序列占总的去重序列的比例；对于 Total Reads 纵坐标为注释到各种 RNA 的所有序列占全部测序序列的比例。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr1_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr1_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >smallRNA（uniq）分类统计图（png格式）：<a target='_blank' href='./images/miRNA/1_Annotation'>./images/miRNA/1_Annotation/composition_uniq.png</a></p>
+                    <p class="result-file" >small RNA（total）分类统计图（png格式）：<a target='_blank' href='./images/miRNA/1_Annotation'>./images/miRNA/1_Annotation/composition_total.png</a></p>
+                    <p class="result-file" >small RNA（total）分类统计表：<a target='_blank' href='./result/miRNA/1_Annotation'>./result/miRNA/1_Annotation/all_annotation_total_summary.xlsx</a></p>
+                    <p class="result-file" >small RNA（uniq）分类统计表：<a target='_blank' href='./result/miRNA/1_Annotation'>./result/miRNA/1_Annotation/all_annotation_uniq_summary.xlsx</a></p>
+                    <p class="result-file" >small RNA（total）分类统计图：<a target='_blank' href='./result/miRNA/1_Annotation'>./result/miRNA/1_Annotation/composition_total.pdf</a></p>
+                    <p class="result-file" >small RNA（uniq）分类统计图：<a target='_blank' href='./result/miRNA/1_Annotation'>./result/miRNA/1_Annotation/composition_uniq.pdf</a></p>
+                    <p class="result-file" >small RNA分类注释结果：<a target='_blank' href='./result/miRNA/1_Annotation'>./result/miRNA/1_Annotation/all_annotation.txt.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partS3_chr2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;已知 miRNA 特征分析</h2>
+                                
+                            <div id="partS3_chr2_1" class="mar-bot-80">
+                                            <h3 class="section-title">2.1&nbsp;碱基偏好性</h3>
+<p class="paragraph">miRNA 不同碱基位置可能对碱基有不同的偏好性，如下所示，分别为不同长度的miRNA 首位上不同碱基的出现频率，和所有 miRNA各个位置上不同碱基的出现频率。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/2_miRNA_character/miRNA_First_Nucleotide_Bias.png"><b class="imgname col-12">图6 miRNA 首位碱基偏好性</b></div></div><p class="imgnote col-12">注：横坐标表示不同的miRNA长度，纵坐标为不同长度的miRNA首位上的不同碱基，出现的频率百分比。</p></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/2_miRNA_character/miRNA_Nucleotide_Bias_at_Each_Position.png"><b class="imgname col-12">图7 miRNA 各位点碱基偏好性</b></div></div><p class="imgnote col-12">注：横坐标表示miRNA的位点，纵坐标为miRNA的各个位点上的不同碱基出现的频率百分比。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr2_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr2_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >miRNA 首位碱基偏好性图（png格式）：<a target='_blank' href='./images/miRNA/2_miRNA_character'>./images/miRNA/2_miRNA_character/miRNA_First_Nucleotide_Bias.png</a></p>
+                    <p class="result-file" >miRNA 各位点碱基偏好性图（png格式）：<a target='_blank' href='./images/miRNA/2_miRNA_character'>./images/miRNA/2_miRNA_character/miRNA_Nucleotide_Bias_at_Each_Position.png</a></p>
+                    <p class="result-file" >miRNA 首位碱基偏好性图：<a target='_blank' href='./result/miRNA/2_miRNA_character/bias'>./result/miRNA/2_miRNA_character/bias/miRNA_First_Nucleotide_Bias.pdf</a></p>
+                    <p class="result-file" >miRNA 各位点碱基偏好性图：<a target='_blank' href='./result/miRNA/2_miRNA_character/bias'>./result/miRNA/2_miRNA_character/bias/miRNA_Nucleotide_Bias_at_Each_Position.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_chr2_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.2&nbsp;碱基编辑</h3>
+<p class="paragraph">miRNA 种子序列发生部分碱基改变可能使得作用靶基因发生改变。将测得序列与比对上的本物种已知 miRNA 进行比对，可以发现发生碱基突变编辑的 miRNA。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><b class="tablename col-12">表14 miRNA碱基编辑统计表示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>miRNA</th><th>Location</th><th>Site</th><th>Ref</th><th>a</th><th>b</th><th>c</th></tr><tr><td>hsa-mir-3128</td><td>stem-loop</td><td>3</td><td>U</td><td>-</td><td>-</td><td>C,1,5.56%</td></tr><tr><td>hsa-mir-3128</td><td>stem-loop</td><td>5</td><td>G</td><td>A,1,11.11%</td><td>-</td><td>-</td></tr><tr><td>hsa-mir-3128</td><td>stem-loop</td><td>7</td><td>A</td><td>-</td><td>U,1,6.67%</td><td>-</td></tr><tr><td>hsa-mir-3128</td><td>stem-loop</td><td>8</td><td>A</td><td>-</td><td>-</td><td>C,1,5.56%</td></tr><tr><td>hsa-mir-3128</td><td>stem-loop</td><td>10</td><td>U</td><td>-</td><td>-</td><td>A,1,5.56%</td></tr></tbody></table><p class="tablenote col-12">注：miRNA：miRNA前体编号；<br>Location：发生碱基编辑的成熟体来自前体的位置；<br>stem-loop：表示从前体得到一个成熟体（3’和5’指从前体的3’和5’端得到两个成熟体）；<br>Site：在miRNA成熟体中发生碱基编辑的碱基位点；<br>Ref：参考数据库中的碱基；<br>Samples：表示在各个样本中发生的碱基编辑类型，频率和比例（在该样本中与测到的注释为该miRNA的去重序列的比值）。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS_chr2_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS_chr2_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >碱基编辑结果：<a target='_blank' href='./result/miRNA/2_miRNA_character/edit'>./result/miRNA/2_miRNA_character/edit/miRBase.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr2_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.3&nbsp;保守性分析</h3>
+<p class="paragraph">我们将该物种与miRBase数据库中的近缘物种的miRNA成熟体序列进行Blast比对，从而观察miRNA在物种间的保守情况。结果如下所示。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><b class="tablename col-12">表15 miRNA保守性分析结果示例表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>rep seqs</th><th>ocu</th><th>oga</th><th>oha</th><th>oni</th></tr><tr><td>hsa-miR-99a-3p</td><td>ocu-miR-99a-3p(2)</td><td>-</td><td>-</td><td>-</td></tr><tr><td>hsa-miR-9-3p</td><td>ocu-miR-9-3p(3)</td><td>-</td><td>-</td><td>-</td></tr><tr><td>hsa-miR-92a-1-5p</td><td>ocu-miR-92a-5p(4)</td><td>-</td><td>oha-miR-92a-5p(2)</td><td>-</td></tr><tr><td>hsa-miR-92a-2-5p</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>hsa-miR-490-3p</td><td>ocu-miR-490-3p(3)</td><td>-</td><td>oha-miR-490-3p(3)</td><td>-</td></tr><tr><td>hsa-miR-455-3p</td><td>-</td><td>-</td><td>oha-miR-455-3p(2)</td><td>-</td></tr><tr><td>hsa-miR-454-5p</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>hsa-miR-454-3p</td><td>-</td><td>-</td><td>-</td><td>oni-miR-454b(4)</td></tr><tr><td>hsa-miR-365a-5p</td><td>ocu-miR-365-5p(2)</td><td>-</td><td>-</td><td>-</td></tr><tr><td>hsa-miR-365b-5p</td><td>ocu-miR-365-2-5p(3)</td><td>-</td><td>oha-miR-365a-2-5p(3)</td><td>-</td></tr></tbody></table><p class="tablenote col-12">注：第一行为miRBase数据库中各个物种的简称，第一列为miRNA成熟体编号，第二列至最后一列表示在对应物种中是否存在对应的保守性miNRA，“-”表示不存在，若存在则显示在该物种中的miRNA ID，括号中为miRNA间的差异碱基数量。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr2_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr2_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >保守型分析结果：<a target='_blank' href='./result/miRNA/2_miRNA_character/conservation'>./result/miRNA/2_miRNA_character/conservation/conservation.result.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr2_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">2.4&nbsp;家族分析</h3>
+<p class="paragraph">对检测到的已知 miRNA 进行家族（来源于 miRBase ）归类，并查找相应 miRNA 家族在其他物种（我们选择的是 miRBase 中所有的动物）中的存在情况。结果表格中第一行是物种名，其后第一列是已有 miRNA 家族名，表格中的数据项 “+” 表示在该物种中存在对应家族，“-” 表示不存在。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><b class="tablename col-12">表16 miRNA家族分析分析结果示例表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th></th><th>dpe</th><th>cbr</th><th>lgi</th><th>hco</th><th>far</th></tr><tr><td>mir-384</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-32</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-331</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-191</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-676</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-875</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-670</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-25</td><td>+</td><td>-</td><td>+</td><td>+</td><td>-</td></tr><tr><td>mir-490</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>mir-184</td><td>+</td><td>-</td><td>+</td><td>-</td><td>-</td></tr></tbody></table><p class="tablenote col-12">注：第一行为miRBase数据库中各个物种的简称，第一列为miRNA家族编号，第二列至最后一列表示在对应物种中是否存在该miRNA家族，“+”表示存在，“-”表示不存在。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr2_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr2_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >家族分析结果：<a target='_blank' href='./result/miRNA/2_miRNA_character/family'>./result/miRNA/2_miRNA_character/family/family.txt.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partS3_chr3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;已知 miRNA 表达量分析</h2>
+                                
+                            <div id="partS3_chr3_1" class="mar-bot-80">
+                                            <h3 class="section-title">3.1&nbsp;表达定量</h3>
+<p class="paragraph">根据比对到该物种 miRNA 成熟体的序列数量，统计测到的 miRNA 的 Reads Count 值。因为一个 miRNA 前体可能位于基因组多个位置上，不同位置的同一前体产生的成熟 miRNA 可能是相同或略有差异的，这些前体被命名为同一 miRNA，因此同一  miRNA 在丰度列表中可能反复出现，并会存在极小的差异，但随机选择其中一个对表达量分析的影响不大。因此我们选择同名 miRNA 中第一次出现的丰度作为该 
+ miRNA 的丰度，用于后续分析。 结果如下表所示。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><b class="tablename col-12">表17 miRNA表达量示例表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>ID</th><th>a</th><th>b</th><th>c</th></tr><tr><td>hsa-let-7a-5p</td><td>243336</td><td>270120</td><td>171433</td></tr><tr><td>hsa-let-7a-3p</td><td>2169</td><td>2767</td><td>1694</td></tr><tr><td>hsa-let-7b-5p</td><td>16936</td><td>15152</td><td>9255</td></tr></tbody></table><p class="tablenote col-12">注：第一列是miRNA ID，第二列至最后为miRNA在各个样本中的表达量Reads Count值。</p></div></div>
+<p class="paragraph">根据表达量的计算结果表格，将表达量分为不同的区间，对各样本在不同表达量区间内的基因的数目进行统计，结果见<b>图8</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr3_1_img0_0_samples" class="" replace="samples">samples</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS3_chr3_1_img0_0_samples" src="./images/miRNA/3_Expression/samples.CPM_distribution.png" replace="samples"></div></div></div><b class="imgname col-12">图8 表达量区间统计图</b><p class="imgnote col-12">注：横坐标表示表达量值范围，纵坐标表示该表达量区间基因的个数。</p></div>
+<p class="paragraph">根据表达量的计算结果表格，对各样本中鉴定到的 miRNA 进行统计，并对各样本间共有特有的 miRNA 统计结果进行Upset图展示，结果见<b>图9</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/UpSet.png"><b class="imgname col-12">图9 每个样本鉴定得到的miRNA Upset图</b></div></div><p class="imgnote col-12">注：number in each set 表示每个样本鉴定到的全部miRNA的数目；number of each intersection表示多个样本鉴定到的共有miRNA的数目；横坐标一个点表示该样本鉴定到的特有miRNA的数目；横坐标多个点连线表示连线的多个样本鉴定到的共有miRNA的数目。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr3_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr3_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=samples>表达量区间统计图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/samples.CPM_distribution.png</a></p>
+                    <p class="result-file" >样品间Upset图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/UpSet.png</a></p>
+                    <p class="result-file" replace=samples>表达量区间统计图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/samples.CPM_distribution.pdf</a></p>
+                    <p class="result-file" >样品间Upset图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/UpSet.pdf</a></p>
+                    <p class="result-file" >已知miRNA表达量：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/CPM.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr3_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.2&nbsp;表达密度分析</h3>
+<p class="paragraph">一般认为转录组的表达分析包括三个水平层面，即基因表达水平，转录本表达水平，外显子表达水平。同一个基因不同剪切形式的表达，可能引起截然不同的生物学效应。miRNA 密度分布能整体地考察样品所有 miRNA 的表达量模式，一般来说中等表达的 miRNA 占绝大多数，低表达和高表达的 miRNA 占一小部分。miRNA 在各个样本中的表达量特征统计结果见<b>图10</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr3_2_img0_0" class="active">密度图</a><a data-toggle="pill" href="#partS3_chr3_2_img0_1">小提琴图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="" id="partS3_chr3_2_img0_0" src="./images/miRNA/3_Expression/density.png"><img class="img-fluid tab-pane" alt="" id="partS3_chr3_2_img0_1" src="./images/miRNA/3_Expression/violin_plot.png"></div></div></div><b class="imgname col-12">图10 CPM 密度分布</b><p class="imgnote col-12">注：密度图：横坐标为基因的log10( CPM )值，纵坐标为对应表达量的 miRNA 分布密度；小提琴图：盒型中间的横线是中位数，盒型的上下边缘为75%，上下限为90%。外部形状为核密度估计。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr3_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr3_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >CPM密度分布图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/density.png</a></p>
+                    <p class="result-file" >CPM密度分布小提琴图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/violin_plot.png</a></p>
+                    <p class="result-file" >CPM密度分布图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/density.pdf</a></p>
+                    <p class="result-file" >CPM密度分布小提琴图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/violin_plot.pdf</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_chr3_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.3&nbsp;样品相关性分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">样品间<span varpoint="description">miRNA</span>表达水平相关性是检验实验可靠性和样本选择是否合理的重要指标，在做差异表达分析之前，应先检查样品间<span varpoint="description">miRNA</span>的表达水平相关性。我们用皮尔逊相关系数表示样品间<span varpoint="description">miRNA</span>的表达水平相关性，相关系数越接近1，表明样品之间表达模式的相似度越高。一般来说，相关系数在0.8-1之间属于极强相关，如果生物学重复的样本之间相关系数低于0.8，表示样品之间的相关性较低，见<b>图11</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/cor_pearson.png"><b class="imgname col-12">图11 样品相关性检验</b></div></div><p class="imgnote col-12">注：左侧和上侧为样本聚类情况，图中右侧和下侧为样本名称，不同颜色的方块代表两个样本的相关性高低情况。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS_chr3_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS_chr3_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >样品相关性图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/cor_pearson.png</a></p>
+                    <p class="result-file" >样品相关性图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/cor_pearson.pdf</a></p>
+                    <p class="result-file" >样品相关性表：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/cor_pearson.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_chr3_4" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.4&nbsp;PCA</h3>
+<p class="paragraph">PCA 主成分分析（Principal Components Analysis），通过线性变换，将高维数据降低至二维或三维，同时保持各方差贡献最大的特征，即降低数据复杂度。当有多个样品时，我们使用R语言的 DESeq软件包，根据表达量对各样品进行 PCA 主成分分析。PCA 分析可以把相似的样本聚到一起，距离越近表明样本间相似性越高。结果见<b>图12</b>， PCA图中Replication与sample的对应关系见分析结果中的PCA.xlsx。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/PCA.png"><b class="imgname col-12">图12 PCA分析</b></div></div><p class="imgnote col-12">注：横坐标为第一主成分，纵坐标为第二主成分。在图中的不同形状表示不同的样品，不同的颜色表示不同的分组。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS_chr3_4_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS_chr3_4_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >PCA分析图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression'>./images/miRNA/3_Expression/PCA.png</a></p>
+                    <p class="result-file" >PCA分析图：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/PCA.pdf</a></p>
+                    <p class="result-file" >PCA分析表：<a target='_blank' href='./result/miRNA/3_Expression'>./result/miRNA/3_Expression/PCA.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr3_5" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.5&nbsp;差异表达分析</h3>
+<p class="paragraph">根据各样品中 miRNA 的表达量数据，采用 <a data-toggle="tooltip" href="#" title="查看软件列表请点击该词跳转至附录-所用软件介绍。" data-template-id="Appendix_software" data-macro-id="6">DESeq</a>（version 1.18.0，Anders S 和 Huber W，2010）对 miRNA 进行差异表达分析，并按照表达量倍数差异（|<a data-toggle="tooltip" href="#" title="表达倍数差异，同一基因在两个样品中的表达量之商对2取对数，即 log2（sampleA/sampleB）。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="8">log2FoldChange</a>|&gt;1）和表达差异显著性（ <a data-toggle="tooltip" href="#" title="显著性，统计学根据显著性检验方法所得到的P 值，一般以P < 0.05 为显著， P <0.01 为非常显著，其含义是样本间的差异由抽样误差所致的概率小于0.05 或0.01。
+查看名词解释请点击该词跳转至附录-名词解释。" data-template-id="Appendix_glossary" data-macro-id="9">P-value</a> &lt;  0.05）筛选出差异的保守 miRNA。</p>
+<div class="row" component_type="table"><div class="col-xl-10 col-lg-10 col-10 offset-xl-1 offset-lg-1 offset-1"><b class="tablename col-12">表18 表达差异分析结果示例</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>id</th><th>baseMean</th><th>baseMeanA</th><th>baseMeanB</th><th>foldChange</th><th>log2FoldChange</th><th>pval</th><th>padj</th><th>Regulation</th></tr><tr><td>opo-mir-10-10</td><td>164</td><td>103</td><td>226</td><td>2.2</td><td>1.1</td><td>0.02</td><td>0.6</td><td>Up Regulation</td></tr><tr><td>opo-mir-10-11</td><td>545</td><td>304</td><td>786</td><td>2.6</td><td>1.3</td><td>0.002</td><td>0.1</td><td>Up Regulation</td></tr></tbody></table><p class="tablenote col-12">注：id：miRNA名称；<br>baseMean：标准化平均表达量；<br>baseMeanA：对照组标准化平均表达量；<br>baseMeanB：处理组标准化平均表达量；<br>foldChange：处理组/对照组的表达差异倍数；<br>log2FoldChange：对foldChange取log2的值；<br>pval：统计检验显著性；<br>padl：矫正后的pval；<br>Regulation：标记该基因是否为显著差异表达基因。</p></div></div>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><b class="tablename col-12">表19 表达差异分析结果统计</b><table class="onehead_table three-line-table table-sm" id="miRNA_DEG_count"></table><p class="tablenote col-12">注：Case：处理组；<br>Control：对照组；<br>Up-regulated miRNA：与Control相比，Case组的高表达miRNA数量；<br>Down-regulated miRNA：与Control相比，Case组的低表达miRNA数量；<br>Total DE miRNA：Case与Control组间显著差异表达的 miRNA数量。</p></div></div>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/DEG/DEG_stat.barplot.png"><b class="imgname col-12">图13 表达差异分析结果统计</b></div></div><p class="imgnote col-12">注：横坐标表示进行差异分析的比较组，纵坐标表示差异基因的个数，颜色中红色表示上调基因，绿色表示下调基因。</p></div>
+<p class="paragraph">采用R语言 ggplot2 软件包绘制差异表达基因的火山图和MA图。火山图同时展示基因的表达倍数差异和显著性结果，可直观了解基因分布情况，正常状况下，该图左右差异基因分布应大致对称。MA图常用来评估文库 Normalization 的好坏，左侧为低表达基因，右侧为高表达基因，一般标准化后，基因的表达量成对称分布，即表达差异趋势不随基因表达量变化而发生偏向。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr3_5_img1_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs 火山图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS3_chr3_5_img1_0_mRNA_de_pairs" src="./images/miRNA/3_Expression/DEG/mRNA_de_pairs.Volcano.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图14 差异表达基因的火山图</b><p class="imgnote col-12">注：横坐标为 log2FoldChange，纵坐标为 -log10（p-value）。图中两条竖虚线为2倍表达差异阈值；横虚线为 P-value=0.05 阈值。红点表示该组上调基因，蓝点表示该组下调基因，灰点表示非显著差异表达基因。</p></div>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr3_5_img2_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs MA图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="" id="partS3_chr3_5_img2_0_mRNA_de_pairs" src="./images/miRNA/3_Expression/DEG/mRNA_de_pairs.MA.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图15 差异表达基因的 MA 图</b><p class="imgnote col-12">注：横坐标为两样品基因表达量之积对2取对数的值，即 log2(A*B)，A和B分别表示基因在两样本的表达量，纵坐标为表达量之商对2取对数的值，即 log2(A/B)。红点表示该组上调基因，蓝点表示该组下调基因，灰点表示非显著差异表达基因。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr3_5_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr3_5_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >差异分析结果统计图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/DEG_stat.barplot.png</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs 火山图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/mRNA_de_pairs.Volcano.png</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs MA图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/mRNA_de_pairs.MA.png</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs MA图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/V_MA'>./result/miRNA/3_Expression/DEG/V_MA/mRNA_de_pairs.MA.pdf</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs 火山图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/V_MA'>./result/miRNA/3_Expression/DEG/V_MA/mRNA_de_pairs.Volcano.pdf</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs 差异分析结果：<a target='_blank' href='./result/miRNA/3_Expression/DEG/DESeq'>./result/miRNA/3_Expression/DEG/DESeq/mRNA_de_pairs.DESeq.DE_results.xlsx</a></p>
+                    <p class="result-file" >差异结果统计表：<a target='_blank' href='./result/miRNA/3_Expression/DEG/DESeq'>./result/miRNA/3_Expression/DEG/DESeq/DEG_count.xlsx</a></p>
+                    <p class="result-file" >差异结果统计图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/DESeq'>./result/miRNA/3_Expression/DEG/DESeq/DEG_stat.barplot.pdf</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs 差异上调结果：<a target='_blank' href='./result/miRNA/3_Expression/DEG/DESeq'>./result/miRNA/3_Expression/DEG/DESeq/mRNA_de_pairs.Up.xlsx</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs 差异下调结果：<a target='_blank' href='./result/miRNA/3_Expression/DEG/DESeq'>./result/miRNA/3_Expression/DEG/DESeq/mRNA_de_pairs.Down.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_ch3_8" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.6&nbsp;表达差异分析比较</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">根据差异分析的结果，统计各比较组之间的共有特有差异基因数量，如<b>图16</b>。维恩图（仅提供两组、 三组、 四组和五组比较的维恩图）展示了各比较组间差异<span varpoint="description">miRNA</span>的个数，以及比较组间的重叠关系，Upset图（仅提供两组以上比较的矩阵图）展示了两两比较组间共有的差异<span varpoint="description">miRNA</span>数目。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_ch3_8_img0_0" class="active">Upset图</a><a data-toggle="pill" href="#partS3_ch3_8_img0_1">维恩图</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane active" alt="只提供两组及以上的 UpSet 图" id="partS3_ch3_8_img0_0" src="./images/miRNA/3_Expression/DEG/DEG_Upset.png"><img class="img-fluid tab-pane" alt="仅提供两组、 三组、 四组和五组比较的维恩图" id="partS3_ch3_8_img0_1" src="./images/miRNA/3_Expression/DEG/venn.png"></div></div></div><b class="imgname col-12">图16 各组差异分析之间共有特有的差异<span varpoint="description">miRNA</span></b><p class="imgnote col-12">注：Upset图：number in each set 表示每个比较组鉴定到的全部差异miRNA的数目，number of each intersection表示多个比较组鉴定到的共有差异miRNA的数目，横坐标一个点表示该比较组鉴定到的特有差异miRNA的数目，横坐标多个点连线表示连线的多个比较组鉴定到的共有差异miRNA的数目；维恩图：各个圈中的数字之和代表该比较组合的差异miRNA总个数，圆圈交叠的部分表示两个比较组之间共有的差异miRNA。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_ch3_8_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_ch3_8_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >各组差异分析之间共有特有的差异基因Upset图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/DEG_Upset.png</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异基因维恩图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/venn.png</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异miRNA维恩图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/Venn'>./result/miRNA/3_Expression/DEG/Venn/venn.pdf</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异miRNA Upset图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/Venn'>./result/miRNA/3_Expression/DEG/Venn/DEG_Upset.pdf</a></p>
+                    <p class="result-file" >各组差异分析之间共有特有的差异miRNA列表：<a target='_blank' href='./result/miRNA/3_Expression/DEG/Venn'>./result/miRNA/3_Expression/DEG/Venn/diff_gene_of_all_groups.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr3_6" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.7&nbsp;聚类分析</h3>
+<p class="paragraph">聚类分析用于判断差异表达 miRNA 在不同实验条件下的表达模式；在样品间表达量相关性高的 miRNA 被归为一类，通常这些 miRNA 在某些生物学过程，或者某个代谢、信号通路中存在实际的联系。因此通过表达量聚类我们可以发现 miRNA 间未知的生物学联系。</p>
+<p class="paragraph">我们使用R语言 Pheatmap 软件包对所有 miRNA 和样品进行双向聚类分析，根据同一 miRNA 在不同样品中的表达水平和同一样品中不同 miRNA 的表达模式进行聚类，采用 Euclidean 方法计算距离，层次聚类最长距离法（Complete Linkage）进行聚类。结果见<b>图17</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-10 offset-xl-3 offset-lg-3 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/DEG/ALL.png"><b class="imgname col-12">图17 差异表达 miRNA 聚类</b></div></div><p class="imgnote col-12">注：横向表示 miRNA ，每一列为一个样本，红色表示高表达 miRNA ，绿色表示低表达 miRNA 。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr3_6_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr3_6_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >差异表miRNA 聚类（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/ALL.png</a></p>
+                    <p class="result-file" >差异miRNA聚类图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/Heatmap'>./result/miRNA/3_Expression/DEG/Heatmap/ALL.pdf</a></p>
+                    <p class="result-file" >差异miRNA聚类数据表：<a target='_blank' href='./result/miRNA/3_Expression/DEG/Heatmap'>./result/miRNA/3_Expression/DEG/Heatmap/ALL.heatmap.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_chr3_7" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">3.8&nbsp;趋势分析</h3>
+<p class="paragraph">根据上一节聚类分析中层次聚类的结果，将差异基因按照表达模式的不同，划分到不同的Cluster（同一个Cluster中的基因表达趋势相近），从而获得基因的聚类结果。结果展示见<b>图18</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1"><img class="img-fluid" alt="" src="./images/miRNA/3_Expression/DEG/ALL_cluster_plots.png"><b class="imgname col-12">图18 趋势分析</b></div></div><p class="imgnote col-12">注：图中灰色线展示每个Cluster中基因的表达模式，蓝色的线表示Cluster中的所有基因在样品中表达量的平均值。</p></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS_chr3_7_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS_chr3_7_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >趋势分析图（png格式）：<a target='_blank' href='./images/miRNA/3_Expression/DEG'>./images/miRNA/3_Expression/DEG/ALL_cluster_plots.png</a></p>
+                    <p class="result-file" >趋势分析图：<a target='_blank' href='./result/miRNA/3_Expression/DEG/trend'>./result/miRNA/3_Expression/DEG/trend/ALL_cluster_plots.pdf</a></p>
+                    <p class="result-file" >趋势分析数据表：<a target='_blank' href='./result/miRNA/3_Expression/DEG/trend'>./result/miRNA/3_Expression/DEG/trend/ALL_cluster.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                                        </div>
+                        <div id="partS3_chr4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">4&nbsp;miRNA 靶基因分析</h2>
+                                
+                            <div id="partS3_chr4_1" class="mar-bot-80">
+                                            <h3 class="section-title">4.1&nbsp;靶基因预测</h3>
+<p class="paragraph">miRNA 主要通过互补配对结合到靶位点。对于动物，我们使用 <a data-toggle="tooltip" href="#" title="查看软件列表请点击该词跳转至附录-所用软件介绍。" data-template-id="Appendix_software" data-macro-id="16">miranda</a> 以该物种的 mRNA 的 3‘UTR’ 序列为目标序列，对差异表达的 miRNA 序列，进行靶基因预测。对于植物，我们使用 <a data-toggle="tooltip" href="#" title="查看软件列表请点击该词跳转至附录-所用软件介绍。" data-template-id="Appendix_software" data-macro-id="17">psRobot</a> 以该物种的 mRNA 序列为目标序列进行靶基因预测。</p>
+<div class="row" component_type="table"><div class="col-xl-6 col-lg-6 col-8 offset-xl-3 offset-lg-3 offset-2"><b class="tablename col-12">表20 靶基因预测结果统计表</b><table class="onehead_table three-line-table table-sm" id="miRNA_target_summary"></table><p class="tablenote col-12">注：miRNA：预测到靶基因的 miRNA 数；<br>target gene：预测到的靶基因数；<br>target site：预测到的靶位点数（一个靶基因可能存在多个靶位点）。</p></div></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr4_1_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr4_1_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" >靶基因预测结果：<a target='_blank' href='./result/miRNA/4_miRNA_target'>./result/miRNA/4_miRNA_target/miRNA_target.txt.gz</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS3_chr4_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.2&nbsp;GO 富集分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">使用topGO进行GO富集分析，分析时利用GO term 注释的差异<span varpoint="description">miRNA靶基因</span>对每个term 的<span varpoint="description">miRNA靶基因</span>列表和<span varpoint="description">miRNA靶基因</span>数目进行计算，然后通过超几何分布方法计算P-value（显著富集的标准为P-value &lt; 0.05），找出与整个基因组背景相比，差异<span varpoint="description">miRNA靶基因</span>显著富集的GO term ，从而确定差异<span varpoint="description">miRNA靶基因</span>行使的主要生物学功能。</p>
+<div class="" component_type="table"><b class="tablename col-12">表21 GO富集分析（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="miRNA_GO_exam"></table></div><p class="tablenote col-12">注：Catergory：富集到的GO Term所处的分类；<br>GO_Term：富集到的GO条目；<br>Up/Down：富集到该GO条目的上/下调基因；<br>Pvalue：富集显著性P值；<br>FDR：P值校正值。</p></div>
+<p class="paragraph">对差异表达的<span varpoint="description">miRNA靶基因</span>的GO富集分析结果，按照分子功能MF、生物过程BP 和细胞组分CC 进行GO 分类，挑选每个GO 分类中挑选p-value最小即富集最显著的前10个GO term条目进行展示，结果见<b>图19</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr4_2_img0_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partS3_chr4_2_img0_0_mRNA_de_pairs" src="./images/miRNA/4_miRNA_target/mRNA_de_pairs_GO_enrichment_pvalue_barplot.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图19 GO富集分析柱状图</b><p class="imgnote col-12">注：横坐标为Go level2等级的term，纵坐标为每个term富集的-log10（p-value）。</p></div>
+<p class="paragraph">根据GO富集结果，通过Rich factor、FDR值和富集到此GO Term 上的<span varpoint="description">miRNA靶基因</span>个数来衡量富集的程度。其中，Rich factor 指该GO Term 中富集到的差异<span varpoint="description">miRNA靶基因</span>个数与注释到的差异<span varpoint="description">miRNA靶基因</span>个数的比值。Rich factor越大，表示富集的程度越大。FDR一般取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20个GO Term 条目进行展示，结果见<b>图20</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr4_2_img1_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何GO Term" id="partS3_chr4_2_img1_0_mRNA_de_pairs" src="./images/miRNA/4_miRNA_target/mRNA_de_pairs_GO.richfactor.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图20 GO富集分析气泡图</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr4_2_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr4_2_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs差异基因GO富集柱状图（png格式）：<a target='_blank' href='./images/miRNA/4_miRNA_target'>./images/miRNA/4_miRNA_target/mRNA_de_pairs_GO_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs差异基因GO富集气泡图（png格式）：<a target='_blank' href='./images/miRNA/4_miRNA_target'>./images/miRNA/4_miRNA_target/mRNA_de_pairs_GO.richfactor.png</a></p>
+                    <p class="result-file" >mRNA_de_pairs差异基因GO富集气泡图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/GO.richfactor.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs 差异基因在基因的分子功能分类下的 GO 富集 DAG图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/topGO_MF_top10.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs 差异基因在生物学过程分类下的 GO 富集 DAG图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/topGO_BP_top10.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs 差异基因在细胞的组件作用分类下的 GO 富集 DAG图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/topGO_CC_top10.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs差异基因GO富集柱状图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/GO_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs 差异基因 GO 富集分析结果：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/GO_enrichment.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_chr4_2_2" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.3&nbsp;GO有向无环图</h3>
+<p class="paragraph">富集分析结果会分别给出GO三个 ontology（细胞组分、分子功能和生物过程）的有向无环图，在这个图中，越接近根结点的 GO term越概括，往下分支的 GO term为注释到更细层级的 term。 程序默认把显著性最高前10个GO term设置为方形，其他的GO term为圆形。颜色越深，代表该GO term越显著，颜色由浅到深为无色-浅黄-深黄-红色，见<b>图21</b>。</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/DAG_exam.png"><b class="imgname col-12">图21 Gene Ontology DAG富集图（示例）</b></div></div><p class="imgnote col-12">注：每个节点代表一个 GO 术语，分支代表包含关系，从上至下所定义的功能范围越来越小，方框代表富集程度 top10 的 GO 术语，颜色越深代表富集程度越高。</p></div>
+</div>
+                                            
+                            <div id="partS3_chr4_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.4&nbsp;KEGG 富集分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<div class="" component_type="table"><b class="tablename col-12">表22 KEGG富集分析（部分）</b><div class="overflow-table"><table class="onehead_table three-line-table table-sm" id="miRNA_KEGG_exam"></table></div><p class="tablenote col-12">注：PathwayID：通路ID；<br>Pathway：通路名称；<br>Up/Down_number：富集到该条通路下的上/下调基因数量；<br>DEG_number：富集到该条通路下的差异基因总数；<br>total_number：该条通路下的基因总数；<br>Up/Down_gene：富集到该条通路下的上/下调基因ID（名称）。</p></div>
+<p class="paragraph">根据差异表达的<span varpoint="description">miRNA靶基因</span>的 KEGG 富集分析结果，挑选 p-value 最小即富集最显著的前30个 Pathway 进行展示，结果见<b>图22</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr4_3_img0_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partS3_chr4_3_img0_0_mRNA_de_pairs" src="./images/miRNA/4_miRNA_target/mRNA_de_pairs_KEGG_enrichment_pvalue_barplot.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图22 KEGG Pathway 富集结果柱状图</b><p class="imgnote col-12">注：横坐标为pathway名称，纵坐标为每个pathway富集的-log10（p-value）。</p></div>
+<p class="paragraph">根据 KEGG 富集结果，通过 Rich factor、FDR 值和富集到此 pathway上的<span varpoint="description">miRNA靶基因</span>个数来衡量富集的程度。其中，Rich factor 指该pathway 中富集到的差异<span varpoint="description">miRNA靶基因</span>个数与注释到的差异<span varpoint="description">miRNA靶基因</span>个数的比值。Rich factor 越大，表示富集的程度越大。FDR 一般取值范围为0-1，越接近于零，表示富集越显著。挑选 FDR 值最小的即富集最显著的前20条 KEGG pathway 进行展示，结果见<b>图23</b>。</p>
+<div class="row" component_type="imgbox"><div class="col-xl-8 col-lg-8 col-10 offset-xl-2 offset-lg-2 offset-1 imgbox"><div class="row"><div class="col-xl-2 col-lg-2 col-2 nav flex-column"><a data-toggle="pill" href="#partS3_chr4_3_img1_0_mRNA_de_pairs" class="" replace="mRNA_de_pairs">mRNA_de_pairs</a></div><div class="col-xl-10 col-lg-10 col-10 tab-content"><img class="img-fluid tab-pane" alt="本组差异分析没有差异基因或没有富集到任何通路" id="partS3_chr4_3_img1_0_mRNA_de_pairs" src="./images/miRNA/4_miRNA_target/mRNA_de_pairs_KEGG.richfactor.png" replace="mRNA_de_pairs"></div></div></div><b class="imgname col-12">图23 KEGG 富集分析</b></div>
+
+        <button type="button"  class="btn btn-outline-secondary" data-toggle="collapse" data-target="#partS3_chr4_3_result"><span class="glyphicon glyphicon-folder-close"></span> 结果文件</button>
+        <div id="partS3_chr4_3_result" class="card collapse d-print-block">
+            <div class="card-body">
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs差异基因KEGG富集柱状图（png格式）：<a target='_blank' href='./images/miRNA/4_miRNA_target'>./images/miRNA/4_miRNA_target/mRNA_de_pairs_KEGG_enrichment_pvalue_barplot.png</a></p>
+                    <p class="result-file" replace=mRNA_de_pairs>mRNA_de_pairs差异基因KEGG富集气泡图（png格式）：<a target='_blank' href='./images/miRNA/4_miRNA_target'>./images/miRNA/4_miRNA_target/mRNA_de_pairs_KEGG.richfactor.png</a></p>
+                    <p class="result-file" >mRNA_de_pairs差异基因KEGG富集气泡图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/KEGG.richfactor.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs差异基因KEGG富集气泡图：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/KEGG_enrichment_pvalue_barplot.pdf</a></p>
+                    <p class="result-file" >mRNA_de_pairs 差异基因 KEGG 富集分析结果：<a target='_blank' href='./result/miRNA/4_miRNA_target/mRNA_de_pairs'>./result/miRNA/4_miRNA_target/mRNA_de_pairs/KEGG_enrichment.xlsx</a></p>
+                            
+            </div>
+        </div>
+</div>
+                                            
+                            <div id="partS_ch4_2_3" class="mar-bot-80">
+                                            
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h3 class="section-title">4.5&nbsp;KO分析</h3>
+<div component_type="varpoint" style="display:none">
+
+	
+
+</div>
+<p class="paragraph">ko 编号表示一个通路，这个通路是不分物种的，相当于所有物种的这一通路的并集。K 编号表示一个基因，是 ko 通路中的基本单位，某一 K 编号代表的不是某一具体物种的基因，而是所有物种的某一同源基因的统称。在 KEGG_enrichment.xls（具体位置见下方结果文件）中 URL 列为该行 Pathway 在 KEGG 数据库中对应的代谢通路图的链接，打开 URL 列的网页，可查看实验组和对照组差异表达<span varpoint="description">miRNA 靶基因</span>在 Pathway 通路上的不同。下图为一个代谢通路图示例（仅为图片示例，不能演示 KEGG 网站中的动态效果），标红色的节点包含实验组上调<span varpoint="description">miRNA 靶基因</span>；标绿色的节点包含对照组上调<span varpoint="description">miRNA 靶基因</span>；标紫色的节点既包含实验组上调<span varpoint="description">miRNA 靶基因</span>，也包含对照组上调<span varpoint="description">miRNA 靶基因</span>。将鼠标指在节点上将会弹出节点的详细描述，点击各个节点可以跳转到 KEGG 数据库中对应的具体信息页。右键点击图片可选择保存该代谢通路图。</p>
+<div component_type="img"><div class="row"><div class="col-xl-12 col-lg-12 col-12"><img class="img-fluid" alt="" src="static/icon/KO_exam.png"><b class="imgname col-12">图24 代谢通路图示例</b></div></div><p class="imgnote col-12">注：方框一般表示酶，小圆圈表示代谢物，圆角框表示另一个代谢通路图。</p></div>
+</div>
+                                            
+                                        </div>
+                </div>                
+            </div>
+            <div id="partA_tab_pane" class="tab-pane  bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none">
+                    <a href="http://www.personalbio.cn" target="_blank"><img src="static/icon/logo.png" link="www.personalbio.cn"></a>
+                    <nav class="nav-pills scrollspy">
+                            <a class="nav-link active" href="#partA_ch1">1&nbsp;数据库介绍</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partA_ch1_1">1.1&nbsp;GO</a>
+                                    <a class="nav-link" href="#partA_ch1_2">1.2&nbsp;KEGG</a>
+                                    <a class="nav-link" href="#partA_ch1_3">1.3&nbsp;UniProt</a>
+                                    <a class="nav-link" href="#partA_ch1_4">1.4&nbsp;EC</a>
+                                    <a class="nav-link" href="#partA_ch1_5">1.5&nbsp;eggNOG</a>
+                            </nav>
+                            <a class="nav-link " href="#partA_ch2">2&nbsp;所用软件介绍</a>
+                            <a class="nav-link " href="#partA_ch3">3&nbsp;参考文献</a>
+                            <a class="nav-link " href="#partA_ch4">4&nbsp;名词解释</a>
+                            <a class="nav-link " href="#partA_ch5">5&nbsp;常用术语</a>
+                            <nav class="nav-pills">
+                                    <a class="nav-link" href="#partA_ch5_1">5.1&nbsp;FASTQ 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_2">5.2&nbsp;质量值</a>
+                                    <a class="nav-link" href="#partA_ch5_3">5.3&nbsp;四分位数</a>
+                                    <a class="nav-link" href="#partA_ch5_4">5.4&nbsp;Sam / Bam 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_5">5.5&nbsp;RPKM / FPKM</a>
+                                    <a class="nav-link" href="#partA_ch5_6">5.6&nbsp;GFF /GTF 格式</a>
+                                    <a class="nav-link" href="#partA_ch5_8">5.7&nbsp;FASTA 格式</a>
+                            </nav>
+                            <a class="nav-link " href="#partA_ch6">6&nbsp;常见问题</a>
+                    </nav>
+                </div>
+
+                <div class="content bg-white">
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                                <h1 class="display-4 font-weight-bold">附录</h1>
+                        </div>
+                        <div id="partA_ch1" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">1&nbsp;数据库介绍</h2>
+                                
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_1">GO</a>
+                                    </div>
+                                    <div id="partA_ch1_1" class="card-body collapse show">
+<p class="paragraph">基因本体论联合会建立的数据库（Gene Ontology，<a href="http://geneontology.org/" target="_blank">http://geneontology.org/</a>）。GO的产生主要是为了解决同一基因在不同数据库定义的混乱性以及不同物种的同一基因在功能定义上的混乱性。它是一个国际标准化的基因功能分类体系，提供了一套动态更新的标准词汇表（Controlled Vocabulary）来全面描述生物体中基因和基因产物的属性。GO 涵盖三个方面，分别描述基因的分子功能（Molecular Function）、细胞的组件作用（Cellular Component）、参与的生物学过程（Biological Process）。基因或蛋白质可以通过 ID 对应或者序列注释的方法找到与之对应的 GO 编号，而 GO 编号可用于对应到 GO Term，即功能类别或者细胞定位。</p>
+<p class="paragraph">GO 的基本单元是 Term，每个 Term 有一个唯一的标示符（由 “GO:” 加上7个数字组成，例如 GO:0072669）；每类 Ontology 的 Term 通过它们之间的联系( is_a, part_of, regulate)构成一个有向无环的拓扑结构。GOSlim 是缩减版的 GO 术语，它提供了 GO 注释的概述性结果。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_2">KEGG</a>
+                                    </div>
+                                    <div id="partA_ch1_2" class="card-body collapse show">
+    <p class="paragraph">京都基因与基因组百科全书（Kyoto Encyclopedia of Genes and Genomes，<a href=\"http://www.kegg.jp/\" target=\"_blank\">http://www.kegg.jp/</a>）是一个整合了基因组、化学和系统功能信息的数据库。把从已经完整测序的基因组中得到的基因目录与更高级别的细胞、物种和生态系统水平的系统功能关联起来是KEGG数据库的特色之一。KEGG 注释主要包括：（1）KO （KEGG Ortholog）注释，即将分子网络的相关信息进行跨物种注释； （2）KEGG Pathway 注释，即代谢通路注释，获得物种内分子间相互作用和反应的网络。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_3">UniProt</a>
+                                    </div>
+                                    <div id="partA_ch1_3" class="card-body collapse show">
+    <p class="paragraph">UniProt 知识库（UniProt Knowledgebase，<a href=\"http://www.uniprot.org/help/uniprotkb\" target=\"_blank\">http://www.uniprot.org/help/uniprotkb</a>）的子数据库，是经过有经验的分子生物学家和蛋白质化学家仔细核实的高质量的、手工注释的、非冗余的蛋白数据集。SwissProt数据库的每个条目都有详细的注释，包括结构域、功能位点、跨膜区域、二硫键位置、翻译后修饰、突变体等。该数据库中还包括了与核酸序列数据库EMBL/GenBank/DDBJ、蛋白质结构数据库PDB以及Prosite、PRINTTS等十多个二次数据库的交叉引用代码。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_4">EC</a>
+                                    </div>
+                                    <div id="partA_ch1_4" class="card-body collapse show">
+    <p class="paragraph">国际生物化学会酶学委员会（Enzyme Commission，<a href=\"http://enzyme.expasy.org\" target=\"_blank\">http://enzyme.expasy.org/</a>），根据酶所催化的反应类型和机理，把酶分成6大类：氧化还原酶、转移酶、水解酶、裂合酶、异构酶及合成酶。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch1_5">eggNOG</a>
+                                    </div>
+                                    <div id="partA_ch1_5" class="card-body collapse show">
+    <p class="paragraph">真核生物直系同源蛋白质聚类（Evolutionary Genealogy of Genes: Non-supervised Orthologous Groups，<a href=\"http://eggnog.embl.de/version_3.0\" target=\"_blank\">http://eggnog.embl.de/version_3.0/</a>），具体信息请参考(<a href=\"http://www.ncbi.nlm.nih.gov/COG/\" target=\"_blank\">http://www.ncbi.nlm.nih.gov/COG/</a> )。我们将列出所有基因的 eggNOG ID ，然后把这些 eggNOG ID 归入适当的 eggNOG 分类单元(Category)，由此对基因组的所有基因功能做分类统计，从宏观上认识该物种的基因功能分布特征。</p>
+    <p class="paragraph">构成每个 eggNOG 的蛋白都是被假定为来自于一个祖先蛋白，并且因此或者是直系同源（Orthologs） 或者是旁系同源（Paralogs）。Orthologs 是指来自于不同物种的由垂直家系（物种形成）进化而来的蛋白，并且典型的保留与原始蛋白有相同的功能。Paralogs 是那些在一定物种中的来源于基因复制的蛋白，可能会进化出新的与原来有关的功能。</p>
+</div>   
+                            </div>
+                                        </div>
+                        <div id="partA_ch2" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">2&nbsp;所用软件介绍</h2>
+                                
+                                        
+                                        
+<div class="row">
+	<div class="col-xl-12 col-lg-12 col-12">
+		<b class="tablename col-12">表1 所用软件介绍</b>
+		<table class="onehead_table three-line-table table-sm"><tbody>
+			<tr><th>软件</th><th>功能</th><th>参数</th></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.bioconductor.org/packages/release/bioc/html/DESeq.html">DESeq</a></td><td>差异分析</td><td>|log2foldchang|>1 和 pvalue<0.05</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.microrna.org/microrna/home.do">miRanda</a></td><td>LncRNA/CircRNA-miRNA结合位点分析（动物）</td><td>同物种miRNA序列</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://omicslab.genetics.ac.cn/psRobot/">psRobot</a></td><td>LncRNA/CircRNA-miRNA结合位点分析（植物）</td><td>同物种miRNA序列</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://ggplot2.org/">ggplot2</a></td><td>绘制火山图、MA图</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://cran.r-project.org/web/packages/pheatmap/index.html">Pheatmap</a></td><td>聚类分析</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.bioconductor.org/packages/release/bioc/html/RamiGO.html">topGO</a></td><td>GO映射到DAG</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://bowtie-bio.sourceforge.net/index.shtml">bowtie</a></td><td>Anchor Reads 重新比对</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml">Bowtie2</a></td><td>Reads 与转录本/基因序列比对</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://www.blast2go.com/">Blast2go</a></td><td>GO 注释</td><td>默认参数</td></tr>
+	        
+            <tr><td><a target="_blank" href="http://www.genome.jp/tools/kaas/">KAAS</a></td><td>KEGG 注释</td><td>Bi-directional Best Hit (BBH)</td></tr>
+	        
+            <tr><td><a target="_blank" href="https://www.mdc-berlin.de/content/mirdeep2-documentation?mdcbl%5B0%5D=/n-rajewsky%23t-data%2Csoftware%26resources&mdctl=0&mdcou=20738&mdcot=6&mdcbv=71nDTh7VzOJOW6SFGuFySs4mus4wnovu-t2LZzV2dL8#t-data,software&resources">miRDeep2</a></td><td>该软件包用于识别已知的或新的miRNA</td><td>默认参数</td></tr>
+	        
+        </tbody></table>
+    </div>
+</div>
+
+                                        
+                                        </div>
+                        <div id="partA_ch3" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">3&nbsp;参考文献</h2>
+                                
+                                        
+                                        
+	<p class="literature">
+    
+            [1] Minoru Kanehisa,* Susumu Goto, Shuichi Kawashima, Yasushi Okuno, and Masahiro Hattori. The KEGG resource for deciphering the genome[J]. Nucleic Acids Res. 2004 January 1; 32（Database issue）: D277–D280. <br>
+    
+            [2] Zhou L., Chen J., Li Z., Li X., Hu X., et al. (2010). Integrated profiling of microRNAs and mRNAs: microRNAs located on Xq27.3 associate with clear cell renal cell carcinoma. PLoS One 5: e15224. <br>
+    
+            [3] Michael I Love,Wolfgang Huber,Simon Anders.(2014).Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.Genome Biology. <br>
+    
+            [4] Wang L., Feng Z., Wang X., Wang X., Zhang X. (2010). DEGseq: an R package for identifying differentially expressed genes from RNA-seq data. Bioinformatics 26, 136-8. <br>
+    
+            [5] Kanehisa M, Araki M, Goto S, Hattori M, Hirakawa M, et al. (2008). KEGG for linking genomes to life and the environment. Nucleic Acids researpartA_ch16:D480–484. <br>
+    
+            [6] Gotz S, Garcia-Gomez JM, Terol J, Williams TD, Nagaraj SH, Nueda MJ, Robles M, Talon M, Dopazo J, Conesa A: High-throughput functional annotation and data mining with the Blast2GO suite. Nucleic acids research 2008, 36(10):3420-3435. <br>
+    
+            [7] Tatusov RL, Fedorova ND, Jackson JD, Jacobs AR, Kiryutin B, Koonin EV, Krylov DM, Mazumder R, Mekhedov SL, Nikolskaya AN, Rao BS, Smirnov S, Sverdlov AV, Vasudevan S, Wolf YI, Yin JJ, Natale DA. The COG database: an updated version includes eukaryotes[J]. BMC Bioinformatics. 2003 Sep 11,4:41. <br>
+    
+            [8] Powell S, Szklarczyk D, Trachana K, Roth A, Kuhn M, Muller J, Arnold R, Rattei T, Letunic I, Doerks T, Jensen LJ, von Mering C, Bork P. eggNOG v3.0: orthologous groups covering 1133 organisms at 41 different taxonomic ranges[J]. Nucleic Acids Res. Epub 2011 Nov 16; PubMed 22096231. <br>
+    
+            [9] The Gene Ontology Consortium, Michael Ashburner, Catherine A. Ball, Judith A. Blake, David Botstein, Heather Butler, J. Michael Cherry, Allan P. Davis, Kara Dolinski, Selina S. Dwight, Janan T. Eppig, Midori A. Harris, David P. Hill, Laurie Issel-Tarver, Andrew Kasarskis, Suzanna Lewis, John C. Matese, Joel E. Richardson, Martin Ringwald, Gerald M. Rubin, and Gavin Sherlock. Gene Ontology: tool for the unification of biology[J]. Nat Genet. 2000 May, 25（1）: 25–29. 
+    
+    </p>
+
+                                        
+                                        </div>
+                        <div id="partA_ch4" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">4&nbsp;名词解释</h2>
+                                
+                                        
+                                        
+	<ul  class="list-group">
+	        
+	                <li class="list-group-item"><b>log2FoldChange：</b>表达倍数差异，同一基因在两个样品中的表达量之商对2取对数，即 log2（sampleA/sampleB）。</li>
+	        
+	                <li class="list-group-item"><b>P-value：</b>显著性，统计学根据显著性检验方法所得到的P 值，一般以P < 0.05 为显著， P <0.01 为非常显著，其含义是样本间的差异由抽样误差所致的概率小于0.05 或0.01。</li>
+	        
+	                <li class="list-group-item"><b>转录本 / Transcript：</b>是由一条基因通过转录形成的一种或多种可供编码蛋白质的成熟的mRNA。</li>
+	        
+	                <li class="list-group-item"><b>Read / Reads：</b>测序中每一条序列称为一个 Read。</li>
+	        
+	                <li class="list-group-item"><b>Raw Data / Raw Reads：</b>测序下机的原始数据。</li>
+	        
+	                <li class="list-group-item"><b>Clean Data / Clean Reads：</b>去除接头和低质量 Reads 后的数据，后续分析均基于Clean Data。</li>
+	        
+	                <li class="list-group-item"><b>接头/ Adapter：</b>接头是测序时在序列两端分别加上的一段人工序列，接头上含有与测序引物互补结合的序列，通过和测序引物结合来对目的片段进行测序。当加上接头后的序列片段比实际测序读长短时， 3’端会测到接头序列，接头序列在分析之前需要去除掉。</li>
+	        
+	                <li class="list-group-item"><b>模糊碱基/ N：</b>测序中不能确定的碱基，以N表示。一条序列中 N 越多说明该序列质量越低，一般该种序列需要剔除掉。</li>
+	        
+	                <li class="list-group-item"><b>Read count：</b>比对到一个基因上的 Reads 数目。</li>
+	        
+	                <li class="list-group-item"><b>CPM：</b>计算公式为：CPM=C/N*1000000，其中 C 为比对到该基因的 Reads 数，N 为比对到所基因的总 Reads 数。</li>
+	        
+	</ul>
+
+                                        
+                                        </div>
+                        <div id="partA_ch5" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">5&nbsp;常用术语</h2>
+                                
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_1">FASTQ 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_1" class="card-body collapse show">
+<p class="paragraph">FASTQ 格式（<a href="http://en.wikipedia.org/wiki/FASTQ_format" target="_blank">http://en.wikipedia.org/wiki/FASTQ_format</a>）是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本编辑软件（如写字板、UltraEdit 、EditPlus等工具）打开，由于文件较大，对电脑的内存要求较高。FASTQ 格式中，每个 Read 由四行信息表示。</p>
+<p class="paragraph">第一行为序列名称，以 @ 开头，其后是序列描述；第二行为碱基序列；第三行为 “+” 号，不代表任何意义；第四行碱基质量，与第二行的碱基序列一一对应。示例如下：</p>
+<ul>
+	<li class="text-li">@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:06</li>
+	<li class="text-li">ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC</li>
+	<li class="text-li">+</li>
+	<li class="text-li">ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEGGEG</li>
+</ul>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_2">质量值</a>
+                                    </div>
+                                    <div id="partA_ch5_2" class="card-body collapse show">
+<p class="paragraph">我们使用 Sanger 质量值来评估下机数据的测序质量。质量值，简称 Q 值，是碱基读取错误率 p 的取整映射结果，等于 Phred quality score，计算公式为：</p>
+<div component_type="sourcehtml"><p style="text-align: center;font-size: 1.1em;margin: 10px auto">Q<sub><i>phred</i></sub>&nbsp;&nbsp;&nbsp;=&nbsp;&nbsp;&nbsp;-10&nbsp;log<sub>10</sub>&nbsp;&nbsp;<i>p</i> </p><b class="gongshiming">Phred quality score计算公式</b>    </div>
+<p class="paragraph">测序错误率与 Q 值的简明对应方式如<b>表2</b>所示。</p>
+<div class="row" component_type="table"><div class="col-xl-4 col-lg-4 col-4 offset-xl-4 offset-lg-4 offset-4"><b class="tablename col-12">表2 错误率与Q值对应关系</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>测序错误率</th><th>Q 值</th></tr><tr><td>5%</td><td>13</td></tr><tr><td>1%</td><td>20</td></tr><tr><td>0.1%</td><td>30</td></tr><tr><td>0.01%</td><td>40</td></tr></tbody></table></div></div>
+<p class="paragraph">不同的测序平台，采用不同的方案对FASTQ文件中的碱基进行质量编码， Q 值与碱基质量的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码值对照表（见<b>表3</b>）转换成对应的字符，参考信息如下所示：</p>
+<div component_type="img"><div class="row"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><img class="img-fluid" alt="" src="static/icon/phred_range.png"></div></div></div>
+<p class="paragraph">我们的FASTQ文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII 值减去偏移值 33，即可得到碱基的 Q 值。例如，字符 I 的ASCII值为73，减去33 后得到 40，那么该字符对应位置的碱基质量为40，测序错误率则为0.01%。</p>
+<div class="row" component_type="table"><div class="col-xl-8 col-lg-8 col-8 offset-xl-2 offset-lg-2 offset-2"><b class="tablename col-12">表3 ASCII码表</b><table class="onehead_table three-line-table table-sm"><tbody><tr><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th><th>十进制</th><th>字符</th><th>Q值</th></tr><tr><td>32</td><td>　</td><td>　</td><td>48</td><td>0</td><td>15</td><td>64</td><td>@</td><td>31</td><td>80</td><td>P</td><td>47</td></tr><tr><td>33</td><td>！</td><td>0</td><td>49</td><td>1</td><td>16</td><td>65</td><td>A</td><td>32</td><td>81</td><td>Q</td><td>48</td></tr><tr><td>34</td><td>“</td><td>1</td><td>50</td><td>2</td><td>17</td><td>66</td><td>B</td><td>33</td><td>82</td><td>R</td><td>49</td></tr><tr><td>35</td><td>#</td><td>2</td><td>51</td><td>3</td><td>18</td><td>67</td><td>C</td><td>34</td><td>83</td><td>S</td><td>50</td></tr><tr><td>36</td><td>$</td><td>3</td><td>52</td><td>4</td><td>19</td><td>68</td><td>D</td><td>35</td><td>84</td><td>T</td><td>51</td></tr><tr><td>37</td><td>%</td><td>4</td><td>53</td><td>5</td><td>20</td><td>69</td><td>E</td><td>36</td><td>85</td><td>U</td><td>52</td></tr><tr><td>38</td><td>&amp;</td><td>5</td><td>54</td><td>6</td><td>21</td><td>70</td><td>F</td><td>37</td><td>86</td><td>V</td><td>53</td></tr><tr><td>39</td><td>’</td><td>6</td><td>55</td><td>7</td><td>22</td><td>71</td><td>G</td><td>38</td><td>87</td><td>W</td><td>54</td></tr><tr><td>40</td><td>(</td><td>7</td><td>56</td><td>8</td><td>23</td><td>72</td><td>H</td><td>39</td><td>88</td><td>X</td><td>55</td></tr><tr><td>41</td><td>）</td><td>8</td><td>57</td><td>9</td><td>24</td><td>73</td><td>I</td><td>40</td><td>89</td><td>Y</td><td>56</td></tr><tr><td>42</td><td>*</td><td>9</td><td>58</td><td>:</td><td>25</td><td>74</td><td>J</td><td>41</td><td>90</td><td>Z</td><td>57</td></tr><tr><td>43</td><td>+</td><td>10</td><td>59</td><td>:</td><td>26</td><td>75</td><td>K</td><td>42</td><td>91</td><td>[</td><td>58</td></tr><tr><td>44</td><td>，</td><td>11</td><td>60</td><td>&lt;</td><td>27</td><td>76</td><td>L</td><td>43</td><td>92</td><td></td><td>59</td></tr><tr><td>45</td><td>-</td><td>12</td><td>61</td><td>=</td><td>28</td><td>77</td><td>M</td><td>44</td><td>93</td><td>]</td><td>60</td></tr><tr><td>46</td><td>.</td><td>13</td><td>62</td><td>&gt;</td><td>29</td><td>78</td><td>N</td><td>45</td><td>94</td><td>^</td><td>61</td></tr><tr><td>47</td><td>／</td><td>14</td><td>63</td><td>?</td><td>30</td><td>79</td><td>O</td><td>46</td><td>95</td><td>_</td><td>62</td></tr></tbody></table></div></div>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_3">四分位数</a>
+                                    </div>
+                                    <div id="partA_ch5_3" class="card-body collapse show">
+<p class="paragraph">四分位数是指把所有数值由小到大排列并分成四等份，处于第一和第三个分割点位置的数值就是四分位数。</p>
+<p class="paragraph">四分位数示例：</p>
+<div component_type="img"><div class="row"><div class="col-xl-4 col-lg-4 col-4 offset-xl-4 offset-lg-4 offset-4"><img class="img-fluid" alt="" src="static/icon/boxplot_exam.png"></div></div></div>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_4">Sam / Bam 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_4" class="card-body collapse show">
+<p class="paragraph">Sam（sequence alignment/map format）是一种由 Sanger 制定的序列比对格式标准，以 Tab 为分割符的文本格式，可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus等工具），主要应用于测序序列比对到基因组上的结果表示，当然也可以表示任意的多重比对结果。当把 fastq 文件比对到基因组上之后，我们通常会得到一个 Sam 或者 Bam 为扩展名的文件。而 Bam 就是 Sam 的二进制文件(B 取自 binary)，占用空间更小，不可打开，只能用 samtools 等软件转换为 Sam 格式后打开。</p>
+<p class="paragraph">Sam 分为两部分，注释信息（header section）和比对结果（alignment section）。注释信息可有可无，每一行都是以@开头，用不同的 tag 表示不同的信息，tag 包括 @HD（符合标准的版本、对比序列的排列顺序说明）、@SQ（参考序列说明）、@RG（比对上的序列说明）、@PG（使用的程序说明）、@CO（任意的说明信息）。比对结果部分的每一行表示一个片段（segment）的比对信息，包括11个必须的字段（mandatory fields）和一个可选的字段，字段之间用 Tab 分割。示例及介绍如下：</p>
+<div component_type="img"><div class="row"><div class="col-xl-12 col-lg-12 col-12"><img class="img-fluid" alt="" src="static/icon/sam_format.jpg"></div></div></div>
+<p class="paragraph">1. QNAME，比对片段的编号</p>
+<p class="paragraph">2. FLAG，位标识，1 表示该 read 是 pair 中的一条（read 表示本条 read，mate 表示 pair 中的另一条 read ），2 表示 pair 一正一负地比对上参考序列，4 表示这条 read 没有比对上，8 表示 mate 没有比对上，16 表示这条 read 比对上负链，32 表示 mate 比对上负链，64 表示这条 read 是 read1，128 表示这条 read 是 read2 等，FLAG 的值是符合情况的数字相加总和，即83=（64+16+2+1）表示该 read 为 read1，比对到负链上，其 mate 比对到正链上</p>
+<p class="paragraph">3. RNAME，参考序列的编号</p>
+<p class="paragraph">4. POS，比对上的位置，注意是从1开始计数，如果没有比对上，此处为0</p>
+<div component_type="sourcehtml"><p class="paragraph">5. MAPQ，比对的质量，越高则位点越独特，计算方法：Q = -10 log 10<sub>p</sub>，p 是该序列不来自这个位点的估计值</p></div>
+<p class="paragraph">6. CIGAR（Compact Idiosyncratic Gapped Alignment Report），使用数字加字母表示比对结果，如 M 表示 match/mismatch，I 表示 insertion，D 表示 deletion等，数字表示碱基个数，即 42M4I5M 为该序列42个碱基匹配，4个 insertion，5个碱基匹配</p>
+<p class="paragraph">7. RNEXT，mate 的名称，如果没有 mate，用 * 表示</p>
+<p class="paragraph">8. PNEXT，mate 的位置，如果没有 mate，用 0 表示</p>
+<p class="paragraph">9. TLEN， paired reads 间的距离，当 mate 序列位于本序列上游时该值为负值，如果比对区域仅有一个区段，或者不可用时，此处为0</p>
+<p class="paragraph">10.SEQ，read 序列</p>
+<p class="paragraph">11.QUAL，read 质量</p>
+<p class="paragraph">12.Optional Fields，可选字段，格式如：TAG:TYPE:VALUE，其中 TAG 由两个大写字母组成，每个 TAG 代表一类信息，如 AS 表示匹配的得分，XS 表示第二好的匹配得分，YS表示 mate 序列匹配的得分等，TYPE 表示 TAG 对应值的类型，可以是字符串（Z）、整数（i）等</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_5">RPKM / FPKM</a>
+                                    </div>
+                                    <div id="partA_ch5_5" class="card-body collapse show">
+<p class="paragraph">不同样品过滤后获得的数据量不可能完全一致，不同基因长度也有很大差异。为了能够在样品内（不同基因）以及样品间（不同分组）比较基因的表达量， 需要采用 FPKM 对表达量进行标准化（Normalization）。</p>
+<p class="paragraph">FPKM（Fragments Per Kilobase Million），为每百万 Reads 中来自某一基因每千碱基长度的 Reads 数目，是一种普遍采用的基因表达量标准化方法，这种方法同时考虑了测序深度和基因长度对基因表达量计数的影响。其计算公式如下所示：</p>
+<div component_type="img"><div class="row"><div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3"><img class="img-fluid" alt="" src="static/icon/未标题-1.png"><b class="imgname col-12">图1 FPKM 计算公式</b></div></div></div>
+<p class="paragraph">目前以FPKM为基准的表达量标准化方法逐渐被其他统计学方法所取代，但是作为一种绝对化的标准化方法，其生物学意义明确，利于不同项目之间比较。在有参转录组当中， 我们一般认为 FPKM&gt;1 的基因是表达的。这个阈值是主流杂志推荐的， 也能够很好的反应基因的表达水平。</p>
+<p class="paragraph">此外，也可通过 RPKM 值描述基因表达量，FPKM 与 RPKM 计算方法基本一致，不同点在于： 对于 Pair-End 测序，每个 Fragments 会有两个 Reads，FPKM 只计算两个 Reads 能比对到同一个转录本的 Fragments 数量， RPKM 计算是比对到转录本的 Reads 数量。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_6">GFF /GTF 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_6" class="card-body collapse show">
+<p class="paragraph">gff 格式是一种 Sanger 研究所定义的，可以简单方便地描述 DNA、RNA 以及蛋白质序列的特征的数据格式，已经成为序列注释的通用格式，许多软件都支持输入或者输出 gff 格式。每一行代表一个特征条目（如基因、转录本、CDS、exon 等），每行有9列，以 Tab 为分割符，每列分别列出该特征条目的一些信息。 gff 可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus 等工具）。目前 gff 的最新版本是版本3。示例如下：</p>
+<div component_type="sourcehtml"><table class="table-sm mb-3"> <tbody><tr><td>ctg123</td><td>PFAM</td><td>gene</td><td>1000</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=gene001;Name=EDEN</td></tr><tr><td>ctg123</td><td>PFAM</td><td>TF_binding_site</td><td>1000</td><td>1012</td><td>.</td><td>+</td><td>.</td><td>Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>mRNA</td><td>1050</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=mRNA001;Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>mRNA</td><td>1050</td><td>5000</td><td>.</td><td>+</td><td>.</td><td>ID=mRNA002;Parent=gene001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>exon</td><td>1300</td><td>1500</td><td>.</td><td>+</td><td>.</td><td>Parent=mRNA001<br></td></tr><tr><td>ctg123</td><td>PFAM</td><td>exon</td><td>1050</td><td>1500</td><td>.</td><td>+</td><td>.</td><td>Parent=mRNA001,mRNA002</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>1201</td><td>3902</td><td>.</td><td>+</td><td>0</td><td>ID=cds001;Parent=mRNA001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>3000</td><td>4600</td><td>.</td><td>+</td><td>2</td><td>ID=cds001;Parent=mRNA001</td></tr><tr><td>ctg123</td><td>PFAM</td><td>CDS</td><td>1201</td><td>1500</td><td>.</td><td>+</td><td>1</td><td>ID=cds002;Parent=mRNA002</td></tr>  </tbody></table></div>
+<ul>
+	<li class="text-li">1. 序列编号，可能是染色体或者 scaffold 的名称<br></li>
+	<li class="text-li">2. 来源，产生这一特征条目的程序、数据库或者项目<br></li>
+	<li class="text-li">3. 类型，如 gene，transcript，CDS，mRNA，exon，five/three_prime_utr，start/stop_codon等</li>
+	<li class="text-li">4. 起始位点，这一特征条目在序列上的起始位置，从1开始计数</li>
+	<li class="text-li">5. 终止位点，这一特征条目在序列上的终止位置，不能大于序列的长度<br></li>
+	<li class="text-li">6. 得分，是注释信息可能性的说明，可以是序列相似性比对时的 E-values 值或者基因预测是的 P-values 值。“.”表示为空<br></li>
+	<li class="text-li">7. 序列的方向， + 表示正义链, - 反义链 , ? 表示未知<br></li>
+	<li class="text-li">8. 相位，仅对类型为 “CDS”的条目有效，有效值为0、1、2，0 表示这一特征条目的第一个碱基是一个密码子的第一个碱基，1 表示这一特征条目的第二个碱基是一个密码子的第一个碱基，以此类推<br></li>
+	<li class="text-li">9. 属性，以多个键值对组成的注释信息描述，键与值之间用“=”，不同的键值对用“;”隔开，一个键可以有多个值，不同值用“,”分割。键可以为ID（该特征条目的编号，在一个gff文件中必须唯一），Name（该特征条目的名称，可以重复），Parent（该特征条目的父级特征条目，值为父级特征条目的编号，比如外显子所属的转录本编号，转录本所属的基因的编号。值可以为多个）等<br></li>
+</ul>
+<p class="paragraph">gtf 格式与 gff 格式前8列基本相同，不同之处在于第9列，虽然同样是标签与值配对的情况，但 gtf 格式的标签与值之间以空格分开，且每个属性之后都要有分号;（包括最后一个属性），而且第9列必须以 gene_id 以及 transcript_id 开头。</p>
+</div>   
+                            </div>
+                            <div class="card mt-4 border-lightblue">
+                                    <div class="card-header bg-lightblue border-b-lightblue">
+                                            <a class="card-link text-darkblue" data-toggle="collapse" href="#partA_ch5_8">FASTA 格式</a>
+                                    </div>
+                                    <div id="partA_ch5_8" class="card-body collapse show">
+<p class="paragraph">在生物信息学中，FASTA格式（又称为Pearson格式），是一种基于文本用于表示核苷酸序列或氨基酸序列的格式，可用文本编辑软件打开（如写字板、UltraEdit 、EditPlus等工具）。序列文件的第一行是由大于号“&gt;”或分号“;”打头的任意文字说明（习惯常用“&gt;”作为起始），用于序列标记。从第二行开始为序列本身，只允许使用既定的核苷酸或氨基酸编码符号。通常核苷酸符号大小写均可，而氨基酸常用大写字母。文件每行的字母一般不应超过80个字符。示例如下：</p>
+<p class="paragraph">&gt;Seq1</p>
+<p class="paragraph">ADQLTEEQIAEFKEAFSLFDKDGDGTITTKELGTVMRSLGQNPTEAELQDMINEVDAD*</p>
+</div>   
+                            </div>
+                                        </div>
+                        <div id="partA_ch6" class="mar-bot-80">
+                                
+<div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2" />
+</div>
+<h2 class="chapter-title">6&nbsp;常见问题</h2>
+                                
+                                        
+                                        
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_1">问：结果文件中 static 和 images 文件夹是干什么的？</a></div>
+			<div  id="QA_1" class="card-body collapse show">
+				<p>答：static 文件夹下是网页格式所需的静态文件，不包含结果相关内容，static 下的文件请不要改动，否则将会影响网页报告的内容展示。在 images 文件夹下有所有图片的 png 格式，其所属分析内容及对应 pdf 在每一章节下的“结果文件”中均写明了，如果修改或移动 images 文件夹及里面的内容同样也会影响网页报告的内容展示。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_2">问：当 PCA 分析、样本相关性检验和聚类分析热图的聚类结果不同时哪个更可靠？</a></div>
+			<div  id="QA_2" class="card-body collapse show">
+				<p>答：PCA 分析和样本相关性检验均基于样品所有基因的表达量，而聚类热图是基于差异基因的表达量对样品和基因双向聚类，两者针对的问题不同。而如果 PCA 和样品相关性检验的聚类结果不一致，则以 PCA 聚类结果为准，因为 PCA 分析中会保留对样品贡献大的基因的信息，而样品相关性检验则对所有基因作相同的处理，PCA 聚类结果更精确。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_3">问：为什么派森诺在差异分析时使用 p value 而不使用 校正后的 p value 来筛选？</a></div>
+			<div  id="QA_3" class="card-body collapse show">
+				<p>答：因为 DESeq2 的 p value 计算方法已经非常严格了，使用 p value 足以作为筛选标准，如果使用校正后的 p value 来筛选可能筛选出较少的差异基因 / LncRNA / CircRNA，甚至没有。如果筛选出的差异基因 / LncRNA / CircRNA 数目较多，可以通过调整 p value 来减少筛选出的差异基因的数目。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_4">问：能否只使用部分基因 / LncRNA / CircRNA 做差异分析？</a></div>
+			<div  id="QA_4" class="card-body collapse show">
+				<p>答：不能，差异分析是基于所有基因 / LncRNA / CircRNA 作为背景做的，如果使用部分基因 / LncRNA / CircRNA 做差异分析，则会丢失整体的信息，如测序深度、reads 分布特征等，从而产生偏差。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_5">问：GO 功能富集和 GO 功能分类有何区别？</a></div>
+			<div  id="QA_5" class="card-body collapse show">
+				<p>答：GO 功能分类是将基因注释到相应功能的 GO 分类下，而 GO 功能富集分析则是将功能相似的基因集通过统计学检验算法富集到一起，从而方便研究具有某一类功能的基因。</p>
+			</div>   
+		</div>
+	
+		<div class="card mt-4 border-lightblue">
+			<div class="card-header bg-lightblue border-b-lightblue"><a class="card-link text-darkblue" data-toggle="collapse" href="#QA_6">问：为什么派森诺在差异基因 KEGG 富集分析结果中只提供代谢通路图的链接而不直接提供代谢通路图？</a></div>
+			<div  id="QA_6" class="card-body collapse show">
+				<p>答：第一，图片格式所占空间会很大；第二，在链接到的 KEGG 网页上会提供更丰富的内容，鼠标悬停在节点上会出现该节点的编号等信息，点击节点将会跳转到节点的详细信息，还可通过选择物种查看相应物种特有的代谢通路，如果想保存代谢通路图，则可用鼠标右键点击图片保存。</p>
+			</div>   
+		</div>
+	
+
+                                        
+                                        </div>
+                </div>                
+            </div> 
+        </div>           
+</body>
+</html>

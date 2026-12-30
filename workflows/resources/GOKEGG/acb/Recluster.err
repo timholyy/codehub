@@ -1,0 +1,20 @@
+Error: Error detecting input file format. First line seems to be blank.
+Traceback (most recent call last):
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/bin/kobas-annotate", line 10, in <module>
+    sys.exit(annotate())
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/lib/python2.7/site-packages/kobas/scripts/run.py", line 7, in annotate
+    from kobas.scripts import annotate
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/lib/python2.7/site-packages/kobas/scripts/annotate.py", line 157, in <module>
+    f=open(args[0])
+IOError: [Errno 2] No such file or directory: './/acb.ko.m8'
+Traceback (most recent call last):
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/bin/kobas-identify", line 10, in <module>
+    sys.exit(identify())
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/lib/python2.7/site-packages/kobas/scripts/run.py", line 4, in identify
+    from kobas.scripts import identify
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/lib/python2.7/site-packages/kobas/scripts/identify.py", line 98, in <module>
+    abbr, idmapping, fgnum = annot.get_args(fg_handle)
+  File "/PERSONALBIO/work/singlecell/s00/software/miniconda3/envs/kobas/lib/python2.7/site-packages/kobas/annot.py", line 35, in get_args
+    abbr = first_line.split()[0][2:]
+IndexError: list index out of range
+awk: fatal: cannot open file `.//kegg.identify.tmp' for reading (No such file or directory)

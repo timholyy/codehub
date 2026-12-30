@@ -1,0 +1,28 @@
+{
+    "main": {
+        "category": "Interaction", 
+        "dependency": {}, 
+        "description": "calculate the co-expression relation between mRNA and lncRNA.", 
+        "name": "co_expression", 
+        "package": {
+            "r": [
+                "optparse"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

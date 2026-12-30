@@ -1,0 +1,26 @@
+{
+    "main": {
+        "category": "report", 
+        "dependency": {
+            "report-report_common_handle": "*"
+        }, 
+        "description": "handle some tables according to report type and use report-report_common_handle.pl to generate report.", 
+        "name": "conventional_report", 
+        "package": {
+            "perl": [
+                "IniHash"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

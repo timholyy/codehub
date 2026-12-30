@@ -1,0 +1,50 @@
+{
+    "main": {
+        "category": "MapQC", 
+        "dependency": {
+            "MapQC-ReadDistributionPlot": "*", 
+            "MapQC-mappedReadsDepthOnChr": "*", 
+            "MapQC-tophat_map_stat": "*", 
+            "PerlPackage-Command_or_log": "*", 
+            "PerlPackage-optparse": "*"
+        }, 
+        "description": "gathering MapQC-related commands.", 
+        "name": "MapQC_main", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "RPKM_saturation.py": "RPKM_saturation.py", 
+                "geneBody_coverage.py": "geneBody_coverage.py", 
+                "read_distribution.py": "read_distribution.py", 
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "RPKM_saturation.py": "RPKM_saturation.py", 
+                "geneBody_coverage.py": "geneBody_coverage.py", 
+                "read_distribution.py": "read_distribution.py", 
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "RPKM_saturation.py": "RPKM_saturation.py", 
+                "geneBody_coverage.py": "geneBody_coverage.py", 
+                "read_distribution.py": "read_distribution.py", 
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "RPKM_saturation.py": "RPKM_saturation.py", 
+                "geneBody_coverage.py": "geneBody_coverage.py", 
+                "read_distribution.py": "read_distribution.py", 
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

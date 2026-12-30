@@ -1,0 +1,16 @@
+mv report_tmp/library_info.txt report_tmp/RNASeq_library_info.txt
+mv report_tmp Tables
+touch DEG_stat.xls
+
+perl /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/ScriptManager/lib/report/conventional_report/conventional_report.pl -v RNASeq_noref_variable_cfg.ini -type RNASeq_noref
+perl /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/ScriptManager/lib/report/report_common_handle/report_common_handle.pl -v RNASeq_noref_variable_cfg.ini -r /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/ScriptManager/lib/report/conventional_report/report_src/noref_one_sample/
+
+
+cp /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T06/zhangxq/project/Tnj201909045/TPL201909766/analysis/report/static/icon/图片* report/static/icon/
+cp /YZGROUP4/STORAGE/personalbio/Work/Transcriptome/T06/zhangxq/project/Tnj201909045/TPL201909766/analysis/report/static/icon/DAG_exam.png report/static/icon/
+rm report/result/Structure/ORF/unigene.*.gz
+cp 07_Structure/ORF/Unigene.fa.transdecoder.* report/result/Structure/ORF/
+cp 06_MapQC/Density/boxplot.png report/images/Expression/Boxplot.png
+cp 06_MapQC/Density/boxplot.pdf report/result/Expression/
+cp 06_MapQC/Density/FpkmDensityDistribution.png report/images/Expression/Density.png
+cp 06_MapQC/Density/FpkmDensityDistribution.pdf report/result/Expression/density.pdf

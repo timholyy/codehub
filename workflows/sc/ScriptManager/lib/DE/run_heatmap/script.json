@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {
+                "DE-heatmap":">=v2.0.0"
+	}, 
+        "description": "plot heatmap for each pair of DESeq result, and all groups", 
+        "name": "run_heatmap", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [],
+	"updateDescription":"", 
+        "version": "v1.0.0"
+    }
+}

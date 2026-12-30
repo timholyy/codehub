@@ -1,0 +1,29 @@
+Header	表头	Description	描述
+Protein	蛋白登陆号	Identifier of the best protein (the first one) contained in the protein group.	蛋白质组中得分最高（ProteinGroup排名第一）的蛋白质登录号。备注：后续生信分析按照该蛋白进行。
+Protein name	蛋白名	Shown annotation information of protein name in Fasta headers.	显示Fasta header列中注释的蛋白质名称，如果数据库中的注释信息不完整或没有蛋白质名称，则不显示该内容。
+Gene name	基因名	Shown annotation information of gene name in Fasta headers.	显示Fasta header列中注释的基因名称，如果数据库中的注释信息不完整或没有基因名称，则不显示该内容。
+Function	蛋白功能	Protein function annotaion	蛋白质功能描述。备注：仅使用uniprot数据库时，显示该描述。
+ProteinGroup	蛋白质组	Identifier(s) of protein(s) contained in the protein group. They are sorted by number of identified peptides in descending order.	与数据库匹配到的该蛋白质组中的所有蛋白质登录号，按照各自匹配到的肽段数量降序排列。
+FastaHeaders	蛋白质在数据库中命名及描述	Fasta headers(s) of protein(s) contained within the group.	蛋白质序列数据库中的详细信息描述。如果一个蛋白质组包含多个蛋白质，则按照每个蛋白质鉴定到的肽段数量降序排列。搜库经常使用两类数据库：公共库（用的比较多的是UniProtKB，NCBI）与自建库（由转录组数据库翻译而来的蛋白质数据库）。UniProtKB数据库（www.uniprot.org）的命名格式为：>db|UniqueIdentifier|EntryName ProteinName  OS=OrganismName [GN=GeneName] PE=Protein Existence SV=SequenceVersion。
+Proteins	蛋白质组中的蛋白质数量	Number of proteins contained within the group. This corresponds to the number of entries in the column 'ProteinGroup‘.	蛋白质组中的蛋白质数量,与 'ProteinGroup'列中蛋白数量对应。
+Peptides	蛋白质组中的肽段数量	The total number of peptide sequences associated with the protein group (i.e. for all the proteins in the group).	某蛋白质组的全部肽段数，相当于用于定性的肽段数目。
+RazorUniquePeptides	蛋白质组中用于定量的肽段数量	The total number of razor + unique peptides associated with the protein group.	某蛋白质组的razor + unique肽段数，相当于用于定量的肽段数目。
+UniquePeptides	唯一肽段数	The total number of unique peptides associated with the protein group (i.e. these peptides are not shared with another protein group).	专属于某一蛋白质组的唯一肽段数。比如，这些肽段与其他蛋白质组肽段不共享
+Coverage	覆盖度	Percentage of the sequence that is covered by the identified peptides of the best protein sequence contained in the group.	鉴定到的氨基酸数目占蛋白质组中得分最高(ProteinGroup排名第一)的蛋白质总氨基酸数目的比例。
+MolWeight	蛋白质的理论分子质量	Molecular weight of the leading protein sequence contained in the protein group. 	蛋白质组中得分最高的蛋白质(ProteinGroup排名第一)的理论分子量。
+PEP	后验错误概率	Posterior Error Probability of the identification. This value essentially operates as a p-value, where smaller is more significant.	后验错误概率，本质上是一个p值，其中值越小则越有意义。
+LFQ intensity	基于LFQ的蛋白质表达量强度值	LFQ  Intensity reveals the level of protein expression in the sample X based on LFQ algorithm，which is often used in the comparison between groups. 	iBAQ（Intensity-based absolute quantification）和LFQ 属于Maxquant软件提供的两种不同的蛋白质定量算法。LFQ一般用于多组间的两两定量比较，主要算法是经过肽段和蛋白质多层的pair-wise矫正
+iBAQ intensity	基于iBAQ的蛋白质表达量强度值	iBAQ Intensity reveals the level of protein expression in the sample X based on iBAQ algorithm，which is approximation to the absolute concentration of the protein in the sample . 	iBAQ（Intensity-based absolute quantification）和LFQ 属于Maxquant软件提供的两种不同的蛋白质定量算法。iBAQ一般用于样本的蛋白质绝对定量，主要算法是基于该蛋白质鉴定到的肽段的强度之和与理论肽段个数的比值
+Average (XXX)	组内样品蛋白质表达量的平均值	Average value of multiple intensity in the group	组内多个样品的蛋白表达量平均值
+Ratio (XXX/YYY)	两组样品间的蛋白质表达丰度的比值	Ratio of peptide abundance between two groups.	在XXX组样品中蛋白质表达丰度的平均值与在YYY组样品中蛋白质表达丰度的平均值的比值。
+P value （t-test ）	两组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (t-test) : each group of samples includes at least three or more biological repeats. 	基于t-test 的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+Significance A	两组样品间的蛋白质表达丰度相对表达量的统计学检验	Statistical test of relative expression of proteins between two groups. P value (Significance A) : each group of samples has less than three biological repeats.	基于Significance A的p value适用情况：适用于每组样品少于三次生物学重复的实验设计。
+One-way ANOVA	多组样品间的蛋白质相对表达量的统计学检验	Statistical test of relative expression of proteins among mutiple groups. P value (One-way ANOVA) : each group of samples includes at least three or more biological repeats. 	基于One-way ANOVA的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。
+post-hoc	事后检验	post hoc analysis or post hoc test:statistical analyses that were not specified before the data was seen.	事后检验：获得数据之后才确认的统计学分析。注：比较对数越多, 越易出现实际不存在的差异，故需对ANOVA得到的显著差异结果进行事后检验。采用Tukey's HSD 事后检验，计算出单一值确定处理均值间的最小差异，考查此差异在统计上是否显著。
+Identified or Quantified 	鉴定或可定量蛋白质	Quantified :Proteins have intensities in more than half of the biological repeats in at least one group	可定量蛋白指：蛋白在至少一个组别中，有超过一半以上生物学重复中有定量值。
+GO annotations	GO功能注释	GO function annotation for the protein	蛋白GO功能注释（类别：GO条目）。
+KO(Name)	KO号（名称）	KO, KEGG Orthology identifier, also called K number. Name,protein name  this peptide is associated with. 	KO,  KEGG通路中该蛋白对应的K number。Name, KEGG通路中K number对应的名称。
+Pathways	KEGG通路	KEGG pathway maps	该蛋白所注释到的KEGG通路编号及通路名称。
+Subcellular localization	亚细胞定位	Subcellular localization prediction for the protein	蛋白的亚细胞定位预测。
+Domain	结构域	Domain annotation for the protein	蛋白的结构域注释。
+备注：差异分析表中，采用红色标识上调差异表达蛋白，绿色标识下调差异表达蛋白。			

@@ -1,0 +1,44 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+	    "PerlPackage-gtf_parser":"*"
+	}, 
+        "description": "find potential lncRNA from sequences assembled by stringtie.", 
+        "name": "find_potential_lncRNA", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"stringtie":"stringtie",
+		"gffcompare":"gffcompare",
+		"gffread":"gffread"
+},
+            "240": {
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "gffread":"gffread"
+},
+            "yz1": {
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "gffread":"gffread"
+},
+            "yz2": {
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "gffread":"gffread"
+},
+            "yz3": {
+                "stringtie":"stringtie",
+                "gffcompare":"gffcompare",
+                "gffread":"gffread"
+}
+
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["lncRNA", "NGS"],
+	"updateDescription": "remove commands to run stringtie and gffcompare in script and add stat for 3 steps of filtering potential lncRNA.", 
+        "version": "v1.1.0"
+    }
+}

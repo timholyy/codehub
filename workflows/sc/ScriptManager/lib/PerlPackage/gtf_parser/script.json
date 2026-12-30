@@ -1,0 +1,20 @@
+{
+    "main": {
+        "category": "PerlPackage", 
+        "dependency": {}, 
+        "description": "parse gtf file by gene/transcript/feature, and offer some filtering module.", 
+        "name": "gtf_parser", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlPackage", 
+        "tag": ["bioinfo file tool"],
+	"updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

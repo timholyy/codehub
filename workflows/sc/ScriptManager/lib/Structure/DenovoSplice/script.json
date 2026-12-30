@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "use blat to align transcripts without reference genome, and find AS event in them.", 
+        "name": "DenovoSplice", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "pythonScript", 
+        "tag": [
+	    "TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

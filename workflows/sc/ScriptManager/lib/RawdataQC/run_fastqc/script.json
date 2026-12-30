@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "RawdataQC", 
+        "dependency": {}, 
+        "description": "Use fastqc to summary the quality of fastq file.", 
+        "name": "run_fastqc", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "fastqc": "fastqc"
+            }, 
+            "240": {
+                "fastqc": "fastqc"
+            }, 
+            "yz1": {
+                "fastqc": "fastqc"
+            }, 
+            "yz2": {
+                "fastqc": "fastqc"
+            },
+            "yz3": {
+                "fastqc": "fastqc"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA", 
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "add multi-thread function, preserve the data text.", 
+        "version": "v1.1.0"
+    }
+}

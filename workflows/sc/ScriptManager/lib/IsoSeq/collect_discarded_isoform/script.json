@@ -1,0 +1,31 @@
+{
+    "main": {
+        "category": "IsoSeq", 
+        "dependency": {}, 
+        "description": "collect discarded isoform sequence from tama result, and use cdhit to cluster.", 
+        "name": "collect_discarded_isoform", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "cd-hit-est": "cd-hit-est"
+            }, 
+            "240": {
+                "cd-hit-est": "/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est"
+            }, 
+            "yz1": {
+                "cd-hit-est": "/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est"
+            }, 
+            "yz2": {
+                "cd-hit-est": "/home/transcriptome/software/cd-hit-v4.6.6-2016-0711/cd-hit-est"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "cluster", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

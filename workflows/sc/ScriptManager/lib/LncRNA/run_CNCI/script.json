@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {}, 
+        "description": "use CNCI to predict coding potential of sequence.", 
+        "name": "run_CNCI", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "lncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

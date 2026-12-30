@@ -1,0 +1,25 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "plot distance distribution of peaks and tss.", 
+        "name": "dist_to_tss", 
+        "package": {
+		"r":["ggplot2", "dplyr"]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+	    "NGS",
+	    "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

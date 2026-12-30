@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "translate blast result into protein.", 
+        "name": "translate_cds_blast", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

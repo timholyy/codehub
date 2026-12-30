@@ -1,0 +1,379 @@
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    font-family: "微软雅黑";
+}
+
+/*-------------head------------*/
+#head{
+    height: 50px;
+    width: 100%;
+    padding: 10px 0;
+    min-width: 1000px;
+    position: fixed;
+    background-color: white;
+    background: -webkit-linear-gradient(white, #F0F0F0); /* Safari 5.1 - 6.0 */
+    background: -o-linear-gradient(white, #F0F0F0); /* Opera 11.1 - 12.0 */
+    background: -moz-linear-gradient(white,#F0F0F0 ); /* Firefox 3.6 - 15 */
+    background: linear-gradient(white, #F0F0F0); /* 标准的语法 */
+    -webkit-box-shadow: 0px 2px 5px lightgray;
+    -moz-box-shadow: 0px 2px 5px lightgray;
+    box-shadow: 0px 2px 5px lightgray;
+    opacity: 0.96;
+
+}
+    #logo{
+        width: 15%;
+        margin: 0 10px ;
+        text-align: center;
+        line-height: 50px;
+        float: left;
+    }
+        #logo img{
+            height: 40px;
+            vertical-align:middle;
+        }
+    #title{
+        width: 60%;
+        float: left;
+    }
+        #title h1{
+            font-size: 25px;
+            color: #246A8A;
+            text-align: center;
+            line-height: 50px;
+        }
+    #contact{
+        width: 20%;
+        float: left;
+        position:relative;
+    }
+    #createpdf{
+       position: absolute;
+        right: 80px;
+        font-size: 13px;
+        text-decoration: underline;
+        color:blue;
+    }
+        #contact p{
+            color: #246A8A;
+            font-size: 12px;
+            padding-right:30px;
+            top: 20px;
+            right: 0;
+            padding: 0;
+            margin: 0;
+        }
+
+/*-------------content------------*/
+#content{
+    min-width: 1000px;
+    padding: 10px 0;
+    width: 100%;
+}
+
+/*-------------floatbar------------*/
+#floatbar{
+    right: 15px;
+    bottom: 20px;
+    width:45px;
+    height: 120px;
+    border: 1px solid #F0F0F0;
+    position: fixed;
+    z-index: 3;
+    text-align: center;
+    -webkit-box-shadow: 2px 3px 5px lightgray;
+    -moz-box-shadow: 2px 3px 5px lightgray;
+    box-shadow: 2px 3px 5px lightgray;
+}
+#top{
+    border-bottom: 1px solid lightgray;
+}
+#top img{
+    width: 20px;
+    margin: 7px auto;
+}
+#DplotIcon{
+    height:30px;
+    display: block;
+    margin: 5px auto;
+    border-bottom: 1px solid lightgray;
+}
+#floatbar a {
+    font-size: 11px;
+    color: black;
+    margin: auto;
+}
+#floatbar a:hover {
+    color: steelblue;
+}
+#DplotImg{
+    right: 50px;
+    bottom: 30px;
+    width: 150px;
+    border: 1px solid lightgray;
+    padding: 10px;
+    position: fixed;
+    z-index: 3;
+    text-align: center;
+    font-size: 13px;
+    background-color: white;
+}
+#DplotImg img{
+    width: 100%;
+}
+/*-------------nav------------*/
+#navcontainer{
+    width: 260px;
+    position: fixed;
+    font-size: 13px;
+    margin-top: 80px;
+}
+#hideMenu,#foldAll{
+    padding: 3px;
+    font-size: 15px;
+    text-align: center;
+    background-color: #F0F0F0;
+    border-radius:6px 6px 0 0;
+}
+#hideMenu{
+    margin: 0 5px 0 30px;
+}
+
+#nav{
+    max-height: 600px;
+    padding:0 0 0 20px;
+    -webkit-overflow-y: auto;
+    -ms-overflow-y: auto;
+    overflow-y: auto;
+}
+
+.menu1{
+    border:2px solid lightgray;
+    border-radius:8px;
+    padding: 2px 4px;
+    margin: 2px;
+
+}
+.menu2{
+    padding: 0 0 0 10px;
+    display: none;
+}
+.menu2 ul{
+    padding: 0 0 0 25px;
+    display: none;
+}
+#nav ul li{
+    border-radius:4px;
+}
+#nav ul li a:hover{
+    color: #56B6CE;
+}
+#nav ul li a:link,a:visited,a:active{
+    color: black;
+}
+#nav ul li a:target{
+    padding-top: 70px;
+}
+/*-------------main------------*/
+#main{
+    min-width: 640px;
+    max-width: 1000px;
+    margin-left: 350px;
+    margin-top: 50px;
+    float:left;
+}
+.target{
+    padding-top: 100px;
+    margin-top: -80px;
+}
+#main h2,#main h3,#main h4{
+    color: #246A8A;
+}
+
+h2{
+    margin: 0px 0 15px 0;
+}
+h3{
+    margin: 10px 0 10px 0;
+}
+h4{
+    margin: 10px 0 10px 0;
+}
+.tuming,.gongshiming{
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.biaoming{
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+#main p:not(.tuzhu):not(.biaozhu):not(.wenxian){
+    text-indent:2em;
+    line-height: 180%;
+}
+.tuzhu,.biaozhu{
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+.tuzhu{
+    text-align: center;
+}
+
+#main p >a{
+     color: #5484c7;
+ }
+#main p>a:hover{
+    text-decoration: underline;
+}
+.wenxian{
+    font-size: 14px;
+    line-height:200%;
+}
+
+#ch2_p5{
+    text-align: center;
+    font-size: 17px;
+    margin: 10px auto;
+}
+
+#fastq{
+    color: #b06e14;
+    width: 600px;
+    font-size:14px;
+    line-height: 110%;
+    margin: 15px auto;
+}
+
+/*-------------表------------*/
+table{
+    border-top:1px solid #333;
+    border-bottom:1px solid #333;
+    border-collapse: collapse;
+    margin: auto;
+    /*width: auto;*/
+    font-size: 15px;
+}
+tr td{
+    padding:4px 0px 2px 0px;
+}
+/*-------------iframe------------*/
+#pathway{
+    width: 100%;
+    height: 650px;
+    margin: 10px auto;
+    border: 1px solid lightgray;
+
+}
+
+/*-------------pdf------------*/
+@media screen {
+.PageHeader,#pathway img,#frontpage,#mulu{
+    display: none;
+}
+
+}
+@media print {
+    #content{
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    #main{
+        width: 100%;
+        margin: 0;
+        margin-left: 1%;
+        padding:0;
+    }
+    .target{
+        margin-top: 0;
+        padding-top: 0;
+    }
+    #head,#floatbar,#navcontainer,.imglistcontainer,#pathway iframe{
+        display: none;
+    }
+    .PageHeader{
+        display: block;
+        page-break-before: always;
+        width: 100%;
+    }
+    .PageHeader img{
+        width: 150px;
+        display: block;
+        margin-left: 800px;
+        margin-bottom: 10px;
+    }
+    .PageHeader hr{
+        width: 100%;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    #frontpage{
+        display: block;
+    }
+    #frontpage img{
+        width:1100px;
+    }
+    #pageTitle{
+        width: 80%;
+        line-height: 50px;
+        font-size: 30px;
+        position: absolute;
+        top: 1100px;
+        left: 480px;
+        text-align: left;
+		text-indent: 10px;
+    }
+    #pageTitle p{
+        text-indent: 0em;
+    }
+    #mulu{
+        display: block;
+    }
+    #mulu p{
+       text-align: center;
+        margin: 0;
+        color: #246A8A;
+        font-size: 40px;
+    }
+    #mulu>ul>li{
+        font-size: 20px;
+        margin: 5px 0 5px 20px;
+    }
+    #mulu>ul>ul>li{
+        font-size: 18px;
+        margin: 5px 0 5px 40px;
+    }
+    #mulu>ul>ul>ul>li{
+        margin: 5px 0 5px 60px;
+    }
+    .imgwindow{
+        border: none;
+        float: none;
+        margin: auto;
+    }
+    #pathway img{
+        display: block;
+        width: 100%;
+    }
+}
+.des{
+		padding:10px 0;
+		width: 500px;
+		margin: auto;
+	}
+	.des *{
+		text-align: center;
+		padding:0;
+		margin:0;
+		text-indent: 0;
+		line-height: 20px;
+	}

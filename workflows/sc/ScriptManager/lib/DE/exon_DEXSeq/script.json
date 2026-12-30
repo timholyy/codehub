@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {
+		"PerlPackage-deGroupContrast": "*"
+	}, 
+        "description": "Calculate differential expression level for exons of samples, and plot.", 
+        "name": "exon_DEXSeq", 
+        "package": {"python":["HTSeq", "pysam"], "r":["optparse", "DEXSeq"], "perl": ["Log::Log4perl"]}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["NGS", "plot"],
+	"updateDescription": "add multi-threads support and delete some code in rscript to run DEXSeq.", 
+        "version": "v1.2.0"
+    }
+}

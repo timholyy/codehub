@@ -1,0 +1,37 @@
+{
+    "A_vs_B": {
+        "categories": [
+            "bHLH",
+            "NAC",
+            "MYB",
+            "ERF",
+            "WRKY",
+            "LBD",
+            "B3",
+            "MYB_related",
+            "HD-ZIP",
+            "C2H2"
+        ],
+        "value": [{
+                "name": "down",
+                "data": [6, 4, 6, 2, 5, 1, 1, 6, 0, 1]
+            },
+            {
+                "name": "up",
+                "data": [39, 24, 23, 19, 15, 12, 9, 9, 8, 5]
+            }
+        ]
+    },
+    "A_vs_C": {
+        "categories": ["bHLH", "NAC", "MYB", "ERF", "WRKY", "LBD"],
+        "value": [{
+                "name": "down",
+                "data": [6, 4, 6, 2, 5, 1]
+            },
+            {
+                "name": "up",
+                "data": [39, 24, 23, 19, 15, 12]
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "turn txt/xls to xlsx format.", 
+        "name": "write_excel", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "excel"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

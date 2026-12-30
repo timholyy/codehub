@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "plot matrix for differential expressoin genes of samples.", 
+        "name": "matrix_DEGs", 
+        "package": {
+            "r": [
+                "optparse", 
+                "pheatmap"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA", 
+            "lncRNA", 
+            "plot", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

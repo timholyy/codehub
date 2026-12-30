@@ -1,0 +1,17 @@
+[bwa_index] Pack FASTA... 41.81 sec
+[bwa_index] Construct BWT for the packed sequence...
+[BWTIncCreate] textLength=6199501436, availableWord=813399544
+[BWTIncConstructFromPacked] 10 iterations done. 1341781516 characters processed.
+[BWTIncConstructFromPacked] 20 iterations done. 2478938556 characters processed.
+[BWTIncConstructFromPacked] 30 iterations done. 3489643228 characters processed.
+[BWTIncConstructFromPacked] 40 iterations done. 4387956604 characters processed.
+[BWTIncConstructFromPacked] 50 iterations done. 5186376268 characters processed.
+[BWTIncConstructFromPacked] 60 iterations done. 5896010076 characters processed.
+[bwt_gen] Finished constructing BWT in 65 iterations.
+[bwa_index] 6054.35 seconds elapse.
+[bwa_index] Update BWT... 26.46 sec
+[bwa_index] Pack forward-only FASTA... 29.53 sec
+[bwa_index] Construct SA from BWT and Occ... 3435.37 sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa index -b 300M -p /home/data/wd/victor/chip/genome/homo_sapiens_GRCh38_111/genome /home/data/wd/victor/chip/genome/homo_sapiens_GRCh38_111/genome.fa
+[main] Real time: 10727.436 sec; CPU: 9587.524 sec

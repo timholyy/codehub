@@ -1,0 +1,29 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "plot volcano and MA for gene expression.", 
+        "name": "volcano_MA", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA", 
+            "lncRNA", 
+            "plot", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,143 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<title>pathway_id.png</title>
+<style type="text/css">
+</style>
+
+</head>
+<body>
+
+<img src="pathway_id.png" usemap="#mapdata" border="0" />
+	
+<map name="mapdata">
+	<div id="container"></div>
+</map>
+
+<div id="Detail" style=" display:none;position: fixed; left: 50%; top: 0px; width: 40%; border: 3px solid rgb(171, 205, 216); background-color: #FFFFFF; opacity: 0.95; font-size: 12px; padding-right: 20px;">	
+	<div style="cursor: pointer; position: absolute;top:5px; right: 5px; color: #ABCDD8;" onclick="document.getElementById('Detail').hide();" title="close">Close</div>
+</div>
+
+<script type="text/javascript" >
+js_local
+
+var html = '',url = '';
+var alertHtml = '',alertUlHtml = '';
+//循环生成列表html
+for(var i = 0;i < imageList.length;i++){
+	//弹窗html初始化清空
+	alertHtml = '';
+	url = imageList[i].href;
+	//不为空,需要弹窗html
+    if(imageList[i].col != "-"){
+		if(imageList[i].info && isArray(imageList[i].info)){
+			alertUlHtml = '';
+			for(var j = 0;j<imageList[i].info.length;j++){
+				var fontColor =  imageList[i].info[j].subTitle && imageList[i].info[j].subTitle.toLocaleLowerCase().indexOf('up') > -1 ? 'red' : 'green';
+				if(imageList[i].info[j].subTitle && imageList[i].info[j].subTitle.toLocaleLowerCase().indexOf('up') == -1 && imageList[i].info[j].subTitle.toLocaleLowerCase().indexOf('down') == -1) fontColor = 'black';
+				alertUlHtml += '<li>'+imageList[i].info[j].title+'</li><ul><li><font color="'+fontColor+'">'+imageList[i].info[j].subTitle+'</font></li><ul><font color="'+fontColor+'">'+imageList[i].info[j].text+'</font></ul></ul>';
+			}
+			alertHtml = '<span style="display:none;"><ul>' + alertUlHtml + '</ul></span>';
+		}
+		html +='<div><span class="maps"><area shape="'+imageList[i].shape+'" coords="'+imageList[i].coords+'" href="'+url+'" target="_blank" title="'+imageList[i].title+'"/></span>'+alertHtml+'</div>';
+    }else{
+        html += '<area shape="'+imageList[i].shape+'" coords="'+imageList[i].coords+'" href="' + url + '" target="_blank" title="'+imageList[i].title+'"/>'
+    }
+}
+document.getElementById('container').innerHTML = html;
+
+function isArray(o){
+	return Object.prototype.toString.call(o)=='[object Array]';
+}
+
+var siblingElem = function(elem){
+	var _nodes = []
+		,_elem = elem
+	;
+	while ((elem = elem.previousSibling)){
+		if(elem.nodeType === 1){
+			_nodes.push(elem);
+			break;
+		}
+	}
+
+	elem = _elem;
+	while ((elem = elem.nextSibling)){
+		if(elem.nodeType === 1){
+			_nodes.push(elem);
+			break;
+		}
+	}
+
+	return _nodes;
+}
+
+function remove(selectors) {
+	selectors.removeNode = [];
+	if (selectors.length != undefined) {
+		var len = selectors.length;
+		for (var i = 0; i < len; i++) {
+			selectors.removeNode.push({
+				parent: selectors[i].parentNode,
+				inner: selectors[i].outerHTML,
+				next: selectors[i].nextSibling
+			});
+		}
+		for (var i = 0; i < len; i++)
+			selectors[0].parentNode.removeChild(selectors[0]);
+	}
+	else {
+		selectors.removeNode.push({
+			parent: selectors.parentNode,
+			inner: selectors.outerHTML,
+			next: selectors.nextSibling
+		});
+		selectors.parentNode.removeChild(selectors);
+	}	
+}
+Object.prototype.prepend = function(newElem){ 
+ this.innerHTML = arguments[0] + this.innerHTML; 
+ return this; 
+} 
+ 
+Object.prototype.hide = function(){ 
+ this.style.display="none"; 
+ return this; 
+} 
+Object.prototype.show = function(){ 
+ this.style.display="block"; 
+ return this; 
+}
+
+
+Object.prototype.html = function(){ 
+ if(arguments.length==0){ 
+  return this.innerHTML; 
+ }else if(arguments.length==1){ 
+  this.innerHTML = arguments[0]; 
+  return this; 
+ } 
+}
+
+var maps = document.querySelectorAll("span.maps");
+
+for (var i = 0; i < maps.length; i++) {
+    maps[i].addEventListener("mouseover", function() {
+		if(document.querySelectorAll("#Detail ul").length > 0){
+			for(var i = 0; i<document.querySelectorAll("#Detail ul").length;i++){
+				remove(document.querySelectorAll("#Detail ul")[i].parentNode);
+			}
+		}
+		var html = siblingElem(this)[0];
+		var clonedEl = html.cloneNode(true);
+		var parent = document.getElementById("Detail"); 
+		parent.insertBefore(clonedEl,parent.childNodes[0])	
+		document.getElementById("Detail").show();
+		clonedEl.show();
+    })
+}
+
+</script>
+
+</body>
+</html>

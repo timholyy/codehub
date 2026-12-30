@@ -1,0 +1,27 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+	    "PerlPackage-gtf_parser":"*"
+	}, 
+        "description": "compare transcript length, transcript number and exon number of mRNA and lncRNA in gtf.", 
+        "name": "compareMrnaAndLncRNA", 
+        "package": {
+            "r": [
+                "optparse",
+                "ggplot2"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": ["mRNA", "lncRNA", "NGS", "plot"], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

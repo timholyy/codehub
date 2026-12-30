@@ -1,0 +1,19 @@
+PARAMETERS:
+
+algorithm: motif-x
+post-translationally modified peptide filenames: 
+    file 1: motif.txt
+    PTM filetype: Raw
+    protein database filename: db/ensembl_Mus_spretus_94.faa
+    protein database format: FASTA
+    motif width: 13
+    filter: false
+    remove unknowns: true
+    eliminate repeats: true
+        eliminate repeat width: 13
+        min occurrences: 20
+        single motif per mass: false
+        hash fasta: false
+            hash fasta width: 0
+            score threshold: 0.00018
+            binomial p-value calculations: accurate

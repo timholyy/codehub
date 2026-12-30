@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "Tools", 
+        "dependency": {}, 
+        "description": "split bam into several files by chromosome length.", 
+        "name": "splitBam", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+		"samtools":"samtools"
+	    }, 
+            "240": {
+		"samtools":"samtools"
+	    }, 
+            "yz1": {
+		"samtools":"samtools"
+	    }, 
+            "yz2": {
+		"samtools":"samtools"
+	    },
+            "yz3": {
+                "samtools":"samtools"
+            }
+        }, 
+        "provider": "lixl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA",
+            "NGS",
+            "TGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

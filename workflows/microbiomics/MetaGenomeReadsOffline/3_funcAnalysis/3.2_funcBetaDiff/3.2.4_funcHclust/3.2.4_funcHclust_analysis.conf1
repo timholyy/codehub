@@ -1,0 +1,151 @@
+# 3.2.4_funcHclust 层次聚类分析
+
+# 输入文件 
+indir <- "." 
+mapdir <- "."
+map <- "map.tsv"
+
+# 输出目录
+outdir <- "output"
+
+# 距离算法
+#c(jaccard，bray_curtis)
+method <- "bray_curtis"
+
+
+# 聚类方式
+## "ward.D","ward.D2","single","complete","average"(= UPGMA),"mcquitty"(= WPGMA),"median"(= WPGMC),"centroid"(= UPGMC)
+method1 <- "average"
+
+## 数据库
+#### c("KEGG","eggNOG","CAZy","CARD","GO","MCyc","MetaCyc","NCyc","PCyc","Pfam","PHI","SCyc","SwissProt","VFDB") 
+database <- "KEGG"
+#### c("L1", "L2", "L3", "KO","EC","KO","category","OGs","Class","Family","(sub)Family","ARO","Pathway","Accession")
+level <- "L3"
+#### c("RC","TPM","RPKM","PPM")
+abundance <- "RC"
+
+
+# 可视化参数
+# 全局设置
+## 图表颜色
+## 默认颜色待设置
+## 分组颜色
+color_name2 <- "Spring"
+
+## 物种颜色
+color_name1 <- "Spring"
+
+## 物种数
+top <- 50
+
+## 物种名斜体
+taxa_italic <- "plain"
+
+## 图表类型
+bar <- "1"
+
+# 主标题
+## 主标题内容
+main_title <- "11111111"
+
+## 主标题-字体
+main_title_font <- "mono"
+
+## 主标题-字号
+main_title_size <- 20
+
+## 主标题-颜色
+main_title_color <- "#f73ef7"
+
+## 子标题
+## 子标题内容
+## subtitle1或subtitle2为"none"则不画
+subtitle1 <- "222222222" 
+
+subtitle2 <- "33333333"
+
+## 子标题-字体
+subtitle_font <- "mono"
+
+## 子标题-字号
+subtitle_size <- 16
+
+## 子标题-颜色
+subtitle_color <- "#1c66ed"
+
+## 子标题-背景
+## white or grey
+subtitle_bk <- "#f70258" 
+
+
+# X轴设置
+## X轴标签-字体
+x_text_font <- "mono"
+
+## X轴标签-字号
+x_text_size <- 20
+
+## X轴标签-颜色
+x_text_color <- "#0ff507"
+
+
+
+# Y轴设置
+## Y轴标签-字体
+y_text_font <- "mono"
+
+## Y轴标签-字号
+y_text_size <- 20
+
+## Y轴标签-颜色
+y_text_color <- "#05f559"
+
+
+
+# 大图例设置 
+## 大图例标题-内容
+legend_title <- "44444444444"
+ 
+## 大图例标题-字体
+legend_title_font <- "mono"
+
+## 大图例标题-字号
+legend_title_size <- 16
+
+## 大图例标题-颜色
+legend_title_color <- "#f5e10a"
+
+## 大图例标签-字体
+legend_text_font <- "mono"
+
+## 大图例标签-字号
+## 10-14
+legend_text_size <- 20
+
+## 大图例标签-颜色
+legend_text_color <- "#edcb07"
+
+# 小图例设置
+## 小图例标题-内容
+legend_title2 <- "5555555555"
+ 
+## 小图例标题-字体
+legend_title_font2 <- "mono"
+
+## 小图例标题-字号
+## 12-16
+legend_title_size2 <- 16
+
+## 小图例标题-颜色
+legend_title_color2 <- "#e3710e"
+
+## 小图例标签-字体
+legend_text_font2 <- "mono"
+
+## 小图例标签-字号
+## 10-14
+legend_text_size2 <- 20
+
+## 小图例标签-颜色
+legend_text_color2 <- "#f0630c"

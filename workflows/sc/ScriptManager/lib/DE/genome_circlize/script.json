@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {
+                "PerlPackage-gtf_parser":"*"
+        }, 
+        "description": "use circlize package to plot differential expression genes on chromosomes.", 
+        "name": "genome_circlize", 
+        "package": {"r":["circlize"]}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "perlScript", 
+        "tag": ["NGS", "plot"],
+	"updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

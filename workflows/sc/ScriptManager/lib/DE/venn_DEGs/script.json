@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "plot venn for differential expressoin genes of samples.", 
+        "name": "venn_DEGs", 
+        "package": {
+            "r": [
+                "optparse", 
+                "VennDiagram"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "rScript", 
+        "tag": [
+            "mRNA", 
+            "lncRNA", 
+            "plot", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

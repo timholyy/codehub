@@ -1,0 +1,190 @@
+C00025	L-Glutamic acid
+C00024	Acetyl-CoA
+C00148	L-Proline
+C00026	α-Ketoglutaric acid
+C00021	S-Adenosylhomocysteine
+C00020	Adenosine monophosphate; AMP
+C00022	Pyruvic acid
+C00140	N-Acetyl-D-glucosamine
+C00141	Alpha-Ketoisovaleric acid
+C00146	Phenol
+C05584	Vanillylmandelic acid
+C00149	L-Malic acid
+C01104	Trimethylamine-N-oxide
+C03722	Quinolinic Acid
+C00788	Epinephrine
+C00539	Benzoic acid
+C01996	Acetylcholine
+C05640	Cinnavalininate
+C00780	Serotonin
+C05122	Taurocholic acid; TCA
+C00230	Protocatechuic acid
+C08278	Suberic acid
+C00158	Citric acid
+C16537	Pentadecanoic acid
+C00153	Nicotinamide
+C00152	L-Asparagine
+C00587	3-Hydroxybenzoic acid
+C00954	Indoleacetic acid
+C00791	Creatinine
+C17076	Tridecanoic acid
+C06244	Acetamide
+C03758	Dopamine
+C00221	D-Glucose
+C02170	Methylmalonic acid
+C00386	Carnosine
+C00815	Citramalic acid
+C04148	Alpha-N-Phenylacetyl-L-glutamine
+C01744	4-Hydroxycinnamic acid
+C01530	Stearic acid
+C00300	Creatine
+C00719	Betaine
+C00898	Tartaric acid
+C00547	Norepinephrine
+C00543	Dimethylamine
+C16512	Palmitoylethanolamide
+C05463	Taurodeoxycholic acid; TDCA
+C07880	Ursodeoxycholic acid; UDCA
+C19910	N-Acetylneuraminic acid
+C00008	Adenosine-5′-diphosphate
+C00006	Dihydronicotinamide-adenine dinucleotide phosphate
+C00004	1,4-Dihydronicotinamide adenine dinucleotide
+C00003	β-Nicotinamide adenine dinucleotide phosphate; NADP
+C00002	L-Alanine
+C17661	Isodeoxycholic acid; IsoDCA
+C17715	Undecanoic acid
+C02693	Indole-3-acetamide
+C00253	Niacin acid VB3
+C00250	Pyridoxal VB6
+C00398	Tryptamine
+C10164	Picolinic acid
+C00255	Vitamin B2
+C00258	Glyceric acid
+C00417	cis-Aconitic acid
+C00099	Beta-Alanine
+C00311	Isocitric acid
+C01083	Trehalose
+C00490	Itaconic acid
+C00491	L-Cystine
+C00315	Spermidine
+C00493	Shikimic acid
+C00091	Succinyl-CoA
+C00318	Carnitine
+C00642	p-Hydroxyphenylacetic acid; 4-Methylhexanoic acid
+C00097	Malonyl-CoA
+C08230	Hydroxocobalamin
+C00078	L-Tryptophan
+C00079	L-Phenylalanine
+C01468	p-Cresol
+C01799	Norvaline
+C00378	Vitamin B1
+C00077	Ornithine
+C01620	Threonic acid
+C00978	N-Acetylserotonin
+C05589	Normetanephrine
+C06426	Gamma-Linolenic acid
+C06425	Arachidic Acid
+C00245	Taurine
+C00082	L-Tyrosine
+C00249	Palmitic acid
+C01157	Hydroxyproline
+C01933	L-Norleucine
+C08320	Lignoceric Acid
+C00407	L-Isoleucine
+C06429	4Z,7Z,10Z,13Z,16Z,19Z-Docosahexaenoic Acid; DHA
+C00712	Oleic acid
+C00164	Acetoacetic acid
+C01026	Dimethylglycine
+C00166	Phenylpyruvic acid
+C02823	Linoleoyl ethanolamide
+C02043	Indole-3-lactic Acid
+C01551	Allantonin
+C08281	Docosanoic Acid
+C00565	Trimethylamine
+C06427	Alpha-Linolenic Acid
+C11301	Glycolithocholic acid-3-Sulfate
+C00068	Thiamine pyrophosphate
+C00581	Guanidoacetic acid
+C00065	L-Serine
+C00064	L-Glutamine
+C17644	Ursocholic acid; UCA
+C19837	Indole-3-carboxylic acid
+C00864	Vitamin B5
+C14131	Nordeoxycholic acid; NorDCA; Equol
+C01384	Maleic acid
+C01657	N-Acetyl-L-tyrosine
+C02470	Xanthurenate
+C05465	Taurochenodeoxycholic acid; TCDCA
+C02674	Ribonolactone
+C07588	Salicyluric acid
+C00986	1,3-Diaminopropane
+C01262	Anserine
+C01712	Elaidic Acid
+C01717	Kynurenate
+C00296	Quinic acid
+C00114	Choline
+C00111	Dihydroxyacetone phosphate
+C07086	Phenylacetic acid
+C15375	Apocholic acid
+C02154	Glyceraldehyde
+C18319	Ethylmethylacetic acid
+C00083	L-Cysteine
+C00852	Chlorogenic acid
+C05598	p-Hydroxyl phenylpropanol
+C02378	Aminocaproic acid
+C00507	Rhamnose
+C00504	Vitamin B9
+C00188	L-threonine
+C03242	Dihomo-gamma-linolenic acid
+C00466	Acetoin
+C00183	L-Valine
+C00463	Indole
+C00181	D-Xylose
+C00120	Vitamin B7
+C01879	Pyroglutamic acid
+C00122	Fumaric acid
+C01685	Ribonic acid
+C05984	2-Hydroxybutyric acid
+C00322	Oxoadipic acid
+C00327	Citrulline
+C05378	Fructose 1,6-bisphosphate; F1,6BP
+C01168	N-Formyl-kynurenine
+C01772	2-Hydroxycinnamic acid
+C00483	Tyramine
+C05942	Pyrrole-2-carboxylic acid
+C05580	3,4-Dihydroxymandelic acid
+C05582	Homovanillic acid
+C06470	Oleoylethanolamide
+C01921	Glycocholic acid; GCA
+C05587	3-Methoxytyramine
+C08493	Indole-3-carboxaldehyde
+C00198	D-Gluconolactone
+C00219	Arachidonic acid
+C03547	Glycolic acid
+C00194	Adenosylcobalamin
+C00213	Sarcosine
+D06890	4-Aminohippuric acid
+C00036	Oxaloacetic acid
+C00037	Glycine
+C00035	Guanosine diphosphate
+C16527	7Z,10Z,13Z,16Z-Docosatetraenoic acid
+C00135	L-Histidine
+C00134	Putrescine
+C08362	Palmitoleic Acid
+C00334	Gamma-Aminobutyric acid
+C16526	11Z-Eicosenoic Acid
+C01432	Phenylacetylglycine
+C17727	Omega-muricholic acid; ω-MCA
+C05635	5-Hydroxyindole-3-acetic Acid
+C11695	Arachidonoyl ethanolamide
+C02155	Glycyl-L-leucine
+C00637	Indole-3-acetaldehyde
+C01598	Melatonine
+C00527	Glutaryl-CoA
+C00042	Succinic acid
+C00047	L-Lysine
+C00208	D-Maltose
+C00044	Guanosine-5'-tridiphosphate
+C01606	Phthalic acid
+C00049	L-Aspartic acid
+C08316	Erucic Acid

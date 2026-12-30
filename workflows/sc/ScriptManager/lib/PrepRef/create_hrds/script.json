@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "PrepRef", 
+        "dependency": {}, 
+        "description": "create hrds file for DNA.", 
+        "name": "create_hrds", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "perlScript", 
+        "tag": [
+		"NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

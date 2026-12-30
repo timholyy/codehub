@@ -1,0 +1,20 @@
+samples:
+    - Jh_B_280
+    - Jh_B_282
+    - Jh_B_285
+    - B_Jh_110
+    - B_Jh_121
+    - B_Jh_130
+##
+groups:
+    Jh_B: [Jh_B_280,Jh_B_282,Jh_B_285]
+    B_Jh: [B_Jh_110,B_Jh_110,B_Jh_130]
+contrasts:
+    - Jh_B_vs_B_Jh
+
+item_id:  TPL202302402
+rawbases:  6
+#group:  /PERSONALBIO/work/transcriptome/t10/proj_doing/2023/Feb/PN20230118008/TPNL202302279/config/group.txt
+#contrast_file:  /PERSONALBIO/work/transcriptome/t10/proj_doing/2023/Feb/PN20230118008/TPNL202302279/config/contrast.txt
+Work_dir:  /PERSONALBIO/work/transcriptome/t10/proj_doing/2023/Feb/PN20230118008/TPNL202302279
+raw_fastq:  /PERSONALBIO/work/transcriptome/t10/proj_doing/2023/Feb/YFnj20212986/TPL202302402/config/raw_fastq.txt

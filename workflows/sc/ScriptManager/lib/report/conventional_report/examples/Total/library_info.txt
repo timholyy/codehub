@@ -1,0 +1,5 @@
+Sample	Lib. Name	Lib. Insert Size	Sequencing Platform	Sequencing Mode
+B009T	LR7g7481	380bp	Illumina HiSeq	Paired-end,2×150bp
+B009CK	LR7g7482	380bp	Illumina HiSeq	Paired-end,2×150bp
+B10T	LR7g7483	380bp	Illumina HiSeq	Paired-end,2×150bp
+B10CK	LR7g7484	380bp	Illumina HiSeq	Paired-end,2×150bp

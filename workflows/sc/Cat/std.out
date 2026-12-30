@@ -1,0 +1,6 @@
+命令sbatch .//PrepareFastq.slurm开始运行2023-11-30 10:51:39.518327
+1407136
+命令sbatch .//PrepareFastq.slurm结束运行2023-11-30 10:51:39.559970
+命令mkdir QC && sbatch .//qc.slurm开始运行2023-11-30 10:51:39.581019
+1407137
+命令mkdir QC && sbatch .//qc.slurm结束运行2023-11-30 10:51:39.622865

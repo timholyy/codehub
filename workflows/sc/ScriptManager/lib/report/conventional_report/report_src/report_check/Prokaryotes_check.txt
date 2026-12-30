@@ -1,0 +1,894 @@
+####单独绘制的venn图 
+./report/result/Ref_Genome/Annotation.xlsx 需要自己手动给一下，报告不会自动复制过来
+###结果目录展示
+./
+├── images
+│   ├── Gene_Body_Coverage
+│   │   ├── CelKo_1.geneBodyCoverage.curves.png
+│   │   ├── CelKo_2.geneBodyCoverage.curves.png
+│   │   ├── CelKo_3.geneBodyCoverage.curves.png
+│   │   ├── CelWt_1.geneBodyCoverage.curves.png
+│   │   ├── CelWt_2.geneBodyCoverage.curves.png
+│   │   ├── CelWt_3.geneBodyCoverage.curves.png
+│   │   ├── GluKo_1.geneBodyCoverage.curves.png
+│   │   ├── GluKo_2.geneBodyCoverage.curves.png
+│   │   ├── GluKo_3.geneBodyCoverage.curves.png
+│   │   ├── GluWt_1.geneBodyCoverage.curves.png
+│   │   ├── GluWt_2.geneBodyCoverage.curves.png
+│   │   ├── GluWt_3.geneBodyCoverage.curves.png
+│   │   ├── MalKo_1.geneBodyCoverage.curves.png
+│   │   ├── MalKo_2.geneBodyCoverage.curves.png
+│   │   ├── MalKo_3.geneBodyCoverage.curves.png
+│   │   ├── MalWt_1.geneBodyCoverage.curves.png
+│   │   ├── MalWt_2.geneBodyCoverage.curves.png
+│   │   ├── MalWt_3.geneBodyCoverage.curves.png
+│   │   ├── SucKo_1.geneBodyCoverage.curves.png
+│   │   ├── SucKo_2.geneBodyCoverage.curves.png
+│   │   ├── SucKo_3.geneBodyCoverage.curves.png
+│   │   ├── SucWt_1.geneBodyCoverage.curves.png
+│   │   ├── SucWt_2.geneBodyCoverage.curves.png
+│   │   └── SucWt_3.geneBodyCoverage.curves.png
+│   ├── mRNA
+│   │   ├── 1_Expression
+│   │   │   ├── CelKo_1.fpkm_distribution.png
+│   │   │   ├── CelKo_2.fpkm_distribution.png
+│   │   │   ├── CelKo_3.fpkm_distribution.png
+│   │   │   ├── CelWt_1.fpkm_distribution.png
+│   │   │   ├── CelWt_2.fpkm_distribution.png
+│   │   │   ├── CelWt_3.fpkm_distribution.png
+│   │   │   ├── cor_pearson.png
+│   │   │   ├── density.png
+│   │   │   ├── GluKo_1.fpkm_distribution.png
+│   │   │   ├── GluKo_2.fpkm_distribution.png
+│   │   │   ├── GluKo_3.fpkm_distribution.png
+│   │   │   ├── GluWt_1.fpkm_distribution.png
+│   │   │   ├── GluWt_2.fpkm_distribution.png
+│   │   │   ├── GluWt_3.fpkm_distribution.png
+│   │   │   ├── MalKo_1.fpkm_distribution.png
+│   │   │   ├── MalKo_2.fpkm_distribution.png
+│   │   │   ├── MalKo_3.fpkm_distribution.png
+│   │   │   ├── MalWt_1.fpkm_distribution.png
+│   │   │   ├── MalWt_2.fpkm_distribution.png
+│   │   │   ├── MalWt_3.fpkm_distribution.png
+│   │   │   ├── PCA.png
+│   │   │   ├── SucKo_1.fpkm_distribution.png
+│   │   │   ├── SucKo_2.fpkm_distribution.png
+│   │   │   ├── SucKo_3.fpkm_distribution.png
+│   │   │   ├── SucWt_1.fpkm_distribution.png
+│   │   │   ├── SucWt_2.fpkm_distribution.png
+│   │   │   ├── SucWt_3.fpkm_distribution.png
+│   │   │   ├── UpSet.png
+│   │   │   └── violin_plot.png
+│   │   ├── 2_DEG
+│   │   │   ├── ALL_cluster_plots.png
+│   │   │   ├── ALL.png
+│   │   │   ├── CelKo_vs_SucKo.MA.png
+│   │   │   ├── CelKo_vs_SucKo.Volcano.png
+│   │   │   ├── CelWt_vs_CelKo.MA.png
+│   │   │   ├── CelWt_vs_CelKo.Volcano.png
+│   │   │   ├── CelWt_vs_SucWt.MA.png
+│   │   │   ├── CelWt_vs_SucWt.Volcano.png
+│   │   │   ├── DEG_stat.png
+│   │   │   ├── GluKo_vs_CelKo.MA.png
+│   │   │   ├── GluKo_vs_CelKo.Volcano.png
+│   │   │   ├── GluKo_vs_MalKo.MA.png
+│   │   │   ├── GluKo_vs_MalKo.Volcano.png
+│   │   │   ├── GluKo_vs_SucKo.MA.png
+│   │   │   ├── GluKo_vs_SucKo.Volcano.png
+│   │   │   ├── GluWt_vs_CelWt.MA.png
+│   │   │   ├── GluWt_vs_CelWt.Volcano.png
+│   │   │   ├── GluWt_vs_GluKo.MA.png
+│   │   │   ├── GluWt_vs_GluKo.Volcano.png
+│   │   │   ├── GluWt_vs_MalWt.MA.png
+│   │   │   ├── GluWt_vs_MalWt.Volcano.png
+│   │   │   ├── GluWt_vs_SucWt.MA.png
+│   │   │   ├── GluWt_vs_SucWt.Volcano.png
+│   │   │   ├── MalKo_vs_CelKo.MA.png
+│   │   │   ├── MalKo_vs_CelKo.Volcano.png
+│   │   │   ├── MalKo_vs_SucKo.MA.png
+│   │   │   ├── MalKo_vs_SucKo.Volcano.png
+│   │   │   ├── MalWt_vs_CelWt.MA.png
+│   │   │   ├── MalWt_vs_CelWt.Volcano.png
+│   │   │   ├── MalWt_vs_MalKo.MA.png
+│   │   │   ├── MalWt_vs_MalKo.Volcano.png
+│   │   │   ├── MalWt_vs_SucWt.MA.png
+│   │   │   ├── MalWt_vs_SucWt.Volcano.png
+│   │   │   ├── SucWt_vs_SucKo.MA.png
+│   │   │   ├── SucWt_vs_SucKo.Volcano.png
+│   │   │   ├── UpSet.png
+│   │   │   └── venn.png
+│   │   ├── 3_Enrichment
+│   │   │   ├── CelKo_vs_SucKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── CelKo_vs_SucKo_GO_richfactor.png
+│   │   │   ├── CelKo_vs_SucKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── CelKo_vs_SucKo_KEGG_richfactor.png
+│   │   │   ├── CelWt_vs_CelKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── CelWt_vs_CelKo_GO_richfactor.png
+│   │   │   ├── CelWt_vs_CelKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── CelWt_vs_CelKo_KEGG_richfactor.png
+│   │   │   ├── CelWt_vs_SucWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── CelWt_vs_SucWt_GO_richfactor.png
+│   │   │   ├── CelWt_vs_SucWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── CelWt_vs_SucWt_KEGG_richfactor.png
+│   │   │   ├── GluKo_vs_CelKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_CelKo_GO_richfactor.png
+│   │   │   ├── GluKo_vs_CelKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_CelKo_KEGG_richfactor.png
+│   │   │   ├── GluKo_vs_MalKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_MalKo_GO_richfactor.png
+│   │   │   ├── GluKo_vs_MalKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_MalKo_KEGG_richfactor.png
+│   │   │   ├── GluKo_vs_SucKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_SucKo_GO_richfactor.png
+│   │   │   ├── GluKo_vs_SucKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluKo_vs_SucKo_KEGG_richfactor.png
+│   │   │   ├── GluWt_vs_CelWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_CelWt_GO_richfactor.png
+│   │   │   ├── GluWt_vs_CelWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_CelWt_KEGG_richfactor.png
+│   │   │   ├── GluWt_vs_GluKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_GluKo_GO_richfactor.png
+│   │   │   ├── GluWt_vs_GluKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_GluKo_KEGG_richfactor.png
+│   │   │   ├── GluWt_vs_MalWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_MalWt_GO_richfactor.png
+│   │   │   ├── GluWt_vs_MalWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_MalWt_KEGG_richfactor.png
+│   │   │   ├── GluWt_vs_SucWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_SucWt_GO_richfactor.png
+│   │   │   ├── GluWt_vs_SucWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── GluWt_vs_SucWt_KEGG_richfactor.png
+│   │   │   ├── MalKo_vs_CelKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── MalKo_vs_CelKo_GO_richfactor.png
+│   │   │   ├── MalKo_vs_CelKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── MalKo_vs_CelKo_KEGG_richfactor.png
+│   │   │   ├── MalKo_vs_SucKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── MalKo_vs_SucKo_GO_richfactor.png
+│   │   │   ├── MalKo_vs_SucKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── MalKo_vs_SucKo_KEGG_richfactor.png
+│   │   │   ├── MalWt_vs_CelWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_CelWt_GO_richfactor.png
+│   │   │   ├── MalWt_vs_CelWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_CelWt_KEGG_richfactor.png
+│   │   │   ├── MalWt_vs_MalKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_MalKo_GO_richfactor.png
+│   │   │   ├── MalWt_vs_MalKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_MalKo_KEGG_richfactor.png
+│   │   │   ├── MalWt_vs_SucWt_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_SucWt_GO_richfactor.png
+│   │   │   ├── MalWt_vs_SucWt_KEGG_enrichment_pvalue_barplot.png
+│   │   │   ├── MalWt_vs_SucWt_KEGG_richfactor.png
+│   │   │   ├── SucWt_vs_SucKo_GO_enrichment_pvalue_barplot.png
+│   │   │   ├── SucWt_vs_SucKo_GO_richfactor.png
+│   │   │   ├── SucWt_vs_SucKo_KEGG_enrichment_pvalue_barplot.png
+│   │   │   └── SucWt_vs_SucKo_KEGG_richfactor.png
+│   │   └── 4_Structure
+│   │       ├── Indel_Stat.png
+│   │       ├── Snp_Stat.png
+│   │       └── Ts_Tv_Stat.png
+│   ├── Read_Distribution
+│   │   ├── CelKo_1.read_distribution.png
+│   │   ├── CelKo_2.read_distribution.png
+│   │   ├── CelKo_3.read_distribution.png
+│   │   ├── CelWt_1.read_distribution.png
+│   │   ├── CelWt_2.read_distribution.png
+│   │   ├── CelWt_3.read_distribution.png
+│   │   ├── GluKo_1.read_distribution.png
+│   │   ├── GluKo_2.read_distribution.png
+│   │   ├── GluKo_3.read_distribution.png
+│   │   ├── GluWt_1.read_distribution.png
+│   │   ├── GluWt_2.read_distribution.png
+│   │   ├── GluWt_3.read_distribution.png
+│   │   ├── MalKo_1.read_distribution.png
+│   │   ├── MalKo_2.read_distribution.png
+│   │   ├── MalKo_3.read_distribution.png
+│   │   ├── MalWt_1.read_distribution.png
+│   │   ├── MalWt_2.read_distribution.png
+│   │   ├── MalWt_3.read_distribution.png
+│   │   ├── SucKo_1.read_distribution.png
+│   │   ├── SucKo_2.read_distribution.png
+│   │   ├── SucKo_3.read_distribution.png
+│   │   ├── SucWt_1.read_distribution.png
+│   │   ├── SucWt_2.read_distribution.png
+│   │   └── SucWt_3.read_distribution.png
+│   └── Saturation
+│       ├── CelKo_1.saturation.png
+│       ├── CelKo_2.saturation.png
+│       ├── CelKo_3.saturation.png
+│       ├── CelWt_1.saturation.png
+│       ├── CelWt_2.saturation.png
+│       ├── CelWt_3.saturation.png
+│       ├── GluKo_1.saturation.png
+│       ├── GluKo_2.saturation.png
+│       ├── GluKo_3.saturation.png
+│       ├── GluWt_1.saturation.png
+│       ├── GluWt_2.saturation.png
+│       ├── GluWt_3.saturation.png
+│       ├── MalKo_1.saturation.png
+│       ├── MalKo_2.saturation.png
+│       ├── MalKo_3.saturation.png
+│       ├── MalWt_1.saturation.png
+│       ├── MalWt_2.saturation.png
+│       ├── MalWt_3.saturation.png
+│       ├── SucKo_1.saturation.png
+│       ├── SucKo_2.saturation.png
+│       ├── SucKo_3.saturation.png
+│       ├── SucWt_1.saturation.png
+│       ├── SucWt_2.saturation.png
+│       └── SucWt_3.saturation.png
+├── prokaryotic_readme.pdf
+├── report.html
+├── result
+│   ├── 02_FastQC
+│   │   ├── CelKo_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelKo_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelKo_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelKo_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelKo_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelKo_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── CelWt_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluKo_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── GluWt_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalKo_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── MalWt_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucKo_3_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucWt_1_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucWt_1_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucWt_2_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucWt_2_R2_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   ├── SucWt_3_R1_fastqc
+│   │   │   ├── per_base_quality.png
+│   │   │   ├── per_base_sequence_content.png
+│   │   │   └── per_sequence_quality.png
+│   │   └── SucWt_3_R2_fastqc
+│   │       ├── per_base_quality.png
+│   │       ├── per_base_sequence_content.png
+│   │       └── per_sequence_quality.png
+│   ├── 04_MapQC
+│   │   ├── genebody_coverage
+│   │   │   ├── CelKo_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── CelKo_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── CelKo_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── CelWt_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── CelWt_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── CelWt_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluKo_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluKo_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluKo_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluWt_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluWt_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── GluWt_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalKo_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalKo_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalKo_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalWt_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalWt_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── MalWt_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── SucKo_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── SucKo_2.geneBodyCoverage.curves.pdf
+│   │   │   ├── SucKo_3.geneBodyCoverage.curves.pdf
+│   │   │   ├── SucWt_1.geneBodyCoverage.curves.pdf
+│   │   │   ├── SucWt_2.geneBodyCoverage.curves.pdf
+│   │   │   └── SucWt_3.geneBodyCoverage.curves.pdf
+│   │   ├── read_distribution
+│   │   │   ├── CelKo_1.read_distribution.pdf
+│   │   │   ├── CelKo_2.read_distribution.pdf
+│   │   │   ├── CelKo_3.read_distribution.pdf
+│   │   │   ├── CelWt_1.read_distribution.pdf
+│   │   │   ├── CelWt_2.read_distribution.pdf
+│   │   │   ├── CelWt_3.read_distribution.pdf
+│   │   │   ├── GluKo_1.read_distribution.pdf
+│   │   │   ├── GluKo_2.read_distribution.pdf
+│   │   │   ├── GluKo_3.read_distribution.pdf
+│   │   │   ├── GluWt_1.read_distribution.pdf
+│   │   │   ├── GluWt_2.read_distribution.pdf
+│   │   │   ├── GluWt_3.read_distribution.pdf
+│   │   │   ├── MalKo_1.read_distribution.pdf
+│   │   │   ├── MalKo_2.read_distribution.pdf
+│   │   │   ├── MalKo_3.read_distribution.pdf
+│   │   │   ├── MalWt_1.read_distribution.pdf
+│   │   │   ├── MalWt_2.read_distribution.pdf
+│   │   │   ├── MalWt_3.read_distribution.pdf
+│   │   │   ├── SucKo_1.read_distribution.pdf
+│   │   │   ├── SucKo_2.read_distribution.pdf
+│   │   │   ├── SucKo_3.read_distribution.pdf
+│   │   │   ├── SucWt_1.read_distribution.pdf
+│   │   │   ├── SucWt_2.read_distribution.pdf
+│   │   │   └── SucWt_3.read_distribution.pdf
+│   │   └── RPKM_saturation
+│   │       ├── CelKo_1.saturation.pdf
+│   │       ├── CelKo_2.saturation.pdf
+│   │       ├── CelKo_3.saturation.pdf
+│   │       ├── CelWt_1.saturation.pdf
+│   │       ├── CelWt_2.saturation.pdf
+│   │       ├── CelWt_3.saturation.pdf
+│   │       ├── GluKo_1.saturation.pdf
+│   │       ├── GluKo_2.saturation.pdf
+│   │       ├── GluKo_3.saturation.pdf
+│   │       ├── GluWt_1.saturation.pdf
+│   │       ├── GluWt_2.saturation.pdf
+│   │       ├── GluWt_3.saturation.pdf
+│   │       ├── MalKo_1.saturation.pdf
+│   │       ├── MalKo_2.saturation.pdf
+│   │       ├── MalKo_3.saturation.pdf
+│   │       ├── MalWt_1.saturation.pdf
+│   │       ├── MalWt_2.saturation.pdf
+│   │       ├── MalWt_3.saturation.pdf
+│   │       ├── SucKo_1.saturation.pdf
+│   │       ├── SucKo_2.saturation.pdf
+│   │       ├── SucKo_3.saturation.pdf
+│   │       ├── SucWt_1.saturation.pdf
+│   │       ├── SucWt_2.saturation.pdf
+│   │       └── SucWt_3.saturation.pdf
+│   ├── mRNA
+│   │   ├── 1_Expression
+│   │   │   ├── CelKo_1.fpkm_distribution.pdf
+│   │   │   ├── CelKo_2.fpkm_distribution.pdf
+│   │   │   ├── CelKo_3.fpkm_distribution.pdf
+│   │   │   ├── CelWt_1.fpkm_distribution.pdf
+│   │   │   ├── CelWt_2.fpkm_distribution.pdf
+│   │   │   ├── CelWt_3.fpkm_distribution.pdf
+│   │   │   ├── cor_pearson.pdf
+│   │   │   ├── cor_pearson.xlsx
+│   │   │   ├── density.pdf
+│   │   │   ├── expression.rangecount.xlsx
+│   │   │   ├── Expression.xlsx
+│   │   │   ├── GluKo_1.fpkm_distribution.pdf
+│   │   │   ├── GluKo_2.fpkm_distribution.pdf
+│   │   │   ├── GluKo_3.fpkm_distribution.pdf
+│   │   │   ├── GluWt_1.fpkm_distribution.pdf
+│   │   │   ├── GluWt_2.fpkm_distribution.pdf
+│   │   │   ├── GluWt_3.fpkm_distribution.pdf
+│   │   │   ├── MalKo_1.fpkm_distribution.pdf
+│   │   │   ├── MalKo_2.fpkm_distribution.pdf
+│   │   │   ├── MalKo_3.fpkm_distribution.pdf
+│   │   │   ├── MalWt_1.fpkm_distribution.pdf
+│   │   │   ├── MalWt_2.fpkm_distribution.pdf
+│   │   │   ├── MalWt_3.fpkm_distribution.pdf
+│   │   │   ├── PCA.pdf
+│   │   │   ├── PCA.xlsx
+│   │   │   ├── SucKo_1.fpkm_distribution.pdf
+│   │   │   ├── SucKo_2.fpkm_distribution.pdf
+│   │   │   ├── SucKo_3.fpkm_distribution.pdf
+│   │   │   ├── SucWt_1.fpkm_distribution.pdf
+│   │   │   ├── SucWt_2.fpkm_distribution.pdf
+│   │   │   ├── SucWt_3.fpkm_distribution.pdf
+│   │   │   ├── UpSet.pdf
+│   │   │   └── violin_plot.pdf
+│   │   ├── 2_DEG
+│   │   │   ├── DESeq
+│   │   │   │   ├── CelKo_vs_SucKo
+│   │   │   │   │   ├── CelKo_vs_SucKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── CelKo_vs_SucKo.DESeq.Up.xlsx
+│   │   │   │   │   └── CelKo_vs_SucKo.DESeq.xlsx
+│   │   │   │   ├── CelWt_vs_CelKo
+│   │   │   │   │   ├── CelWt_vs_CelKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── CelWt_vs_CelKo.DESeq.Up.xlsx
+│   │   │   │   │   └── CelWt_vs_CelKo.DESeq.xlsx
+│   │   │   │   ├── CelWt_vs_SucWt
+│   │   │   │   │   ├── CelWt_vs_SucWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── CelWt_vs_SucWt.DESeq.Up.xlsx
+│   │   │   │   │   └── CelWt_vs_SucWt.DESeq.xlsx
+│   │   │   │   ├── DEG_stat.pdf
+│   │   │   │   ├── DEG_stat.xlsx
+│   │   │   │   ├── GluKo_vs_CelKo
+│   │   │   │   │   ├── GluKo_vs_CelKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluKo_vs_CelKo.DESeq.Up.xlsx
+│   │   │   │   │   └── GluKo_vs_CelKo.DESeq.xlsx
+│   │   │   │   ├── GluKo_vs_MalKo
+│   │   │   │   │   ├── GluKo_vs_MalKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluKo_vs_MalKo.DESeq.Up.xlsx
+│   │   │   │   │   └── GluKo_vs_MalKo.DESeq.xlsx
+│   │   │   │   ├── GluKo_vs_SucKo
+│   │   │   │   │   ├── GluKo_vs_SucKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluKo_vs_SucKo.DESeq.Up.xlsx
+│   │   │   │   │   └── GluKo_vs_SucKo.DESeq.xlsx
+│   │   │   │   ├── GluWt_vs_CelWt
+│   │   │   │   │   ├── GluWt_vs_CelWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluWt_vs_CelWt.DESeq.Up.xlsx
+│   │   │   │   │   └── GluWt_vs_CelWt.DESeq.xlsx
+│   │   │   │   ├── GluWt_vs_GluKo
+│   │   │   │   │   ├── GluWt_vs_GluKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluWt_vs_GluKo.DESeq.Up.xlsx
+│   │   │   │   │   └── GluWt_vs_GluKo.DESeq.xlsx
+│   │   │   │   ├── GluWt_vs_MalWt
+│   │   │   │   │   ├── GluWt_vs_MalWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluWt_vs_MalWt.DESeq.Up.xlsx
+│   │   │   │   │   └── GluWt_vs_MalWt.DESeq.xlsx
+│   │   │   │   ├── GluWt_vs_SucWt
+│   │   │   │   │   ├── GluWt_vs_SucWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── GluWt_vs_SucWt.DESeq.Up.xlsx
+│   │   │   │   │   └── GluWt_vs_SucWt.DESeq.xlsx
+│   │   │   │   ├── MalKo_vs_CelKo
+│   │   │   │   │   ├── MalKo_vs_CelKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── MalKo_vs_CelKo.DESeq.Up.xlsx
+│   │   │   │   │   └── MalKo_vs_CelKo.DESeq.xlsx
+│   │   │   │   ├── MalKo_vs_SucKo
+│   │   │   │   │   ├── MalKo_vs_SucKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── MalKo_vs_SucKo.DESeq.Up.xlsx
+│   │   │   │   │   └── MalKo_vs_SucKo.DESeq.xlsx
+│   │   │   │   ├── MalWt_vs_CelWt
+│   │   │   │   │   ├── MalWt_vs_CelWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── MalWt_vs_CelWt.DESeq.Up.xlsx
+│   │   │   │   │   └── MalWt_vs_CelWt.DESeq.xlsx
+│   │   │   │   ├── MalWt_vs_MalKo
+│   │   │   │   │   ├── MalWt_vs_MalKo.DESeq.Down.xlsx
+│   │   │   │   │   ├── MalWt_vs_MalKo.DESeq.Up.xlsx
+│   │   │   │   │   └── MalWt_vs_MalKo.DESeq.xlsx
+│   │   │   │   ├── MalWt_vs_SucWt
+│   │   │   │   │   ├── MalWt_vs_SucWt.DESeq.Down.xlsx
+│   │   │   │   │   ├── MalWt_vs_SucWt.DESeq.Up.xlsx
+│   │   │   │   │   └── MalWt_vs_SucWt.DESeq.xlsx
+│   │   │   │   └── SucWt_vs_SucKo
+│   │   │   │       ├── SucWt_vs_SucKo.DESeq.Down.xlsx
+│   │   │   │       ├── SucWt_vs_SucKo.DESeq.Up.xlsx
+│   │   │   │       └── SucWt_vs_SucKo.DESeq.xlsx
+│   │   │   ├── genomeCircos
+│   │   │   │   └── genomeCircos.pdf
+│   │   │   ├── Heatmap
+│   │   │   │   ├── ALL.heatmap.xlsx
+│   │   │   │   ├── ALL.pdf
+│   │   │   │   ├── CelKo_vs_SucKo.heatmap.xlsx
+│   │   │   │   ├── CelKo_vs_SucKo.pdf
+│   │   │   │   ├── CelWt_vs_CelKo.heatmap.xlsx
+│   │   │   │   ├── CelWt_vs_CelKo.pdf
+│   │   │   │   ├── CelWt_vs_SucWt.heatmap.xlsx
+│   │   │   │   ├── CelWt_vs_SucWt.pdf
+│   │   │   │   ├── GluKo_vs_CelKo.heatmap.xlsx
+│   │   │   │   ├── GluKo_vs_CelKo.pdf
+│   │   │   │   ├── GluKo_vs_MalKo.heatmap.xlsx
+│   │   │   │   ├── GluKo_vs_MalKo.pdf
+│   │   │   │   ├── GluKo_vs_SucKo.heatmap.xlsx
+│   │   │   │   ├── GluKo_vs_SucKo.pdf
+│   │   │   │   ├── GluWt_vs_CelWt.heatmap.xlsx
+│   │   │   │   ├── GluWt_vs_CelWt.pdf
+│   │   │   │   ├── GluWt_vs_GluKo.heatmap.xlsx
+│   │   │   │   ├── GluWt_vs_GluKo.pdf
+│   │   │   │   ├── GluWt_vs_MalWt.heatmap.xlsx
+│   │   │   │   ├── GluWt_vs_MalWt.pdf
+│   │   │   │   ├── GluWt_vs_SucWt.heatmap.xlsx
+│   │   │   │   ├── GluWt_vs_SucWt.pdf
+│   │   │   │   ├── MalKo_vs_CelKo.heatmap.xlsx
+│   │   │   │   ├── MalKo_vs_CelKo.pdf
+│   │   │   │   ├── MalKo_vs_SucKo.heatmap.xlsx
+│   │   │   │   ├── MalKo_vs_SucKo.pdf
+│   │   │   │   ├── MalWt_vs_CelWt.heatmap.xlsx
+│   │   │   │   ├── MalWt_vs_CelWt.pdf
+│   │   │   │   ├── MalWt_vs_MalKo.heatmap.xlsx
+│   │   │   │   ├── MalWt_vs_MalKo.pdf
+│   │   │   │   ├── MalWt_vs_SucWt.heatmap.xlsx
+│   │   │   │   ├── MalWt_vs_SucWt.pdf
+│   │   │   │   ├── SucWt_vs_SucKo.heatmap.xlsx
+│   │   │   │   └── SucWt_vs_SucKo.pdf
+│   │   │   ├── trend
+│   │   │   │   ├── ALL_cluster_plots.pdf
+│   │   │   │   └── ALL_cluster.xlsx
+│   │   │   ├── Venn
+│   │   │   │   ├── diff_gene_of_all_groups.xlsx
+│   │   │   │   ├── UpSet.pdf
+│   │   │   │   └── venn.pdf
+│   │   │   └── V_MA
+│   │   │       ├── CelKo_vs_SucKo.MA.pdf
+│   │   │       ├── CelKo_vs_SucKo.Volcano.pdf
+│   │   │       ├── CelWt_vs_CelKo.MA.pdf
+│   │   │       ├── CelWt_vs_CelKo.Volcano.pdf
+│   │   │       ├── CelWt_vs_SucWt.MA.pdf
+│   │   │       ├── CelWt_vs_SucWt.Volcano.pdf
+│   │   │       ├── GluKo_vs_CelKo.MA.pdf
+│   │   │       ├── GluKo_vs_CelKo.Volcano.pdf
+│   │   │       ├── GluKo_vs_MalKo.MA.pdf
+│   │   │       ├── GluKo_vs_MalKo.Volcano.pdf
+│   │   │       ├── GluKo_vs_SucKo.MA.pdf
+│   │   │       ├── GluKo_vs_SucKo.Volcano.pdf
+│   │   │       ├── GluWt_vs_CelWt.MA.pdf
+│   │   │       ├── GluWt_vs_CelWt.Volcano.pdf
+│   │   │       ├── GluWt_vs_GluKo.MA.pdf
+│   │   │       ├── GluWt_vs_GluKo.Volcano.pdf
+│   │   │       ├── GluWt_vs_MalWt.MA.pdf
+│   │   │       ├── GluWt_vs_MalWt.Volcano.pdf
+│   │   │       ├── GluWt_vs_SucWt.MA.pdf
+│   │   │       ├── GluWt_vs_SucWt.Volcano.pdf
+│   │   │       ├── MalKo_vs_CelKo.MA.pdf
+│   │   │       ├── MalKo_vs_CelKo.Volcano.pdf
+│   │   │       ├── MalKo_vs_SucKo.MA.pdf
+│   │   │       ├── MalKo_vs_SucKo.Volcano.pdf
+│   │   │       ├── MalWt_vs_CelWt.MA.pdf
+│   │   │       ├── MalWt_vs_CelWt.Volcano.pdf
+│   │   │       ├── MalWt_vs_MalKo.MA.pdf
+│   │   │       ├── MalWt_vs_MalKo.Volcano.pdf
+│   │   │       ├── MalWt_vs_SucWt.MA.pdf
+│   │   │       ├── MalWt_vs_SucWt.Volcano.pdf
+│   │   │       ├── SucWt_vs_SucKo.MA.pdf
+│   │   │       └── SucWt_vs_SucKo.Volcano.pdf
+│   │   ├── 3_Enrichment
+│   │   │   ├── CelKo_vs_SucKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── CelWt_vs_CelKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── CelWt_vs_SucWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluKo_vs_CelKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluKo_vs_MalKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluKo_vs_SucKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluWt_vs_CelWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluWt_vs_GluKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluWt_vs_MalWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── GluWt_vs_SucWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── MalKo_vs_CelKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── MalKo_vs_SucKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── MalWt_vs_CelWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── MalWt_vs_MalKo
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   ├── MalWt_vs_SucWt
+│   │   │   │   ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── GO_enrichment.xlsx
+│   │   │   │   ├── GO.richfactor.pdf
+│   │   │   │   ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │   │   ├── KEGG_enrichment.xlsx
+│   │   │   │   ├── KEGG.richfactor.pdf
+│   │   │   │   ├── topGO_BP_top10.pdf
+│   │   │   │   ├── topGO_CC_top10.pdf
+│   │   │   │   └── topGO_MF_top10.pdf
+│   │   │   └── SucWt_vs_SucKo
+│   │   │       ├── GO_enrichment_pvalue_barplot.pdf
+│   │   │       ├── GO_enrichment.xlsx
+│   │   │       ├── GO.richfactor.pdf
+│   │   │       ├── KEGG_enrichment_pvalue_barplot.pdf
+│   │   │       ├── KEGG_enrichment.xlsx
+│   │   │       ├── KEGG.richfactor.pdf
+│   │   │       ├── topGO_BP_top10.pdf
+│   │   │       ├── topGO_CC_top10.pdf
+│   │   │       └── topGO_MF_top10.pdf
+│   │   └── 4_Structure
+│   │       ├── Antisense
+│   │       │   └── antisense_transcript.xlsx
+│   │       ├── Novol
+│   │       │   └── novol_transcript.xlsx
+│   │       ├── Operons
+│   │       │   ├── Operons.xlsx
+│   │       │   └── TSS_TTS.xlsx
+│   │       ├── SNP
+│   │       │   ├── Indel_Stat.pdf
+│   │       │   ├── indel.xlsx
+│   │       │   ├── result.stat.txt
+│   │       │   ├── Snp_Stat.pdf
+│   │       │   ├── snp.xlsx
+│   │       │   └── Ts_Tv_Stat.pdf
+│   │       ├── sRNA
+│   │       │   └── RNAPredict_transcript.fa
+│   │       └── UTR
+│   │           ├── ELPH_report.xlsx
+│   │           ├── terminators.xlsx
+│   │           └── UTR.xlsx
+│   └── Ref_Genome
+│       └── Annotation.xlsx
+├── static
+│   ├── css
+│   │   ├── bootstrap.min.css
+│   │   └── report.css
+│   ├── fonts
+│   │   ├── glyphicons-halflings-regular.eot
+│   │   ├── glyphicons-halflings-regular.svg
+│   │   ├── glyphicons-halflings-regular.ttf
+│   │   ├── glyphicons-halflings-regular.woff
+│   │   └── glyphicons-halflings-regular.woff2
+│   ├── icon
+│   │   ├── 2Dplot_1.jpg
+│   │   ├── 2Dplot_2.png
+│   │   ├── boxplot_exam.png
+│   │   ├── CircRNA_library.png
+│   │   ├── DAG_exam.png
+│   │   ├── expression.png
+│   │   ├── KO_exam.png
+│   │   ├── LncRNA_library.png
+│   │   ├── logo.png
+│   │   ├── mRNA_library.png
+│   │   ├── operon.png
+│   │   ├── page_bg.jpg
+│   │   ├── phred_range.png
+│   │   ├── prokaryotic_analysis.png
+│   │   ├── prokaryotic_experiment.png
+│   │   ├── sam_format.jpg
+│   │   ├── sRNA_1.png
+│   │   ├── sRNA_2.png
+│   │   ├── 图片20.png
+│   │   └── 未标题-1.png
+│   └── js
+│       ├── base.js
+│       ├── bootstrap.min.js
+│       ├── jquery-3.1.0.min.js
+│       ├── tables.js
+│       └── tables.js.bak
+└── 牛链球菌原核转录组测序分析报告.pdf
+
+118 directories, 770 files

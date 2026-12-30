@@ -1,0 +1,1015 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>磷酸化iTRAQ生物信息学分析报告</title>
+	<link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon"/>
+
+	<link href="../css/font-awesome.min.css" rel="stylesheet">
+	<link href="../js/fancybox/jquery.fancybox.min.css" rel="stylesheet" type="text/css" />
+	<link href="../css/main.css?v=20200226a" rel="stylesheet" type="text/css" />
+
+	<script src="../js/jquery-2.2.4.min.js"></script>
+	<script src="../js/fancybox/jquery.fancybox.min.js"></script>
+	<script src="../js/append.js"></script>
+	<script src="../js/main.js?v=20200226a"></script>
+
+	<style>
+		.fancybox-stage{
+			max-width: 96%;
+			max-height: 96%;
+			margin: 2% auto;
+		}
+	</style>
+</head>
+
+<body>
+
+	<!--<header class="header">
+		<div class="logo">
+			<a href="http://www.aptbiotech.com/" target = "_blank"><img src = "src/img/logo_wite.png" alt = ""/></a>
+		</div>
+
+		<div class="nav">
+			<a href="http://www.aptbiotech.com/" target="_blank">公司官网</a>
+			<a href="http://cloud.aptbiotech.com/#/main-page" target="_blank">生信云平台</a>
+			<a href="http://www.aptbiotech.com/" target="_blank">帮助和支持</a>
+		</div>
+	</header>-->
+
+
+	<section id="main">
+		<div class="menu">
+			<div class="menu-box">
+				<ul class="menu-ul">
+					<li class="toHtml"><a class="link-a" href="#name1">1. 项目概述<span>SUMMARY</span></a></li>
+					<li class="toHtml"><a class="link-a" href="#name2">2. 分析流程<span>FLOWCHART</span></a></li>
+
+					<li class="toHtml menu-has-sub menu-open">
+						<a class="menu-ul-a" href= "#name3">3. 分析结果<span>DATA ANALYSIS</span></a>
+						<ul class="menu-sub">
+							<li class="toHtml"><a class="link-a" href="#name3">3.1 鉴定数量分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3">3.1.1 鉴定与定量结果统计</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_1_2">3.1.2 修饰位点分布分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_2">3.2 表达差异分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_2">3.2.1 差异结果数量统计</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_2_2">3.2.2 火山图</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_2_3">3.2.3 聚类分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3">3.3 功能分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3">3.3.1 保守基序分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3_2">3.3.2 亚细胞定位分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3_3">3.3.3 结构域分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3_4">3.3.4 GO功能分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3_5">3.3.5 KEGG通路分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name3_3_6">3.3.6 蛋白互作网络分析</a></li>
+						</ul>
+					</li>
+
+					<li class="toHtml menu-has-sub menu-open">
+						<a class="menu-ul-a" href="#name4">4. 材料和方法<span>MATERIALS AND METHODS</span></a>
+						<ul class="menu-sub">
+							<li class="toHtml"><a class="link-a" href="#name4">4.1 质谱实验方法</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4">4.1.1 蛋白质提取和肽段酶解</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4_1_2">4.1.2 iTRAQ标记</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.1.3">4.1.3 分级</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.1.4">4.1.4 磷酸化肽段的富集</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.1.5">4.1.5 LC-MS/MS数据采集</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4_1_6">4.1.6 蛋白质鉴定和定量分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2">4.2 生物信息学分析方法</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2">4.2.1 GO功能注释</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.2">4.2.2 保守基序分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.3">4.2.3 亚细胞定位分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.4">4.2.4 蛋白结构域分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.5">4.2.5 GO功能注释</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.6">4.2.6 KEGG通路注释</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.7">4.2.7 GO注释和KEGG注释的富集分析</a></li>
+							<li class="toHtml"><a class="link-a" href="#name4.2.8">4.2.8 蛋白质相互作用网络分析</a></li>
+						</ul>
+					</li>
+
+					<li class="toHtml menu-has-sub menu-open">
+						<a class="menu-ul-a" href="#name5">5. 质量控制与说明文档<span>QUALITY CONTROL AND INTRODUCTION</span></a>
+						<ul class="menu-sub">
+							<li class="toHtml"><a class="link-a" href="#name5">5.1 实验原理介绍</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5_2">5.2 质量控制（QC）</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.2.1">5.2.1 磷酸化肽段离子质量偏差分布</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.2.2">5.2.2 磷酸化肽段离子得分分布</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5_2_3">5.2.3 磷酸化肽段丰度比分布</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.3">5.3 鉴定磷酸化蛋白质和磷酸化肽段特性描述</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.3">5.3.1 磷酸化蛋白质相对分子质量分布</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.3.2">5.3.2 磷酸化肽段序列长度分布</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.4">5.4 质谱鉴定表格说明</a></li>
+							<li class="toHtml"><a class="link-a" href="#name5.5">5.5 数据库介绍</a></li>
+						</ul>
+					</li>
+
+					<li class="toHtml"><a class="link-a" id="a_name6" href="#name6">6. 参考文献<span>References</span></a></li>
+					<li class="toHtml"><a class="link-a" id="a_name7" href="#name7">7. 自助数据分析云平台<span>DATA ANALYSIS PLATFORM</span></a></li>
+
+					<li class="toHtml menu-has-sub menu-open">
+						<a class="menu-ul-a" href="#name8">8. 拓展研究建议(供参考)<span>Research suggestions</span></a>
+						<ul class="menu-sub">
+							<li class="toHtml"><a class="link-a" href="#name8.1">8.1 结果验证：修饰蛋白/位点的差异表达验证</a></li>
+							<li class="toHtml"><a class="link-a" href="#name8.2">8.2 功能研究：打通机制与功能、表型的多组学研究模式</a></li>
+						</ul>
+					</li>
+
+					<li class="toHtml"><a class="link-a" href="#name9">9. 组学期刊投稿指南(供参考)<span>Publication recommendation</span></a></li>
+					<li class="toHtml"><a class="link-a" href="#name10">10. 部分合作发表文章<span>Cooperative Projects Papers</span></a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div class = "content" style="overflow: visible;">
+
+			<div class="page-cover">
+				<div class="cover-p1">
+					<img src="../img/cover.jpg" width="100%">
+					<!--<div class="t1">质谱系统解决方案领航者</div>-->
+					<!--<div class="t2">蛋白质组项目报告</div>-->
+					<div class="cover-p2">
+						<div class="cover-info-title">
+							磷酸化iTRAQ<br>
+							生物信息学分析报告
+						</div>
+						<div class="cover-info">
+							<table align="center" style="width: auto">
+								<tr><td>项目名称：<span></span></td></tr>
+								<tr><td>委托单位：<span></span></td></tr>
+								<tr><td>项目编号：<span></span></td></tr>
+								<tr><td>报告时间：<span></span></td></tr>
+							</table>
+						</div>
+					</div>
+					<img src="../img/p1.png" width="auto" style="display:block;margin: 0 auto;">
+				</div>
+			</div>
+
+			<div id="name1">
+				<h1><span>1. 项目概述 Summary</span></h1>
+				<div class="p">为了获得比较组中磷酸化修饰表达差异变化，本项目采用<u>磷酸化iTRAQ</u>定量蛋白质组学技术开展研究，具体项目结果概览如下表。</div>
+				<div class="p">数据结果下载：<a href="../../../1项目鉴定总览/" target="_blank">1项目鉴定总览</a>。</div>
+				<div class="p1"><center>项目结果总览</center></div>
+				<div>
+					<table class="table">
+						<tr>
+							<th colspan="2">样本类型</th>
+						</tr>
+						<tr>
+							<td><b>Species</b></td>
+							<td width="50%"><b>Database</b></td>
+						</tr>
+						<tr>
+							<td></td>
+							<td></td>
+						</tr>
+					</table>
+				</div>
+				<br/>
+				<div>
+					<table class="table">
+						<tr>
+							<th colspan="2">样本组别</th>
+						</tr>
+					</table>
+				</div>
+				<br/>
+				<div>
+					<table>
+						<tr><th colspan="6">鉴定结果</th></tr>
+						<tr><td width="33.33%" colspan="2"><b>PhosphoSites</b></td><td width="33.33%" colspan="2"><b>PhosphoPeptides</b></td><td colspan="2"><b>PhosphoProteins</b></td></tr>
+						<tr><td style="background-color:#B9D3EE">Identified</td>
+							<td style="background-color: #6CA6CD">Quantified</td>
+							<td style="background-color: #FFC1C1">Identified</td>
+							<td style="background-color: #F08080">Quantified</td>
+							<td style="background-color: #FFDEAD">Identified</td>
+							<td style="background-color: #EE9A49">Quantified</td></tr>
+						<tr></tr>
+					</table>
+				</div>
+				<br/>
+				<div>
+					<table>
+						<tr><th colspan="6">差异分析</th></tr>
+						<tr><td width="40%"><b>Filtering Criteria</b></td><td width="60%" colspan="3">Fold change&#62;<span></span> and P value&#60;0.05</td></tr>
+						<tr><td width="40%" rowspan="2"><b>Comparisons</b></td><td width="60%" colspan="3"><b>Significantly changing in abundance</b></td></tr>
+						<tr><td width="20%" style="background-color: #FFC1C1">Upregulated</td>
+							<td width="20%" style="background-color: #B9D3EE">Downregulated</td>
+							<td width="20%" style="background-color: #FFDEAD">All</td>
+						</tr>
+					</table>
+				</div>
+				<br/>
+				<div>
+					<table>
+						<tr><th colspan="2">功能分析</th></tr>
+						<tr><td width="20%"><b>Comparisons</b></td><td width="50%"><b>GO enrichment Top 5</b></td></tr>
+						<tr><td rowspan="5"><b></b></td><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td><b>Comparisons</b></td><td width="50%"><b>KEGG pathway enrichment Top 5</b></td></tr>
+						<tr><td rowspan="5"><b></b></td><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+						<tr><td></td></tr>
+					</table>
+				</div>
+				<div class="p1" style="padding-left: 100px">备注：报告仅展示一组比较组功能分析信息。</div>
+			</div>
+
+			<div id="name2">
+				<h1><span>2. 分析流程 Flowchart</span></h1>
+				<div class="p">本项目分析流程主要包括质谱实验与数据分析两个阶段。</div>
+				<div class="p">质谱实验分析流程主要包括蛋白质提取、肽段酶解、iTRAQ标记、色谱分级(分级实验可选)、磷酸化肽段富集、液相色谱-串联质谱（LC-MS/MS）数据采集、数据库检索等步骤，见下图。</div>
+				<div style="margin-top:20px;text-align:center;"><img src= "../../../2分析流程/实验线路图.png" width = "410" height = "650"/></div>
+				<div class="p1"><center>磷酸化iTRAQ定量蛋白质组学实验流程图</center></div>
+				<div class="p">随后对搜库后数据进行统计与生物信息学分析，分析内容主要包括鉴定分析、表达差异分析、功能分析等，见下图。</div>
+				<div class="fancybox" style="margin-top:20px;text-align:center;">
+					<a href="../../../2分析流程/生物信息学分析.png" data-fancybox="" data-type="image"><img src= "../../../2分析流程/生物信息学分析.png" width = "600" height = "550"/></a></div>
+				<div class="p1"><center>生物信息学分析内容</center></div>
+			</div>
+
+			<div id="name3">
+				<h1><span>3. 分析结果 Data analysis</span></h1>
+				<h2>3.1 鉴定数量分析</h2>
+				<h3>3.1.1 鉴定与定量结果统计</h3>
+				<div class="p">本项目中，共鉴定到的磷酸化蛋白质、磷酸化肽段、磷酸化位点的数目分别为<span></span>，其中<span></span>个修饰蛋白上有<span></span>条可定量磷酸化肽段，<span></span>个可定量磷酸化位点。结果统计如下表与下图。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-1鉴定数量分析/3-1-1 鉴定与定量结果统计/" target = "_blank">3-1鉴定数量分析\3-1-1 鉴定与定量结果统计</a></div>
+				</div>
+				<div class="p1"><center>鉴定与定量结果统计表</center></div>
+				<div>
+					<table>
+						<tr>
+							<th colspan="2" style="background-color: #fff">PhosphoSites</th>
+							<th colspan="2" style="background-color: #fff">PhosphoPeptides</th>
+							<th colspan="2" style="background-color: #fff">PhosphoProteins</th>
+						</tr>
+						<tr>
+							<td style="background-color:#B9D3EE">Identified</td>
+							<td style="background-color: #6CA6CD">Quantified</td>
+							<td style="background-color: #FFC1C1">Identified</td>
+							<td style="background-color: #F08080">Quantified</td>
+							<td style="background-color: #FFDEAD">Identified</td>
+							<td style="background-color: #EE9A49">Quantified</td>
+						</tr>
+					</table>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../3-1鉴定数量分析/3-1-1 鉴定与定量结果统计/鉴定与定量结果统计柱状图.png" data-fancybox data-type="image"><img src="../../../3-1鉴定数量分析/3-1-1 鉴定与定量结果统计/鉴定与定量结果统计柱状图.png" alt = "" /></a></div>
+					</div>
+					<div class="p1"><center>鉴定与定量结果统计柱状图</center></div>
+				</div>
+				<div class="p1 explain">说明：Quantified Phosphopeptides：可定量磷酸化肽段，在至少一个组别中，超过半数的生物学重复中有该修饰肽段的强度值； Quantified PhosphoSites：可定量磷酸化位点，所有可定量肽段上修饰位点数目总和；Quantified PhosphoProteins：可定量磷酸化蛋白，所有可定量肽段所属蛋白数目总和。</div>
+			</div>
+			<div id="name3_1_2">
+				<h3>3.1.2 修饰位点分布分析</h3>
+				<div class="p">为了分析蛋白上修饰位点的分布情况，对所有鉴定到的蛋白质上的磷酸化位点进行数量统计。统计结果表明， <span></span>蛋白质上分布2个及以上修饰位点，其中<span></span>蛋白质上含有多达<span></span>个修饰位点，如下图。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-1磷酸化修饰位点的数量分布/" target = "_blank">3-1鉴定数量分析/3-1-2-1磷酸化修饰位点的数量分布</a></div>
+					<div><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-2磷酸化修饰位点分布频率/" target = "_blank">3-1鉴定数量分析/3-1-2-2磷酸化修饰位点分布频率</a></div>
+					<div><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-3STY磷酸化修饰点分布比例/" target = "_blank">3-1鉴定数量分析/3-1-2-3STY磷酸化修饰点分布比例</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = ""><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-1磷酸化修饰位点的数量分布/PhosphorylatedSitesInPro.png"><img src="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-1磷酸化修饰位点的数量分布/PhosphorylatedSitesInPro.png" alt = "" /></a></div>
+					</div>
+					<div class="p1"><center>磷酸化修饰位点的数量分布图</center></div>
+				</div>
+				<div class="p">在所有鉴定的修饰蛋白质中，每100个氨基酸上发生磷酸化修饰位点的平均分布数量为<span></span>, 如下图。</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = ""><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-2磷酸化修饰位点分布频率/PhosphorylatedFrequency.png"><img src="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-2磷酸化修饰位点分布频率/PhosphorylatedFrequency.png" alt = "" class="fullview-img"/></a></div>
+					</div>
+					<div class="p1"><center>磷酸化修饰位点分布频率图</center></div>
+				</div>
+				<div class="p">为了分析不同氨基酸上发生磷酸化修饰的分布情况，采用饼图对所有鉴定的磷酸化修饰肽段进行统计。如下图，展示了丝氨酸（S）、苏氨酸(T)、酪氨酸(Y)上发生磷酸化修饰的位点分布比例。</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = ""><a href="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-3STY磷酸化修饰点分布比例/Phospho_STY_Distribution.png"><img src="../../../3-1鉴定数量分析/3-1-2 修饰位点分布分析/3-1-2-3STY磷酸化修饰点分布比例/Phospho_STY_Distribution.png" alt = "" class="fullview-img"/></a></div>
+					</div>
+					<div class="p1"><center>S/T/Y磷酸化修饰位点分布比例图</center></div>
+				</div>
+				<br/>
+			</div>
+			<div id="name3_2">
+				<h2>3.2 表达差异分析</h2>
+				<h3>3.2.1 差异结果数量统计</h3>
+				<div class="p">为了分析不同组间具有表达差异的磷酸化蛋白，对实验数据进一步进行差异筛选。由于蛋白质上存在多个磷酸化修饰位点的现象，并且不同修饰位点上下调趋势不同，故无法在修饰蛋白水平上统一定量，因此在修饰肽段水平定量。</div>
+				<div class="p">在显著性差异修饰肽段筛选中，以表达倍数(Fold Change, FC)&#62;<span></span>倍（上调大于<span></span>倍或下调小于<span></span>倍）且P value&#60;0.05（T-test或其他）为标准，得到比较组间的上调、下调修饰肽段数目，如下表中Significantly changing in abundance列。同时，将结果以柱状图形式呈现，其中上、下调> 10倍的修饰肽段数目以更深颜色标注，如下图。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-2表达差异分析/3-2-1差异结果数量统计/" target = "_blank">3-2表达差异分析/3-2-1差异结果数量统计</a></div>
+				</div>
+				<div class="p1"><center>磷酸化肽段定量差异结果统计表</center></div>
+				<div>
+					<table>
+						<tr><th width="20%" rowspan="2" style="background-color: #fff"><b>Comparisons</b></th>
+							<th width="40%" colspan="3" style="background-color: #fff"><b>Significantly changing in abundance</b></th>
+						</tr>
+						<tr><td style="background-color: #FFC1C1">Upregulated</td>
+							<td style="background-color: #B9D3EE">Downregulated</td>
+							<td style="background-color: #FFDEAD">All</td>
+						</tr>
+					</table>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../3-2表达差异分析/3-2-1差异结果数量统计/修饰肽段定量差异结果柱状图.png"><img src="../../../3-2表达差异分析/3-2-1差异结果数量统计/修饰肽段定量差异结果柱状图.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>磷酸化肽段定量差异结果柱状图</center></div>
+				</div>
+				<div class="p1 explain">说明：Comparisons：差异比较组；Upregulated：上调差异表达磷酸化肽段；Downregulated：下调表达磷酸化肽段；All：所有差异表达磷酸化肽段；Significantly changing in abundance: 符合筛选倍数和p value的差异表达磷酸化肽段。</div>
+			</div>
+			<div id="name3_2_2">
+				<h3>3.2.2 火山图</h3>
+				<div class="p">为了展示比较组间磷酸化修饰肽段的显著性差异，将比较组中磷酸化肽段以表达差异倍数（Fold change）和P value（T-test）两个因素为标准绘制火山图，其中显著下调的修饰肽段以蓝色标注（FC&#60;<span></span> 且p&#60;0.05），显示上调的修饰肽段以红色标注（FC&#62;<span></span> 且p&#60;0.05），无差异的修饰肽段为灰色，<span>如下图</span>。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-2表达差异分析/3-2-2火山图/" target = "_blank">3-2表达差异分析/3-2-2火山图</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" style="width:750px;"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异火山图</center></div>
+				</div>
+				<div class="p1 explain">说明：横坐标为差异倍数（以2为底的对数变换），纵坐标为差异的显著性P-value（以10为底的对数变换），图中红色点为上调的显著性差异表达磷酸化肽段，蓝色点为下调的著性差异表达磷酸化肽段，灰点为无差异变化的磷酸化肽段。</div>
+				<div class="p1 explain" style="color:#F00">注：火山图形式展示适用于采用T检验算法获得的数据【无三次及以上重复实验设计的数据不适用火山图展示形式】。</div>
+			</div>
+			<div id="name3_2_3">
+				<h3>3.2.3 聚类分析</h3>
+				<div class="p">为了分析组间、组内样本的表达模式，检验本项目分组合理性，说明差异修饰肽段表达量变化是否可代表生物学处理对样本造成的显著影响，采用层次聚类算法（Hierarchical Cluster）对比较组的差异表达磷酸化肽段进行分组归类，并以热图（Heatmap）的形式展示。基于相似性基础，聚类分组结果中，一般组内的数据模式相似性较高，而组间的数据模式相似性较低，因此可以有效区分组别。</div>
+				<div class="p">如下图，以倍数变化&#62;<span></span>倍且P value&#60;0.05（T-test或其他）的筛选标准，得到的显著差异表达磷酸化肽段对应的蛋白质可以有效的把比较组分开，说明差异表达磷酸化肽段筛选能够代表生物学处理对样本影响。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-2表达差异分析/3-2-3聚类分析/" target = "_blank">3-2表达差异分析/3-2-3聚类分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "差异表达磷酸化肽段无法进行聚类"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达磷酸化肽段聚类分析图</center></div>
+				</div>
+				<div class="p1 explain">说明：层次聚类结果以树型热图表示，每列代表一组样品（横坐标为样品信息），图中每行代表一个磷酸化肽段（即纵坐标为显著性差异表达的修饰肽段，命名方式为：蛋白ID|修饰肽段|修饰位点，显著性差异的磷酸化肽段在不同样品中的表达量用Z-Score方法进行标准化后以不同颜色在热图中展现，其中红色代表显著性上调的肽段，蓝色代表显著性下调的肽段，灰色部分代表无肽段定量信息。</div>
+			</div>
+
+			<div id="name3_3">
+				<h2>3.3 功能分析</h2>
+				<h3>3.3.1 保守基序分析</h3>
+				<div class="p">在蛋白质发生修饰的过程中，一般需通过上游酶去识别底物蛋白上特定的氨基酸保守基序（Motif），因此，研究修饰蛋白质的保守Motif对于预测底物修饰位点、预测底物-酶相互作用等研究具有重要意义。</div>
+				<div class="p">本项目采用MEME软件<sup>[1]</sup>进行保守Motif分析，通过对修饰肽段上磷酸化修饰位点的上下游6个氨基酸出现次数进行统计，从而找到氨基酸出现频率分布规律，获得具有保守性的氨基酸基序并进行展示。如以下三个表，分别展示了对所有鉴定到磷酸化肽段、对比较组中上调表达磷酸化肽段（肽段数目需≥<span>50</span>）、对比较组中下调表达磷酸化肽段（肽段数目需≥<span>50</span>）的保守motif分析结果。如以下二个图，分别展示了所有鉴定到磷酸化修饰肽段在不同保守motif中的数量分布以及富集程度。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-1保守基序分析/" target = "_blank">3-3功能分析/3-3-1保守基序分析</a></div>
+				</div>
+				<div class="p1"><center>所有鉴定到的磷酸化肽段<span>富集motif (前6) 表</span></center></div>
+				<div class="fancybox" id="all">
+					<table style="width: 50%">
+						<tr></tr>
+						<tr></tr>
+					</table>
+				</div>
+				<div class="p1"><center><span></span>组上调表达磷酸化肽段富集motif (前3) 表</center></div>
+				<div class="fancybox" id="up">
+					<table>
+						<tr></tr>
+					</table>
+				</div>
+				<div class="p1"><center><span></span>组下调表达磷酸化肽段富集motif (前3) 表</center></div>
+				<div class="fancybox" id="down">
+					<table>
+						<tr></tr>
+					</table>
+				</div>
+				<div class="p1 explain">说明：第一行显示保守Motif的序列形式，其他信息参见结果说明；表格中第二行Motif图标中X轴代表位点信息，其中第7位的位点为修饰位点，1-6以及8-13分别表示修饰位点上下游6个位点的氨基酸可能性，氨基酸字符大小表示该位点出现某种氨基酸频率的高低。</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../3-3功能分析/3-3-1保守基序分析/All_Motif/motif_count.png"><img src="../../../3-3功能分析/3-3-1保守基序分析/All_Motif/motif_count.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>预测Motif对应磷酸化修饰肽段数量（前20）统计图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中Y轴代表预测的磷酸化Motif信息，X轴代表预测Motif对应的磷酸化修饰肽段数目，其中柱上的数字代表具体的磷酸化肽段数目，其他信息参见结果说明。</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../3-3功能分析/3-3-1保守基序分析/All_Motif/motif_fold.png"><img src="../../../3-3功能分析/3-3-1保守基序分析/All_Motif/motif_fold.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>预测保守motif富集统计（前20）图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中Y轴代表预测的磷酸化Motif信息，X轴代表预测Motif对应的鉴定到的磷酸化修饰肽段数目与预测Motif对应的理论肽段数目的比值，其他信息参见结果说明。</div>
+			</div>
+			<div id="name3_3_2">
+				<h3>3.3.2 亚细胞定位分析</h3>
+				<div class="p">亚细胞器（Organelle）是细胞质内具有一定形态和功能的微器官（如线粒体、内质网等），它是蛋白发挥不同功能的重要场所。不同亚细胞器往往行使不同细胞功能，故分析蛋白的亚细胞定位有助于我们进一步探究蛋白质在细胞中发挥的功能。</div>
+				<div class="p">采用亚细胞结构预测软件CELLO<sup>[2]</sup>对所有差异表达的修饰肽段所属蛋白进行亚细胞定位分析，分析结果以表格形式输出,参见输出文件。同时，以饼状图形式展示各亚细胞器中的差异表达的修饰肽段所属蛋白数目，如下图。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-2亚细胞定位分析/" target = "_blank">3-3功能分析/3-3-2 亚细胞定位分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr>
+								</tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达修饰肽段所属蛋白亚细胞定位饼图</center></div>
+				</div>
+			</div>
+			<div id="name3_3_3">
+				<h3>3.3.3 结构域分析</h3>
+				<div class="p">蛋白质结构域（Domain)是在较大的蛋白质分子中，由于多肽链上相邻的超二级结构紧密联系，形成两个或多个在空间上可以明显区别的局部区域。一般每个结构域由几十至几百个氨基酸残基组成，各有独特的空间结构，并承担不同的生物学功能。一般来说，蛋白与蛋白（或其他小分子）的相互作用常以结构域为单位，结构域内氨基酸或修饰发生改变，可能引起蛋白关键功能的改变，故后续氨基酸突变功能实验可以以此为参考。因此，结构域预测对于研究蛋白关键功能区域及其发挥的潜在生物学作用具有重要意义。</div>
+				<div class="p">采用结构域预测软件interproscan<sup>[3]</sup>对差异表达修饰肽段所属蛋白进行结构域预测，分析结果以表格形式输出,参见输出文件。同时，以柱状图形式展示Domain中的修饰肽段所属蛋白数目(前20 )，如下图。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-3结构域分析/" target = "_blank">3-3功能分析/3-3-3结构域分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达修饰肽段所属蛋白结构域分析图</center></div>
+				</div>
+				<div class="p">为了揭示差异表达修饰蛋白质的结构域富集特征，并通过评价某个结构域条目下的蛋白质富集度的显著性水平，找到研究者最关心的显著富集结构域及其对应差异修饰蛋白，采用Fisher精确检验（Fisher’s Exact Test）对差异表达磷酸化肽段所属蛋白质进行结构域富集分析，如下图。</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达修饰肽段所属蛋白结构域富集分析图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中横坐标为富集因子（Rich Fator≤1）,富集因子表示注释到某结构域类别的差异表达修饰蛋白质数目占注释到该类别的所有鉴定修饰蛋白质数目的比例。纵坐标表示每个结构域分类下的差异修饰蛋白质统计结果；其中气泡颜色表示富集的结构域分类的显著性，即基于Fisher精确检验（Fisher’s Exact Test）计算P值，颜色梯度代表P值的大小（取-log10），颜色越接近红色代表P值越小，对应的结构域分类下富集度的显著性水平越高。</div>
+			</div>
+			<div id="name3_3_4">
+				<h3>3.3.4 GO功能分析</h3>
+				<div class="p">为了全面了解蛋白在生物体中的功能、定位及参与的生物学途径，通过基因本体（Gene Ontology, GO）对蛋白质进行注释。GO是一个标准化的功能分类体系，提供了一套动态更新的标准化词汇表用以描述生物体中基因和基因产物的属性。GO功能注释主要分为3类：生物过程（Biological Process, BP），分子功能（Molecular Function, MF）和细胞组分（Cellular Component, CC）<sup>[4]</sup>。</div>
+				<div class="p">本项目采用Blast2Go（<a href="https://www.blast2go.com/" target="_blank">https://www.blast2go.com/</a>）<sup>[5]</sup>软件对所有差异表达磷酸化肽段对应蛋白质进行GO功能注释，注释结果表格参见输出文件。同时，在GO二级功能注释层级上对差异磷酸化蛋白数目进行统计，如下图。</div>
+				<div class="p">更多信息请参考: <a href="http://www.geneontology.org/" target="_blank">http://www.geneontology.org/</a> &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://en.wikipedia.org/wiki/Gene_Ontology" target="_blank">http://en.wikipedia.org/wiki/Gene_Ontology</a></div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-4GO功能分析/" target = "_blank">3-3功能分析/3-3-4 GO功能分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达磷酸化肽段对应蛋白质的GO注释统计图（level 2）</center></div>
+				</div>
+				<div class="p1 explain">说明：图中纵坐标表示GO 二级功能注释信息（GO Level2），包含生物过程（Biological Process），分子功能（Molecular Function）和细胞组分（Cellular Component），依次以紫色，红色，橙色予以区分；横坐标表示每个功能分类下的差异表达修饰肽段对应的蛋白质数目。一般情况下，某一功能类别对应的差异表达修饰肽段对应的蛋白质数目越多，说明该功能越重要，需要重点关注或者进行后续深入机制的探讨。</div>
+				<div class="p">为了揭示所有差异表达修饰蛋白质的整体功能富集特征，并通过评价某个GO功能条目的蛋白质富集度的显著性水平，找到研究者最关心的显著富集GO条目，采用Fisher精确检验（Fisher’s Exact Test）对差异表达磷酸化肽段所属蛋白质进行GO功能富集分析。</div>
+				<div class="p">将所有差异表达磷酸化肽段所属蛋白质与参考物种的全部蛋白质（或实验鉴定到的所有蛋白质）以GO功能的注释结果进行对照比较，通过Fisher精确检验 (Fisher’s Exact Test)得出两者差异的显著性，从而找到所有差异表达蛋白质富集的功能类别（P value &#60;0.05）。用气泡图分别显示GO三大分类下的GO条目富集情况（柱状图参见输出文件），如下面三图所示，在比较组<span></span>中,<span></span></div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>生物过程分类下GO功能富集气泡图（Biological Process，BP）</center></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>细胞组分分类下GO功能富集气泡图（Cellular Component，CC）</center></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>分子功能分类下GO功能富集气泡图（Molecular Function，MF）</center></div>
+				</div>
+				<div class="p1 explain">说明：图中横坐标为富集因子（Rich Fator≤1）。纵坐标表示每个结构域分类下的差异修饰蛋白质统计结果；其中气泡颜色表示富集的结构域分类的显著性，即基于Fisher精确检验（Fisher’s Exact Test）计算P值，颜色梯度代表P值的大小（取-log10），颜色越接近红色代表P值越小，对应的结构域分类下富集度的显著性水平越高。</div>
+				<div class="p">为了展示差异磷酸化肽段所属蛋白质的富集GO 条目的层级关系，采用topGO有向无环图(DAG)展示自上而下的定义功能范围，其中分支代表包含关系，分支越往下代表定义功能范围越具体，如下图。</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>GO富集有向无环图（Biological Process，BP）</center></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>GO富集有向无环图（Cellular Component，CC）</center></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = "">
+						<a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>GO富集有向无环图(Molecular Function，MF)</center></div>
+				</div>
+				<div class="p1 explain">说明：对GO三大分类的每一类均取富集程度最高的前10位作为有向无环图的主节点，以方框表示。并通过包含关系将相关联的GO条目一起展示，用圆框表示。颜色表明富集程度，越接近红色富集程度越高。</div>
+			</div>
+			<div id="name3_3_5">
+				<h3>3.3.5 KEGG通路分析</h3> 
+				<div class="p">为了更系统全面地解析生物学过程、疾病发生机理、药物作用机制等，往往需要从一系列蛋白质协调作用的角度阐述变化规律，如代谢通路变化。因此通过KEGG通路数据库（Kyoto Encyclopedia of Genes and Genomes）对蛋白质解析注释<sup>[6]</sup>。KEGG是由研究人员阅读海量文献后，将众多的代谢途径以特定的图形语言整理而成的数据库，其收录了新陈代谢，遗传信息加工，环境信息加工，细胞过程，生物体系统，人类疾病以及药物开发等多个方面的通路信息，常用于通路研究。</div>
+				<div class="p">本项目将所有差异表达磷酸化肽段对应的蛋白质进行KEGG通路注释，注释表格参见输出文件。同时，对差异表达磷酸化肽段对应的蛋白质数目进行统计，其中差异修饰蛋白数目最多的前几条通路为<span></span> ，如下图。</div>
+				<div class="p">更多信息请参考: <a href="http://www.genome.jp/kegg/pathway.html" target="_blank"><u>http://www.genome.jp/kegg/pathway.html</u></a>。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-5KEGG通路分析/" target = "_blank">3-3功能分析/3-3-5 KEGG通路分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达磷酸化肽段对应蛋白质的KEGG通路（Top20）注释统计图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中纵坐标是含差异表达磷酸化肽段对应的蛋白质参与的通路名称，横坐标表示参与该通路的含差异表达磷酸化肽段蛋白质的数目。一般情况下，参与某一通路的差异表达磷酸化肽段对应的蛋白质数目越多，说明该通路越重要，需要重点关注或者进行后续深入机制的探讨。</div>
+				<div class="p">为了揭示所有差异表达蛋白质的整体代谢通路富集特征，并通过评价某个KEGG代谢通路的蛋白质富集度的显著性水平，找到研究者最关心的显著富集KEGG代谢通路，采用Fisher精确检验（Fisher’s Exact Test）对差异表达磷酸化肽段所属蛋白质进行KEGG通路富集分析。</div>
+				<div class="p">将所有差异表达磷酸化肽段所属蛋白质与参考物种的全部蛋白质（或实验鉴定到的所有蛋白质）以KEGG的注释结果进行对照比较，通过Fisher精确检验 (Fisher’s Exact Test)得出两者差异的显著性，从而找到所有差异表达蛋白质富集的通路类别（P value&#60;0.05）。如下图所示，通过Fisher精确检验方法对比较组<span></span>的差异表达磷酸化肽段对应的蛋白质进行KEGG通路富集分析，结果表明，<span></span><span></span></div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达磷酸化肽段对应蛋白质的KEGG通路（Top20）富集气泡图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中横坐标为富集因子（Rich Fator≤1）,富集因子表示注释到KEGG通路类别的差异表达蛋白质数目占注释到该类别的所有鉴定到的蛋白质数目的比例。纵坐标表示每个KEGG通路下的差异修饰蛋白质统计结果；其中气泡颜色表示富集的KEGG通路的显著性，即基于Fisher精确检验（Fisher’s Exact Test）计算P值，颜色梯度代表P值的大小（-log10），颜色越接近红色代表P值越小，对应代谢通路富集度的显著性水平越高。因此可以选择较为感兴趣的生物学功能以及显著性影响这些功能的差异表达蛋白质进行后续生物学实验验证或机制研究。</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+				</div>
+				<div class="p1"><center>KEGG通路图</center></div>
+				<div class="p1 explain">说明：图中红色方框表示修饰蛋白中发生差异的修饰肽段均为上调, 绿色方框表示修饰蛋白发生差异的修饰肽段均为下调，黄色方框表示修饰蛋白中既有发生上调、也有发生下调的修饰肽段。小圆圈表示小分子代谢物，大圆框代表其他通路。备注：浅绿色底方框为物种专属蛋白，浅紫色底方框为不区分物种特异性蛋白，红色字体为KEGG默认与疾病相关蛋白。</div>
+			</div>
+			<div id="name3_3_6">
+				<h3>3.3.6 蛋白互作网络分析</h3>
+				<div class="p">蛋白质发挥功能的重要方式之一就是与其他蛋白发生相互作用，通过蛋白间介导的途径、或形成复合物进而发挥生物学调控作用。例如，高度聚集的蛋白质可能具有相同或相似的功能；连接度高的蛋白质可能是影响整个系统代谢或信号转导途径的关键点。因此研究蛋白-蛋白相互作用（Protein Protein Interaction,PPI）具有重要意义。此外，将蛋白质相互作用网络分析和通路注释的结果相结合，还可以获得更全面系统的分子层面的细胞活动模型，便于分子机制的深入研究和挖掘。</div>
+				<div class="p">本项目基于STRING或InAct数据库中的蛋白质相互作用关系，<span>使用CytoScape软件，对比较组<span></span>的差异表达磷酸化肽段对应的蛋白质构建蛋白质互作网络图，如下图</span>。</div>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../3-3功能分析/3-3-6蛋白互作网络分析/" target = "_blank">1)&nbsp;&nbsp;3-3功能分析/3-3-6蛋白互作网络分析</a></div>
+				</div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>差异表达磷酸化肽段对应的蛋白质相互作用网络图</center></div>
+				</div>
+				<div class="p1 explain">说明：图中圆圈结点表示差异表达修饰肽段所属蛋白质，线表示蛋白质与蛋白质之间的相互作用。其中圆圈颜色表示蛋白上修饰肽段表达差异（下调标注为蓝色、上调标注为红色，若蛋白上有多条修饰肽段且上下调趋势相反，则标注为灰色），圆圈大小表明该蛋白质连接度（即与某蛋白直接相互作用的蛋白质数目）。通常来讲，连接度越大，该蛋白质发生变化时整个系统受到的扰动就越大，更可能是维持系统平衡和稳定的关键，为后续重点研究的候选蛋白质。</div>
+				<div class="p">在PPI互作网络中，高度聚集的蛋白质往往可能具有相同或相似的功能，并通过协同作用发挥生物学功能。因此，基于拓扑结构识别原理，将互作网络图中聚集程度高的蛋白划分为不同簇（Cluster），<span>具体划分簇展示如下图（每一类簇的展示图详见输出文件）。进一步，对每一类簇进行功能方向归类，功能归类表参见输出文件。</span></div>
+				<div class = "albumSlider">
+					<div class = "fullview" alt = ""><a href=""><img src="" alt = "" class="fullview-img"/></a></div>
+					<div>
+						<center>
+							<table class="checkgroup" style="width: 40%">
+								<tr></tr>
+							</table>
+						</center>
+					</div>
+					<div class="p1"><center>功能归类的蛋白质互作用网络图</center></div>
+				</div>
+				<div class="p1 explain">说明：通常来讲，同一网络模块内蛋白往往具有相似的生物学功能，可选取感兴趣功能模块内的蛋白作为后续研究重点。</div>
+			</div>
+
+			<div id="name4">
+				<h1><span>4.材料和方法 Materials and Methods</span></h1>
+				<div class="dowload">
+					<div class="shuchu">英文版下载:</div>
+					<div><a href="../../../4材料与方法（英文版）" target = "_blank">4材料与方法（英文版）</a></div>
+				</div>
+
+				<h2>4.1 质谱实验方法</h2>
+				<h3>4.1.1 蛋白质提取和肽段酶解</h3>
+				<div class="p">样品采用SDT（4%(w/v) SDS, 100mM Tris/HCl pH7.6, 0.1M DTT）裂解法提取蛋白质，然后采用BCA法进行蛋白质定量。每个样品取适量蛋白质采用Filter aided proteome preparation (FASP)方法进行胰蛋白酶酶解<sup>[7]</sup>，采用C18 Cartridge对肽段进行脱盐，肽段冻干后加入40μL 0.1%甲酸溶液复溶，肽段定量（OD280）。</div>
+			</div>
+			<div id="name4_1_2">
+				<h3>4.1.2 iTRAQ标记</h3>
+				<div class="p">各样品分别取100 μg肽段，按照Thermo Fisher公司iTRAQ系列标记试剂盒说明书进行标记。标记信息如下表。该项目设计组别<span></span>个，每个组别含有<span></span>个生物学重复样本，共计<span></span>个样本。</div>
+				<div>
+					<table>
+					</table>
+				</div>
+				<div class="p1 explain">No.：标记实验组（plex）序号。</div>
+			</div>
+			<div id="name4.1.3">
+				<h3>4.1.3 分级（可选）</h3>
+				<div class="p">分级一般有两种常用方法，分别是基于离子交换的SCX（Strong Cation Exchange）分级方法，一种是基于疏水性的反相RP(Reversed phase)分级方法，一般根据试验兼容性选择其中之一进行分级。</div>
+				<div class="p"><b>RP分级：</b>将每组标记后的肽段等量混合，采用High pH Reversed-Phase Peptide Fractionation Kit进行分级。 首先采用乙腈和0.1%三氟乙酸（TFA）进行柱平衡，然后把混合的标记肽段样品上样，加入纯水后低速离心进行脱盐处理，最后采用浓度依次增加的高pH乙腈溶液对柱结合肽段进行梯度洗脱。每份洗脱的肽段样品真空干燥后用12 μL 0.1%FA复溶冻干样品，OD280测定肽段浓度。</div>
+				<div class="p"><b>SCX分级：</b>将每组标记后的肽段等量混合，采用AKTA Purifier 100进行分级。缓冲液A液为10mM KH2PO4, 25% ACN, pH 3.0，B液为10mM  KH2PO4, 500mM KCl, 25%ACN, pH 3.0。色谱柱以A液平衡，样品由进样器上样到色谱柱进行分离，流速为1mL/min。液相梯度如下：0% B液25min，B液线性梯度从0%-10%； 25min-32min，B液线性梯度从10%-20%；32min-42min，B液线性梯度从20%-45%；42min-47min，B液线性梯度从45%-100%；47min-52min，52-60 min B液维持在100%; 60min以后，B液重置为0%。洗脱过程中监测214nm的吸光度值，每隔1min收集洗脱组分，分别冻干后采用C18 Cartridge脱盐。</div>
+			</div>
+			<div id="name4.1.4">
+				<h3>4.1.4 磷酸化肽段的富集</h3>
+				<div class="p">将每份肽段溶液真空冻干，随后采用High-SelectTM Fe-NTA Phosphopeptides Enrichment Kit （Thermo Scientific）试剂盒富集，富集后的磷酸化肽段，真空浓缩，用20μL 0.1%甲酸溶液复溶用于质谱分析。</div>
+			</div>
+			<div id="name4.1.5">
+				<h3>4.1.5 LC-MS/MS数据采集</h3>
+				<div class="p">每份样品采用纳升流速的HPLC液相系统Easy nLC进行分离。缓冲液A液为0.1%甲酸水溶液，B液为0.1%甲酸乙腈水溶液（乙腈为84%）。色谱柱以95%的A液平衡，样品由自动进样器上样到上样柱（Thermo Scientific Acclaim PepMap100, 100μm*2cm, nanoViper C18），经过分析柱（Thermo scientific EASY column, 10cm, ID75μm, 3μm, C18-A2）分离，流速为300 nL/min。</div>
+				<div class="p">样品经色谱分离后用Q-Exactive系列质谱进行质谱分析。检测方式为正离子，母离子扫描范围300 – 1800 m/z，一级质谱分辨率为70,000 at 200 m/z，AGC(Automatic gain control) target为1e6，Maximum IT为50ms，动态排除时间（Dynamic exclusion）为60.0s。多肽和多肽碎片的质量电荷比按照下列方法采集：每次全扫描（full scan）后采集20个碎片图谱（MS2 scan），MS2 Activation Type为HCD，Isolation window为2 m/z，二级质谱分辨率17,500 at 200 m/z， Normalized Collision Energy为30eV，Underfill为0.1%。</div>
+			</div>
+			<div id="name4_1_6">
+				<h3>4.1.6 蛋白质鉴定和定量分析</h3>
+				<div class = "p">质谱分析原始数据为RAW文件，采用Proteome Discoverer2.4软件进行查库鉴定及定量分析。相关参数和说明如下：</div>
+				<div class="p1"><center>鉴定和定量参数</center></div>
+				<div>
+					<table>
+						<tr><th style="text-align:center">Item</th><th style="text-align:center">Value</th></tr>
+						<tr><td style="text-align:center">Enzyme</td><td style="text-align:center">Trypsin</td></tr>
+						<tr><td style="text-align:center">Max Missed Cleavages（允许的最大漏切位点数目）</td><td style="text-align:center">2</td></tr>
+						<tr><td style="text-align:center">Peptide Mass Tolerance（一级离子质量容差)</td><td style="text-align:center">±20ppm</td></tr>
+        				<tr><td style="text-align:center">Fragment Mass Tolerance (二级离子质量容差)</td><td style="text-align:center">0.1Da</td></tr>
+        				<tr><td style="text-align:center">Fixed modifications(固定修饰)</td><td style="text-align:center">Carbamidomethyl (C)<br/>iTRAQ 4 / 8plex (N-term), iTRAQ 4 / 8plex (K)</td></tr>
+        				<tr><td style="text-align:center">Variable modifications(可变修饰)</td><td style="text-align:center">Oxidation (M) , Phospho(ST)，Phospho（Y）</td></tr>
+        				<tr><td style="text-align:center">Database（查库所使用的数据库）</td><td style="text-align:center"><span></span><br/>公共库命名如uniprot_mouse（物种）_76417（蛋白质序列条数）_20141212（下载日期）.fasta；自建库一般命名为项目号。具体数据库信息见项目报告。</td></tr>
+        				<tr><td style="text-align:center">Database pattern（用于计算FDR的数据库模式）</td><td style="text-align:center">Decoy</td></tr>
+						<tr><td style="text-align:center">Peptide FDR（可信肽段的筛选标准）</td><td style="text-align:center">≤0.01</td></tr>
+        				<tr><td style="text-align:center">Experimental Bias（实验数据矫正方法）</td><td style="text-align:center">Normalizes all peptide ratios by the median protein ratio. The median protein ratio should be 1 after the normalization. 根据蛋白质定量值的中位数进行数据矫正</td></tr>
+					</table>
+				</div>
+			</div>
+			<div id="name4.2">
+				<h2>4.2 生物信息学分析</h2>
+				<h3>4.2.1 修饰肽段聚类分析</h3>
+				<div class="p">首先对目标蛋白质集合的定量信息进行归一化处理（归一化到（-1,1）区间）。然后，使用Complexheatmap R包（R Version 3.4）同时对样品和蛋白质的表达量两个维度进行分类（距离算法：欧几里得，连接方式：Average linkage），并生成层次聚类热图。</div>
+			</div>
+			<div id="name4.2.2">
+				<h3>4.2.2 保守基序分析</h3>
+				<div class="p">提取包含修饰位点及修饰位点上下游(+/-)6个氨基酸，长度共计13个氨基酸长的序列信息，利用这些序列信息在MeMe网站 (<a href="http://meme-suite.org/index.htm" target="_blank">http://meme-suite.org/index.htm</a>)软件中预测可能存在的保守motif（参数设置:width：13, occurrences:50, background: species）。</div>
+			</div>
+			<div id="name4.2.3">
+				<h3>4.2.3 亚细胞定位分析</h3>
+				<div class="p">采用CELLO（<a href="http://cello.life.nctu.edu.tw/" target="_blank">http://cello.life.nctu.edu.tw/</a>）的方法进行亚细胞定位预测，该方法采用多重支持向量机（multi-class SVM）的机器学习的方法对公共数据库亚细胞定位信息已知的蛋白质序列数据建模，用于预测待检索蛋白亚细胞定位信息。</div>
+			</div>
+			<div id="name4.2.4">
+				<h3>4.2.4 蛋白结构域分析</h3>
+				<div class="p">蛋白结构域分析使用Pfam数据库，该数据库是一系列蛋白质家族的集合，其中每一个蛋白家族都以多序列比对和隐马尔科夫模型的形式来表示，该数据库包含有结构域信息。具体分析时，使用InterProScan软件包，以集成的方式从InterPro数据库运行扫描算法对序列进行功能表征，从而获得目标蛋白序列在Pfam数据库中的结构域注释信息。</div>
+			</div>
+			<div id="name4.2.5">
+				<h3>4.2.5 GO功能注释</h3>
+				<div class="p">利用Blast2GO对目标蛋白质集合进行GO注释，过程大致可以归纳为序列比对（Blast）、GO条目提取（Mapping）、GO注释（Annotation）和InterProScan补充注释（Annotation Augmentation）等四个步骤。</div>
+			</div>
+			<div id="name4.2.6">
+				<h3>4.2.6 KEGG通路注释</h3>
+				<div class="p">利用KAAS (KEGG Automatic Annotation Server) 软件，对目标蛋白质集合进行KEGG通路注释。</div>
+			</div>
+			<div id="name4.2.7">
+				<h3>4.2.7 富集分析</h3>
+				<div class="p">采用Fisher精确检验（Fisher’s Exact Test），比较各个GO分类或KEGG通路在目标蛋白质集合和总体蛋白质集合中的分布情况，对目标蛋白质集合进行GO注释或KEGG通路注释或Domain注释的富集分析。</div>
+			</div>
+			<div id="name4.2.8">
+				<h3>4.2.8 蛋白质相互作用网络分析</h3>
+				<div class="p">基于IntAct(<a href="http://www.ebi.ac.uk/intact/main.xhtml">http://www.ebi.ac.uk/intact/main.xhtml</a>)或者STRING（<a href="http://string-db.org/">http://string-db.org/</a>）数据库中的信息查找目标蛋白质之间的相互作用关系，并使用CytoScape软件（版本号：3.2.1）生成相互作用网络并对网络进行分析。</div>
+			</div>
+
+			<div id="name5">
+				<h1><span>5. 质量控制与说明文档 QUALITY CONTROL AND INTRODUCTION</span></h1>
+				<h2>5.1 实验原理介绍</h2>
+				<div class="p">iTRAQ (isobaric tags for relative and absolute quantitation)技术是由AB SCIEX公司研发的一种基于体外等重同位素标记的相对与绝对定量技术。该技术利用4种或8种同位素试剂标记多肽末端氨基或赖氨酸侧链氨基基团，经高精度质谱仪串联分析，可同时比较多达8种样品之间的蛋白质表达量，是近年来定量蛋白质组学常用的高通量筛选技术<sup>[8]</sup>。</div>
+				<div class="albumSlider">
+					<div style="margin-top:20px;text-align:center;" class="fullview"><a href="../img/itraq.png" data-fancybox data-type="image"><img src= "../img/itraq.png" width = "600"/></a></div>
+					<div class="p1"><center>iTRAQ试剂结构（以4标为例）图</center></div>
+				</div>
+				<div class="p">iTRAQ试剂由三部分组成：报告基团（4标实验相对分子质量分别为114、115、116和117；8标实验相对分子质量分别为113、114、115、116、117、118、119和121），质量平衡基团（4标实验相对分子质量分别为31、30、29 和28；8标实验相对分子质量分别为192、191、190、189、188、187、186和184）和肽反应标记试剂基团。其中每一种报告基团及其对应的平衡基团的总分子质量均为145Da（4标试剂）或者305Da（8标试剂）。</div>
+				<div class="p">iTRAQ试剂是可与氨基酸末端氨基及赖氨酸侧链氨基连接的胺标记等重元素(isobaric)。在质谱图中，任何一种iTRAQ试剂标记的不同样本中同一蛋白质表现为相同的质荷比。在串联质谱中，报告基团、质量平衡基团和多肽反应基团之间的键断裂，质量平衡基团丢失，带不同同位素标签的同一多肽产生4种或8种不同质量的报告离子（下图红色框标记），根据报告离子的丰度可获得样品间相同肽段的定量信息，再经过软件处理得到蛋白质的定量信息。</div>
+				<div class="albumSlider">
+					<div style="margin-top:20px;text-align:center;" class="fullview"><a href="../img/itraq_mass.png" data-fancybox data-type="image"><img src= "../img/itraq_mass.png" width = "600"/></a></div>
+					<div class="p1"><center>实验中(以6标为例)某肽段的二级质谱图示例</center></div>
+				</div>
+			</div>
+			<div id="name5_2">
+				<h2>5.2 质量控制（QC）</h2>
+				<div class="p">本实验采用具有高质量精度、高分辨率的Q-Exactive系列质谱，在数据采集过程中可以保持良好的质量偏差，并最终获得高质量的MS1和MS2图谱。<b>如下图1所示，所有鉴定肽段的质量偏差主要分布在10ppm以内，说明鉴定结果准确可靠。</b>然后结合MASCOT这种严格的分析工具对MS图谱数据进行分析，获得每张MS2图谱的得分。<b>下图<strong>2</strong>表明，MS2的MASCOT得分较为理想，约<span></span>以上的修饰肽段得分在 20分以上，肽段得分中位数为： <span></span>分。</b>每一套iTRAQ数据在定性分析工作中均使用FDR≤0.01作为筛选标准，结合所得的优秀肽段得分分布情况，进一步说明MS实验数据质量较高 。<b>下图<strong>3</strong>表明，等量标记的两组样品中大部分修饰肽段的丰度比值接近1。</b></div>
+			</div>
+			<div id="name5.2.1">
+				<h3>5.2.1 磷酸化肽段离子质量偏差分布</h3>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../5附件与说明文档/5-2质量控制（QC）/" target = "_blank">5附件与说明文档/5-2质量控制（QC）/MassError_Distributio</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../5附件与说明文档/5-2质量控制（QC）/Mass_Error_Distribution.png" data-fancybox data-type="image"><img src="../../../5附件与说明文档/5-2质量控制（QC）/Mass_Error_Distribution.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>磷酸化肽段离子质量偏差分布图</center></div>
+				</div>
+				<div class="p1 explain">说明：横坐标为肽段离子理论质荷比和质谱实验测得质荷比的质量偏差，单位ppm即百万分之一，是一个相对单位。纵坐标为MASCOT肽段得分。</div>
+			</div>
+			<div id="name5.2.2">
+				<h3>5.2.2 磷酸化肽段离子得分分布</h3>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../5附件与说明文档/5-2质量控制（QC）/" target = "_blank">5附件与说明文档/5-2质量控制（QC）/Score_Distribution</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../5附件与说明文档/5-2质量控制（QC）/Score_Distribution.png" data-fancybox data-type="image"><img src="../../../5附件与说明文档/5-2质量控制（QC）/Score_Distribution.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>磷酸化肽段离子得分分布图</center></div>
+				</div>
+				<div class="p1 explain">说明：横坐标为MASCOT肽段得分；主纵坐标The Number of Peptides对应图中的柱状图，表示鉴定到的具有对应离子得分的肽段数量；次纵坐标对应图中的累积曲线，表示不高于对应离子得分的肽段累积百分比。</div>
+			</div>
+			<div id="name5_2_3">
+				<h3>5.2.3 磷酸化肽段丰度比分布</h3>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../5附件与说明文档/5-2质量控制（QC）/" target = "_blank">1)&nbsp;&nbsp;&nbsp;&nbsp;5附件与说明文档/5-2质量控制（QC）/Ratio_Distribution</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+						<div class = "fullview" alt = "1"><a href="" data-fancybox data-type="image"><img src="" alt = "" style="width:600px;" /></a></div>
+					  	<div>
+							<center>
+								<table class="checkgroup" style="width: 40%">
+									<tr></tr>
+								</table>
+							</center>
+						</div>
+						<div class="p1"><center>磷酸化肽段丰度比分布图</center></div>
+					</div>
+				</div>
+				<div class="p1 explain">说明：横坐标为差异倍数（以2为底的对数变换），纵坐标为鉴定到的磷酸化肽段数量。</div>
+			</div>
+			<div id="name5.3">
+				<h2>5.3 鉴定磷酸化蛋白质和磷酸化肽段特性描述</h2>
+				<h3>5.3.1 磷酸化蛋白质相对分子质量分布</h3>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/" target = "_blank">5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Molecular_Weight_Distribution</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Molecular_Weight_Distribution.png" data-fancybox data-type="image"><img src="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Molecular_Weight_Distribution.png" alt = "" style="width:600px;"/></a></div>
+					</div>
+					<div class="p1"><center>鉴定磷酸化蛋白质相对分子质量分布图</center></div>
+				</div>
+				<div class="p1 explain">说明：横坐标为鉴定到的磷酸化蛋白质的相对分子量；主纵坐标Number of proteins对应图中的柱状图，表示鉴定到的具有对应相对分子质量的磷酸化蛋白质数量；次纵坐标对应图中的累积曲线，表示具有不高于对应相对分子质量的磷酸化蛋白质的累积百分比。</div>
+			</div>
+			<div id="name5.3.2">
+				<h3>5.3.2 磷酸化肽段序列长度分布</h3>
+				<div class="dowload">
+					<div class="shuchu">数据结果下载:</div>
+					<div><a href="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/" target = "_blank">5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Phosphorylated_Peptide_Length_Distribution</a></div>
+				</div>
+				<div>
+					<div class = "albumSlider">
+					  <div class = "fullview" alt = "1"><a href="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Phosphorylated_Peptide_Length_Distribution.png" data-fancybox data-type="image"><img src="../../../5附件与说明文档/5-3鉴定磷酸化蛋白和磷酸化肽段特性描述/Phosphorylated_Peptide_Length_Distribution.png" alt = ""/></a></div>
+					</div>
+					<div class="p1"><center>磷酸化肽段序列长度分布图</center></div>
+				</div>
+				<div class="p1 explain">说明：横坐标为鉴定到的磷酸化肽段序列的氨基酸个数；纵坐标为鉴定到的磷酸化肽段数量（百分比）。</div>
+			</div>
+			<div id="name5.4">
+				<h2>5.4 质谱鉴定表格说明</h2>
+				<div class="dowload">
+					<div class="shuchu">说明文档下载:</div>
+					<div><a href="###" target = "_blank">5附件与说明文档\5-4说明文档</a></div>
+				</div>
+
+				<div class="p">附件1_修饰肽段鉴定列表</div>
+				<div>
+					<table>
+						<tr><th>表头</th><th width="140">定义</th><th>描述</th></tr>
+						<tr><td>Sequence</td><td>肽段序列</td><td style="table-layout: fixed" width="600">描述肽段氨基酸组成。The amino acid sequence of the identified peptide.</td></tr>
+        				<tr><td>PSMs</td><td>匹配到肽段的质谱图数</td><td>该肽段匹配到的全部质谱图的数量。Peptide spectrum matches：the total number of identified peptide sequences.</td></tr>
+        				<tr><td>Protein Group Accessions</td><td>蛋白质组登录号</td><td>与数据库匹配到的该蛋白质组中的所有蛋白质登录号，按照各自匹配到的肽段数量降序排列。Identifier(s) of protein(s) contained in the protein group. They are sorted by number of identified peptides in descending order.</td></tr>
+        				<tr><td>Protein names</td><td>蛋白质名称</td><td>显示Fasta header列中注释的蛋白质名称，如果数据库中的注释信息不完整或没有蛋白质名称，则不显示该内容。Shown annotation information of protein name in FASTA database.</td></tr>
+        				<tr><td>Gene names</td><td>基因名</td><td>显示Fasta header列中注释的基因名称，如果数据库中的注释信息不完整或没有基因名称，则不显示该内容。Shown annotation information of gene name in FASTA database. </td></tr>
+        				<tr><td>Functions</td><td>蛋白功能</td><td>肽段所属蛋白质组中得分最高的蛋白质功能描述。备注：仅使用uniprot数据库时，显示该描述。Protein function annotaion  this peptide is associated with.</td></tr>
+        				<tr><td>Descriptions</td><td>蛋白质的信息描述</td><td>基于蛋白质序列的数据库中的蛋白质功能描述。搜库经常使用两类数据库：公共库（用的比较多的是UniProtKB）与自建库（由转录组数据库翻译而来的蛋白质数据库）。UniProtKB数据库（www.uniprot.org）的命名格式为：>db|UniqueIdentifier|EntryName ProteinName  OS=OrganismName [ GN=GeneName] PE=Protein Existence SV=SequenceVersion。自建库中若仅有蛋白质序列，没有功能注释，则查库结果的Description中没有蛋白质功能描述。Shown description of the protein in the database.</td></tr>
+        				<tr><td>Modifications</td><td>修饰类型及对应的打分</td><td>肽段的修饰形式、磷酸化修饰位点在肽段中的位置及对应打分：磷酸化位点打分在75分及以上的可信度较高。The positions of the modifications in the peptide: site probability above 75 indicates that a site is likely modified.For example:<br/><img src= "../img/example.png" width="auto",height="auto"></td></tr>
+        				<tr><td>Positions in Proteins</td><td>肽段在蛋白中位置</td><td>肽段在蛋白中的起止氨基酸位置，展现形式如下：蛋白登录号[起始氨酸位置-终止氨基酸位置]The positions of the peptide in the protein.</td></tr>
+        				<tr><td>Modifications in Proteins</td><td>修饰位点在蛋白中位置</td><td>修饰位点在整个蛋白中的氨基酸位置及对应打分：磷酸化位点打分在75分及以上的可信度较高。The positions of the modifications in the protein.</td></tr>
+        				<tr><td>Missed cleavages</td><td>漏切位点数量</td><td>鉴定肽段序列中含有胰蛋白酶漏切位点（即K和R）的数量。Number of missed enzymatic cleavages.</td></tr>
+        				<tr><td>IonScore</td><td>肽段匹配得分</td><td>Mascot肽段匹配得分：50分以上的图谱匹配说明该修饰肽段图谱质量较高。Mascot score for the peptide.</td></tr>
+        				<tr><td>MH+ [Da]</td><td>肽段分子量</td><td>肽段理论分子量。Calculated  molecular weight of the  peptide. </td></tr>
+        				<tr><td>ΔM [ppm]</td><td>理论分子量和实验分子量的差值</td><td>肽段理论分子量和实验测得分子量的差值。ΔM[Parts Per Million]</td></tr>
+        				<tr><td>XXX</td><td>样品组的肽段表达量</td><td>样品组的肽段表达量。The abundance of the peptide in the group.</td></tr>
+					</table>
+				</div>
+				<div class="p">附件2_修饰肽段显著性差异分析列表</div>
+				<div>
+					<table>
+						<tr><th width="150">包含表格</th><th colspan="2">表格说明</th></tr>
+        				<tr><td>“定量和差异分析”sheet（如果有多个比较组则有多个表格）</td><td colspan="2">包含标题对应比较组的相对表达量比值和P-value。差异表达肽段采用红色标识上调差异表达肽段，绿色标识下调差异表达肽段。</td></tr>
+						<tr><th>表头</th><th width="140">定义</th><th>描述</th></tr>
+						<tr><td>Sequence</td><td>肽段序列</td><td style="table-layout: fixed" width="600">描述肽段氨基酸组成。The amino acid sequence of the identified peptide.</td></tr>
+        				<tr><td>PSMs</td><td>匹配到肽段的质谱图数</td><td>该肽段匹配到的全部质谱图的数量。Peptide spectrum matches：the total number of identified peptide sequences.</td></tr>
+        				<tr><td>Protein Group Accessions</td><td>蛋白质组登录号</td><td>与数据库匹配到的该蛋白质组中的所有蛋白质登录号。Identifier(s) of protein(s) contained in the protein group.</td></tr>
+        				<tr><td>Protein names</td><td>蛋白质名称</td><td>显示Fasta header列中注释的蛋白质名称，如果数据库中的注释信息不完整或没有蛋白质名称，则不显示该内容。Shown annotation information of protein name in FASTA database.</td></tr>
+        				<tr><td>Gene names</td><td>基因名</td><td>显示Fasta header列中注释的基因名称，如果数据库中的注释信息不完整或没有基因名称，则不显示该内容。Shown annotation information of gene name in FASTA database. </td></tr>
+        				<tr><td>Functions</td><td>蛋白功能</td><td>肽段所属蛋白质组中蛋白质的功能描述。备注：仅使用uniprot数据库时，显示该描述。Protein function annotaion  this peptide is associated with.</td></tr>
+        				<tr><td>Descriptions</td><td>蛋白质的信息描述</td><td>基于蛋白质序列的数据库中的蛋白质功能描述。搜库经常使用两类数据库：公共库（用的比较多的是UniProtKB）与自建库（由转录组数据库翻译而来的蛋白质数据库）。UniProtKB数据库（www.uniprot.org）的命名格式为：>db|UniqueIdentifier|EntryName ProteinName  OS=OrganismName [ GN=GeneName] PE=Protein Existence SV=SequenceVersion。自建库中若仅有蛋白质序列，没有功能注释，则查库结果的Description中没有蛋白质功能描述。Shown description of the protein in the database.</td></tr>
+        				<tr><td>Modifications</td><td>修饰类型及对应的打分</td><td>肽段的修饰形式、磷酸化修饰位点在肽段中的位置及对应打分：磷酸化位点打分在75分及以上的可信度较高。The positions of the modifications in the peptide: site probability above 75 indicates that a site is likely modified.For example:<br/><img src= "../img/example.png" width="auto",height="auto"></td></tr>
+        				<tr><td>Positions in Proteins</td><td>肽段在蛋白中位置</td><td>肽段在蛋白中的起止氨基酸位置，展现形式如下：蛋白登录号[起始氨酸位置-终止氨基酸位置]The positions of the peptide in the protein.</td></tr>
+        				<tr><td>Modifications in Proteins</td><td>修饰位点在蛋白中位置</td><td>修饰位点在整个蛋白中的氨基酸位置及对应打分：磷酸化位点打分在75分及以上的可信度较高。The positions of the modifications in the protein.</td></tr>
+        				<tr><td>Missed cleavages</td><td>漏切位点数量</td><td>鉴定肽段序列中含有胰蛋白酶漏切位点（即K和R）的数量。Number of missed enzymatic cleavages.</td></tr>
+        				<tr><td>IonScore</td><td>肽段匹配得分</td><td>Mascot肽段匹配得分：50分以上的图谱匹配说明该修饰肽段图谱质量较高。Mascot score for the peptide.</td></tr>
+        				<tr><td>MH+ [Da]</td><td>肽段分子量</td><td>肽段理论分子量。Calculated  molecular weight of the  peptide. </td></tr>
+        				<tr><td>ΔM [ppm]</td><td>理论分子量和实验分子量的差值</td><td>肽段理论分子量和实验测得分子量的差值。ΔM[Parts Per Million]</td></tr>
+        				<tr><td>XXX</td><td>样品组的肽段表达量</td><td>样品组的肽段表达量。The abundance of the peptide in the group.</td></tr>
+						<tr><td>Average XXX</td><td>组内样品肽段表达量的平均值</td><td>组内样品肽段表达量的平均值。Average value of multiple  abundances in the group.</td></tr>
+						<tr><td>Ratio (XXX/YYY)</td><td>两组样品间的蛋白质表达丰度的比值</td><td>蛋白质在XXX组样品中强度值的平均值与在YYY组样品中强度值的平均值的比值</td></tr>
+        				<tr><td>P value</td><td>两组样品间的蛋白质相对表达量的统计学检验</td><td>对于p value的两种常用计算方法适用情况如下：<br/>基于t-test 的p value适用情况：适用于每组样品至少包括三次及以上生物学重复的实验设计。<br/>基于Significance A的p value适用情况：适用于每组样品少于三次生物学重复的实验设计。</td></tr>
+					</table>
+				</div>
+			</div>
+			<div id="name5.5">
+				<h2>5.5 数据库介绍</h2>
+				<h3>5.5.1 NR数据库</h3>
+				<div class="p">NR 数据库全称为无冗余蛋白数据库（non-redundant），由美国国家生物技术信息中心（NCBI）维护，它综合了GenBank CDS区的翻译序列、Refseq蛋白库、SwissProt蛋白数据库、PIR、PDF、PDB等多个蛋白据库。NR数据库可由用户可任意提交序列，信息量丰富全面，但蛋白注释信息不完善，大部分蛋白并没有得到验证，质量很难保证。</div>
+			</div>
+			<div id="name5.5.2">
+				<h3>5.5.2 UniProt数据库</h3>
+				<div class="p">UniProt 数据库由欧洲生物信息学中心（EBI）维护，旨在帮助基因组和蛋白质组以及相关的分子生物学研究人员提供有关蛋白质氨基酸序列的最新信息，Uniprot数据库分为SwissProt数据库和TrEmbl数据库，SwissProt 中的蛋白均经过人工校验，数据可靠性高，注释完整，而TrEmbl 由基因组序列翻译而来，未经人工校验，注释信息不全。</div>
+			</div>
+			<div id="name5.5.3">
+				<h3>5.5.3 GO数据库</h3>
+				<div class="p">Gene Ontology (GO)数据库通过建立一套具有动态形式的控制字集，是描述基因及基因产物（蛋白质）在细胞中的生物学功能的词汇集合，是一种标准化的词汇集合，它以一种规范化的方式描述基因及基因产物（蛋白质）已知的客观规律,解释它们在细胞内所扮演的角色。这组词汇集合从最初整合果蝇数据库，酵母基因组数据库以及小鼠基因组数据库中对基因/基因产物的功能描述开始，到现在为止已经整合了包含数百种动物、植物以及微生物等多物种数据库，因此这种词汇集合具有物种特异性并随研究的进步不断积累和更新。</div>
+			</div>
+			<div id="name5.5.4">
+				<h3>5.5.4 KEGG数据库</h3>
+				<div class="p">KEGG通路数据库的全称是京都基因与基因组百科全书（Kyoto Encyclopedia of Genes and Genomes），由日本京都大学生物信息学中研究人员人工阅读海量文献，根据相关知识手工绘制的通路图，手工绘制是指人工以特定的语言格式来确定通路中各组件的相互联系; 与其他数据库相比，KEGG 通路数据库的显著特点是具有强大的图形功能，它利用图形而非文字，介绍众多的代谢/信号通路之间的关系，这样可以使研究者能够对其所要研究的通路有一个直观全面的了解，因此KEGG通路数据库是国际最常用的生物信息数据库之一。KEGG 通路数据库包含以下几方面的分子间相互作用和反应网络：新陈代谢，遗传信息加工，环境信息加工，细胞过程，生物体系统，人类疾病以及药物开发七大方面。由于KEGG通路数据库最早主要是做代谢的通路，所以代谢通路是该数据库中里面最为完善的一类。</div>
+			</div>
+			<div id="name5.5.5">
+				<h3>5.5.5 STRING数据库</h3>
+				<div class="p">STRING 数据库（<a>http://string-db.org/</a>）是一个搜寻已知的和基于预测的蛋白质之间相互作用的系统。这种相互作用既包括蛋白质之间直接的物理相互作用，也包括蛋白质之间简介的功能的相关性。与 IntAct、MINT、UniProt 等人工收录有实验证据的互作信息的数据库不同，STRING 除了有实验数据的互作信息外，还包含从 PubMed 摘要中通过文本挖掘获取的互作信息，以及利用生物信息学的方法预测的互作信息。所应用的生物信息学方法有：染色体临近、基因融合、系统进化谱和基于芯片数据的基因共表达等方法。STRING 利用一个打分机制对这些不同方法得来的结果赋予一定的权重，最终得出一个综合的可信度得分。 由于 STRING 中的互作信息来源广泛，因此对于互作研究程度不足的物种，可以获得更全面的互作信息和网络，供后续研究参考。但由于其中大部分信息是基于预测的，准确性不易评判，因此，以此形成的互作网络需谨慎参考。</div>
+				<div class="p">对于蛋白质互作研究程度较好的物种，例如：人、小鼠、大鼠、拟南芥等，可获得的互作信息已较为完善。因此，我们为获取有实验证据的准确的互作信息和网络，使得研究蛋白之间的精确调控关系更具意义，一般选用IntAct (<a>http://www.ebi.ac.uk/intact/main.xhtml</a>)为主。对于蛋白质互作研究程度不足的物种，为获取更多的互作信息，我们通常采用STRING数据库的数据。</div>
+			</div>
+			<div id="name6">
+				<h1><span>6. 参考文献</span></h1>
+				<div class="p1"><a href="https://www.biorxiv.org/node/46367" target = "_blank">[1]A. Cheng, C. E. Grant, T. L. Bailey and W. S. Noble, "MoMo: Discovery of post-translational modification motifs", Bioinformatics, 2018.</a></div>
+				<div class="p1"><a href="https://onlinelibrary.wiley.com/doi/full/10.1110/ps.03479604" target = "_blank">[2]Yu CS1, Lin CJ, Hwang JK. Predicting subcellular localization of proteins for Gram-negative bacteria by support vector machines based on n-peptide compositions. Protein Sci. 2004 May;13(5):1402-6.</a></div>
+				<div class="p1"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702930/" target = "_blank">[3]Finn RD, Coggill P, et al., The Pfam protein families database: towards a more sustainable future. Nucleic Acids Res. 2016 Jan 4;44(D1):D279-85.</a></div>
+    			<div class="p1"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037419/" target = "_blank">[4]Ashburner, M., et al., Gene ontology: tool for the unification of biology. The Gene Ontology Consortium. Nat Genet, 2000. 25(1): p. 25-9.</a></div>
+    			<div class="p1"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2425479/" target = "_blank">[5]Götz S, García-Gómez JM, et al. High-throughput functional annotation and data mining with the Blast2GO suite. Nucleic Acids Res. 2008; 36(10): 3420-35.</a></div>
+    			<div class="p1"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245020/" target = "_blank">[6]Kanehisa M, Goto S, et al. KEGG for integration and interpretation of large-scale molecular data sets. Nucleic Acids Res. 2012; 40(Database issue): D109-14.</a></div>
+    			<div class="p1"><a href="https://www.nature.com/articles/nmeth.1322" target = "_blank">[7]Wisniewski, J. R., A. Zougman, et al. Universal sample preparation method for proteome analysis. Nat Methods.2009. 6(5): 359-362.</a></div>
+				<div class="p1"><a href="https://pubs.acs.org/doi/10.1021/ac301572t" target = "_blank">[8]Ross, P.L., et al., Multiplexed protein quantitation in Saccharomyces cerevisiae using amine-reactive isobaric tagging reagents. Mol Cell Proteomics, 2004. 3(12): p. 1154-69.</a></div>
+			</div>
+
+			<div id="name7">
+				<h1><span>7. 自助数据分析云平台 Data analysis platform</span></h1>
+				<h2>7.1 APT-BioCloud</h2>
+				<div class="p">对于以上报告的分析内容，若您仍需对分析图片的字体、样式等做调整（或数据修改后需重新分析），您也可以登录中科新生命APT-BioCloud分析云平台，进行一站式自助数据分析。将数据导入至云平台后，您可自行进行统计学、火山图、聚类分析、富集分析等多种生物信息学分析，快速便捷输出个性化的生信分析图。注册与登录地址如下，如有疑问可联系中科新生命当地销售。</div>
+				<div class="p">注册网址：<a href="http://cloud.aptbiotech.com/#/register" target = "_blank"><u>http://cloud.aptbiotech.com/#/register</u></a> 登录网址：<a href="http://cloud.aptbiotech.com/#/login" target = "_blank"><u>http://cloud.aptbiotech.com/#/login</u></a></div>
+				<div class="albumSlider">
+					<div style="margin-top:20px;text-align:center;" class="fullview"><a href="../img/biocloud.png" data-fancybox data-type="image"><img src= "../img/biocloud.png" class="fullview-img" /></a></div>
+				</div>
+			</div>
+
+			<div id="name8">
+				<h1><span>8. 拓展研究建议(供参考)Research suggestions</span></h1>
+				<h2 id="name8.1">8.1 结果验证：修饰蛋白/位点的差异表达验证</h2>
+				<div class="p">基于抗体的验证方法：可利用修饰位点特异性抗体，基于Western blot等方法进行修饰差异变化的验证。</div>
+				<div class="p">基于质谱的验证方法：平行反应监测（Parallel Reaction Monitoring，PRM）验证是基于高分辨率质谱发展的靶向定量技术，其只针对特定目标信号进行扫描，可实现目标蛋白、修饰位点的精准定量。</div>
+				<div class="p">对于大多数修饰位点而言，难以获得高特异性的抗体用于WB等试验，因此WB的应用在修饰研究中受到很大限制。PRM技术不受抗体和物种限制，已逐渐被业内广泛认可和关注，包括Nature、PNAS等高水平研究中已有多篇研究应用。此外，PRM可同时对多个蛋白、修饰位点进行定量，比传统的WB更准确、更精细、更高效。</div>
+				<div class="p">中科新生命有多年PRM技术服务经验积累，已发表多篇合作研究成果。可基于成熟的PRM服务平台，提供修饰组筛选+PRM验证一站式服务。</div>
+			</div>
+
+			<div id="name8.2">
+				<h2>8.2 功能研究：打通机制与功能、表型的多组学研究模式</h2>
+				<div class="p">生物活动是一个复杂的过程，由多个生物层面共同参与和决定。基因、转录、蛋白主要决定生物功能与调控机制，而代谢物则是主要的物质来源和表型基础。蛋白质组、修饰组水平的研究仅能解释功能和机制，但缺乏对表型的直接描述。因此，将修饰蛋白质组与代谢组进行联合分析，可以将功能、调控机制与代谢表型直接打通，从而更系统、全面的解析某个生物过程和机制，也是目前提高组学文章档次的有效手段之一。</div>
+				<div class="p">中科新生命拥有业内高质量的代谢物标准品数据库，已合作发表多篇高水平代谢组学文章。我们同时拥有蛋白组、代谢组双自主尖端服务平台的服务商，可提供修饰蛋白组-代谢组、修饰蛋白组-脂质组等多组学联合分析服务。</div>
+			</div>
+			<div id="name9">
+				<h1><span>9. 组学期刊投稿指南(供参考)Publication recommendation</span></h1>
+				<h2>9.1 第一档期刊（影响因子9 分以上）</h2>
+				<div class="p">组学期刊：Nature Genetics，Genome Research， Microbiome，Molecular Systems Biology等</div>
+				<div class="p">综合性期刊： Cell，Nature，Science，Nature Communications，PNAS，Cell Metabolism，Molecular Cell，Cell Research等</div>
+				<div class="p">医学专业期刊：Nature Medicine，Cancer Cell，Cancer Research，European Heart Journal，Circulation，Journal of the American College of Cardiology，Gut，Gastroenterology，Hepatology，Diabetes Care，Molecular Psychiatry，Immunity 等</div>
+				<div class="p">农林专业期刊：Nature Plants，Molecular Plant，Plant Cell等</div>
+				<div class="p"><b>组学思路</b>: 在这类高水平期刊中，组学驱动的研究主要包括：1.大队列研究，筛选临床生物标志物以及进行疾病分子分型等。2. 组学+后续功能机制研究。3. 结合时下的热点，如肠道微生物进行相关研究，阐明肠道微生物与疾病的相关性及相互作用机制。</div>
+			</div>
+			<div id="name9.2">
+				<h2>9.2 第二档期刊（影响因子4~9分）</h2>
+				<div class="p">组学期刊：Molecular &#38; Cellular Proteomics，Metabolism，Metallomics，Gigascience，Proteomics &#38; Bioinformatics等</div>
+				<div class="p">综合性期刊： Scientific Data，Scientific Reports，Cell Reports，Progress in Lipid Research，Frontiers in Microbiology，mSystems等</div>
+				<div class="p">医学专业期刊：Advances in Cancer Research，International Journal of Cancer，Diabetologia，Thyroid，Diabetes，Oncogene，mBio等</div>
+				<div class="p">农林领域专业期刊：New Phytologist，Plant Biotechnology Journal，Plant Physiology，Plant Journal，Plant Cell and Environment，Food Chemistry，Journal of Experimental Botany等</div>
+				<div class="p"><b>组学思路</b>: 发表在该分数段期刊的组学文章，1. 对于蛋白组学，修饰组学而言，要求组学+功能验证与机制研究（如表达量验证，基因敲除，点突变，位点特异性抗体验证，蛋白活性验证，后续功能实验，动物模型等）。2. 对于脂质组学是个例外，研究基础浅，新颖性高，纯脂质组学也能发表文章，无需后续验证。</div>
+			</div>
+			<div id="name9.3">
+				<h2>9.3 第三档期刊（影响因子4分以下）</h2>
+				<div class="p">组学期刊：BMC Genomics， Proteomics，Journal of Proteomics，Journal of Proteome Research，Metabolomics等</div>
+				<div class="p">综合性期刊： Plos One等</div>
+				<div class="p">农林领域专业期刊： BMC Plant Biology，Journal of Agricultural and Food Chemistry，Frontiers in Plant Science等</div>
+				<div class="p"><b>组学思路</b>: 这类文章一般是最常见也是最简单的组学研究思路。1. 蛋白质组学方向：组学+差异蛋白WB或PRM验证。2.蛋白质翻译后修饰组学方向：则以修饰组学数据分析为主。3. 代谢组学方向：组学（+差异代谢物MRM验证）。</div>
+			</div>
+			<div id="name10">
+				<h1><span>10. 部分合作发表文章Cooperative Projects Papers</span></h1>
+				<h2>10.1 医学</h2>
+				<div class="p1">[1]Lysozyme-Assisted Photothermal Eradication of Methicillin-Resistant Staphylococcus aureus Infection and Accelerated Tissue Repair with Natural Melanosome Nanostructures. ACS Nano.</div>
+				<div class="p1">[2]One-Carbon Metabolism Supports SAdenosylmethionine and Histone Methylation to Drive Inflammatory Macrophages. Molecular Cell.</div>
+				<div class="p1">[3]Early Prediction of Developing Type 2 Diabetes by Plasma Acylcarnitines: Population-Based Study. Diabetes Care.</div>
+    			<div class="p1">[4]Hepatocellular Carcinoma-Associated Protein TD26 Interacts and Enhances Sterol Regulatory Element-Binding Protein 1 Activity to Promote Tumor Cell Proliferation and Growth. Hepatology.</div>
+    			<div class="p1">[5]Polyunsaturated fatty acids metabolism, purine metabolism and inosine as potential independent diagnostic biomarkers for major depressive disorder in children and adolescents. Mol Psychiatry.</div>
+    			<div class="p1">[6]CLOCK Acetylates ASS1 to Drive Circadian Rhythm of Ureagenesis. Mol Cell.</div>
+    			<div class="p1">[7]EGFR modulates monounsaturated fatty acid synthesis through phosphorylation of SCD1 in lung cancer. Molecular Cancer.</div>
+    			<div class="p1">[8]Protein phosphatase 2A has an essential role in promoting thymocyte survival during selection. Proc Natl Acad Sci U S A.</div>
+    			<div class="p1">[9]O-GlcNAcylation destabilizes the active tetrameric PKM2 to promote the Warburg effect. Proc Natl Acad Sci U S A.</div>
+    			<div class="p1">[10]Proteomic analysis of solid pseudopapillary tumor of the pancreas reveals dysfunction of the endoplasmic reticulum protein processing pathway. Molecular &#38; Cellular Proteomics.</div>
+			</div>
+			<div id="name10.2">
+				<h2>10.2 植物</h2>
+				<div class="p1">[1]Natural alleles of a proteasome α2 subunit gene contribute to thermotolerance and adaptation of African rice. Nat Genetics.</div>
+				<div class="p1">[2]Maize Oxalyl-CoA Decarboxylase1 Degrades Oxalate and Affects the Seed Metabolome and Nutritional Quality. Plant Cell.</div>
+				<div class="p1">[3]OsSPL3, a SBP-Domain Protein, Regulates Crown Root Development in Rice. Plant Cell.</div>
+    			<div class="p1">[4]RRM Transcription Factors Interact with NLRs and Regulate Broad-Spectrum Blast Resistance in Rice. Mol Cell.</div>
+    			<div class="p1">[5]Global analysis of sumoylation function reveals novel insights into development and appressorium-mediated infection of the rice blast fungus.New Phytologist.</div>
+    			<div class="p1">[6]Quantitative Phosphoproteomic and Metabolomic Analyses Reveal GmMYB173 Optimizes Flavonoid Metabolism in Soybean under Salt Stress. Molecular &#38; Cellular Proteomics.</div>
+    			<div class="p1">[7]Label-Free Quantitative Proteomics of Lysine Acetylome Identifies Substrates of Gcn5 in Magnaporthe oryzae Autophagy and Epigenetic Regulation.mSystems.</div>
+    			<div class="p1">[8]Phototrophy and starvation-based induction of autophagy upon removal of Gcn5-catalyzed acetylation of Atg7 in Magnaporthe oryzae. Autophagy.</div>
+    			<div class="p1">[9]Integrative Transcriptome and Proteome Analysis Identifies Major Metabolic Pathways Involved in Pepper Fruit Development. J Proteome Res.</div>
+    			<div class="p1">[10]Proteomics integrated with metabolomics: analysis of the internal causes of nutrient changes in alfalfa at different growth stages. BMC Plant Biology.</div>
+			</div>
+			<div id="name10.3">
+				<h2>10.3 动医/动科/食品等其他</h2>
+				<div class="p1">[1]Fecal Microbiota Transplantation Beneficially Regulates Intestinal Mucosal Autophagy and Alleviates Gut Barrier Injury. mSystems.</div>
+				<div class="p1">[2]Quantitative Phosphoproteomic Analysis among Muscles of Different Color Stability using Tandem Mass Tag Labeling.Food Chem.</div>
+				<div class="p1">[3]Comparative Analysis of Whey N-Glycoproteins in Human Colostrum and Mature Milk Using Quantitative Glycoproteomics.J Agric Food Chem.</div>
+    			<div class="p1">[4]N-glycosylation proteomic characterization and cross-species comparison of milk fat globule membrane proteins from mammals. Proteomics.</div>
+    			<div class="p1">[5]Metabolomics Reveals that Crossbred Dairy Buffaloes Are More Thermotolerant than Holstein Cows under Chronic Heat Stress. Journal of agricultural and food chemistry.</div>
+    			<div class="p1">[6]The Synergistic Effect of Exogenous Glutamine and Rifampicin Against Mycobacterium Persisters. Frontiers in Microbiology.</div>
+			</div>
+
+			<div id="name99">
+				<h1><span>联系我们</span></h1>
+				<div style="text-align: center"><img src="../img/contact.png"> </div>
+			</div>
+		</div>
+	</section>
+
+
+	<footer id="footer">
+		<p>Technical Support &nbsp;&nbsp;&nbsp;E-mail:<a href="mailto:info_apt@sibs.ac.cn">&nbsp;info_apt@sibs.ac.cn</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Website:<a href="http://www.aptbiotech.com/" target="_blank" >http://www.aptbiotech.com</a></p>
+	</footer>
+
+	<div class="scroll_top not_visible"><i class="fa fa-angle-up"></i></div>
+</body>
+</html>

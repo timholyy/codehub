@@ -1,0 +1,11 @@
+Chr	Positon	strand	Count methylated	Count unmethylated	C-context	trinucleotide context
+chr01	1001	+	0	0	CHH	CTA
+chr01	1006	+	0	0	CHH	CCC
+chr01	1007	+	0	0	CHH	CCT
+chr01	1008	+	0	0	CHH	CTA
+chr01	1013	+	0	0	CHH	CCC
+chr01	1014	+	0	0	CHH	CCT
+chr01	1015	+	0	0	CHH	CTA
+chr01	1020	+	0	0	CHH	CCC
+chr01	1021	+	0	0	CHH	CCT
+chr01	1022	+	0	0	CHH	CTA

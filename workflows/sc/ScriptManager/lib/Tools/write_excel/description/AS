@@ -1,0 +1,27 @@
+## 该表为使用 Asprofile 进行可变剪切分析的结果。
+## event_id： 可变剪切事件编号。                
+## event_type：可变剪切事件类型。               
+	## TSS：表示可变的转录起始位点位点，即 alternative transcript start (TSS)，或者称为第一个外显子可变剪切。       
+	## TTS：表示可变的转录终止位点，即 alternative transcript termination (TTS)，或者称为最后一个外显子可变剪切。   
+	## SKIP：表示单外显子跳跃（Skipped exon），SKIP_ON 和 SKIP_OFF 这两个事件是成对出现的。 
+	## XSKIP：表示模糊边界的单外显子跳跃（Approximate SKIP），标记为 XSKIP_ON，XSKI_OFF。   
+	## MSKIP：表示多外显子跳跃（Multi-exon SKIP），标记为 MSKIP_ON，MSKIP_OFF。     
+	## XMSKIP：表示模糊边界的多外显子跳跃（Approximate MSKIP），标记为 XMSKIP_ON，XMSKI_OFF。       
+	## IR：表示内含子滞留（ Intron retention），标记为 IR_ON，IR_OFF。      
+	## XIR：表示模糊边界的内含子滞留（ Approximate IR），标记为 XIR_ON，XIR_OFF。   
+	## MIR：表示多内含子滞留（ Multi-IR），标记为 MIR_ON，MIR_OFF。 
+	## XMIR：表示模糊边界的多内含子滞留（ Approximate MIR），标记为 XMIR_ON，XMIR_OFF。     
+	## AE：可变 5'或3'端剪切（Alternative exon ends (5', 3', or both)）     
+	## XAE：模糊边界的可变 5'或3'端剪切（Approximate AE）。 
+## gene_id：发生可变剪切事件的基因ID，由 Stringtie 拼接时进行命名。             
+## chrom：染色体编号。          
+## event_start，event_end：可变剪切事件起止位点。               
+## event_pattern：可变剪切事件特征。
+	## 对于 TSS 和 TTS，该列为可变外显子边界的内边界。      
+	## 对于 *SKIP_ON，该列为跳过的外显子坐标位置。  
+	## 对于 *SKIP_OFF：该列为跳跃外显子两侧的外显子边界。   
+	## 对于 *IR_ON，该列为长外显子（包含内含子）坐标位置。  
+	## 对于 *IR_OFF，该列为包含 retained intron 的区域中所有的外显子坐标列表。      
+	## 对于 *AE，该列为可变剪切的外显子坐标。       
+## strand：正负链信息。         
+## Gene_ID，Gene_Name：对于已知基因 Gene_ID 为来自 Ensembl 的基因ID，Gene_Name为基因名。对于新基因，该列为 Stringtie 命>名的基因名。

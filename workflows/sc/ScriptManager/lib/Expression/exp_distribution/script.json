@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "", 
+        "name": "exp_distribution", 
+        "package": {
+            "r": [
+                "ggplot2",
+                "reshape2"
+            ]
+	}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "mRNA",
+            "LncRNA",
+            "NGS",
+            "plot"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

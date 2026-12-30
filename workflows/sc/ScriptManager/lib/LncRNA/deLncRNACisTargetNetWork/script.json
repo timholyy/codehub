@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "LncRNA", 
+        "dependency": {
+		"Interaction-network":"*"
+	}, 
+        "description": "abstract differential expressed mRNA and lncRNA, and plot network picture by cis target relation between mRNA and lncRNA.", 
+        "name": "deLncRNACisTargetNetWork", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [],
+	"updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,5 @@
+测序平台	NovaSeq
+物种名称	species
+样品数目	sampleNumber
+文库类型	非链特异性
+流程版本	V1

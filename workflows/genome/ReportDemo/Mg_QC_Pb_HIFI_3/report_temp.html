@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>细菌基因组完成图 项目结题报告</title>
+    
+    <!-- css/js 样式 -->
+    <link type="text/css" rel="stylesheet" href="src/js_css/report.css">
+    <script src="src/js_css/jquery-3.1.0.min.js" type="text/javascript"></script>
+    <script src="src/js_css/basejs.js" type="text/javascript"></script>
+    <script src="src/js_css/jquery.tablescroll.js" type="text/javascript"></script>
+    
+    <script>
+    function mouseOver() {
+        $("#DplotImg").css('display', 'block');
+    }
+    function mouseOut () {
+        $("#DplotImg").css('display', 'none');
+    }
+    </script>
+</head>
+
+<!-- 网页主体部分 -->
+<body>
+
+<!-- 标题栏 -->
+<div id="head">
+    <div id="logo"><a href="javascript:void(0)" onclick="js_open('http://www.personalbio.cn')" target="_blank"><img src="src/image/logo.png" link="www.personalbio.cn"></a></div>
+    <div id="title" align="center"><h2 style="color:#246A8A">细菌基因组完成图 项目结题报告</h2></div>
+    <div id="contact">
+        <p style="font-size: 12px">部门：派森诺生物基因组产品线<br/>电话：021-80118168-8617<br/>邮箱：microsupport@personalbio.cn</p>
+    </div>
+</div>
+
+<!-- 正文部分 -->
+<div id="content">
+    
+    <!-- 右侧窗格 -->
+    <div id="floatbar">
+            <a id="top" href="#chapter0"><img  src="src/image/Top.jpg"></a>
+            <img src="src/image/QR.png" id="DplotIcon" onmouseover="mouseOver()" onmouseout="mouseOut()">
+            <a href="javascript:void(0)" id="fankui" onclick="js_open('http://c.eqxiu.com/s/U1PFE5Pk')" target="_blank">满意度<br>反馈</a>
+    </div>
+    <div id="DplotImg" style="display: none">
+        <p>微信订阅号</p>
+        <img src="src/image/2Dplot.jpg" alt="">
+    </div>
+
+    <!-- 左侧目录 -->
+    <div id="navcontainer">
+        <span id="hideMenu">隐藏目录</span><span id="foldAll">全部展开</span>
+        <div id="nav">
+            <ul>
+                <li class="menu1"><a href="#chapter0">&nbsp;+&nbsp;项目概况及整体流程介绍</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter0_1">&nbsp;&nbsp;&nbsp;I 项目概况</a></li>
+                    <li><a href="#chapter0_2">&nbsp;&nbsp;&nbsp;II 分析流程</a></li>
+                    <li><a href="#chapter0_3">&nbsp;&nbsp;&nbsp;III 分析项目</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter1">&nbsp;+&nbsp;1 测序策略</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter1_1">&nbsp;&nbsp;&nbsp;1.1 样品质检</a></li>
+                    <li><a href="#chapter1_3">&nbsp;&nbsp;&nbsp;1.2 三代建库及测序</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter2">&nbsp;+&nbsp;2 测序数据整理及质量评估</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter2_4">&nbsp;&nbsp;&nbsp;2.1 三代测序数据序列统计</a></li>
+                </ul>
+                <li class="menu1"><a href="#chapter5">&nbsp;+&nbsp;3 附录</a></li>
+                <ul class="menu2">
+                    <li><a href="#chapter5_1">&nbsp;&nbsp;&nbsp;3.1 文件打开或浏览方法</a></li>
+                    <li><a href="#chapter5_3">&nbsp;&nbsp;&nbsp;3.2 交付文档列表</a></li>
+                </ul>
+             </ul>
+         </div>
+    </div>
+    
+    <div id="main">
+        
+        <!-- 报告封面 -->
+        <div id="frontpage">
+            <img src="./src/image/report.png">
+            <div id="pageTitle" style="text-indet: 10px">
+                <p>项目名称：三代数据建库测序</p>
+                <p>委托单位：@@单位名称@@</p>
+                <p>制定日期：@@制定日期@@</p>
+            </div>
+        </div>
+        
+        <!-- 0 项目概况及整体流程介绍 -->
+        <div>
+            <h2 id="chapter0" class="target">项目概况及整体流程介绍</h2>
+            
+            <!--  I 项目概况-->
+            <h3 id="chapter0_1" class="target">I 项目概况</h3>
+            <br><br>
+            <table align="center" border=1 width=700px cellspacing=0>
+                @@title@@
+            </table>
+            <br><br>
+            
+            <!--  II 分析流程-->
+            <h3 id="chapter0_2" class="target">II 分析流程</h3>
+            <br><a href="./src/image/flow.png" target="_blank"><center><img src="./src/image/flow.png"/ height="90%" width="85%"></center></a><br>
+            
+            <!--  III 分析项目-->
+            <h3 id="chapter0_3" class="target">III 分析项目</h3>
+            <br>
+            <table align="center" border=1 width=700px cellspacing=0>
+                <tr><td align="center" width="100px">序号</td><td align="center" width="400px">分析项目</td><td align="center" width="100px">类别</td><td align="center" width="100px">分析</td><td align="center" width="300px">备注</td></tr>
+                <tr><td align="center" width="100px">1</td><td align="center" width="400px">数据整理</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+                <tr><td align="center" width="100px">2</td><td align="center" width="400px">数据质控</td><td align="center" width="100px">A</td><td align="center" width="100px">√</td><td align="center" width="300px">&nbsp;</td></tr>
+            </table>
+            <br>
+            <p class="load_character biaozhu" style="text-indent:12em">A：框架图标准信息分析内容；</p>
+            <p class="load_character biaozhu" style="text-indent:12em">A+B：完成图标准分析内容；</p>
+            <p class="load_character biaozhu" style="text-indent:12em">C：个性化分析内容。</p>
+            <br>
+        </div>
+        
+        <!-- 1 测序策略 -->
+        <div>
+            <br>
+            <h2 id="chapter1" class="target">1 测序策略</h2>
+            <p class="load_character">本项目利用第三代单分子测序技术，基于 PacBio Sequel 测序平台对这些文库分别进行测序。文库的具体信息请参见下表</p>
+            
+            <br>
+            <b class="tuming">表 测序策略概述</b>
+            @@table1@@
+            <p class="load_character biaozhu" style="text-indent:9em">Sample：样品名称；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Lib. Name：文库名；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Lib. Insert Size：文库插入片段长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Sequencing platform：测序平台；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Sequencing Mode：测序模式。</p>
+            
+            <br>
+            <p class="load_character">样品经过 DNA 抽提、纯化、建库和测序，得到下机数据。各环节简要过程如下所述。</p>
+            <br><a href="./src/image/experiment.png" target="_blank"><center><img src="./src/image/experiment.png"  height="55%" width="55%" /></center></a><br>
+            
+            <h3 id="chapter1_1" class="target">1.1 样品质检</h3> 
+            <p class="load_character">（1）使用荧光染料（Quant-iT PicoGreen dsDNA Assay Kit）检测 DNA 总量； </p>
+            <p class="load_character">（2）通过 1% 琼脂糖凝胶电泳检测 DNA 的完整性； </p>
+            <p class="load_character">（3）DNA 稀释的工作液保存于 4℃，储存液保存于 -20℃。 </p>
+
+            <br>
+            <h3 id="chapter1_3" class="target">1.2 三代建库及测序</h3>
+            <p class="load_character"><b>1.2.1 三代文库制备</b></p>
+            <p class="load_character">采用标准的 Pacbio Template Prep Kit 1.0 文库制备实验流程（20kb Template Preparation Using BluePippin Size Selection）构建所需的基因组上机文库。实验主要流程如下（试剂盒：Template Prep Kit 1.0）： </p>
+            <br><a href="./src/image/library3.png" target="_blank"><center><img src="./src/image/library3.png"  height="70%" width="70%" /></center></a><br>
+            <p class="load_character">（1）样品纯化：磁珠纯化提取好的基因组 DNA，然后用 Qubit 荧光计进行定量；</p>
+            <p class="load_character">（2）DNA 打断：纯化后的 DNA 加入 g-tube（covaris）打断管中打断，并用磁珠纯化；</p>
+            <p class="load_character">（3）加入 ExoVII 核酸外切酶进行防止片段自连；</p>
+            <p class="load_character">（4）DNA Damage Repair Mix 修复 DNA 片断内部的 缺口；</p>
+            <p class="load_character">（5）End Repair Mix 修复 DNA 片段的黏性末端；</p>
+            <p class="load_character">（6）磁珠再次纯化，并用 Qubit 荧光计定量；</p>
+            <p class="load_character">（7）接头连接：在连接酶的作用下，孵育接头与 DNA 片段，使两者相连；</p>
+            <p class="load_character">（8）再次加入核酸外切酶消化未连接片段；</p>
+            <p class="load_character">（9）文库纯化：使用磁珠纯化，每步纯化后都进行 Qubit 定量；随后使用 Agilent Bioanalyzer 2100 检测文库，判定接下来片段分选的起始大小；</p>
+            <p class="load_character">（10）BluePippin 文库片段分选，并用磁珠纯化、Qubit 定量；</p>
+            <p class="load_character">（11）使用 DNA Damage Repair Mix 孵育纯化分选片段 DNA 缺口修复。</p>
+            <p class="load_character">（12）修复后文库进行磁珠纯化、Qubit 定量、2100 质检。</p>
+            
+            <br>
+            <p class="load_character"><b>1.2.2 三代上机测序</b></p> 
+            <p class="load_character">将文库单链环退火，分别与测序引物和聚合酶结合，随后将 binding 样品固定到 ZMW（zero-mode waveguides，零模波导孔）孔上，开始测序。</p>
+            
+            <br>
+            <p class="load_character"><b>1.2.3 三代测序碱基读取原理</b></p>
+            <p class="load_character">在一个 SMRTCell（反应管：单分子实时反应孔）中有许多圆形纳米小孔——ZMW（零模波导孔），外径比检测激光波长小，激光从底部打上去后不能穿透小孔进入上方溶液区，能量被限制在一个小范围里，正好足够覆盖需要检测的部分，使得信号仅来自这个小反应区域，孔外过多游离核苷酸单体依然留在黑暗中，将背景降到最低。单个 ZMW 底部固定有一个结合了模板 DNA 的聚合酶，当加入测序反应试剂后，每个碱基配对合成后会发出相应的光并被检测。一个 Sequel SMRTCell 中有 100 万个 ZMW，每个孔中有一个单分子 DNA 链在高速合成。原始检测数据的结果，每合成一个碱基即显示为一个脉冲峰，每分钟 >100 个碱基的速度，配上高分辨率的光学检测系统，就能实时进行检测。 </p>
+            <p class="paragraph">Sequel IIe 仪器现在将默认输出CCS（Circular Consensus Sequencing）数据，每个ZMW均产生一条代表性read，其中QV≥20为高质量的HiFi reads（High fidelity reads）。</p>
+            <br><a href="./src/image/HiFi-reads.png" target="_blank"><center><img src="./src/image/HiFi-reads.png"/ height="90%" width="85%"></center></a><br>
+
+        </div>
+        
+        <!-- 2 二代测序与三代测序数据整理及质量评估 -->
+        <div>
+            <br>
+            <h2 id="chapter2" class="target">2 测序数据整理及质量评估</h2>
+
+            <!-- 2.4 三代测序数据序列统计 -->
+            <h3 id="chapter2_4" class="target">2.1 三代测序数据序列统计</h3> 
+            <p class="load_character">对样品的三代下机数据进行统计，具体结果见下表，统计三代测序数据序列的长度分布，以其中一个样本为例，结果见下图。</p>
+            
+            <br>
+            <b class="tuming">表 三代测序数据序列长度统计</b>
+            @@table2@@
+            <p class="load_character biaozhu" style="text-indent:9em">Total sequence number：总序列数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Total sequence length (bp)：基因组长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Longest (bp)：最长序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">Shortest (bp)：最短序列长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N20 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 20% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N50 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 50% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N90 (bp)：将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 90% 时，最后一条序列的长度；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N number：不确定碱基数量；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">N rate：不确定碱基数量占拼接序列长度的比例；</p>
+            <p class="load_character biaozhu" style="text-indent:9em">GC content：GC 含量。</p>
+            
+            @@figure1@@
+            <b class="tuming">图 三代测序数据序列长度分布图</b>
+            
+            <br><h4 class="target">结果目录：1_RawData/pacbio </h4><br>
+        </div>
+        
+
+        <!-- 4 参考文献 -->
+        <div>
+            <h2 id="chapter4">4 参考文献</h2>
+		<p>[1]	Anders K et al: Hidden Markov Models in Computational Biology: Applications to Protein Modeling. Journal of Molecular Biology 1994, 235(5):1501-1531</p>
+		<p>[2]	Buchfink B et al: Fast and sensitive protein alignment using DIAMOND. Nature Methods 2015, 12(1):59-60.</p>
+		<p>[3]	Chen L et al: VFDB 2016: hierarchical and refined dataset for big data analysis—10 years on. Nucleic Acids Research 2016, 44(Database issue):D694-D697.</p>
+		<p>[4]	Chen Y et al: Secreted protein prediction system combining CJ-SPHMM, TMHMM, and PSORT. Mammalian genome : official journal of the International Mammalian Genome Society 2003, 14(12):859-865.</p>
+		<p>[5]	Chen-Shan Chin et al.: Phased diploid genome assembly with single-molecule real-time sequencing. Nature Methods 13, 1050-1054 (2016).</p>
+		<p>[6]	Claire B et al. IslandViewer 4: expanded prediction of genomic islands for larger-scale datasets. Nucleic Acids Research, 2017 45(Web Server issue):W30-35</p>
+		<p>[7]	Conesa A, Gotz S: Blast2GO: A comprehensive suite for functional analysis in plant genomics.International journal of plant genomics 2008, 2008:619832.</p>
+		<p>[8]	David A et al: PHASTER: a better, faster version of the PHAST phage search tool. Nucleic Acids Research 2016, 44(Web Server issue):W16–21.</p>
+		<p>[9]	Ibtissem G et al: CRISPRFinder: a web tool to identify clustered regularly interspaced short palindromic repeats. Nucleic Acids Research 2007, 35(Web Server issue):W52-57.</p>
+		<p>[10]	John Besemer et al: GeneMarkS: a self-training method for prediction of gene starts in microbial genomes. Implications for finding sequence motifs in regulatory regions. Nucleic Acids Research (2001) 29:2607-2618.</p>
+		<p>[11]	Kalvari I et al: Rfam 13.0: shifting to a genome-centric resource for non-coding RNA families. Nucleic Acids Research 2018, 46(D1):D335-D342.</p>
+		<p>[12]	Lowe TM, Eddy SR: tRNAscan-SE: a program for improved detection of transfer RNA genes in genomic sequence. Nucleic acids research 1997, 25(5):955-964.</p>
+		<p>[13]	Luo et al.: SOAPdenovo2: an empirically improved memory-efficient short-read de novo assembler. GigaScience 2012, 1:18.</p>
+		<p>[14]	McArthur AG et al: The comprehensive antibiotic resistance database. Antimicrobial agents and chemotherapy 2013, 57(7):3348-3357.</p>
+		<p>[15]	Mikkel S: AdapterRemoval v2: rapid adapter trimming, identification, and read merging. BMC Research Notes 2016 9:88.</p>
+		<p>[16]	Moriya Y et al: KAAS: an automatic genome annotation and pathway reconstruction server. Nucleic acids research 2007, 35(Web Server issue):W182-185.</p>
+		<p>[17]	Patel R, Jain M: NGS QC Toolkit: a toolkit for quality control of next generation sequencing data. Plos One 2012, 7(2):e30619.</p>
+		<p>[18]	Petersen TN et al: SignalP 4.0: discriminating signal peptides from transmembrane regions. Nature methods 2011, 8(10):785-786.</p>
+		<p>[19]	Sergey K et al: Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Genome Research. 2017 27: 722-736.</p>
+		<p>[20]	Stephen F.Altschul, WarrenGish, WebbMiller, Eugene W.Myers, David J.Lipman Basic local alignment search tool. Journal of Molecular Biology. 1990, 215(3):403-410.</p>
+		<p>[21]	Stothard P, Wishart DS: Circular genome visualization and exploration using CGView. Bioinformatics 2005, 21(4):537-539.</p>
+		<p>[22]	Vincent L et al: The carbohydrate-active enzymes database (CAZy) in 2013. Nucleic Acids Research 2014, 42(Database issue):D490-495.</p>
+		<p>[23]	Walker B J et al: Pilon: an integrated tool for comprehensive microbial variant detection and genome assembly improvement. PLOS ONE 2014, 9(11).</p>
+        </div>
+        
+        <!-- 5 附录 -->
+        <div>
+            <h2 id="chapter5">5 附录</h2>
+            
+            <!-- 5.1 文件打开或浏览方法 -->
+            <h3 id="chapter5_1" class="target">5.1 文件打开或浏览方法</h3> 
+            <p class="load_character">对于一般文本文档，均为 Linux 系统下的文件，Unix/Linux 用户可以使用 more/less 命令查看文件内容。Windows 用户可以使用写字板或其它文本编辑器查看内容，推荐使用 Notepad++（<a href="https://notepad-plus-plus.org/" target="_blank">https://notepad-plus-plus.org/</a>）。建议 Windows 用户不要打开较大的文件，打开时可能会导致 Windows 系统死机，这些文件需要在 Unix/Linux 系统下打开。对于 Linux 下生成的表格文件，建议 Windows 用户使用 Excel 等办公软件打开，打开时请用“Tab分割”方式，以便于阅读。</p>
+            <p class="load_character">对于一般图像文件（png、jpg、tiff 等），Windows 用户可以直接使用图片浏览器查看。对于后缀名为 svg 格式的文本格式描述的图像文件，Windows 用户可以使用 Adobe Illustrator 软件查看和编辑。</p>
+            <br>
+            
+            <!-- 5.2 主要软件和数据库 -->
+            <h3 id="chapter5_2" class="target">5.2 主要软件和数据库</h3> 
+            
+            <br>
+            <div align="center" style="padding-bottom:15px">
+                <table id="table_fulu1">
+                    <thead>
+                        <tr><th width="100px">软件 / 数据库</th><th width="150px">版本 / 更新日期</th><th width="230px">描述</th><th width="470px">网址</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>FastQC</td><td>&emsp;v0.11.7</td><td>下机数据质控</td><td><a href="http://www.bioinformatics.babraham.ac.uk/projects/fastqc/" target="_blank"><font color="blue">http://www.bioinformatics.babraham.ac.uk/projects/fastqc/</font></a></td></tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <br>
+            
+            <!-- 5.3 交付文档列表 -->
+            <h3 id="chapter5_3" class="target">5.3 交付文档列表</h3> 
+            
+            <br>
+            <div align="center" style="padding-bottom:15px">
+                <table id="table_fulu2">
+                    <thead>
+                        <tr><th width="350px">目录 / 文件</th><th>描述</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Sample name/</td><td>样品名称</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                        <tr><td>&emsp;&emsp;|-- 1_RawData/</td><td>原始数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;|-- pacbio/</td><td>三代测序数据</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|-- *.fastq.gz</td><td>三代原始测序数据文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|-- *.bam</td><td>三代原始测序数据bam文件</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|-- *.summary</td><td>三代原始测序数据统计</td></tr>
+                        <tr><td>&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|-- reads_length.pdf</td><td>三代测序数据序列长度分布</td></tr>
+                        <tr><td>&emsp;&emsp;|</td><td>&nbsp;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script type="text/javascript">
+$(document).ready(function($){
+	$('#table1').tableScroll({
+		width:800,
+		height:200
+	});
+    $('#table2').tableScroll({
+		width:800,
+		height:400
+	});
+    
+	var a = $("h3");
+	for(let i = 0; i < a.length; i++) {
+		$(a[i]).addClass("target");
+	}
+	var b = $("h4");
+	for(let i = 0; i < b.length; i++) {
+		$(b[i]).addClass("target");
+	}
+	var c = $("h2");
+	for(let i = 0; i < c.length; i++) {
+		$(c[i]).addClass("target");
+	}
+});
+
+window.onload = function(){
+	var obj = document.getElementById("imgSelect");
+	if(window.event) obj.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj.dispatchEvent(e);
+	}
+	var obj2 = document.getElementById("imgSelect2");
+	if(window.event) obj2.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj2.dispatchEvent(e);
+	}
+	var obj3 = document.getElementById("imgSelect3");
+	if(window.event) obj3.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj3.dispatchEvent(e);
+	}
+	var obj4 = document.getElementById("imgSelect4");
+	if(window.event) obj4.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj4.dispatchEvent(e);
+	}
+	var obj5 = document.getElementById("imgSelect5");
+	if(window.event) obj5.fireEvent("onchange");
+	else{
+		var e = document.createEvent('HTMLEvents');
+		e.initEvent("change", false, false);
+		obj5.dispatchEvent(e);
+	}
+}
+
+function js_open(name)
+{
+	window.open(name);
+}
+
+</script>
+
+</body>
+</html>

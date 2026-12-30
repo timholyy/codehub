@@ -1,0 +1,28 @@
+{
+    "main": {
+        "category": "Enrichment", 
+        "dependency": {}, 
+        "description": "generate KEGG pathway url for differential expression gene and try to download png.", 
+        "name": "down_all_pathway", 
+        "package": {
+            "perl": [
+                "LWP::UserAgent", 
+                "LWP::Simple"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "KEGG", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "plot_data": {
+        "A_vs_B":{
+            {
+              "name": "KnownEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "KnownEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            }
+        },
+        "A_vs_C":{
+            {
+              "name": "KnownEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "KnownEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            }
+        },
+        "B_vs_C":{
+            {
+              "name": "KnownEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "KnownEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventDiff",
+              "data": [321, 348, 321, 348, 335]
+            },
+            {
+              "name": "NovelEventNoDiff",
+              "data": [321, 348, 321, 348, 335]
+            }
+        }
+    },
+    "categories": ["A3SS", "A5SS", "MXE", "RI", "SE"]
+}

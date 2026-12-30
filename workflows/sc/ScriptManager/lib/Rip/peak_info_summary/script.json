@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Rip", 
+        "dependency": {}, 
+        "description": "get peak info from peak.txt.", 
+        "name": "peak_info_summary", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+	    "NGS"
+	], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

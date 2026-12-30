@@ -1,0 +1,35 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {
+            "Annotation-GO_level2": "*", 
+            "Annotation-eggNOG_stat": "*", 
+            "Annotation-kegg_level2": "*", 
+            "Enrichment-creat_gaf": "*"
+        }, 
+        "description": "known isoform annotation summary and plot.", 
+        "name": "knownIsoformAnnoSummary", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "gene_ontology_edit.obo": "/PERSONALBIO/Work/Transcriptome/Datum/216_home/transcriptome/Work/Shenl/bin/Trans_noref_new/New_pipeline/Enrichment/gene_ontology_edit.obo"
+            }, 
+            "240": {
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo"
+            }, 
+            "yz1": {
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo"
+            }, 
+            "yz2": {
+                "gene_ontology_edit.obo": "gene_ontology_edit.obo"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,8 @@
+name: smk
+prefix: /home/data/wd/mambaforge/envs/smk
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - snakemake=8.4.12
+  - mamba

@@ -1,0 +1,24 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {}, 
+        "description": "plot KEGG level2 barplot.", 
+        "name": "kegg_level2", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "plot", 
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

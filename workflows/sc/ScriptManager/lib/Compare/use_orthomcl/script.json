@@ -1,0 +1,42 @@
+{
+    "main": {
+        "category": "Compare", 
+        "dependency": {}, 
+        "description": "use orthomcl to get orthologs.", 
+        "name": "use_orthomcl", 
+        "package": {
+	    "perl":["DBI"]
+	}, 
+        "pathInEnv": {
+            "201": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"makeblastdb":"makeblastdb",
+		"blastp":"blastp",
+		"mcl":"/home/Public/Software/mcl-14-137/bin/mcl"
+	    }, 
+            "240": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"makeblastdb":"makeblastdb",
+		"blastp":"blastp",
+		"mcl":"/home/Public/Software/mcl-14-137/bin/mcl"
+	    }, 
+            "yz1": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"makeblastdb":"makeblastdb",
+		"blastp":"blastp",
+		"mcl":"/home/Public/Software/mcl-14-137/bin/mcl"
+	    }, 
+            "yz2": {
+		"orthomcl":"/home/Public/Software/orthomclSoftware-v2.0.9/bin",
+		"makeblastdb":"makeblastdb",
+		"blastp":"blastp",
+		"mcl":"/home/Public/Software/mcl-14-137/bin/mcl"
+	    }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

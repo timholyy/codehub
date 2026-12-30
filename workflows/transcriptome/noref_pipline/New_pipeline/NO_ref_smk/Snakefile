@@ -1,0 +1,111 @@
+shell.prefix("set -eo pipefail; echo BEGIN at $(date); ")
+shell.suffix("; exitstat=$?; echo END at $(date); echo exit status was $exitstat; exit $exitstat")
+configfile: "config.yaml"
+
+Work_dir = config["Work_dir"]+"/"
+samples=config["samples"]
+groups= config[group]
+contrasts =config[contrast]
+
+scriptmanager="/PERSONALBIO/work/transcriptome/t00/software/pipline/ScriptManager/"
+noreflib="/PERSONALBIO/work/transcriptome/t00/software/pipline/noref_pipline/New_pipeline"
+
+##biosoft
+Trinity="/PERSONALBIO/work/transcriptome/t00/software/biosoftware/Trinity/trinityrnaseq-v2.15.1/Trinity"
+
+rule makeconfig:
+    input:
+        config.yaml
+    output:
+        samplefile=Work_dir+"/config/group.txt",
+        contrastfile=Work_dir+"/config/contrast.txt",
+    run:
+        import os 
+        if ! os.exists(Work_dir+"/config/"):
+            os.mkdirs(Work_dir+"/config/")
+        file1=open(samplefile,"w")
+        file2=open(contrastfile,"w")
+        for group  in   groups:
+            for group_sample in   groups[group]:
+            file1.write(f'{group}\t{group_sample}\n')
+        for contrast in contrasts:
+            control=contrast.split("_vs_")[0]
+            treat=contrast.split("_vs_")[1]
+            file2.write(f'{control}\t{treat}\n')
+        file1.close()
+        file2.close()
+
+
+
+rule sample2libraryPath:
+    input:
+        libraryfile=Work_dir+"/config/lib.txt"
+    output:
+        raw_fastq=Work_dir+"/config/raw_fastq.txt"
+    params:
+        configdir=Work_dir+"/config"
+        raWork_dirir=config["raWork_dirir"]
+        classifyScript=scriptmanager+"/lib/RaWork_dirataQC/RNASeq_Filter/ClassifyRaWork_dirataToSampleID.pl"
+    shell:
+        perl {params.classifyScript} -m {input.libraryfile} -r {params.raWork_dirir} -o {params.configdir}
+
+rule fastq_trim:
+    input:
+        raw_fastq=Work_dir+"/config/raw_fastq.txt"
+    output:
+        R1=[Work_dir+"/00_Filter/Clean_cutdata/{sample}_clean_R1.fq.gz".formate(sample) for sample in config["samples"] ]
+        R2=[Work_dir+"/00_Filter/Clean_cutdata/{sample}_clean_R2.fq.gz".formate(sample) for sample in config["samples"] ]
+    params:
+        outdir=Work_dir+"/00_Filter"
+        cleancut= config["rawbases"]
+        cluster_job_name=f"{config["item_id"]}_fastq_trim"
+    threads: 8
+    message: "# Filter"
+    log:
+        stdout=WORK_dir+"LOG/00_Filter/Filter.%j.o"
+        stderr=WORK_dir+"LOG/00_Filter/Filter.%j.e"
+    shell:
+        perl {scriptmanager}/lib/RaWork_dirataQC/RNASeq_Filter/RNASeq_Filter.pl -raw {input.raw_fastq} -clean {params.cleancut} -o {params.outdir}
+
+rule samplefile_prepare:
+    input:
+        R1 = WORK_dir+"00_Filter/Clean_Data/{sample}_clean_R1.fq.gz",
+        R2 = WORK_dir+"00_Filter/Clean_Data/{sample}_clean_R2.fq.gz"
+    output:
+        Work_dir+"/config/samplefile.txt"
+    run:
+        file1=open({output},"w")
+        for group  in   groups:
+            for group_sample in   groups[group]:
+                file1.write(f'{group}\t{group_sample}\t{input.R1}\t{input.R2}\n')
+        file1.close()
+
+
+rule Assembly:
+    input:
+        R1 = WORK_dir+"00_Filter/Clean_Data/{sample}_clean_R1.fq.gz",
+        R2 = WORK_dir+"00_Filter/Clean_Data/{sample}_clean_R2.fq.gz"
+    output:
+        WORK_dir+"01_Assembly/summary.xls",
+        WORK_dir+"01_Assembly/Trinity.fasta",
+        WORK_dir+"01_Assembly/trinity_out_dir.Trinity.fasta",
+        WORK_dir+"01_Assembly/Unigene.fa"
+    params:
+        outdir=Work_dir+"/01_Assembly"
+        cluster_job_name=f"{config["item_id"]}_Assembly"
+        cluster_job_mem="80G"
+    threads: 8
+    message: "# Assembly"
+    log:
+        stdout=WORK_dir+"LOG/01_Assembly/Assembly.%j.o"
+        stderr=WORK_dir+"LOG/01_Assembly/Assembly.%j.e"
+    shell:
+        """
+        #create samplefile.txt
+
+        perl {Trinity} --seqType fq --max_memory 50G --samples_file /Business/psn_company/Work/Transcriptome/T10/2022/Dec/Doing/YF20224871/TPL202212090/dataset/samplefile.txt  --min_kmer_cov 3  --output /Business/psn_company/Work/Transcriptome/T10/2022/Dec/Doing/YF20224871/TPL202212090/01_Assembly/trinity_out_dir  --CPU 8 --full_cleanup --grid_exec "/Business/psn_company/t01/software/source_pkg/HpcGridRunner-1.0.2/hpc_cmds_GridRunner.pl -c "
+        """
+
+
+
+

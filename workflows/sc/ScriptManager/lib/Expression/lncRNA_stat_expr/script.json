@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "Expression", 
+        "dependency": {}, 
+        "description": "use prepDE to get lncRNA read count and fpkm.", 
+        "name": "lncRNA_stat_expr", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "LncRNA", 
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

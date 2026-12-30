@@ -1,0 +1,21 @@
+
+#/workspace/T201801047/TPL20180275/01.gene/release-91-rattus_norvegicus/dna/1.genome_hisat
+DNA_dir=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/split
+Genome=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/Homo_sapiens.GRCh38.dna.primary_assembly.fa
+Chromosome=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/chromosomes
+Index2=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/Homo_sapiens.GRCh38.dna.primary_assembly
+Annotation=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/Annotation/Annotation.xls
+GTF=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/GTF/Homo_sapiens.GRCh38.95.gtf
+hrds=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/hg19.txt
+cytoBand=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/DNA/cytoband.txt
+
+RefcircRNA=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/genome/Human_38.95/circbase/hsa_hg38_circRNA.bed
+#RefcircRNA=None
+miRNA=/YZGROUP4/STORAGE/personalbio/Work/Transcriptome/Datum/Public/Database/miRBase22/Metazoa/hsa_mature.fa
+short=hsa
+#short, same with the name in kegg database
+Kind=Animal
+
+# 参考基因组信息整理请参考 ：
+# 240 /home/Public/Database/genome/bin/run.sh
+# YZ /YZGROUP/personalbio/transcriptome/Database/genome/bin/run.sh

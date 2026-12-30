@@ -1,0 +1,4 @@
+Strand: target RNA 的比对次数
+Query_align_rate: match/length
+Ref_align_rate: (mathc+:)/length
+

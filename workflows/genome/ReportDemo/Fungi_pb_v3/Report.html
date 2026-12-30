@@ -1,0 +1,2105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="renderer" content="webkit">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>真菌基因组近完成图</title>
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+        <link type="text/css" rel="stylesheet" href="static/css/report.css">
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap-table.css">
+        <link type="text/css" rel="stylesheet" href="static/css/table.css">
+        <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+        <script src="static/js/tables.js" type="text/javascript"></script>
+        <script src="static/js/base.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap-table.js"></script>
+        <script src="static/js/tableExport.js"></script>
+        <script src="static/js/bootstrap-table-export.js"></script>
+        <script src="static/js/tableList.js"></script>
+    </head>
+    <body data-spy="scroll" data-target=".scrollspy">
+        <div id="slide-nav" class="d-print-none">
+            <a href="http://www.personalbio.cn/" class="slide-nav-logo">
+                <img src="./static/icon/logo.png" alt="" align="left">
+            </a>
+            <h2 class="slide-nav-title">真菌基因组近完成图</h2>
+        </div>
+        <div id="sidebar" class="fixed-column fixed-column-top bg-blue d-print-none bg-color">
+            <ul class="nav justify-content-center">
+            
+                
+                <li class="mb-3 justify-item1">
+                    <a class="active" data-toggle="pill" href="#part1_tab_pane">项目整体流程概况</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item2">
+                    <a class="" data-toggle="pill" href="#part2_tab_pane">参考文献</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item3">
+                    <a class="" data-toggle="pill" href="#part3_tab_pane">附录</a>
+                </li>
+                
+            
+            </ul>
+        </div>
+        <div id="frontpage" class="d-none d-print-block">
+            <img src="static/icon/page_bg.jpg">
+            <div id="pageTitle">
+                <p>项目名称：真菌基因组近完成图</p>
+                <p>委托单位：重庆师范大学</p>
+                <p>制定日期：2021年4月15日</p>
+            </div>
+        </div>
+        
+        <div id="floatbar" class="d-print-none">
+            <div id="floatbar_goTop">
+                <span class="glyphicon glyphicon-chevron-up"></span>
+                <p>返回顶部</p>
+            </div>
+            <div class="floatbar-wrap">
+                <div class="float_btn float-mouse">
+                    <span class="glyphicon glyphicon-envelope"></span>
+                    <p>联系方式</p>
+                </div>
+                <!-- <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div> -->
+                <div class="floatbar-info float-mouse">
+                    <a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">
+                        <span class="glyphicon glyphicon-info-sign"></span>
+                        <p>信息反馈</p>
+                    </a>
+                </div>
+                <!-- <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div> -->
+                <!-- <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div> -->
+            </div>
+            <div class="packup packup-active">
+                <i class="glyphicon glyphicon-plus"></i>
+            </div>
+        </div>
+        <div class="float_tips tel-box">
+            <div class="tel-left">
+                <p class="tel-left-p">
+                    <b>版权所有：</b>
+                    <br>派森诺生物基因组事业部
+                </p>
+                <p class="tel-left-p">
+                    <b>邮箱：</b>
+                    <br>microsupport@personalbio.cn
+                </p>
+            </div>
+            <div class="tel-left-border">
+                <div></div>
+            </div>
+            <img src="static/icon/2Dplot_1.jpg" alt="" class="tel-right">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+        <div class="tab-content">
+            
+            <div id="part1_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part1_ch1">1.1 &nbsp;项目信息</a>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch2">1.2 &nbsp;分析项目及基本要求</a>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch3">1.3 &nbsp;基因组序列拼装与分析</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch3_1">1.3.1 &nbsp;基因组拼装</a>
+                            
+                            <a class="nav-link" href="#part1_ch3_2">1.3.2 &nbsp;基因组拼装效果评价</a>
+                            
+                            <a class="nav-link" href="#part1_ch3_3">1.3.3 &nbsp;基因组拼装完整性与连续性评估</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch4">1.4 &nbsp;功能元件分析</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch4_1">1.4.1 &nbsp;重复序列分析</a>
+                            
+                            <a class="nav-link" href="#part1_ch4_2">1.4.2 &nbsp;非编码RNA预测</a>
+                            
+                            <a class="nav-link" href="#part1_ch4_3">1.4.3 &nbsp;蛋白编码基因的预测</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch5">1.5 &nbsp;亚系统分析</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch5_1">1.5.1 &nbsp; 碳水化合物活性酶（CAZy）分析</a>
+                            
+                            <a class="nav-link" href="#part1_ch5_2">1.5.2 &nbsp; 抗生素抗性（CARD）分析</a>
+                            
+                            <a class="nav-link" href="#part1_ch5_3">1.5.3 &nbsp; 真菌致病因子（DFVF）分析</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch6">1.6 &nbsp;蛋白编码基因的亚细胞定位分析</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch6_1">1.6.1 &nbsp;信号肽预测</a>
+                            
+                            <a class="nav-link" href="#part1_ch6_2">1.6.2 &nbsp;跨膜螺旋预测</a>
+                            
+                            <a class="nav-link" href="#part1_ch6_3">1.6.3 &nbsp;分泌蛋白预测</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part1_ch7">1.7 &nbsp;蛋白编码基因功能注释</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part1_ch7_1">1.7.1 &nbsp;概述</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_2">1.7.2 &nbsp;蛋白编码基因的序列比对</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_3">1.7.3 &nbsp;蛋白编码基因的eggNOG注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_4">1.7.4 &nbsp;蛋白编码基因的KEGG注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_5">1.7.5 &nbsp;蛋白编码基因的Swiss-Prot注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_6">1.7.6 &nbsp;蛋白编码基因的GO注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_7">1.7.7 &nbsp;细胞色素 P450 家族分析</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_8">1.7.8 &nbsp;TCDB数据库注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_9">1.7.9 &nbsp;Pfam数据库注释</a>
+                            
+                            <a class="nav-link" href="#part1_ch7_10">1.7.10 &nbsp;PHI数据库注释</a>
+                            
+                        </nav>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id1">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">项目整体流程概况</h1>
+                    </div>
+                    
+                    
+                    <div id="part1_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.1 &nbsp;项目信息</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">项目信息</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable1"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable1').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['项目编号', 'Mgnj202103025'],
+                                            columns: [
+                                            
+                                            {field:"项目编号",title:"项目编号",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Mgnj202103025",title:"Mgnj202103025",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'项目编号': '开题单号', 'Mgnj202103025': 'Mgnj202103025'},
+                                            
+                                            {'项目编号': '项目类型', 'Mgnj202103025': '真菌基因组'},
+                                            
+                                            {'项目编号': '委托单位', 'Mgnj202103025': '重庆师范大学'},
+                                            
+                                            {'项目编号': '单位地址', 'Mgnj202103025': '重庆师范大学'},
+                                            
+                                            {'项目编号': '课题组负责人', 'Mgnj202103025': '谢成建'},
+                                            
+                                            {'项目编号': '项目联系人', 'Mgnj202103025': '谢成建'},
+                                            
+                                            {'项目编号': '样本数目', 'Mgnj202103025': '1'},
+                                            
+                                            {'项目编号': '测序平台', 'Mgnj202103025': 'Illumina NovaSeq+Pacbio Sequel'},
+                                            
+                                            {'项目编号': '完成日期', 'Mgnj202103025': '2021年4月15日'},
+                                            
+                                            {'项目编号': '技术支持', 'Mgnj202103025': '021-64502808-8021，microsupport@personalbio.cn'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable1').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                    <div id="part1_ch2" class="mar-bot-80">
+                        
+                        <h2 class="chapter-title base-item1">1.2 &nbsp;分析项目及基本要求</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">分析项目</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable2"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable2').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['序号', '分析项目', '类型', '分析', '备注'],
+                                            columns: [
+                                            
+                                            {field:"序号",title:"序号",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"分析项目",title:"分析项目",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"类型",title:"类型",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"分析",title:"分析",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"备注",title:"备注",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'序号': '1', '分析项目': '下机数据统计', '类型': 'A', '分析': '', '备注': ''},
+                                            
+                                            {'序号': '2', '分析项目': '数据质控', '类型': 'A', '分析': '', '备注': ''},
+                                            
+                                            {'序号': '3', '分析项目': '高质量数据获取', '类型': 'A', '分析': '', '备注': ''},
+                                            
+                                            {'序号': '4', '分析项目': 'Survey分析', '类型': 'A', '分析': '', '备注': ''},
+                                            
+                                            {'序号': '5', '分析项目': '基因组拼装', '类型': 'A', '分析': '', '备注': ''},
+                                            
+                                            {'序号': '6', '分析项目': '基因组拼装效果评价', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '7', '分析项目': '基因组拼装完整性评估', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '8', '分析项目': '重复序列分析', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '9', '分析项目': '非编码RNA预测', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '10', '分析项目': '蛋白编码基因预测', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '11', '分析项目': '碳水化合物活性酶（CAZy）分析', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '12', '分析项目': '致病菌毒力因子（VFDB）分析', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '13', '分析项目': '抗生素抗性（CARD）分析', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '14', '分析项目': '信号肽预测', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '15', '分析项目': '跨膜螺旋预测', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '16', '分析项目': '分泌蛋白预测', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '17', '分析项目': '蛋白编码基因的序列比对', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '18', '分析项目': '蛋白编码基因的GO注释', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '19', '分析项目': '蛋白编码基因的eggNOG注释', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '20', '分析项目': '蛋白编码基因的KEGG注释', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '21', '分析项目': '蛋白编码基因的Swiss-Prot注释', '类型': 'A', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '22', '分析项目': '细胞色素 P450 家族分析', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '23', '分析项目': 'TCDB数据库注释 ', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '24', '分析项目': 'Pfam数据库注释', '类型': 'B', '分析': '√', '备注': ''},
+                                            
+                                            {'序号': '25', '分析项目': 'PHI数据库注释', '类型': 'B', '分析': '√'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable2').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                    <div id="part1_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.3 &nbsp;基因组序列拼装与分析</h2>
+                        
+                        
+                        <div id="part1_ch3_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.1 &nbsp;基因组拼装</h3>
+                            
+<p class="paragraph">采用Falcon，CANU（Sergey K 等，2017）软件对测序数据进行从头拼装，构建contig和scaffold；使用pilon v1.18（Walker BJ等，2014）软件对结果进行校正，最终的contig文件见“<i>.contigs.fna”，scaffold文件见“</i>.scaffolds.fna”（*代表文件名）。</p>
+
+<p class="paragraph"><strong>结果目录：4_Assembly/1_AssemblyResult</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch3_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.2 &nbsp;基因组拼装效果评价</h3>
+                            
+<p class="paragraph">对拼装得到的contig和scaffold文件进行拼装效果评价，具体的拼装效果评估结果见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">基因组拼装结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable3"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable3').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Param', 'contig', 'scaffold'],
+                                            columns: [
+                                            
+                                            {field:"Param",title:"Param",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"contig",title:"contig",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"scaffold",title:"scaffold",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Param': 'File:', 'contig': 'PCDM01.1.contigs.fna', 'scaffold': 'PCDM01.1.scaffolds.fna'},
+                                            
+                                            {'Param': 'Min sequence length:', 'contig': '6646', 'scaffold': '6646'},
+                                            
+                                            {'Param': 'Max sequence length:', 'contig': '7113355', 'scaffold': '7113355'},
+                                            
+                                            {'Param': 'Total sequence number:', 'contig': '29', 'scaffold': '29'},
+                                            
+                                            {'Param': 'N20:', 'contig': '7113355', 'scaffold': '7113355'},
+                                            
+                                            {'Param': 'N20 Number:', 'contig': '1', 'scaffold': '1'},
+                                            
+                                            {'Param': 'N50:', 'contig': '4662241', 'scaffold': '4662241'},
+                                            
+                                            {'Param': 'N50 Number:', 'contig': '3', 'scaffold': '3'},
+                                            
+                                            {'Param': 'N90:', 'contig': '1081168', 'scaffold': '1081168'},
+                                            
+                                            {'Param': 'N90 Number:', 'contig': '10', 'scaffold': '10'},
+                                            
+                                            {'Param': 'N number:', 'contig': '0', 'scaffold': '0'},
+                                            
+                                            {'Param': 'N rate:', 'contig': '0', 'scaffold': '0'},
+                                            
+                                            {'Param': 'Total sequence length:', 'contig': '33968937', 'scaffold': '33968937'},
+                                            
+                                            {'Param': 'GC content %:', 'contig': '49.5041160693371', 'scaffold': '49.5041160693371'},
+                                            
+                                            {'Param': 'Sequences greater than 1kb:', 'contig': '29', 'scaffold': '29'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable3').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Total sequence number		总序列数量</p>
+
+<p class="paragraph">Total sequence length(bp)	基因组长度</p>
+
+<p class="paragraph">Shortest (bp)			最短序列长度</p>
+
+<p class="paragraph">Longest (bp)			最长序列长度</p>
+
+<p class="paragraph">GC content			GC含量</p>
+
+<p class="paragraph">N number			不确定碱基数量</p>
+
+<p class="paragraph">N rate			不确定碱基数量占拼接序列长度的比例</p>
+
+<p class="paragraph">Sequences greater than 1kb：	序列长度大于1 kb以上的序列数量</p>
+
+<p class="paragraph">N20 (bp)			将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 20% 时，最后一条序列的长度</p>
+
+<p class="paragraph">N50 (bp)			将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 50% 时，最后一条序列的长度</p>
+
+<p class="paragraph">N90 (bp)			将所有序列按照长度从长到短排列，将序列长度按照该顺序依次相加，当相加的长度达到序列总长度的 90% 时，最后一条序列的长度</p>
+
+<p class="paragraph"><strong>结果目录：4_Assembly/1_AssemblyResult</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch3_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.3.3 &nbsp;基因组拼装完整性与连续性评估</h3>
+                            
+<p class="paragraph"><strong>结果目录：4_Assembly/2_BUSCO</strong></p>
+
+<p class="paragraph">真核生物中存在一类蛋白，该类蛋白的氨基酸序列在大部分真核生物中高度保守，将基因组拼装后的序列与这些蛋白进行比较，检测这类蛋白序列的完整度，从而达到间接评估基因组拼装完整性目的。采用BUSCO（Benchmarking Universal Single-Copy Orthologs，http://busco.ezlab.org，v3.0.2）来评估基因组拼装的完整性（Robert M等，2017）；该软件通过真菌界内物种均存在的单拷贝直系同源基因的进化信息来预测基因组拼装的完整性。最终通过基因组序列当中完整比对到的单拷贝基因的数量占总单拷贝基因数量的百分比来评定基因组拼装完整性的优劣，统计结果见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">基因组拼装完整性评估</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable4"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable4').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Property', 'number', 'percent(%)'],
+                                            columns: [
+                                            
+                                            {field:"Property",title:"Property",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"number",title:"number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"percent(%)",title:"percent(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Property': 'Complete BUSCOs', 'number': '3634', 'percent(%)': '95.2%'},
+                                            
+                                            {'Property': 'Complete and single-copy BUSCOs', 'number': '3628', 'percent(%)': '95.0%'},
+                                            
+                                            {'Property': 'Complete and duplicated BUSCOs', 'number': '6', 'percent(%)': '0.2%'},
+                                            
+                                            {'Property': 'Fragmented BUSCOss', 'number': '8', 'percent(%)': '0.2%'},
+                                            
+                                            {'Property': 'Missing BUSCOs', 'number': '175', 'percent(%)': '4.6%'},
+                                            
+                                            {'Property': 'Total BUSCO groups searched', 'number': '3817', 'percent(%)': '100%'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable4').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Sample：					样品名称</p>
+
+<p class="paragraph">Property：					分析类型</p>
+
+<p class="paragraph">number：					基因数量</p>
+
+<p class="paragraph">percent(%)：					比对到的基因数量与总单拷贝基因数量的百分比</p>
+
+<p class="paragraph">Complete BUSCOs：				完整比对到BUSCO单拷贝基因的数量</p>
+
+<p class="paragraph">Complete and single-copy BUSCOs：		完整比对，且比对结果为一个拷贝基因的数量</p>
+
+<p class="paragraph">Complete and duplicated BUSCOs：		完整比对，且比对结果多于一个拷贝基因的数量</p>
+
+<p class="paragraph">Fragmented BUSCOs：				部分比对到BUSCO单拷贝基因的数量</p>
+
+<p class="paragraph">Missing BUSCOs：				未比对到BUSCO单拷贝基因的数量</p>
+
+<p class="paragraph">Total BUSCO groups searched：			BUSCO收录的总单拷贝基因数量</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part1_ch4" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.4 &nbsp;功能元件分析</h2>
+                        
+                        
+                        <div id="part1_ch4_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.4.1 &nbsp;重复序列分析</h3>
+                            
+<p class="paragraph">基因组中的repeats依据其序列特征分为2类：串联重复(tandem repeats)和散在分布在基因组中的重复序列(interspersed repeats)。其中第二类主要是transposable elements(TEs)；其中第一类串联重复包含：microsatellites或simple sequence repeats（1-6个碱基为一个重复单元）和minisatellites（10-60个碱基的长序列为一个重复单元）。而TEs包含2种类型：class-I TEs通过RNA介导的（copy and paste）机制进行转座；class-II TEs通过DNA介导的（copy and paste）机制进行转座。前者成为retroelements，后者成为DNA transposons。</p>
+
+<p class="paragraph">class-I TEs中主要由LTR(long terminal repeat)构成。LTR的部分序列可能具有编码功能。而non-LTR则包含2个子类：LINEs(long interspersed nuclear elements)和SINEs(short interspersed elements)，其中前者可能具有编码功能，后者则没有。\n\tclass-II TEs中加入了一个子类MITEs(miniature inverted repeat transposable elements)，是一类基于DNA的转座因子但却通过copy and paste的机制来转座。</p>
+
+<p class="paragraph">重复序列的鉴定主要通过两种方式，即同源注释和从头注释。同源注释主要是通过与已知的重复序列数据库（Repbase）进行比对寻找基因组中的重复区域。同源注释采用RepeatMasker软件来完成（version 4.0.5）（Tempel S，2012），-species设置为fungi，搜索引擎为rmblastn2.2.27+，Repbase数据库的版本为20150807（Kapitonov VV 和 Jurka J，2008）。从头注释采用RepeatModler（version1.0.4，http://repeatmasker.org/RepeatModeler.html）软件。该程序的核心是两个从头重复序列搜索程序RECON（version 1.0.8，http://selab.janelia.org/recon.html）和RepeatScout（version1.0.5，http://repeatscout.bioprojects.org/），这两个程序采用互补的算法从生物学序列中鉴定重复元件的边界和重复元件家族之间的关系。RepeatModler辅助RECON和RepeatScout程序的运行，并利用RECON 和RepeatScout的结果创建、优化、分类假定的散在重复序列的保守模型。将RepeatModler分析得到的假定的散在重复序列的保守模型序列与Swiss-Prot数据库进行序列比对，将序列中与该数据库中有蛋白编码基因有序列相似性的序列去除（该编码蛋白的功能明显与重复序列无关）。然后以该序列作为library，采用RepeatMasker软件搜索基因组中存在的新的散在重复序列。RepeatMasker结果见“result_file/RepeatMasker/chr.fasta.tbl”，通过RepeatMasker统计结果见“result_file/RepeatModler/chr.fasta.masked.tbl”。</p>
+
+<p class="paragraph"><strong>结果目录：5_FunctionalElements/1_RepeatSequence</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch4_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.4.2 &nbsp;非编码RNA预测</h3>
+                            
+<p class="paragraph">非编码RNA（non-coding RNA，ncRNA）是指不编码蛋白质的RNA。其主要类型包括转运RNA（tRNAs）、核糖体RNA（rRNAs）、snoRNAs、microRNAs、siRNAs、snRNAs、exRNAs、piRNAs、scaRNAs和长链非编码RNAs（lncRNAs）等。目前的研究发现，非编码RNA 与生物体内的很多细胞学过程相关，主要调控从DNA 到蛋白质的信息流，包括蛋白质的翻译过程、RNA剪接、DNA复制、基因表达调控等等。</p>
+
+<p class="paragraph">采用tRNAscan-SE（version 1.3.1）预测全基因组中存在的tRNA（Lowe TM 和Eddy SR，1997）；采用RNAmmer 1.2 预测rRNA 基因（Lagesen K等，2007）；其余非编码RNA 的预测主要通过与Rfam 进行比较获得（Griffiths-Jones S，2005），非编码RNA 预测的结果见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">非编码RNA预测结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable5"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable5').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Type', 'Copy', 'Avg. Length (bp)', 'Total Length (bp)', '% of Genome'],
+                                            columns: [
+                                            
+                                            {field:"Type",title:"Type",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Copy",title:"Copy",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Avg. Length (bp)",title:"Avg. Length (bp)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total Length (bp)",title:"Total Length (bp)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"% of Genome",title:"% of Genome",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Type': 'ncRNA', 'Copy': '41', 'Avg. Length (bp)': '242.1463', 'Total Length (bp)': '9928', '% of Genome': '0.0292'},
+                                            
+                                            {'Type': '5S rRNA', 'Copy': '27', 'Avg. Length (bp)': '113.0', 'Total Length (bp)': '3051', '% of Genome': '0.0089'},
+                                            
+                                            {'Type': '5.8S rRNA', 'Copy': '14', 'Avg. Length (bp)': '152.0714', 'Total Length (bp)': '2129', '% of Genome': '0.0062'},
+                                            
+                                            {'Type': '18S rRNA', 'Copy': '18', 'Avg. Length (bp)': '1567.0555', 'Total Length (bp)': '28207', '% of Genome': '0.0830'},
+                                            
+                                            {'Type': '28S rRNA', 'Copy': '17', 'Avg. Length (bp)': '3592.0', 'Total Length (bp)': '61064', '% of Genome': '0.1797'},
+                                            
+                                            {'Type': 'tRNA', 'Copy': '151', 'Avg. Length (bp)': '79.1258', 'Total Length (bp)': '11948', '% of Genome': '0.0351'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable5').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Type：				非编码 RNA 的类型</p>
+
+<p class="paragraph">Copy：				非编码 RNA 的拷贝数</p>
+
+<p class="paragraph">Avg. Length (bp)：		非编码 RNA 的平均长度</p>
+
+<p class="paragraph">Total Length (bp)：		非编码 RNA 的总长度</p>
+
+<p class="paragraph">% of Genome：			非编码 RNA 占基因组总长度的比例</p>
+
+<p class="paragraph"><strong>结果目录：5_FunctionalElements/2_ncRNA</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch4_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.4.3 &nbsp;蛋白编码基因的预测</h3>
+                            
+<p class="paragraph">真核生物的基因结构包含编码区和非编码区，其编码区是间隔的，不连续的，可分为外显子和内含子，外显子能够转录出mRNA，编码出蛋白质，而内含子则不可以。真核生物的非编码区不能转录出mRNA，但是对基因的转录具有调控作用。其中，最重要的是位于基因5’ 端非编码区的启动子和3’ 非编码区的终止子，分别起到驱动和终止转录的作用。相比原核生物，真核生物的基因结构更为复杂，因此基因预测的准确性相对不高。为了提高基因预测的准确性，采用以下流程对基因模型进行预测：</p>
+
+<p class="paragraph">1) 基因模型的从头预测，分别采用 Augustus（version 3.03）、glimmerHMM（version 3.0.1）和 GeneMark-ES（version 4.35）三种软件从头预测本基因组的基因模型（Stanke M 和 Morgenstem B，2005；Majoros WH，2004；er-Hovhannisyan V等，2008），并获得相应的基因预测结果；</p>
+
+<p class="paragraph">2) 近缘物种的同源预测，采用exonerate软件（version 2.2.0， http://www.ebi.ac.uk/about/vertebrate-genomics/software/）利用近缘物种的蛋白质序列获得相应的基因预测结果。</p>
+
+<p class="paragraph">3) 利用PASA软件（v.2.2.3, http://pasapipeline.github.io）根据转录组数据进行进行基因结构注释。</p>
+
+<p class="paragraph">4) 基因预测结果整合，采用EVidenceModeler（version r2012-06-25）软件对从头预测结果、近缘物种同源预测结果进行整合（Haas BJ等，2008）。</p>
+
+<p class="paragraph">基因预测的具体统计结果见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">基因预测结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable6"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable6').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Param', 'Value'],
+                                            columns: [
+                                            
+                                            {field:"Param",title:"Param",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Value",title:"Value",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Param': 'Total Genes length', 'Value': '15425382 '},
+                                            
+                                            {'Param': 'Genes Percentage of genome', 'Value': '45.4102%'},
+                                            
+                                            {'Param': 'Total Genes Number', 'Value': '8444 '},
+                                            
+                                            {'Param': 'Average gene length', 'Value': '1826.7 '},
+                                            
+                                            {'Param': 'Total Exons Number', 'Value': '23097 '},
+                                            
+                                            {'Param': 'Average Exons Per Gene', 'Value': '2.7 '},
+                                            
+                                            {'Param': 'Total Exons length', 'Value': '13967030 '},
+                                            
+                                            {'Param': 'Exons Percentage Of genome', 'Value': '41.117%'},
+                                            
+                                            {'Param': 'Average Exons length', 'Value': '604.7 '},
+                                            
+                                            {'Param': 'Average Introns length', 'Value': '99.5 '},
+                                            
+                                            {'Param': 'Total CDSs length', 'Value': '13967030 '},
+                                            
+                                            {'Param': 'CDSs Percentage of genome', 'Value': '41.117%'},
+                                            
+                                            {'Param': 'Average CDS length', 'Value': '1654'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable6').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Total Genes Length (bp)：			总基因序列长度</p>
+
+<p class="paragraph">Genes Percentage of Genome (%)：		总基因长度占基因组长度的比例</p>
+
+<p class="paragraph">Total Genes Number：				总基因数量</p>
+
+<p class="paragraph">Average gene Length (bp)：			平均基因长度</p>
+
+<p class="paragraph">Total Exons Number：				外显子数量</p>
+
+<p class="paragraph">Average Exons Per Gene：			平均每个基因的外显子数量</p>
+
+<p class="paragraph">Total Exons Length (bp)：			总外显子的长度</p>
+
+<p class="paragraph">Exons Percentage Of Genome (%)：		外显子总长度占基因组长度的比例</p>
+
+<p class="paragraph">Average Exons Length (bp)：			外显子的平均长度</p>
+
+<p class="paragraph">Average Introns Length (bp)：			内含子的平均长度</p>
+
+<p class="paragraph">Total CDSs Length (bp)：			CDS 的总长度</p>
+
+<p class="paragraph">CDSs Percentage of Genome (%)：			CDS 占基因组的比例</p>
+
+<p class="paragraph">Average CDS Length (bp)：			CDS 的平均长度</p>
+
+<p class="paragraph"><strong>结果目录：5_FunctionalElements/3_Gene</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part1_ch5" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.5 &nbsp;亚系统分析</h2>
+                        
+                        
+                        <div id="part1_ch5_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.5.1 &nbsp; 碳水化合物活性酶（CAZy）分析</h3>
+                            
+<p class="paragraph">CAZy 全称为Carbohydrate-Active enZYmes Database（http://www.cazy.org），即碳水化合物活性酶数据库（Vincent L等，2014）。该数据库主要包含与糖苷键降解、修饰及生成相关的酶类家族。主要包含 5 大分类：糖苷水解酶（Glycoside Hydrolases，GHs）、糖基转移酶（Glycosyl Transferases，GTs）、多糖裂解酶（Polysaccharide Lyases，PLs）、碳水化合物酯酶（Carbohydrate Esterases，CEs)、辅助活性酶（Auxiliary Activities，AAs）。此外，该数据库还包含与碳水化合物结合相关的酶（Carbohydrate-Binding Modules，C1s）。</p>
+
+<p class="paragraph">碳水化合物结合结构域是一种非催化结构域，能折叠成特定的三维空间结构，具有结合碳水化合物的功能。近年来研究表明：碳水化合物结合结构域能通过结合碳水化合物活性酶的底物，提高碳水化合物活性酶的催化结构域作用于底物的活性。</p>
+
+<p class="paragraph">采用hmmscan（3.1b2, February 2015）（AndersK等，1994）软件来预测在基因组序列中存在的CAZy 酶类基因。</p>
+
+<p class="paragraph">比对结果选取ORF序列长度>80 个氨基酸，E-value 临界值设置为 1e-5；氨基酸序列比对长度大于数据库当中氨基酸序列的30%；若序列比对长度< 80 个氨基酸，E-value 临界值设置为 1e-3，氨基酸序列比对长度大于数据库当中氨基酸序列的30%也作为选取对象。CAZy 分析的结果统计见下表，CAZy功能分类图，见下图。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">CAZy 分析结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable7"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable7').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Type', 'Number of Genes', 'Percentage(%)'],
+                                            columns: [
+                                            
+                                            {field:"Type",title:"Type",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Number of Genes",title:"Number of Genes",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Percentage(%)",title:"Percentage(%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Type': 'GT', 'Number of Genes': '78', 'Percentage(%)': '0.923732828043581'},
+                                            
+                                            {'Type': 'PL', 'Number of Genes': '3', 'Percentage(%)': '0.0355281856939839'},
+                                            
+                                            {'Type': 'CE', 'Number of Genes': '68', 'Percentage(%)': '0.805305542396968'},
+                                            
+                                            {'Type': 'AA', 'Number of Genes': '72', 'Percentage(%)': '0.852676456655613'},
+                                            
+                                            {'Type': 'CBM', 'Number of Genes': '14', 'Percentage(%)': '0.165798199905258'},
+                                            
+                                            {'Type': 'GH', 'Number of Genes': '231', 'Percentage(%)': '2.73567029843676'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable7').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Type：				碳水化合物酶类型</p>
+
+<p class="paragraph">Number of ORF：			注释到的基因数量</p>
+
+<p class="paragraph">Percentage (%)：		注释到的基因数量占总预测到的ORF数量的比例</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig8_CAZy.png">
+                                        <b class="imgname col-12">CAZy功能分类图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph"><strong>结果目录：6_SubSystem/1_CAZy</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch5_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.5.2 &nbsp; 抗生素抗性（CARD）分析</h3>
+                            
+<p class="paragraph">CARD全称为The Comprehensive Antibiotic Resistance Database，即综合的抗生素抗性数据库（McArthur AG等，2013），通过抗生素抗性分析可以获得基因组序列中的抗生素抗性基因。</p>
+
+<p class="paragraph">采用BLAST 软件预测在基因组中存在的与抗生素抗性相关的基因，BLAST比对设定参数E-value为1e-6，氨基酸序列的一致性在 45% 以上，且序列比对的长度与其序列长度的比值不低于 70%。抗生素抗性分析的结果统计见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">抗生素抗性分析结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable8"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable8').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Property', 'Number of Genes', 'Percentage (%)'],
+                                            columns: [
+                                            
+                                            {field:"Property",title:"Property",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Number of Genes",title:"Number of Genes",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Percentage (%)",title:"Percentage (%)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Property': 'Antibiotic Resistance', 'Number of Genes': '4', 'Percentage (%)': '0.047'},
+                                            
+                                            {'Property': 'Antibiotic Target', 'Number of Genes': '', 'Percentage (%)': '0.000'},
+                                            
+                                            {'Property': 'Antibiotic Biosynthesis', 'Number of Genes': '1', 'Percentage (%)': '0.012'},
+                                            
+                                            {'Property': 'Total genes', 'Number of Genes': '5', 'Percentage (%)': '0.059'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable8').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Antibiotic Resistance genes：		抗生素耐药性基因</p>
+
+<p class="paragraph">Antibiotic Target genes：		抗生素靶基因</p>
+
+<p class="paragraph">Antibiotic Biosynthesis genes：		抗生素合成相关基因</p>
+
+<p class="paragraph">Number of Genes：			基因数量</p>
+
+<p class="paragraph">Percentage：				基因数量占总蛋白编码基因的比例</p>
+
+<p class="paragraph"><strong>结果目录：6_SubSystem/2_CARD</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch5_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.5.3 &nbsp; 真菌致病因子（DFVF）分析</h3>
+                            
+<p class="paragraph">真菌病原体会引起动植物宿主多种疾病。尽管真菌对人类健康和生命产生了广泛影响，但人们对新出现的真菌病原体构成的威胁知之甚少。DFVF的全称为database of fungal virulence factors，是真菌致病因子的综合在线数据库，该数据库收集了来自85个属的228个真菌菌株产生的2058个致病基因。</p>
+
+<p class="paragraph">真菌致病因子的分析结果见“dfvf.xls”。</p>
+
+<p class="paragraph"><strong>结果目录：6_SubSystem/3_DFVF</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part1_ch6" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.6 &nbsp;蛋白编码基因的亚细胞定位分析</h2>
+                        
+                        
+                        <div id="part1_ch6_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.6.1 &nbsp;信号肽预测</h3>
+                            
+<p class="paragraph">信号肽（signal peptides）是蛋白质N-末端一段编码长度为5-30的疏水性氨基酸序列，用于引导新合成蛋白质向通路转移的短肽链。信号肽存在于分泌蛋白、跨膜蛋白和真核生物细胞器内的蛋白中。</p>
+
+<p class="paragraph">信号肽指引蛋白质转移的方式有两种：（1）常规的分泌（Sec/secretory）通路；（2）双精氨酸转移（Tat/twin-arginine）通路。前者存在于原核生物蛋白质转移到质膜过程中，以及真核生物蛋白质转移到内质网膜的过程中。后者存在于细菌、古菌、叶绿体和线粒体中，信号肽序列较长、疏水性较弱且尾部区含有两个连续精氨酸。相比于前者转运非折叠蛋白质，后者能转运折叠蛋白质跨越双层脂质膜 。</p>
+
+<p class="paragraph">信号肽指引蛋白质转运后，将由信号肽酶进行切除。信号肽酶有三种：（1）一型信号肽酶（SPaseI）；（2）二型信号肽酶（SPaseII）；（3）三型信号肽酶（SPaseIII）。大部分信号肽由SPaseI进行移除，SPaseI存在古菌、细菌和真核生物中，且在真核生物的内质网膜上仅存在一型信号肽酶。</p>
+
+<p class="paragraph">采用SignalP 5.0软件（http://www.cbs.dtu.dk/services/SignalP/） 预测蛋白编码基因中存在的信号肽序列， 第五版本结合了深度神经网络（deep neural network）、条件随机分类（Conditional random field classification）和迁移学习（transfer learning）方法，能对信号肽在蛋白中的位置进行更准确的预测。针对真核生物仅含有 Sec/SPI信号肽进行预测。</p>
+
+<p class="paragraph">信号肽断裂位点结果如下图所示，该图中纵坐标为概率值，红线（SP）较高的区域为信号肽区域，黄线（OTHER）较高的区域为非信号肽区域，绿线（CS）较高的位点为切除位点（cleavage site），第24个氨基酸位置即为信号肽剪切位点。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./static/icon/signalp.png">
+                                        <b class="imgname col-12">信号肽预测原理图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">每一个蛋白质序列的信号肽预测结果及切割位置见“signalp.xls”，部分结果如下表所示</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">信号肽预测的部分结果</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable9"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable9').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['# ID', 'Prediction', 'SP(Sec/SPI)', 'OTHER', 'CS Position'],
+                                            columns: [
+                                            
+                                            {field:"# ID",title:"# ID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Prediction",title:"Prediction",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"SP(Sec/SPI)",title:"SP(Sec/SPI)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"OTHER",title:"OTHER",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"CS Position",title:"CS Position",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'# ID': 'PCDM01000001.1.t26', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.998670', 'OTHER': '0.001330', 'CS Position': 'CS pos: 18-19. AVA-SP. Pr: 0.8374'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t48', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.814543', 'OTHER': '0.185457', 'CS Position': 'CS pos: 14-15. AAG-LL. Pr: 0.2926'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t73', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.986943', 'OTHER': '0.013057', 'CS Position': 'CS pos: 17-18. SLA-AP. Pr: 0.8388'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t75', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.973719', 'OTHER': '0.026281', 'CS Position': 'CS pos: 23-24. ASA-GP. Pr: 0.8301'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t117', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.998613', 'OTHER': '0.001387', 'CS Position': 'CS pos: 29-30. AAA-IP. Pr: 0.9332'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t137', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.965769', 'OTHER': '0.034231', 'CS Position': 'CS pos: 14-15. AQA-RE. Pr: 0.8342'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t142', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.862100', 'OTHER': '0.137900', 'CS Position': 'CS pos: 14-15. ATS-LV. Pr: 0.3808'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t144', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.992401', 'OTHER': '0.007599', 'CS Position': 'CS pos: 20-21. TNA-VP. Pr: 0.7840'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable9').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">ID：			蛋白质ID</p>
+
+<p class="paragraph">Prediction：		信号肽转移方式和信号肽酶组合</p>
+
+<p class="paragraph">SP(Sec/SPI)		从N端氨基酸开始到剪切位点处各氨基酸的平均SP值</p>
+
+<p class="paragraph">OTHER			从N端氨基酸开始到剪切位点处各氨基酸的平均OTHER值</p>
+
+<p class="paragraph">CS Position		切除位点的位置及可能性</p>
+
+<p class="paragraph"><strong>结果目录：7_SubcellularLocations/1_Signal</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch6_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.6.2 &nbsp;跨膜螺旋预测</h3>
+                            
+<p class="paragraph">采用TMHMM（Server v. 2.0）预测蛋白编码基因中的跨膜螺旋结构（Chen Y等，2003），该软件的预测原理主要基于隐马尔科夫模型。TMHMM读取FASTA格式的蛋白质序列，预测每一条蛋白质序列中跨膜区域、细胞内及细胞外区域。</p>
+
+<p class="paragraph">具体每一个蛋白质序列的跨膜区域、细胞内及细胞外区域预测结果见“tmhmm_final.txt”。</p>
+
+<p class="paragraph"><strong>结果目录：7_SubcellularLocations/2_Tmhmm</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch6_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.6.3 &nbsp;分泌蛋白预测</h3>
+                            
+<p class="paragraph">分泌蛋白是指在细胞内合成后，在信号肽的引导下穿过细胞膜分泌到细胞外起作用的蛋白质。分泌蛋白中有许多是生命活动所需的重要酶类。分泌蛋白的N端是由15～30个氨基酸组成的信号肽，对分泌蛋白的分泌起主导作用。</p>
+
+<p class="paragraph">使用信号肽预测工具SignalP，采用神经网络和隐马氏模型的方法预测蛋白序列是否是具有信号肽结构，再通过TMHMM工具对蛋白序列进行跨膜结构预测，最终筛选具有信号肽结构并且不含有跨膜结构的蛋白为分泌蛋白，结果统计如下表所示：</p>
+
+<p class="paragraph">具体每一个蛋白质序列的信号肽预测结果及切割位置见“secretory_protein.xls”，部分结果如下表所示。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">分泌蛋白预测的部分结果</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable10"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable10').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['# ID', 'Prediction', 'SP(Sec/SPI)', 'OTHER', 'CS Position'],
+                                            columns: [
+                                            
+                                            {field:"# ID",title:"# ID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Prediction",title:"Prediction",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"SP(Sec/SPI)",title:"SP(Sec/SPI)",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"OTHER",title:"OTHER",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"CS Position",title:"CS Position",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'# ID': 'PCDM01000001.1.t26', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.998670', 'OTHER': '0.001330', 'CS Position': 'CS pos: 18-19. AVA-SP. Pr: 0.8374'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t48', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.814543', 'OTHER': '0.185457', 'CS Position': 'CS pos: 14-15. AAG-LL. Pr: 0.2926'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t73', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.986943', 'OTHER': '0.013057', 'CS Position': 'CS pos: 17-18. SLA-AP. Pr: 0.8388'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t75', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.973719', 'OTHER': '0.026281', 'CS Position': 'CS pos: 23-24. ASA-GP. Pr: 0.8301'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t137', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.965769', 'OTHER': '0.034231', 'CS Position': 'CS pos: 14-15. AQA-RE. Pr: 0.8342'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t144', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.992401', 'OTHER': '0.007599', 'CS Position': 'CS pos: 20-21. TNA-VP. Pr: 0.7840'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t159', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.986071', 'OTHER': '0.013929', 'CS Position': 'CS pos: 16-17. ASA-HF. Pr: 0.8697'},
+                                            
+                                            {'# ID': 'PCDM01000001.1.t172', 'Prediction': 'SP(Sec/SPI)', 'SP(Sec/SPI)': '0.955223', 'OTHER': '0.044777', 'CS Position': 'CS pos: 18-19. PFA-YV. Pr: 0.3385'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable10').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">ID：			蛋白质ID</p>
+
+<p class="paragraph">Prediction：		信号肽转移方式和信号肽酶组合</p>
+
+<p class="paragraph">SP(Sec/SPI)		从N端氨基酸开始到剪切位点处各氨基酸的平均SP值</p>
+
+<p class="paragraph">OTHER			从N端氨基酸开始到剪切位点处各氨基酸的平均OTHER值</p>
+
+<p class="paragraph">CS Position		切除位点的位置及可能性</p>
+
+<p class="paragraph"><strong>结果目录：7_SubcellularLocations/3_Secretory_Protein</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part1_ch7" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.7 &nbsp;蛋白编码基因功能注释</h2>
+                        
+                        
+                        <div id="part1_ch7_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.1 &nbsp;概述</h3>
+                            
+<p class="paragraph">蛋白编码基因的功能注释的主要目的是对所有蛋白编码基因进行功能解析，从而在分子水平上对该物种进行解析。</p>
+
+<p class="paragraph">蛋白编码基因功能注释的主要方法是将所有预测得到的蛋白编码基因与各种数据库中包含的蛋白质进行比较，若该蛋白质和数据中的某一蛋白质具有显著的序列相似性，则可以初步确定该蛋白具有和数据库中的蛋白质具有相似甚至是相同的功能。蛋白编码基因的功能注释的准确性依赖于两方面：</p>
+
+<p class="paragraph">1) 即数据库本身的准确性。数据库根据其数据来源可以分为一级数据库和二级数据库。一般而言，二级数据库的准确性高于一级数据库，如Swiss-Prot数据库均来自于文献，准确性比较高；而其他大部分蛋白质数据库如Uniprot，Refseq，NR，NT大部分序列采用功能注释的方法获得，因此相对包含比较多的错误注释信息。在进行功能注释的过程中，尽量选取准确性高的数据库。</p>
+
+<p class="paragraph">2) 判别规则的严谨性。即在序列比对的过程中，如何才能认为两个蛋白质序列具有显著的序列的相似性。一般而言，两条序列比对的区域越长，序列一致性越高，那么两条序列的功能就越有可能相似。在进行功能注释的过程中，尽量选取较为严谨的判别规则。蛋白编码基因功能注释的概述性结果见下表。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">蛋白编码基因功能注释概述</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable11"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable11').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Database', 'No. Of Genes', '%'],
+                                            columns: [
+                                            
+                                            {field:"Database",title:"Database",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"No. Of Genes",title:"No. Of Genes",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"%",title:"%",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Database': 'NR', 'No. Of Genes': '8090', '%': '95.8076740881099'},
+                                            
+                                            {'Database': 'EggNOg', 'No. Of Genes': '7641', '%': '90.490288962577'},
+                                            
+                                            {'Database': 'KEGG', 'No. Of Genes': '3581', '%': '42.4088109900521'},
+                                            
+                                            {'Database': 'SwissProt', 'No. Of Genes': '6037', '%': '71.4945523448603'},
+                                            
+                                            {'Database': 'GO', 'No. Of Genes': '5793', '%': '68.6049265750829'},
+                                            
+                                            {'Database': 'P450', 'No. Of Genes': '8188', '%': '96.9682614874467'},
+                                            
+                                            {'Database': 'TCDB', 'No. Of Genes': '1362', '%': '16.1297963050687'},
+                                            
+                                            {'Database': 'Pfam', 'No. Of Genes': '6408', '%': '75.8882046423496'},
+                                            
+                                            {'Database': 'PHI', 'No. Of Genes': '2255', '%': '26.7053529133112'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable11').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Database：		蛋白编码基因能在数据库中搜索到Hits</p>
+
+<p class="paragraph">No. Of Genes：		在数据库中能搜索到Hits的蛋白编码基因数量</p>
+
+<p class="paragraph">%：			在数据库中能搜索到Hits的蛋白编码基因数量占总数量的百分比</p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.2 &nbsp;蛋白编码基因的序列比对</h3>
+                            
+<p class="paragraph">蛋白编码基因的序列比对采用 diamond（v0.9.10.111）软件来完成（B. Buchfink等，2015），序列比对所采用的数据库为NCBI nr数据库（release 2017.10.10）（准确性相对较高），序列比对的临界值选取为 1e-6，选取一个最佳的Hits进行功能的判别。序列比对的具体结果见“blastnr.xls”。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/1_NR</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_3" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.3 &nbsp;蛋白编码基因的eggNOG注释</h3>
+                            
+<p class="paragraph">eggNOG是evolutionary genealogy of genes: Non-supervised Orthologous Groups的缩写。构成每个eggNOG的蛋白都是被假定为来自于一个祖先蛋白，并且因此或者是直系同源（orthologs）或者是旁系同源（paralogs）。Orthologs是指来自于不同物种的由垂直家系（物种形成）进化而来的蛋白，并且典型的保留与原始蛋白有相同的功能。Paralogs是那些在一定物种中的来源于基因复制的蛋白，可能会进化出新的与原来有关的功能。</p>
+
+<p class="paragraph">相似的eggNOG 进一步被归类为更高级别的分类目录，如能量产生与转换、碳水化合物转运和代谢等等。通过eggNOG分析，可以得到每一个蛋白所属的eggNOG，从而推断出该蛋白质的功能。通过进一步的归类分析，可以获得该物种在基因组eggNOG注释的概述性结果。</p>
+
+<p class="paragraph">蛋白编码基因的eggNOG的注释采用eggNOG-mapper软件（Jaime HC等，2017）来完成，diamond所采用的数据库为eggNOG（V4.5，2017.11.28），临界值选取 1e-6；eggNOG的功能判别规则为：E-value < 1e-6，选取一个最佳hits的eggNOG编号赋值给相应的蛋白编码基因。eggNOG注释的具体结果见文件“<i>.eggNOG_annotation.xls”，eggNOG注释的统计结果见文件“</i>.eggNOG_summary.xls”，*代表样品名。进一步利用eggNOG编号与eggNOG分类目录之间的对应关系，将每一个蛋白归类到eggNOG分类目录上，每一个eggNOG分类目录的数据统计结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig10_eggNOG.png">
+                                        <b class="imgname col-12">eggNOG功能分类图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">eggNOG分类注释结果统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable12"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable12').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Category', 'Description', 'Gene number', '%'],
+                                            columns: [
+                                            
+                                            {field:"Category",title:"Category",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Description",title:"Description",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Gene number",title:"Gene number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"%",title:"%",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Category': 'A', 'Description': 'RNA processing and modification', 'Gene number': '252', '%': '2.98436759829465'},
+                                            
+                                            {'Category': 'B', 'Description': 'Chromatin structure and dynamics', 'Gene number': '66', '%': '0.781620085267646'},
+                                            
+                                            {'Category': 'C', 'Description': 'Energy production and conversion', 'Gene number': '314', '%': '3.71861676930365'},
+                                            
+                                            {'Category': 'D', 'Description': 'Cell cycle control, cell division, chromosome partitioning', 'Gene number': '99', '%': '1.17243012790147'},
+                                            
+                                            {'Category': 'E', 'Description': 'Amino acid transport and metabolism', 'Gene number': '351', '%': '4.15679772619612'},
+                                            
+                                            {'Category': 'F', 'Description': 'Nucleotide transport and metabolism', 'Gene number': '105', '%': '1.24348649928944'},
+                                            
+                                            {'Category': 'G', 'Description': 'Carbohydrate transport and metabolism', 'Gene number': '647', '%': '7.66224538133586'},
+                                            
+                                            {'Category': 'H', 'Description': 'Coenzyme transport and metabolism', 'Gene number': '91', '%': '1.07768829938418'},
+                                            
+                                            {'Category': 'I', 'Description': 'Lipid transport and metabolism', 'Gene number': '251', '%': '2.97252486972999'},
+                                            
+                                            {'Category': 'J', 'Description': 'Translation, ribosomal structure and biogenesis', 'Gene number': '364', '%': '4.31075319753671'},
+                                            
+                                            {'Category': 'K', 'Description': 'Transcription', 'Gene number': '311', '%': '3.68308858360966'},
+                                            
+                                            {'Category': 'L', 'Description': 'Replication, recombination and repair', 'Gene number': '181', '%': '2.1435338702037'},
+                                            
+                                            {'Category': 'M', 'Description': 'Cell wall/membrane/envelope biogenesis', 'Gene number': '70', '%': '0.828990999526291'},
+                                            
+                                            {'Category': 'N', 'Description': 'Cell motility', 'Gene number': '2', '%': '0.0236854571293226'},
+                                            
+                                            {'Category': 'O', 'Description': 'Posttranslational modification, protein turnover, chaperones', 'Gene number': '448', '%': '5.30554239696826'},
+                                            
+                                            {'Category': 'P', 'Description': 'Inorganic ion transport and metabolism', 'Gene number': '153', '%': '1.81193747039318'},
+                                            
+                                            {'Category': 'Q', 'Description': 'Secondary metabolites biosynthesis, transport and catabolism', 'Gene number': '338', '%': '4.00284225485552'},
+                                            
+                                            {'Category': 'R', 'Description': 'General function prediction only', 'Gene number': '0', '%': '0'},
+                                            
+                                            {'Category': 'S', 'Description': 'Function unknown', 'Gene number': '2835', '%': '33.5741354808148'},
+                                            
+                                            {'Category': 'T', 'Description': 'Signal transduction mechanisms', 'Gene number': '295', '%': '3.49360492657508'},
+                                            
+                                            {'Category': 'U', 'Description': 'Intracellular trafficking, secretion, and vesicular transport', 'Gene number': '342', '%': '4.05021316911416'},
+                                            
+                                            {'Category': 'V', 'Description': 'Defense mechanisms', 'Gene number': '33', '%': '0.390810042633823'},
+                                            
+                                            {'Category': 'W', 'Description': 'Extracellular structures', 'Gene number': '4', '%': '0.0473709142586452'},
+                                            
+                                            {'Category': 'Y', 'Description': 'Nuclear structure', 'Gene number': '4', '%': '0.0473709142586452'},
+                                            
+                                            {'Category': 'Z', 'Description': 'Cytoskeleton', 'Gene number': '85', '%': '1.00663192799621'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable12').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">注：</p>
+
+<p class="paragraph">Category：		eggNOG分类目录缩写；</p>
+
+<p class="paragraph">Description：		eggNOG分类目录描述；</p>
+
+<p class="paragraph">Value：			归类至该eggNOG分类目录中蛋白编码基因的数量；</p>
+
+<p class="paragraph">%：			归类至该eggNOG分类目录中蛋白编码基因的数量占所有蛋白编码基因数量的百分比。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/2_eggNOG</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_4" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.4 &nbsp;蛋白编码基因的KEGG注释</h3>
+                            
+<p class="paragraph">KEGG（Kyoto Encyclopedia of Genes and Genomes），又称京都基因与基因组百科全书，是基因组破译方面的数据库。KEGG注释的主要目的包括两个：KO（KEGG Ortholog）注释，即将分子网络的相关信息进行跨物种注释；KEGG Pathway注释，即代谢通路注释，获得物种内分子间相互作用和反应的网络。</p>
+
+<p class="paragraph">蛋白编码基因的KO及Pathway注释主要采用KEGG 的KAAS（Ver. 2.1）自动化注释系统完成（Moriya Y等，2007），其中基因集选择 “For Eukaryotes”，基因KO的判别规则选取 bi-directional best hit（BBH），KO注释的结果见“<i>.kegg.xls”文件，</i>代表样品名。KO注释完成后，将KO映射到相应的KEGG Pathway通路上，统计结果见“<i>.kegg.summary”文件，</i>代表样品名。KEGG Pathway的统计结果见下图。具体的KEGG代谢通路图如下图，详细通路图见“map”目录内文件。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig11_KEGG.png">
+                                        <b class="imgname col-12">KEGG统计图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig12_KEGGPathway.png">
+                                        <b class="imgname col-12">KEGG代谢通路图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/3_KEGG</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_5" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.5 &nbsp;蛋白编码基因的Swiss-Prot注释</h3>
+                            
+<p class="paragraph">Swiss-Prot数据库为二级数据库，Swiss-Prot数据库中的所有序列条目都经过有经验的分子生物学家和蛋白质化学家通过计算机工具并查阅有关文献资料仔细核实。Swiss-Prot数据库的每个条目都有详细的注释，包括结构域、功能位点、跨膜区域、二硫键位置、翻译后修饰、突变体等。该数据库中还包括了与核酸序列数据库EMBL/GenBank/DDBJ、蛋白质结构数据库PDB以及Prosite、PRINTTS等十多个二级数据库的交叉引用代码。</p>
+
+<p class="paragraph">蛋白编码基因的Swiss-Prot（release 2017.11.22）的注释采用BLAST软件来完成，序列比对的临界值选取 1e-6；序列的功能判别规则为：E-value < 1e-6，选取一个最佳hits的Swiss-Prot名称赋值给相应的蛋白编码基因。SwissProt的注释结果见“<i>.SwissProt.xls”，</i>代表样品名。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/4_Swissprot</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_6" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.6 &nbsp;蛋白编码基因的GO注释</h3>
+                            
+<p class="paragraph">GO是Gene Ontology的缩写。GO的产生主要是为了解决同一基因在不同数据库中定义的混乱性以及不同物种的同一基因在功能定义上的混乱性。它是一个国际标准化的基因功能分类体系，提供了一套动态更新的标准词汇表（controlled vocabulary）来全面描述生物体中基因和基因产物的属性。GO总共有三个ontology，分别描述基因的分子功能（molecular function）、所处的细胞位置（cellular component）、参与的生物学过程（biological process）。GOSlim是缩减版的GO术语，它提供了基因组GO注释的概述性结果。</p>
+
+<p class="paragraph">蛋白编码基因的GO注释采用InterPro（version 66.0，release 2017.11.23）软件来完成（Robert D. F等，2017），GO注释是将InterPro注释得到的结果对应到InterPro2GO序列ID当中并提取得到GO号。GOSlim注释结果采用map2slim完成（GOSlim采用Generic文件），GO注释的具体结果见“<i>.GO_annotation.xls”文件，GO注释的统计结果见“</i>.GO_summary.xls”文件，*代表样品名，GOSlim的分析结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig13_GO.png">
+                                        <b class="imgname col-12">GOSlim注释图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/5_GO</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_7" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.7 &nbsp;细胞色素 P450 家族分析</h3>
+                            
+<p class="paragraph">细胞色素P450（cytochrome P450， CYP）是包含血红素作为辅因子的一个庞大的酶超家族，其起单加氧酶的作用。 在哺乳动物中，这些蛋白质氧化类固醇，脂肪酸和异源生物，对清除各种化合物以及激素合成和分解都很重要。 在植物中，这些蛋白质对于防御性化合物，脂肪酸和激素的生物合成很重要。</p>
+
+<p class="paragraph">CYP通常是电子转移链中的末端氧化酶，大致可归类为含P450的系统(P450-containing systems)。 术语“P450”是从处于还原状态并与一氧化碳络合的酶的最大特征吸收波长（450 nm）处的分光光度的峰值而得名P450。 大多数CYP都需要蛋白质伴侣来传递一个或多个电子以还原铁（并且最终还原分子氧）。大多数细胞色素P450酶的功能是催化氧化有机化合物。细胞色素P450的受质包括有：如脂质与甾体激素的代谢中间产物，亦有药物与其他毒性化学物质等非生物物质。细胞色素P450类是涉及药物代谢与生物激活作用的主要酶类，约占到各种代谢反应总数的75%。</p>
+
+<p class="paragraph">采用 BLASTP (2.5.0+) 软件预测在基因组序列中存在的P450基因。序列比对所采用的数据库为P450蛋白序列数据库。序列比对的临界值选取为 1e-5，选取一个最佳的Hits进行功能的判别。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/6_P450</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_8" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.8 &nbsp;TCDB数据库注释</h3>
+                            
+<p class="paragraph">TCDB，全称是Transporter Classification Database，转运蛋白分类数据库，是膜转运蛋白，包括离子通道（ion channels）的分类系统 （TC system）。TCDB数据库转移系统以5个级别进行分类，第一级统计结果如下图：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig14_TCDB.png">
+                                        <b class="imgname col-12">TCDB功能分类图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标表示TCDB一级分类类型，纵坐标表示注释上的基因个数。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/7_TCDB</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_9" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.9 &nbsp;Pfam数据库注释</h3>
+                            
+<p class="paragraph">蛋白质一般由一个或多个功能区构成，这些区通常被称为域。结构域的不同组合方式产生的蛋白质在自然界中各种不同。因此蛋白结构域 的鉴别对分析蛋白质的功能来说尤其重要。 Pfam数据库有两个组成部分：Pfam-A和Pfam-B，其中Pfam-A经过人工筛选，质量较高，详见http://pfam.xfam.org/。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/8_Pfam</strong></p>
+
+                        </div>
+                        
+                        <div id="part1_ch7_10" class="mar-bot-80">
+                            <h3 class="section-title base-item10">1.7.10 &nbsp;PHI数据库注释</h3>
+                            
+<p class="paragraph">PHI全称为Pathogen Host Interactions Database，病原与宿主互作数据库，主要来源于真菌、卵菌和细菌病原，感染的宿主包括动 物、植物、真菌以及昆虫。该数据库对寻找药物干预的靶基因研究有重要作用，同时该数据库还包括抗真菌化合物和相应的靶基因。数据库中 的每个基因都包含核酸和氨基酸序列，以及感染宿主过程中预测的蛋白功能的详细描述。 病原体PHI表型突变类型基因数目的统计情况如下图所示：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src="./pictures/fig15_PHI.png">
+                                        <b class="imgname col-12">病原体PHI表型突变类型分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标表示表型突变类型，纵坐标表示注释上的基因个数。</p>
+
+<p class="paragraph"><strong>结果目录：8_Annotation/9_PHI</strong></p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part2_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part2_ch1">2.1 &nbsp;参考文献</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id2">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">参考文献</h1>
+                    </div>
+                    
+                    
+                    <div id="part2_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.1 &nbsp;参考文献</h2>
+                        
+                        
+<p class="paragraph">[1]	Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ: Basic local alignment search tool. Journal of molecular biology 1990, 215(3):403-410.</p>
+
+<p class="paragraph">[2]	Blake JD, Cohen FE: Pairwise sequence alignment below the twilight zone. Journal of molecular biology 2001, 307(2):721-735.</p>
+
+<p class="paragraph">[3]	Conesa A, Gotz S: Blast2GO: A comprehensive suite for functional analysis in plant genomics. International journal of plant genomics 2008, 2008:619832.</p>
+
+<p class="paragraph">[4]	Griffiths-Jones S: Annotating non-coding RNAs with Rfam. Current protocols in bioinformatics / editoral board, Andreas D Baxevanis 2005, Chapter 12:Unit 12 15.</p>
+
+<p class="paragraph">[5]	Haas BJ, Salzberg SL, Zhu W, Pertea M, Allen JE, Orvis J, White O, Buell CR, Wortman JR: Automated eukaryotic gene structure annotation using EVidenceModeler and the Program to Assemble Spliced Alignments. Genome biology 2008, 9(1):R7.</p>
+
+<p class="paragraph">[6]	Kajitani R, Toshimoto K, Noguchi H, Toyoda A, Ogura Y, Okuno M, Yabana M, Harada M, Nagayasu E, Maruyama H et al: Efficient de novo assembly of highly heterozygous genomes from whole-genome shotgun short reads. Genome research 2014, 24(8):1384-1395.</p>
+
+<p class="paragraph">[7]	Kapitonov VV, Jurka J: A universal classification of eukaryotic transposable elements implemented in Repbase. Nature reviews Genetics 2008, 9(5):411-412.</p>
+
+<p class="paragraph">[8]	Kelley DR, Schatz MC, Salzberg SL: Quake: quality-aware detection and correction of sequencing errors. Genome biology 2010, 11(11):R116.</p>
+
+<p class="paragraph">[9]	Korf I: Gene finding in novel genomes. 1C bioinformatics 2004, 5:59.</p>
+
+<p class="paragraph">[10]	Lagesen K, Hallin P, Rodland EA, Staerfeldt HH, Rognes T, Ussery DW: RNAmmer: consistent and rapid annotation of ribosomal RNA genes. Nucleic acids research 2007, 35(9):3100-3108.</p>
+
+<p class="paragraph">[11]	Lombard V, Golaconda Ramulu H, Drula E, Coutinho PM, Henrissat B: The carbohydrate-active enzymes database (CAZy) in 2013. Nucleic acids research2013, 42(D1):D490-D495.</p>
+
+<p class="paragraph">[12]	Lowe TM, Eddy SR: tRNAscan-SE: a program for improved detection of transfer RNA genes in genomic sequence. Nucleic acids research 1997, 25(5):955-964.</p>
+
+<p class="paragraph">[13]	Majoros WH, Pertea M, Salzberg SL: TigrScan and GlimmerHMM: two open source ab initio eukaryotic gene-finders. Bioinformatics 2004, 20(16):2878-2879.</p>
+
+<p class="paragraph">[14]	Marcais G, Kingsford C: A fast, lock-free approach for efficient parallel counting of occurrences of k-mers. Bioinformatics 2011, 27(6):764-770.</p>
+
+<p class="paragraph">[15]	Mikhail Kolmogorov, Jeffrey Yuan, Yu Lin and Pavel Pevzner,Assembly of Long Error-Prone Reads Using Repeat Graphs.Nature Biotechnology2019,37,540–546</p>
+
+<p class="paragraph">[16]	Moriya Y, Itoh M, Okuda S, Yoshizawa AC, Kanehisa M: KAAS: an automatic genome annotation and pathway reconstruction server. Nucleic acids research 2007, 35(Web Server issue):W182-185.</p>
+
+<p class="paragraph">[17]	Parra G, Bradnam K, Korf I: CEGMA: a pipeline to accurately annotate core genes in eukaryotic genomes. Bioinformatics 2007, 23(9):1061-1067.</p>
+
+<p class="paragraph">[18]	Powell S, Forslund K, Szklarczyk D, Trachana K, Roth A, Huerta-Cepas J, Gabaldon T, Rattei T, Creevey C, Kuhn M et al: eggNOG v4.0: nested orthology inference across 3686 organisms. Nucleic acids research 2014, 42(Database issue):D231-239.</p>
+
+<p class="paragraph">[19]	Schubert M, Lindgreen S, Orlando L: AdapterRemoval v2: rapid adapter trimming, identification, and read merging. 1C research notes 2016, 9:88.</p>
+
+<p class="paragraph">[20]	Stanke M, Morgenstern B: AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints. Nucleic acids research 2005, 33(Web Server issue):W465-467.</p>
+
+<p class="paragraph">[21]	er-Hovhannisyan V., Lomsadze A., Chernoff Y. and Borodovsky M. Gene prediction in novel fungal genomes using an ab initio algorithm with unsupervised training. Genome Research, 2008, Dec 18(12):1979-90</p>
+
+<p class="paragraph">[22]	Tempel S: Using and understanding RepeatMasker. Methods in molecular biology 2012, 859:29-51.</p>
+
+<p class="paragraph">[23]	Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, Cuomo CA, Zeng Q, Wortman J, Young SK, Earl AM: Pilon: an integrated tool for comprehensive microbial variant detection and genome assembly improvement. PLoS One 2014, 9(11): e112963.</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part3_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part3_ch1">3.1 &nbsp;名词解释</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part3_ch1_1">3.1.1 &nbsp;质量值（Q值）</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch2">3.2 &nbsp;文件格式介绍</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part3_ch2_1">3.2.1 &nbsp;Fastq格式</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch3">3.3 &nbsp;软件列表</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id3">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">附录</h1>
+                    </div>
+                    
+                    
+                    <div id="part3_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.1 &nbsp;名词解释</h2>
+                        
+                        
+                        <div id="part3_ch1_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">3.1.1 &nbsp;质量值（Q值）</h3>
+                            
+<p class="paragraph">质量值，简称 Q 值，是碱基读取错误率 p 的取整映射结果。目前，Q 值与 p 值的对应关系有两种计算方式：标准 Sanger 变体计算方式以及早期 Solexa管道（如Illumina Genome Analyzer 软件）计算方式。以标准 Sanger 变体方式为例，Q 值被称为 Phred quality score，它与 p 值之间的对应关系用以下公式计算得到：</p>
+
+<p class="paragraph">Qphred = -10 log10<strong>p</strong></p>
+
+<p class="paragraph">测序错误率与 Q 值的简明对应方式如下：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">碱基错误率与质量值对应表</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable13"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable13').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['测序错误率', 'Q 值'],
+                                            columns: [
+                                            
+                                            {field:"测序错误率",title:"测序错误率",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q 值",title:"Q 值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'测序错误率': '5%', 'Q 值': '13'},
+                                            
+                                            {'测序错误率': '1%', 'Q 值': '20'},
+                                            
+                                            {'测序错误率': '0.1%', 'Q 值': '30'},
+                                            
+                                            {'测序错误率': '0.01%', 'Q 值': '40'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable13').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">不同测序平台得到的 FASTQ 文件中碱基的质量编码采用不同的方案，Q 值与碱基质量的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码表转换成对应的字符，参考信息如下所示（http://en.wikipedia.org/wiki/FASTQ_format）。!<a href="./static/icon/phred_range.png" target="_blank">img</a></p>
+
+<p class="paragraph">如果FASTQ 文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII值减去偏移值 33，即可得到碱基的 Q 值。如字符 I 在 ASCII 码表中对应的值为73，减去 33 后得到40，则该字符对应位置的碱基的 Q 值为 40，换算为测序错误率为 0.01%。</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part3_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.2 &nbsp;文件格式介绍</h2>
+                        
+                        
+                        <div id="part3_ch2_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">3.2.1 &nbsp;Fastq格式</h3>
+                            
+<p class="paragraph">样品经过 DNA 抽提、纯化、建库和测序，得到下机数据。下机数据以双端（Paired-end） FASTQ 格式保存，见图 1。FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本工具（如写字板、UltraEdit等工具）打开，其中第一行为序列名称（以 @ 开头）；第二行为原始序列；第三行为“+”号；不代表任何意义；第四行为第二行序列所对应的碱基质量信息。</p>
+
+<p class="paragraph">@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:0:6</p>
+
+<p class="paragraph">ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC</p>
+
+<p class="paragraph">+</p>
+
+<p class="paragraph">ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEG</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part3_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.3 &nbsp;软件列表</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">软件列表</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable14"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable14').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['软件 / 数据库', '版本 / 更新日期', '描述', '网址'],
+                                            columns: [
+                                            
+                                            {field:"软件 / 数据库",title:"软件 / 数据库",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"版本 / 更新日期",title:"版本 / 更新日期",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"描述",title:"描述",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"网址",title:"网址",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'软件 / 数据库': 'FastQC', '版本 / 更新日期': 'v0.11.7', '描述': '下机数据质控', '网址': 'http://www.bioinformatics.babraham.ac.uk/projects/fastqc/'},
+                                            
+                                            {'软件 / 数据库': 'AdapterRemoval', '版本 / 更新日期': ' v2.2.2', '描述': '高质量数据获取', '网址': 'https://github.com/MikkelSchubert/adapterremoval'},
+                                            
+                                            {'软件 / 数据库': 'SOAPec', '版本 / 更新日期': 'v2.03', '描述': '高质量数据获取', '网址': 'https://help.rc.ufl.edu/doc/SOAPec'},
+                                            
+                                            {'软件 / 数据库': 'JELLYFISH', '版本 / 更新日期': 'version 2.0.0', '描述': 'survey分析', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'Falcon', '版本 / 更新日期': '', '描述': '基因组序列拼装', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'CANU', '版本 / 更新日期': 'v1.7.1', '描述': '基因组序列拼装', '网址': 'https://canu.readthedocs.io/en/latest/'},
+                                            
+                                            {'软件 / 数据库': 'Pilon', '版本 / 更新日期': 'v1.18', '描述': '拼装序列碱基校正', '网址': 'https://github.com/broadinstitute/pilon'},
+                                            
+                                            {'软件 / 数据库': 'BUSCO ', '版本 / 更新日期': 'v3.0.2', '描述': '基因组拼装完整性与连续性评估', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'RepeatMasker', '版本 / 更新日期': 'version 4.0.5', '描述': '重复序列同源注释', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'Repbase', '版本 / 更新日期': '20150807', '描述': '重复序列同源注释数据库', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'RepeatModler', '版本 / 更新日期': 'version1.0.4', '描述': '重复序列从头注释', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'RECON', '版本 / 更新日期': 'version 1.0.8', '描述': '重复序列从头注释', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'RepeatScout', '版本 / 更新日期': 'version1.0.5', '描述': '重复序列从头注释', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'GeneMarkS', '版本 / 更新日期': 'version 4.35', '描述': '基因模型的从头预测', '网址': 'http://topaz.gatech.edu/GeneMark/'},
+                                            
+                                            {'软件 / 数据库': 'Augustus', '版本 / 更新日期': 'version 3.03', '描述': '基因模型的从头预测', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'glimmerHMM', '版本 / 更新日期': 'version 3.0.1', '描述': '基因模型的从头预测', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'EVidenceModeler', '版本 / 更新日期': 'version r2012-06-25', '描述': '基因整合', '网址': 'http://www.ebi.ac.uk/about/vertebrate-genomics/software/'},
+                                            
+                                            {'软件 / 数据库': 'exonerate', '版本 / 更新日期': 'version 2.2.0', '描述': '近缘物种的同源预测', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'tRNAscan-SE', '版本 / 更新日期': 'v1.3.1', '描述': 'tRNA 预测', '网址': 'http://lowelab.ucsc.edu/tRNAscan-SE/'},
+                                            
+                                            {'软件 / 数据库': 'RNAmmer 1.2', '版本 / 更新日期': '', '描述': 'rRNA 预测', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'Rfam', '版本 / 更新日期': 'v14.1', '描述': 'ncRNA 注释数据库', '网址': 'http://rfam.xfam.org/'},
+                                            
+                                            {'软件 / 数据库': 'SignalP', '版本 / 更新日期': 'v5.0', '描述': '信号肽预测', '网址': 'http://www.cbs.dtu.dk/services/SignalP/'},
+                                            
+                                            {'软件 / 数据库': 'TMHMM', '版本 / 更新日期': 'v2.0', '描述': '跨膜螺旋预测', '网址': 'http://www.cbs.dtu.dk/services/TMHMM/'},
+                                            
+                                            {'软件 / 数据库': 'Blast', '版本 / 更新日期': 'v2.5.0', '描述': '蛋白编码基因注释', '网址': 'https://blast.ncbi.nlm.nih.gov/Blast.cgi'},
+                                            
+                                            {'软件 / 数据库': 'diamond', '版本 / 更新日期': 'v0.8.36', '描述': '蛋白编码基因注释', '网址': 'http://github.com/bbuchfink/diamond'},
+                                            
+                                            {'软件 / 数据库': 'hmmscan', '版本 / 更新日期': 'v3.2.1', '描述': '蛋白编码基因注释', '网址': 'http://hmmer.org/'},
+                                            
+                                            {'软件 / 数据库': 'map2slim', '版本 / 更新日期': 'v0.14', '描述': 'GOSlim 注释', '网址': 'https://metacpan.org/pod/distribution/go-perl/scripts/map2slim'},
+                                            
+                                            {'软件 / 数据库': 'KAAS', '版本 / 更新日期': 'v2.1', '描述': 'KEGG 注释', '网址': 'https://www.genome.jp/tools/kaas/'},
+                                            
+                                            {'软件 / 数据库': 'DFVF', '版本 / 更新日期': '-', '描述': '致病毒力因子数据库', '网址': 'http://sysbio.unl.edu/DFVF/'},
+                                            
+                                            {'软件 / 数据库': 'CARD', '版本 / 更新日期': '-', '描述': '抗生素抗性数据库', '网址': 'https://card.mcmaster.ca/'},
+                                            
+                                            {'软件 / 数据库': 'CAZy', '版本 / 更新日期': 'v6', '描述': '碳水化合物活性酶', '网址': 'http://www.cazy.org/'},
+                                            
+                                            {'软件 / 数据库': 'hmmscan', '版本 / 更新日期': '', '描述': '', '网址': ''},
+                                            
+                                            {'软件 / 数据库': 'NR', '版本 / 更新日期': 'v20171010', '描述': 'Refseq 非冗余蛋白库', '网址': 'ftp://ftp.ncbi.nih.gov/blast/db/'},
+                                            
+                                            {'软件 / 数据库': 'eggNOG（KOG） ', '版本 / 更新日期': 'v20171128', '描述': '同源聚类基因注释数据库', '网址': 'http://eggnogdb.embl.de/#/app/home/'},
+                                            
+                                            {'软件 / 数据库': 'KEGG', '版本 / 更新日期': '在线版', '描述': '代谢途径注释数据库', '网址': 'http://www.genome.jp/kegg/'},
+                                            
+                                            {'软件 / 数据库': 'Swiss-prot', '版本 / 更新日期': 'v20171122', '描述': '蛋白注释数据库', '网址': 'http://www.uniprot.org/'},
+                                            
+                                            {'软件 / 数据库': 'GO', '版本 / 更新日期': '-', '描述': '分子功能、细胞组分和生物学过程', '网址': 'http://www.geneontology.org/'},
+                                            
+                                            {'软件 / 数据库': 'TCDB', '版本 / 更新日期': '-', '描述': 'TCDB数据库', '网址': 'http://www.tcdb.org/'},
+                                            
+                                            {'软件 / 数据库': 'Pfam', '版本 / 更新日期': '-', '描述': 'Pfam数据库', '网址': 'http://pfam.xfam.org/'},
+                                            
+                                            {'软件 / 数据库': 'PHI', '版本 / 更新日期': '-', '描述': 'PHI数据库', '网址': 'http://www.phi-base.org/'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable14').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+        <div class="carousel-img-zoom">
+            <img src="./result/img/1.png" alt="">
+        </div>
+        <script src="static/js/main.js"></script>
+    </body>
+</html>

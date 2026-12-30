@@ -1,0 +1,30 @@
+$schema: "http://json-schema.org/draft-04/schema#"
+
+description: snakemake configuration file
+
+type: object
+
+properties:
+    output_dir:
+        type: string
+    species:
+        type: string
+    build:
+        type: string
+    release:
+        type: number
+    black_list:
+        type: string
+    gtf_flavor:
+        type: string
+    warpper_mirror:
+        type: string
+
+required:
+    - output_dir
+    - species
+    - build
+    - release
+    - warpper_mirror
+
+

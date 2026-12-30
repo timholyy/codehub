@@ -1,0 +1,2864 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="renderer" content="webkit">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>全基因组甲基化报告</title>
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap.min.css">
+        <link type="text/css" rel="stylesheet" href="static/css/report.css">
+        <link type="text/css" rel="stylesheet" href="static/css/bootstrap-table.css">
+        <link type="text/css" rel="stylesheet" href="static/css/table.css">
+        <script src="static/js/jquery-3.1.0.min.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap.min.js" type="text/javascript"></script>
+        <script src="static/js/tables.js" type="text/javascript"></script>
+        <script src="static/js/base.js" type="text/javascript"></script>
+        <script src="static/js/bootstrap-table.js"></script>
+        <script src="static/js/tableExport.js"></script>
+        <script src="static/js/bootstrap-table-export.js"></script>
+        <script src="static/js/tableList.js"></script>
+    </head>
+    <body data-spy="scroll" data-target=".scrollspy">
+        <div id="slide-nav" class="d-print-none">
+            <a href="http://www.personalbio.cn/" class="slide-nav-logo">
+                <img src="./static/icon/logo.png" alt="" align="left">
+            </a>
+            <h2 class="slide-nav-title">全基因组甲基化报告</h2>
+        </div>
+        <div id="sidebar" class="fixed-column fixed-column-top bg-blue d-print-none bg-color">
+            <ul class="nav justify-content-center">
+            
+                
+                <li class="mb-3 justify-item1">
+                    <a class="active" data-toggle="pill" href="#part1_tab_pane">项目概况</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item2">
+                    <a class="" data-toggle="pill" href="#part2_tab_pane">实验流程</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item3">
+                    <a class="" data-toggle="pill" href="#part3_tab_pane">测序策略</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item4">
+                    <a class="" data-toggle="pill" href="#part4_tab_pane">基因组注释数据库整理</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item5">
+                    <a class="" data-toggle="pill" href="#part5_tab_pane">比对到基因组(Mapping)</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item6">
+                    <a class="" data-toggle="pill" href="#part6_tab_pane">甲基化事件检测及测序深度及覆盖度统计</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item7">
+                    <a class="" data-toggle="pill" href="#part7_tab_pane">CG甲基化统计</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item8">
+                    <a class="" data-toggle="pill" href="#part8_tab_pane">全基因组甲基化圈图</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item9">
+                    <a class="" data-toggle="pill" href="#part9_tab_pane">样品间甲基化相关性分析</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item10">
+                    <a class="" data-toggle="pill" href="#part10_tab_pane">差异甲基化区域（DMR）分析</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item11">
+                    <a class="" data-toggle="pill" href="#part11_tab_pane">GO富集分析</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item12">
+                    <a class="" data-toggle="pill" href="#part12_tab_pane">KEGG富集分析</a>
+                </li>
+                
+            
+                
+                <li class="mb-3 justify-item13">
+                    <a class="" data-toggle="pill" href="#part13_tab_pane">Reference</a>
+                </li>
+                
+            
+            </ul>
+        </div>
+        <div id="frontpage" class="d-none d-print-block">
+            <img src="static/icon/page_bg.jpg">
+            <div id="pageTitle">
+                <p>项目名称：全基因组甲基化报告</p>
+                <p>委托单位：XXXXXXXX</p>
+                <p>制定日期：YYYYYYYY</p>
+            </div>
+        </div>
+        
+        <div id="floatbar" class="d-print-none">
+            <div id="floatbar_goTop">
+                <span class="glyphicon glyphicon-chevron-up"></span>
+                <p>返回顶部</p>
+            </div>
+            <div class="floatbar-wrap">
+                <div class="floatbar-file float-mouse">
+                    <a href="">
+                        <span class="glyphicon glyphicon-save-file"></span>
+                        <p>文件下载</p>
+                    </a>
+                </div>
+                <div class="float_btn float-mouse">
+                    <span class="glyphicon glyphicon-envelope"></span>
+                    <p>联系方式</p>
+                </div>
+                <!-- <div class="float_btn"><span class="glyphicon glyphicon-qrcode"></span><p>微信订阅号</p></div> -->
+                <div class="floatbar-info float-mouse">
+                    <a id="fankui" href="http://c.eqxiu.com/s/U1PFE5Pk" target="_blank">
+                        <span class="glyphicon glyphicon-info-sign"></span>
+                        <p>信息反馈</p>
+                    </a>
+                </div>
+                <!-- <div id="floatbar_remove"><span class="glyphicon glyphicon-remove"></span></div> -->
+                <!-- <div id="floatbar_goTop"><span class="glyphicon glyphicon-chevron-up"></span><p>返回顶部</p></div> -->
+            </div>
+            <div class="packup packup-active">
+                <i class="glyphicon glyphicon-plus"></i>
+            </div>
+        </div>
+        <div class="float_tips tel-box">
+            <div class="tel-left">
+                <p class="tel-left-p">
+                    <b>版权所有：</b>
+                    <br>派森诺生物转录调控部门
+                </p>
+                <p class="tel-left-p">
+                    <b>邮箱：</b>
+                    <br>transsupport@personalbio.cn
+                </p>
+            </div>
+            <div class="tel-left-border">
+                <div></div>
+            </div>
+            <img src="static/icon/2Dplot_1.jpg" alt="" class="tel-right">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_1.jpg" alt="">
+        </div>
+        <div class="float_tips">
+            <img src="static/icon/2Dplot_2.png" alt="">
+        </div>
+        <div class="tab-content">
+            
+            <div id="part1_tab_pane" class="tab-pane active bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part1_ch1">1.1 &nbsp;项目概况</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id1">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">项目概况</h1>
+                    </div>
+                    
+                    
+                    <div id="part1_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">1.1 &nbsp;项目概况</h2>
+                        
+                        
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">项目概括</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable1"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable1').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['项目编号', 'Tnj202204064'],
+                                            columns: [
+                                            
+                                            {field:"项目编号",title:"项目编号",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Tnj202204064",title:"Tnj202204064",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'项目编号': '开题单号', 'Tnj202204064': 'TPL202204921'},
+                                            
+                                            {'项目编号': '项目类型', 'Tnj202204064': '全基因组甲基化测序（Whole Genome BS-Seq）'},
+                                            
+                                            {'项目编号': '物种名', 'Tnj202204064': '水稻（<i>Os Nipponbare</i>）'},
+                                            
+                                            {'项目编号': '样本形式', 'Tnj202204064': '原样'},
+                                            
+                                            {'项目编号': '样本数目', 'Tnj202204064': '8'},
+                                            
+                                            {'项目编号': '测序平台', 'Tnj202204064': 'Illumina'},
+                                            
+                                            {'项目编号': '读长模式', 'Tnj202204064': '2×150bp'},
+                                            
+                                            {'项目编号': '数据量', 'Tnj202204064': '20G /样本'},
+                                            
+                                            {'项目编号': '分析项目', 'Tnj202204064': '标准生物信息分析'},
+                                            
+                                            {'项目编号': '分析者工号', 'Tnj202204064': 'PSN12019193'},
+                                            
+                                            {'项目编号': '完成日期', 'Tnj202204064': '2022/6/24'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable1').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part2_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part2_ch1">2.1 &nbsp;实验流程</a>
+                        
+                    
+                        <a class="nav-link " href="#part2_ch2">2.2 &nbsp;分析流程</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id2">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">实验流程</h1>
+                    </div>
+                    
+                    
+                    <div id="part2_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.1 &nbsp;实验流程</h2>
+                        
+                        
+<p class="paragraph"><strong>1. 片段化DNA</strong></p>
+
+<p class="paragraph">利用高压氮气将起始量为5ug的gDNA打断，制备合适长度的DNA插入片段。</p>
+
+<p class="paragraph"><strong>2. DNA末端修复(2~7steps：TruSeq Nano DNA LT Sample Prep Kit,Illumina)</strong></p>
+
+<p class="paragraph">通过3'--5'核酸外切酶及聚合酶的共同作用，修复带有突出末端的DNA片段。</p>
+
+<p class="paragraph"><strong>3. 3' 端引入"A"碱基</strong></p>
+
+<p class="paragraph">在修复平整的DNA片段3'端引入单碱基"A"，接头的3'末端含有单碱基"T"，从而保证DNA片断和接头能够通过"A""T"互补配对连接，并防止接头连接DNA片段的过程中，DNA插入片断彼此相连。</p>
+
+<p class="paragraph"><strong>4. 连接接头</strong></p>
+
+<p class="paragraph">在连接酶的作用下，孵育含有标签的甲基化接头与DNA片段，使其相连。</p>
+
+<p class="paragraph"><strong>5. 纯化连接产物</strong></p>
+
+<p class="paragraph">凝胶纯化连接产物，去除游离的及发生自连的接头序列，同时选择大小合适的DNA片段进行纯化，用于后续的簇生成反应。</p>
+
+<p class="paragraph"><strong>6. Bisulfite处理</strong></p>
+
+<p class="paragraph">用Bisulfite处理纯化后的DNA片段，将基因组中未发生甲基化的C碱基转换成U碱基。</p>
+
+<p class="paragraph"><strong>7.富集DNA片段</strong></p>
+
+<p class="paragraph">利用PCR选择性地富集两端连有接头的DNA片段，同时扩增DNA文库。PCR应尽量使用较少的循环数，避免PCR扩增中文库出现错误。</p>
+
+<p class="paragraph"><strong>8.验证文库</strong></p>
+
+<p class="paragraph">8.1）定量文库</p>
+
+<p class="paragraph">利用Picogreen和荧光分光光度计方法定量文库。(Quantifluor-ST fluorometer,Promega, E6090; Quant-iT PicoGreen dsDNA Assay Kit, Invitrogen, P7589)</p>
+
+<p class="paragraph">8.2）文库质量检测</p>
+
+<p class="paragraph">使用Agilent 2100对PCR富集片段进行质量控制，验证DNA文库的片段大小及分布。(Agilen 2100 Bioanalyzer, Agilent, 2100; Agilent High Sensitivity DNA Kit,Agilent, 5067-4626)</p>
+
+<p class="paragraph"><strong>9.均一化并混合文库</strong></p>
+
+<p class="paragraph">多样品DNA文库（multiplexed DNA libraries）均一化至10nM后等体积混合。如果不是多样品DNA，则只需将每样品稀释至10nM后，无需进一步混合。</p>
+
+<p class="paragraph"><strong>10．上机测序</strong></p>
+
+<p class="paragraph">将混合好的文库（10nM）逐步稀释定量到合适浓度后进行上机测序。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part2_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">2.2 &nbsp;分析流程</h2>
+                        
+                        
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image3.png">
+                                        <b class="imgname col-12">数据分析流程</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part3_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part3_ch1">3.1 &nbsp;测序策略</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch2">3.2 &nbsp;数据过滤、整理及质量评估</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch3">3.3 &nbsp;数据整理</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch4">3.4 &nbsp;数据质控</a>
+                        
+                        <nav class="nav-pills nav-pills-two">
+                            
+                            <a class="nav-link" href="#part3_ch4_1">3.4.1 &nbsp;碱基质量分布</a>
+                            
+                            <a class="nav-link" href="#part3_ch4_2">3.4.2 &nbsp;Base content分布</a>
+                            
+                        </nav>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch5">3.5 &nbsp;GC content分布</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch6">3.6 &nbsp; Sequence base quality</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch7">3.7 &nbsp;高质量数据获取</a>
+                        
+                    
+                        <a class="nav-link " href="#part3_ch8">3.8 &nbsp; Bisulfite转化效率</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id3">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">测序策略</h1>
+                    </div>
+                    
+                    
+                    <div id="part3_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.1 &nbsp;测序策略</h2>
+                        
+                        
+<p class="paragraph">本项目采用全基因组鸟枪法（Whole Genome Shotgun，WGS）策略，构建文库，利用重亚硫酸盐将基因组 DNA 中所有未经过甲基化修饰的胞嘧啶（C）转变为尿嘧啶（U），采用 PCR 富集扩增得到最终的DNA 文库。利用第二代测序技术（Next-Generation Sequencing，NGS），基于Illumina测序平台，对 DNA 文库进行双末端（Paired-end，PE）测序。每一个文库及测序的基本情况见<strong>表1</strong>。 文库进行双末端（Paired-end，PE）测序。每一个文库及测序的基本情况见<strong>表1</strong>。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表1 样本文库信息</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable2"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable2').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['E35_0h', 'LBS00335', '380 bp', 'Illumina', 'Paired-end, 2×150 bp'],
+                                            columns: [
+                                            
+                                            {field:"E35_0h",title:"E35_0h",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"LBS00335",title:"LBS00335",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"380 bp",title:"380 bp",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Illumina",title:"Illumina",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Paired-end, 2×150 bp",title:"Paired-end, 2×150 bp",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'E35_0h': 'E36_0h', 'LBS00335': 'LBS00336', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E35_2h', 'LBS00335': 'LBS00337', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E36_2h', 'LBS00335': 'LBS00338', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E35_6h', 'LBS00335': 'LBS00339', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E36_6h', 'LBS00335': 'LBS00340', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E35_24h', 'LBS00335': 'LBS00341', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            {'E35_0h': 'E36_24h', 'LBS00335': 'LBS00342', '380 bp': '380 bp', 'Illumina': 'Illumina', 'Paired-end, 2×150 bp': 'Paired-end, 2×150 bp'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable2').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Sample： 样品名称；</p>
+
+<p class="paragraph">Lib. Name： 文库名；</p>
+
+<p class="paragraph">Lib. Insert Size： 文库插入片段长度；</p>
+
+<p class="paragraph">Sequencing platform： 测序平台；</p>
+
+<p class="paragraph">Sequencing Mode： 测序模式。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part3_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.2 &nbsp;数据过滤、整理及质量评估</h2>
+                        
+                        
+<p class="paragraph">样品经过 DNA 抽提、纯化、建库和测序，得到原始图像数据文件，经碱基识别（Base Calling）获得下机数据。下机数据以双端（Paired-end） FASTQ 格式保存。FASTQ 格式是一种文本格式，常用于存储生物学序列及其对应的质量分值。FASTQ 格式文件可以采用文本工具（如写字板、UltraEdit等工具）打开，其中第一行为序列名称（以 @ 开头）；第二行为原始序列；第三行为"+"号；不代表任何意义；第四行为第二行序列所对应的碱基质量信息。在FASTQ格式中，每个Read由四行信息表示：</p>
+
+<p class="paragraph">第一行为序列名称，以 @ 开头，其后是序列描述；</p>
+
+<p class="paragraph">第二行为原始序列；</p>
+
+<p class="paragraph">第三行为 "+" 号，不代表任何意义；</p>
+
+<p class="paragraph">第四行为第二行序列所对应的碱基质量信息。</p>
+
+<p class="paragraph">@M00200:111:000000000-A6VNV:1:1101:15594:1337 1:N:0:6</p>
+
+<p class="paragraph">ACGCGGGTATCTAATCCTGTTTGCTCCCCACGCTTTCGCGCCTCAGTGTCAGTTAC</p>
+
+<p class="paragraph">+</p>
+
+<p class="paragraph">ABABADBBDFFFGGGFGGGFGGHGBGHGGHGGGGGGHGGGGGGGHHGGFBGEGGEG</p>
+
+<p class="paragraph"><strong>FASTQ 格式示例</strong></p>
+
+<p class="paragraph">碱基质测序得到的原始数据（Raw data）需要通过质量值评估测序质量。质量值，简称 Q 值，是碱基读取错误率 <i>p</i> 的取整映射结果。Q 值与<i>p</i>值的对应关系的计算方式为标准 Sanger 变体计算方式。Q值被称为Phred quality score，它与<i>p</i>值之间的对应关系用以下公式计算得到：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image4.png">
+                                        <b class="imgname col-12">公式1 Phred quality score计算公式</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">测序错误率与 Q 值的简明对应方式如<strong>表2</strong>：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表2 错误率与Q值对应关系</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable3"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable3').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['测序错误率', 'Q值'],
+                                            columns: [
+                                            
+                                            {field:"测序错误率",title:"测序错误率",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q值",title:"Q值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'测序错误率': '5%', 'Q值': '13'},
+                                            
+                                            {'测序错误率': '1%', 'Q值': '20'},
+                                            
+                                            {'测序错误率': '0.10%', 'Q值': '30'},
+                                            
+                                            {'测序错误率': '0.01%', 'Q值': '40'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable3').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">不同测序平台得到的 FASTQ 文件中碱基的质量编码采用不同的方案，Q 值与碱基质量信息中的对应关系为：Q 值加上一个偏移数值，得到的结果按照 ASCII 码表转换成对应的字符，参考信息如下所示（http://en.wikipedia.org/wiki/FASTQ_format）。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image5.png">
+                                        <b class="imgname col-12"></b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">以本次分析结果为例，FASTQ文件采用 Illumina 1.8+ 版本编码，将所有字符的 ASCII 值减去偏移值 33，即可得到碱基的 Q 值。如字符 I 在ASCII码表中对应的值为73，减去33 后得到 40，则该字符对应位置的碱基的 Q 值为 40，换算为测序错误率为0.01%。</p>
+
+<p class="paragraph">ASCII码表中，字符与值的对应关系如下：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12"></b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable4"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable4').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['十进制', '字符', 'Q值', '十进制', '字符', 'Q值', '十进制', '字符', 'Q值', '十进制', '字符', 'Q值'],
+                                            columns: [
+                                            
+                                            {field:"十进制",title:"十进制",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"字符",title:"字符",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q值",title:"Q值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"十进制",title:"十进制",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"字符",title:"字符",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q值",title:"Q值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"十进制",title:"十进制",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"字符",title:"字符",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q值",title:"Q值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"十进制",title:"十进制",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"字符",title:"字符",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Q值",title:"Q值",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'十进制': '80', '字符': 'P', 'Q值': '47'},
+                                            
+                                            {'十进制': '81', '字符': 'Q', 'Q值': '48'},
+                                            
+                                            {'十进制': '82', '字符': 'R', 'Q值': '49'},
+                                            
+                                            {'十进制': '83', '字符': 'S', 'Q值': '50'},
+                                            
+                                            {'十进制': '84', '字符': 'T', 'Q值': '51'},
+                                            
+                                            {'十进制': '85', '字符': 'U', 'Q值': '52'},
+                                            
+                                            {'十进制': '86', '字符': 'V', 'Q值': '53'},
+                                            
+                                            {'十进制': '87', '字符': 'W', 'Q值': '54'},
+                                            
+                                            {'十进制': '88', '字符': 'X', 'Q值': '55'},
+                                            
+                                            {'十进制': '89', '字符': 'Y', 'Q值': '56'},
+                                            
+                                            {'十进制': '90', '字符': 'Z', 'Q值': '57'},
+                                            
+                                            {'十进制': '91', '字符': '[', 'Q值': '58'},
+                                            
+                                            {'十进制': '92', '字符': '\\', 'Q值': '59'},
+                                            
+                                            {'十进制': '93', '字符': ']', 'Q值': '60'},
+                                            
+                                            {'十进制': '94', '字符': '^', 'Q值': '61'},
+                                            
+                                            {'十进制': '95', '字符': '_', 'Q值': '62'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable4').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+                        
+                    </div>
+                    
+                    <div id="part3_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.3 &nbsp;数据整理</h2>
+                        
+                        
+<p class="paragraph">分别对每个样品的下机数据（Raw data）进行统计，包括样品名、Reads（每读取一条序列称为一个Reads）、碱基总数、Q30、所占百分比、以及Q20(%)和Q30(%)值。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表3 测序数据统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable5"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable5').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Raw_Read_Number', 'Raw_Bases', 'Raw_GC_content', 'Raw_Q20_rate', 'Raw_Q30_rate'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Raw_Read_Number",title:"Raw_Read_Number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Raw_Bases",title:"Raw_Bases",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Raw_GC_content",title:"Raw_GC_content",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Raw_Q20_rate",title:"Raw_Q20_rate",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Raw_Q30_rate",title:"Raw_Q30_rate",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'E35_0h', 'Raw_Read_Number': '105544736', 'Raw_Bases': '15831710400', 'Raw_GC_content': '25.45', 'Raw_Q20_rate': '96.38', 'Raw_Q30_rate': '90.50'},
+                                            
+                                            {'Sample': 'E35_24h', 'Raw_Read_Number': '104063394', 'Raw_Bases': '15609509100', 'Raw_GC_content': '26.21', 'Raw_Q20_rate': '94.68', 'Raw_Q30_rate': '87.32'},
+                                            
+                                            {'Sample': 'E35_2h', 'Raw_Read_Number': '99348516', 'Raw_Bases': '14902277400', 'Raw_GC_content': '25.52', 'Raw_Q20_rate': '95.91', 'Raw_Q30_rate': '89.64'},
+                                            
+                                            {'Sample': 'E35_6h', 'Raw_Read_Number': '95533964', 'Raw_Bases': '14330094600', 'Raw_GC_content': '25.84', 'Raw_Q20_rate': '97.05', 'Raw_Q30_rate': '92.16'},
+                                            
+                                            {'Sample': 'E36_0h', 'Raw_Read_Number': '135199292', 'Raw_Bases': '20279893800', 'Raw_GC_content': '26.18', 'Raw_Q20_rate': '96.25', 'Raw_Q30_rate': '90.32'},
+                                            
+                                            {'Sample': 'E36_24h', 'Raw_Read_Number': '142380320', 'Raw_Bases': '21357048000', 'Raw_GC_content': '24.69', 'Raw_Q20_rate': '95.21', 'Raw_Q30_rate': '88.20'},
+                                            
+                                            {'Sample': 'E36_2h', 'Raw_Read_Number': '135292252', 'Raw_Bases': '20293837800', 'Raw_GC_content': '25.51', 'Raw_Q20_rate': '96.94', 'Raw_Q30_rate': '91.98'},
+                                            
+                                            {'Sample': 'E36_6h', 'Raw_Read_Number': '140161306', 'Raw_Bases': '21024195900', 'Raw_GC_content': '25.62', 'Raw_Q20_rate': '96.80', 'Raw_Q30_rate': '91.62'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable5').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Sample： 样品名；</p>
+
+<p class="paragraph">Reads Num.： Reads总数；</p>
+
+<p class="paragraph">Total Bases (bp)： 碱基总数；</p>
+
+<p class="paragraph">GC (%)： GC含量；</p>
+
+<p class="paragraph">Q20 (%)： 碱基识别准确率在99%以上的碱基所占百分比；</p>
+
+<p class="paragraph">Q30 (%)： 碱基识别准确率在99.9%以上的碱基所占百分比。</p>
+
+<p class="paragraph"><strong>结果目录：01_RawData</strong></p>
+
+                        
+                    </div>
+                    
+                    <div id="part3_ch4" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.4 &nbsp;数据质控</h2>
+                        
+                        
+                        <div id="part3_ch4_1" class="mar-bot-80">
+                            <h3 class="section-title base-item10">3.4.1 &nbsp;碱基质量分布</h3>
+                            
+<p class="paragraph">下机后的数据需要通过质量控制检测下机数据的质量，采用的软件为 FastQC ([<a href="http://www.bioinformatics.babraham.ac.uk/projects/fastqc)" target="_blank">http://www.bioinformatics.babraham.ac.uk/projects/fastqc]</a>。该软件为常用的Reads质量检测工具。数据质量将从测序数据单碱基质量、Base content分布、GC content 分布、Sequence base quality四个指标来评定。</p>
+
+<p class="paragraph">具体结果分别见<strong>图2</strong>，<strong>图3</strong>，<strong>图4</strong>，<strong>图5</strong>。</p>
+
+<p class="paragraph">测序数据单碱基质量分布图用于评价单个位置碱基的质量。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/per_base_quality.png">
+                                        <b class="imgname col-12">图2 测序数据单碱基质量分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是 Reads 中碱基位置（5'->3'），纵坐标是该位点碱基 Q 值统计。红线代表中位数，蓝线代表平均数，黄色区域代表 25%-75% 区间（按照四分位数划分），触须表示 10%-90% 区间。一般而言，Reads 的 5'端和 3'端的碱基质量较低，中间部分的碱基质量较高。大部分序列的碱基质量在20以上，代表测序质量较好。</p>
+
+<p class="paragraph">四分位数是指把所有数值由小到大排列并分成四等份，处于三个分割点位置的数值就是四分位数。前面所提到的黄色区域代表 25%-75% 区间是指第一个分割点到第三个分割点之间的数据。</p>
+
+<p class="paragraph">四分位数示例：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image7.png">
+                                        <b class="imgname col-12">四分位数示例</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <div id="part3_ch4_2" class="mar-bot-80">
+                            <h3 class="section-title base-item10">3.4.2 &nbsp;Base content分布</h3>
+                            
+<p class="paragraph">Base content分布主要用于检测测序数据是否存在 AT、GC 分离现象。因为建库时会将非甲基化的C转换成U，所以甲基化项目的Base content出现AT、GC分离是正常的，。Base content分布结果见<strong>图3</strong>。结果显示，建库和测序表现出较好的均一度，可以进行后续信息分析。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/per_base_sequence_content.png">
+                                        <b class="imgname col-12">图3 Base content分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是Reads中碱基位置(5'->3')，纵坐标是该位点某碱基所占的比例统计。</p>
+
+                        </div>
+                        
+                        
+                    </div>
+                    
+                    <div id="part3_ch5" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.5 &nbsp;GC content分布</h2>
+                        
+                        
+<p class="paragraph">GC content 分布主要用来检测测序数据的 GC 分布是否正常。曲线形状的偏差往往提示存在不均一的序列组分，这通常是由于文库的内源和外源污染，通过不同的峰值，大致能够判断污染性质和来源。GC content 分布结果见<strong>图4</strong>。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/per_sequence_gc_content.png">
+                                        <b class="imgname col-12">图4 GC content分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标是 GC 比，纵坐标为对应 reads 数。红色表示的是实际分布曲线，蓝色的是理论分布曲线（峰值与物种特性有关）。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part3_ch6" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.6 &nbsp; Sequence base quality</h2>
+                        
+                        
+<p class="paragraph">Sequence base quality 主要用来检测测序数据的平均质量分布情况。峰尖代表测序质量，峰宽表示测序整体质量分布，较大峰宽或者前拖尾峰表示测序数据的部分数据质量偏低，峰尖对应值较低表明整体测序结果较差。Sequence base quality 结果见<strong>图5</strong>。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/per_sequence_quality.png">
+                                        <b class="imgname col-12">图5 Sequence base quality分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">碱基质量分布图，横坐标表示 Reads 的平均质量，纵坐标为对应平均质量值的 Reads 数目。从本图得知，大部分碱基序列Q值分布在35-39之间，代表碱基质量较好。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part3_ch7" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.7 &nbsp;高质量数据获取</h2>
+                        
+                        
+<p class="paragraph">测序下机数据包含一些带接头、低质量的 Reads，这些序列会对后续的信息分析造成很大的干扰，为了保证后续信息分析质量，需要对下机数据进行进一步过滤，即将原始下机数据（Raw data）过滤生成高质量序列（Clean data）。数据过滤的标准主要包括以下几点：</p>
+
+<p class="paragraph">(1) 去除接头序列，采用 cutadapt （version 1.2.1）（Martin M，2011）去除3' 端的接头序列。接头的判定标准为含有10bp碱基的AGATCGGAAG序列，允许与该序列存在 20% 的碱基错误率；</p>
+
+<p class="paragraph">(2) 质量过滤，当平均质量分数＜Q20，判定为低质量Reads，将被去除；当平均质量分数≥Q20，判定为高质量Reads，将被保留。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表4 数据过滤统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable6"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable6').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Trimmed_Read_NumbeTrimmed_Bases', 'Timmed_Avg_Read_Length', 'Useful_bases%'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Trimmed_Read_NumbeTrimmed_Bases",title:"Trimmed_Read_NumbeTrimmed_Bases",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Timmed_Avg_Read_Length",title:"Timmed_Avg_Read_Length",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Useful_bases%",title:"Useful_bases%",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'E35_0h', 'Trimmed_Read_NumbeTrimmed_Bases': '105394790', 'Timmed_Avg_Read_Length': '14148050135', 'Useful_bases%': '99.86'},
+                                            
+                                            {'Sample': 'E35_24h', 'Trimmed_Read_NumbeTrimmed_Bases': '103863558', 'Timmed_Avg_Read_Length': '13644474159', 'Useful_bases%': '99.81'},
+                                            
+                                            {'Sample': 'E35_2h', 'Trimmed_Read_NumbeTrimmed_Bases': '99181350', 'Timmed_Avg_Read_Length': '13230551059', 'Useful_bases%': '99.83'},
+                                            
+                                            {'Sample': 'E35_6h', 'Trimmed_Read_NumbeTrimmed_Bases': '95434790', 'Timmed_Avg_Read_Length': '12897242311', 'Useful_bases%': '99.90'},
+                                            
+                                            {'Sample': 'E36_0h', 'Trimmed_Read_NumbeTrimmed_Bases': '134813602', 'Timmed_Avg_Read_Length': '18031571233', 'Useful_bases%': '99.71'},
+                                            
+                                            {'Sample': 'E36_24h', 'Trimmed_Read_NumbeTrimmed_Bases': '142140122', 'Timmed_Avg_Read_Length': '18812436210', 'Useful_bases%': '99.83'},
+                                            
+                                            {'Sample': 'E36_2h', 'Trimmed_Read_NumbeTrimmed_Bases': '135133994', 'Timmed_Avg_Read_Length': '18251495175', 'Useful_bases%': '99.88'},
+                                            
+                                            {'Sample': 'E36_6h', 'Trimmed_Read_NumbeTrimmed_Bases': '139964678', 'Timmed_Avg_Read_Length': '18848769395', 'Useful_bases%': '99.86'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable6').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Sample： 样品名；</p>
+
+<p class="paragraph">HQ Reads： 高质量 Reads 数量；</p>
+
+<p class="paragraph">HQ Data (bp)： 高质量 Reads 碱基数；</p>
+
+<p class="paragraph">HQ Reads%： 高质量 Reads 占下机 Reads 的百分比；</p>
+
+<p class="paragraph">HQ Data %： 高质量序列碱基占下机碱基的百分比。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part3_ch8" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">3.8 &nbsp; Bisulfite转化效率</h2>
+                        
+                        
+<p class="paragraph">甲基化文库在构建时，会用Bisulphite将未发生甲基化的C转变成U，Bisulphite转换效率的好坏也会直接影响甲基化水平检测的准确性。通常认为Lambda噬菌体的DNA是不发生甲基化的，所以我们在文库构建时，加入Lambda噬菌体。分析时，与Lambda基因组进行比对，来评估Bisulphite转换效率。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表5 Bisulfite转换效率</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable7"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable7').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'BS conversion rate %'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"BS conversion rate %",title:"BS conversion rate %",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'E35_0h', 'BS conversion rate %': '99.49'},
+                                            
+                                            {'Sample': 'E35_24h', 'BS conversion rate %': '99.49'},
+                                            
+                                            {'Sample': 'E35_2h', 'BS conversion rate %': '99.49'},
+                                            
+                                            {'Sample': 'E35_6h', 'BS conversion rate %': '99.49'},
+                                            
+                                            {'Sample': 'E36_0h', 'BS conversion rate %': '99.50'},
+                                            
+                                            {'Sample': 'E36_24h', 'BS conversion rate %': '99.49'},
+                                            
+                                            {'Sample': 'E36_2h', 'BS conversion rate %': '99.50'},
+                                            
+                                            {'Sample': 'E36_6h', 'BS conversion rate %': '99.49'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable7').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Sample： 样品名；</p>
+
+<p class="paragraph">BS conversion rate(%)： Bisulfite将C转换成T的比率。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part4_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part4_ch1">4.1 &nbsp;基因组注释数据库整理</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id4">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">基因组注释数据库整理</h1>
+                    </div>
+                    
+                    
+                    <div id="part4_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">4.1 &nbsp;基因组注释数据库整理</h2>
+                        
+                        
+<p class="paragraph">基因组注释信息整理：列出每个基因的编号、在染色体上的特性（染色体编号、起始位点、终止位点、长度、转录方向）、基因的名称、基因分类、基因注释等，本表中基因组注释是否完善，依赖于对应物种数据库中注释信息的详细程度，大部分非模式生物注释条目会有或缺，见Gene_Annotation.xlsx。</p>
+
+<p class="paragraph">通过基因组注释，可以获取每一个基因的位置注释、分类注释、描述性注释的信息。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part5_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part5_ch1">5.1 &nbsp;比对到基因组(Mapping)</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id5">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">比对到基因组(Mapping)</h1>
+                    </div>
+                    
+                    
+                    <div id="part5_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">5.1 &nbsp;比对到基因组(Mapping)</h2>
+                        
+                        
+<p class="paragraph">Bismark通过Bowtie2将Reads比对到基因组，并识别碱基颠换事件，最后分类、统计，原理如下图所示：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image11.png">
+                                        <b class="imgname col-12">比对原理</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">样本比对到基因组上的情况：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表6 基因组 Map 统计</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable8"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable8').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Sample', 'Reads in pairs', 'Reads with unique best hit', 'Mapping efficiency', 'Duplication rate'],
+                                            columns: [
+                                            
+                                            {field:"Sample",title:"Sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Reads in pairs",title:"Reads in pairs",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Reads with unique best hit",title:"Reads with unique best hit",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Mapping efficiency",title:"Mapping efficiency",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Duplication rate",title:"Duplication rate",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Sample': 'E35_0h', 'Reads in pairs': '52697395', 'Reads with unique best hit': '30985256', 'Mapping efficiency': '58.80', 'Duplication rate': '31.17%'},
+                                            
+                                            {'Sample': 'E35_24h', 'Reads in pairs': '51931779', 'Reads with unique best hit': '28666061', 'Mapping efficiency': '55.20', 'Duplication rate': '21.99%'},
+                                            
+                                            {'Sample': 'E35_2h', 'Reads in pairs': '49590675', 'Reads with unique best hit': '29109850', 'Mapping efficiency': '58.70', 'Duplication rate': '27.74%'},
+                                            
+                                            {'Sample': 'E35_6h', 'Reads in pairs': '47717395', 'Reads with unique best hit': '28210643', 'Mapping efficiency': '59.12', 'Duplication rate': '35.90%'},
+                                            
+                                            {'Sample': 'E36_0h', 'Reads in pairs': '67406801', 'Reads with unique best hit': '39202457', 'Mapping efficiency': '58.16', 'Duplication rate': '26.37%'},
+                                            
+                                            {'Sample': 'E36_24h', 'Reads in pairs': '71070061', 'Reads with unique best hit': '40534497', 'Mapping efficiency': '57.03', 'Duplication rate': '21.92%'},
+                                            
+                                            {'Sample': 'E36_2h', 'Reads in pairs': '67566997', 'Reads with unique best hit': '39762331', 'Mapping efficiency': '58.85', 'Duplication rate': '38.30%'},
+                                            
+                                            {'Sample': 'E36_6h', 'Reads in pairs': '69982339', 'Reads with unique best hit': '41561724', 'Mapping efficiency': '59.39', 'Duplication rate': '31.98%'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable8').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">该表中，按照比对上的成对reads来统计，比对上的非成对序列将会被忽略。在表格中，unique best hit alignment是指比对到基因组上的最佳匹配位点的序列数目；duplication rate是指重复reads（通常是PCR引入的）占total reads的比例。</p>
+
+<p class="paragraph">为了完全检测一个基因组的甲基化情况，推荐覆盖度至少在30x以上。我们对基因组的覆盖度分别进行统计，结果如下所示：</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表7 基因组覆盖度</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable9"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable9').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['sample', 'coverage', 'depth'],
+                                            columns: [
+                                            
+                                            {field:"sample",title:"sample",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"coverage",title:"coverage",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"depth",title:"depth",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'sample': 'E35_0h', 'coverage': '84.43', 'depth': '22.60'},
+                                            
+                                            {'sample': 'E35_24h', 'coverage': '84.87', 'depth': '20.58'},
+                                            
+                                            {'sample': 'E35_2h', 'coverage': '84.40', 'depth': '21.12'},
+                                            
+                                            {'sample': 'E35_6h', 'coverage': '85.13', 'depth': '20.68'},
+                                            
+                                            {'sample': 'E36_0h', 'coverage': '86.20', 'depth': '28.55'},
+                                            
+                                            {'sample': 'E36_24h', 'coverage': '86.82', 'depth': '29.25'},
+                                            
+                                            {'sample': 'E36_2h', 'coverage': '85.70', 'depth': '29.16'},
+                                            
+                                            {'sample': 'E36_6h', 'coverage': '86.17', 'depth': '30.40'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable9').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">在该表中，基因组覆盖碱基数是指，本次测序中，基因组有多少碱基被测序Reads所覆盖，平均测序深度指总测序量除于覆盖区域得到的覆盖倍数。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/Sequencing_Depth_distribution.png">
+                                        <b class="imgname col-12">图6 碱基覆盖深度分布</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">碱基覆盖深度分布图，横轴为测序深度，纵轴为在该测序深度下的碱基数量。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/Sequencing_Depth_Cumulative.png">
+                                        <b class="imgname col-12">图7 累计覆盖深度分布</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">累计覆盖深度分布，横轴为测序深度，纵轴为达到该测序深度的累计碱基百分比。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part6_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part6_ch1">6.1 &nbsp;甲基化事件检测及测序深度及覆盖度统计</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id6">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">甲基化事件检测及测序深度及覆盖度统计</h1>
+                    </div>
+                    
+                    
+                    <div id="part6_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">6.1 &nbsp;甲基化事件检测及测序深度及覆盖度统计</h2>
+                        
+                        
+<p class="paragraph">得到比对结果之后，采用Bismark（Krueger, 2011）进行甲基化位点检测。首先将由于PCR引起的重复的Reads去掉，去掉双端序列中重复的部分；然后，根据参考基因组上C位点比对上的碱基类型来检测甲基化位点。若比对上的碱基是C，则发生了甲基化；反之，比对上的碱基是T，则没有发生甲基化。Bismark甲基化检测的基本思路如下所示：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image14.png">
+                                        <b class="imgname col-12"></b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">统计基因组上各contex甲基化程度，绘制测序覆盖深度分布图如下(各数据结果见：02_Mapping\Coverage\Cytosine\Methylated_Cytosine_Coverage.pdf)。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/Methylated_Cytosine_Coverage.png">
+                                        <b class="imgname col-12">**图8 甲基化总覆盖深度分布图**</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">甲基化总覆盖深度分布图，横轴为测序深度，纵轴为在该测序深度下的C碱基数量。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part7_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part7_ch1">7.1 &nbsp;C位点甲基化水平计算</a>
+                        
+                    
+                        <a class="nav-link " href="#part7_ch2">7.2 &nbsp;Reads测序位点偏向性统计</a>
+                        
+                    
+                        <a class="nav-link " href="#part7_ch3">7.3 &nbsp;染色体水平甲基化密度分布图</a>
+                        
+                    
+                        <a class="nav-link " href="#part7_ch4">7.4 &nbsp;基因区域甲基化分布统计</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id7">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">CG甲基化统计</h1>
+                    </div>
+                    
+                    
+                    <div id="part7_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">7.1 &nbsp;C位点甲基化水平计算</h2>
+                        
+                        
+<p class="paragraph">对于鉴定出的甲基化位点，计算各位点mC的个数及非mC的个数及其甲基化程度，结果如下表所示（结果见03_Methylation\Meth_extractor\*CX_report.txt）:</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">**表9测序数据统计（示例）**</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable11"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable11').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Chr', 'Positon', 'strand', 'Count methylated', 'Count unmethylated', 'C-context', 'trinucleotide context'],
+                                            columns: [
+                                            
+                                            {field:"Chr",title:"Chr",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Positon",title:"Positon",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"strand",title:"strand",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Count methylated",title:"Count methylated",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Count unmethylated",title:"Count unmethylated",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"C-context",title:"C-context",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"trinucleotide context",title:"trinucleotide context",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1001', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CTA'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1006', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCC'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1007', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCT'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1008', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CTA'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1013', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCC'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1014', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCT'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1015', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CTA'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1020', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCC'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1021', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CCT'},
+                                            
+                                            {'Chr': 'chr01', 'Positon': '1022', 'strand': '+', 'Count methylated': '0', 'Count unmethylated': '0', 'C-context': 'CHH', 'trinucleotide context': 'CTA'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable11').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Chromosome： 染色体编号；</p>
+
+<p class="paragraph">Position： 该位点在基因组上的位置；</p>
+
+<p class="paragraph">Strand： 该位点在基因组上的链信息；</p>
+
+<p class="paragraph">Count methylated： 甲基化的C的个数；</p>
+
+<p class="paragraph">Count unmethylated： 非甲基化的C的个数；</p>
+
+<p class="paragraph">C-context： C位点类型；</p>
+
+<p class="paragraph">trinucleotide context： C-content具体序列信息。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part7_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">7.2 &nbsp;Reads测序位点偏向性统计</h2>
+                        
+                        
+<p class="paragraph">统计每种甲基化胞嘧啶context分类下的胞嘧啶位点在Reads相对位置中出现的频率。按照Reads从5'端到3'端绘制频率分布图(M-bias plot，原图在03_Methylation\Sample_Plot目录下)。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/bismark_bt2_pe.deduplicated.M-bias_R1.png">
+                                        <b class="imgname col-12">图11 Read 1碱基覆盖分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">Read 1碱基覆盖分布图，横轴为Read碱基位点，纵轴为在该位点下的甲基化程度。不同的颜色代表不同的context（理论上随机打断没有偏好的情况下，Reads各个位置的甲基化C应该是呈均匀分布的一条直线）。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/bismark_bt2_pe.deduplicated.M-bias_R2.png">
+                                        <b class="imgname col-12">Read 2碱基覆盖分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">Read 2碱基覆盖分布图，横轴为Read碱基位点，纵轴为在该位点下的甲基化程度。不同的颜色代表不同的context（理论上随机打断没有偏好的情况下，Reads各个位置的甲基化C应该是呈均匀分布的一条直线）。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part7_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">7.3 &nbsp;染色体水平甲基化密度分布图</h2>
+                        
+                        
+<p class="paragraph">每条染色体上被Reads覆盖的C位点中，发生甲基化的位点的比例如图13所示，甲基化位点中平均甲基化水平如图14所示(各数据结果见：03_Methylation\Sample_Plot)：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/CX_proportion_per_chrom.png">
+                                        <b class="imgname col-12"> **图13甲基化 C 位点比例染色体分布**</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为染色体，纵坐标表示该染色体上发生甲基化的C所占比例，不同的颜色表示不同的context。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/CX_methlevel_per_chrom.png">
+                                        <b class="imgname col-12">**图14甲基化C位点平均甲基化水平染色体分布**</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标表示不同的染色体，纵坐标表示该染色体上的平均甲基化水平。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image22.png">
+                                        <b class="imgname col-12">**图15单染色体水平甲基化比例分布**</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">单染色体10kb区间内甲基化比例分布，红色为正链，绿色为负链，下图为不同C content在10kb区间的甲基化位点比例分布。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part7_ch4" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">7.4 &nbsp;基因区域甲基化分布统计</h2>
+                        
+                        
+<p class="paragraph">对每种C content中C位点在各个基因功能区域（Promoter区为TSS位点上游2kb的区域，EXON和INTRON根据基因组的结构注释信息得到） 的平均甲基化位点比例进行统计，画图如下（见03_Methylation\Sample_Plot）：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/gene_region_methylation.png">
+                                        <b class="imgname col-12">图16 C位点在各基因功能区域的甲基化水平分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标表示不同的基因区域，纵坐标为甲基化水平</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part8_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part8_ch1">8.1 &nbsp;全基因组甲基化圈图</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id8">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">全基因组甲基化圈图</h1>
+                    </div>
+                    
+                    
+                    <div id="part8_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">8.1 &nbsp;全基因组甲基化圈图</h2>
+                        
+                        
+<p class="paragraph">通过Circos[7]软件分别对基因组、CG甲基化分布状况进行作图，如下所示（可缩放矢量图在05_Circos目录下）：</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/circos.png">
+                                        <b class="imgname col-12">图17甲基化圈图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">左图从外圈到内圈分别是：</p>
+
+<p class="paragraph">1.  基因组；</p>
+
+<p class="paragraph">2.  基因组基因分布，外侧红色圈为正链基因，绿色为负链基因；</p>
+
+<p class="paragraph">3.  基因组GC含量分布；</p>
+
+<p class="paragraph">4.  数据在双链上的甲基化程度橙色为正链上的覆盖，紫色为负链上的覆盖。（并非正链比负链覆盖度高，只是因为为了显示变化趋势，两者缩放比例并不一致，从外向内依次为（CK2,CK3,Cd2,Cd3,CdSe1,CdSe2）。</p>
+
+<p class="paragraph"><strong>原图在03_Methylation\Circos目录下</strong></p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part9_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part9_ch1">9.1 &nbsp;样本相关性分析</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id9">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">样品间甲基化相关性分析</h1>
+                    </div>
+                    
+                    
+                    <div id="part9_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">9.1 &nbsp;样本相关性分析</h2>
+                        
+                        
+<p class="paragraph">样品间甲基化水平的相关性是检验实验可靠性和样本选择是否合理的重要指标。相关系数越接近1，表明样品之间甲基化模式的相似度越高。</p>
+
+<p class="paragraph">使用methylKit统计各样品的CpG位点的甲基化情况，然后做pearson相关性分析。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/correlation.png">
+                                        <b class="imgname col-12">图18 样品甲基化水平相关性</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">样品间相关性分布图，颜色越深表示两个样品相关性越高。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/correlation_tree.png">
+                                        <b class="imgname col-12">图19 样品甲基化聚类图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">样品甲基化水平聚类图，树枝的长度表示两个样品间的聚类，离的越近的样品相关性越高。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part10_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part10_ch1">10.1 &nbsp;DMR分析</a>
+                        
+                    
+                        <a class="nav-link " href="#part10_ch2">10.2 &nbsp;DMR区域注释</a>
+                        
+                    
+                        <a class="nav-link " href="#part10_ch3">10.3 &nbsp;DMR区域长度分布</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id10">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">差异甲基化区域（DMR）分析</h1>
+                    </div>
+                    
+                    
+                    <div id="part10_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">10.1 &nbsp;DMR分析</h2>
+                        
+                        
+<p class="paragraph">使用DSS分析软件进行DMR（differentially methylated regions）分析，对于差异甲基化区域分析考虑因素：</p>
+
+<p class="paragraph">(1) 甲基化位点的距离相关性（ spatial correlation）：适当的使用临近的甲基化位点的信息可以提高每个位点甲基化水平的评估，提高DMR的鉴定；使用smoothing的方式能够鉴定相对较长的DMRs ;</p>
+
+<p class="paragraph">(2) 位点测序深度（Read depth of the sites）： 位点的测序深度可以提高精确的信息，提高DMR鉴定统计值 ；</p>
+
+<p class="paragraph">(3) 生物学重复异质性（the variance among biological replicates）：忽略生物学重复的差异会导致假阳性， DSS软件基于beta-binomial distribution ，考虑到生物学重复间的异质性；对于无生物学重复样本分析时，DSS使用smoothing后临近的位点作为生物学重复位点进行分析 。</p>
+
+<p class="paragraph">结果见下表(详细结果见04_DMRs\DMR_result。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表11 DMR表格（示例,真实数据请看分析表格）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable12"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable12').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Chr', 'start', 'end', 'length', 'C_number', 'case', 'control', 'diff.Methy', 'areaStat'],
+                                            columns: [
+                                            
+                                            {field:"Chr",title:"Chr",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"start",title:"start",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"end",title:"end",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"length",title:"length",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"C_number",title:"C_number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"case",title:"case",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"control",title:"control",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"diff.Methy",title:"diff.Methy",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"areaStat",title:"areaStat",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Chr': 'Chr2', 'start': '4779806', 'end': '4779905', 'length': '100', 'C_number': '31', 'case': '0.721604183', 'control': '0.252062737', 'diff.Methy': '-0.469541446', 'areaStat': '143.0595296'},
+                                            
+                                            {'Chr': 'Chr2', 'start': '14273342', 'end': '14273520', 'length': '179', 'C_number': '16', 'case': '0.230637846', 'control': '0.804259404', 'diff.Methy': '0.573621558', 'areaStat': '-91.96644822'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable12').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">chr： 染色体ID；</p>
+
+<p class="paragraph">start： DMR起始位点；</p>
+
+<p class="paragraph">end： DMR终止位点；</p>
+
+<p class="paragraph">length： DMR长度；</p>
+
+<p class="paragraph">C_number： DMR区域位点数目；</p>
+
+<p class="paragraph">case： case组平均甲基化水平；</p>
+
+<p class="paragraph">control： control组平均甲基化水平；</p>
+
+<p class="paragraph">diff.Methy： 差异甲基化水平；</p>
+
+<p class="paragraph">areaStat： 统计显著值。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part10_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">10.2 &nbsp;DMR区域注释</h2>
+                        
+                        
+<p class="paragraph">注释差异甲基化区域所在的染色体区段，以获得在基因上下游，以及基因结构上的信息。并进一步对可能受其影响的基因（分别显示gene区域和启动子区域受到影响的基因，启动子区域为TSS位点上游2000bp）进行分类、富集分析(详细结果见04_DMRs\DMR_anno_gene)。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表12 DMR区域注释（示例,真实数据请看分析表格）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable13"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable13').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['chr', 'start', 'end', 'strand', 'gene_id', 'description'],
+                                            columns: [
+                                            
+                                            {field:"chr",title:"chr",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"start",title:"start",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"end",title:"end",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"strand",title:"strand",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"gene_id",title:"gene_id",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"description",title:"description",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'chr': 'chr01', 'start': '2983', 'end': '10815', 'strand': '+', 'gene_id': 'Os01g0100100', 'description': 'protein_coding'},
+                                            
+                                            {'chr': 'chr01', 'start': '11218', 'end': '12435', 'strand': '+', 'gene_id': 'Os01g0100200', 'description': 'protein_coding'},
+                                            
+                                            {'chr': 'chr01', 'start': '11372', 'end': '12284', 'strand': '-', 'gene_id': 'Os01g0100300', 'description': 'protein_coding'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable13').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">chr： DMR所在的染色体；</p>
+
+<p class="paragraph">start： DMR起始位点；</p>
+
+<p class="paragraph">end： DMR终止位点；</p>
+
+<p class="paragraph">gene_id： DMR所在的基因；</p>
+
+<p class="paragraph">description： DMR所在基因的描述。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part10_ch3" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">10.3 &nbsp;DMR区域长度分布</h2>
+                        
+                        
+<p class="paragraph">对于DMR长度分布进行作图展示。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image27.png">
+                                        <b class="imgname col-12">图20 DMR长度分布图</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">DMR长度分布图，横坐标代表DMR长度，纵坐标代表在各个长度的DMR数目。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part11_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part11_ch1">11.1 &nbsp;DMR区域基因GO富集分析</a>
+                        
+                    
+                        <a class="nav-link " href="#part11_ch2">11.2 &nbsp;DMR区域Promoter相关基因GO富集分析</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id11">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">GO富集分析</h1>
+                    </div>
+                    
+                    
+                    <div id="part11_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">11.1 &nbsp;DMR区域基因GO富集分析</h2>
+                        
+                        
+<p class="paragraph">-------------------------</p>
+
+<p class="paragraph">基于DMR在基因组上的分布，对 gene body 区域 ( 从TSS到TES ) 与DMR有重叠的基因进行功能富集分析。</p>
+
+<p class="paragraph">使用topGO进行GO富集分析，分析时利用GO term 注释的差异基因对每个term 的基因列表和基因数目进行计算，然后通过超几何分布方法计算p value（显著富集的标准为p-value < 0.05），找出与整个基因组背景相比，差异基因显著富集的GO term ，从而确定差异基因行使的主要生物学功能。富集分析的结果见05_Enrichment\xx_vs_xx\GO_enrichment.xls，xx表示不同的分组。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表13 GO富集分析（示例）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable14"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable14').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Category', 'GO.ID', 'Term', 'list', 'Total', 'Pvalue', 'FDR', 'Gene'],
+                                            columns: [
+                                            
+                                            {field:"Category",title:"Category",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"GO.ID",title:"GO.ID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Term",title:"Term",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"list",title:"list",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total",title:"Total",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pvalue",title:"Pvalue",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"FDR",title:"FDR",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Gene",title:"Gene",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0015916', 'Term': 'fatty-acyl-CoA transport', 'list': '1', 'Total': '1', 'Pvalue': '0.000596277524596456', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:1901337', 'Term': 'thioester transport', 'list': '1', 'Total': '1', 'Pvalue': '0.000596277524596456', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'MF', 'GO.ID': 'GO:0000215', 'Term': "tRNA 2'-phosphotransferase activity", 'list': '1', 'Total': '2', 'Pvalue': '0.0010293841734188', 'FDR': '0.0844492626485834', 'Gene': 'AT5G23600'},
+                                            
+                                            {'Category': 'MF', 'GO.ID': 'GO:0005324', 'Term': 'long-chain fatty acid transporter activity', 'list': '1', 'Total': '2', 'Pvalue': '0.0010293841734188', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0015910', 'Term': 'long-chain fatty acid import into peroxisome', 'list': '1', 'Total': '2', 'Pvalue': '0.00119222488445059', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0042760', 'Term': 'very long-chain fatty acid catabolic process', 'list': '1', 'Total': '2', 'Pvalue': '0.00119222488445059', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:1902001', 'Term': 'fatty acid transmembrane transport', 'list': '1', 'Total': '3', 'Pvalue': '0.00178784224832229', 'FDR': '0.10854756507671', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'CC', 'GO.ID': 'GO:0046861', 'Term': 'glyoxysomal membrane', 'list': '1', 'Total': '4', 'Pvalue': '0.00224703233274848', 'FDR': '0.119373592677263', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0042391', 'Term': 'regulation of membrane potential', 'list': '1', 'Total': '6', 'Pvalue': '0.00357271605045673', 'FDR': '0.147581785373115', 'Gene': 'AT4G22200(AKT2)'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable14').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Catergory： 富集到的GO Term所处的分类；</p>
+
+<p class="paragraph">GO.ID： 富集到的GO Term；</p>
+
+<p class="paragraph">Term： 富集到的GO Term的描述；</p>
+
+<p class="paragraph">list： 差异甲基化相关基因中富集到该Term的基因数目；</p>
+
+<p class="paragraph">Total： 所有基因中富集到该Term的基因数目；</p>
+
+<p class="paragraph">Pvalue： 富集显著性P值；</p>
+
+<p class="paragraph">FDR： 对Pvalue做多重矫正后得到的矫正后P值。</p>
+
+<p class="paragraph">对差异表达的基因的GO富集分析结果，按照分子功能MF、生物过程BP 和细胞组分CC 进行GO 分类，挑选每个GO 分类中挑选p-value最小即富集最显著的前10 个GO term条目进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image28.png">
+                                        <b class="imgname col-12">图 21 GO富集分析柱状图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为Go term，纵坐标为每个term富集的-log10（p-value）。</p>
+
+<p class="paragraph">根据GO富集结果，通过Rich factor、FDR值和富集到此GO Term 上的基因个数来衡量富集的程度。其中，Rich factor 指该GO Term 中富集到的差异基因个数与注释到的基因个数的比值。Rich factor越大，表示富集的程度越大。FDR取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20 个GO Term 条目进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image29.png">
+                                        <b class="imgname col-12">图22 GO富集分析气泡图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">富集分析结果会分别给出GO三个 ontology（细胞组分、子功能生物过程）的有向无环图，在这个图中，越接近根结点的 GO term越概括，往下分支的 GO term为注释到更细层级的 term。 程序默认把显著性最高前10个GO term设置为方形，其他的GO term为圆形。颜色越深，代表该GO term越显著，颜色由浅到深为无色-浅黄-深黄-红色，见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image30.png">
+                                        <b class="imgname col-12">图23 Gene Ontology DAG富集图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph"><strong>图23 Gene Ontology DAG富集图（示例）</strong></p>
+
+<p class="paragraph">每个节点代表一个 GO 术语，分支代表包含关系，从上至下所定义的功能范围越来越小，方框代表富集程度 top10 的 GO 术语，颜色越深代表富集程度越高。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part11_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">11.2 &nbsp;DMR区域Promoter相关基因GO富集分析</h2>
+                        
+                        
+<p class="paragraph">基于DMR在基因组上的分布，和基因promoter区域（转录起始位点上游2K） 与DMR有重叠的基因进行功能富集分析。</p>
+
+<p class="paragraph">使用topGO进行GO富集分析，分析时利用GO term 注释的差异基因对每个term 的基因列表和基因数目进行计算，然后通过超几何分布方法计算p value（显著富集的标准为p-value < 0.05），找出与整个基因组背景相比，差异基因显著富集的GO term ，从而确定差异基因行使的主要生物学功能。富集分析的结果见06_Enrichment_promoter\xx_vs_xx\GO_enrichment.xls，xx表示不同的分组。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表14 GO富集分析（示例）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable15"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable15').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['Category', 'GO.ID', 'Term', 'list', 'Total', 'Pvalue', 'FDR', 'Gene'],
+                                            columns: [
+                                            
+                                            {field:"Category",title:"Category",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"GO.ID",title:"GO.ID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Term",title:"Term",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"list",title:"list",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Total",title:"Total",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pvalue",title:"Pvalue",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"FDR",title:"FDR",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Gene",title:"Gene",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0015916', 'Term': 'fatty-acyl-CoA transport', 'list': '1', 'Total': '1', 'Pvalue': '0.000596277524596456', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:1901337', 'Term': 'thioester transport', 'list': '1', 'Total': '1', 'Pvalue': '0.000596277524596456', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'MF', 'GO.ID': 'GO:0000215', 'Term': "tRNA 2'-phosphotransferase activity", 'list': '1', 'Total': '2', 'Pvalue': '0.0010293841734188', 'FDR': '0.0844492626485834', 'Gene': 'AT5G23600'},
+                                            
+                                            {'Category': 'MF', 'GO.ID': 'GO:0005324', 'Term': 'long-chain fatty acid transporter activity', 'list': '1', 'Total': '2', 'Pvalue': '0.0010293841734188', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0015910', 'Term': 'long-chain fatty acid import into peroxisome', 'list': '1', 'Total': '2', 'Pvalue': '0.00119222488445059', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0042760', 'Term': 'very long-chain fatty acid catabolic process', 'list': '1', 'Total': '2', 'Pvalue': '0.00119222488445059', 'FDR': '0.0844492626485834', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:1902001', 'Term': 'fatty acid transmembrane transport', 'list': '1', 'Total': '3', 'Pvalue': '0.00178784224832229', 'FDR': '0.10854756507671', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'CC', 'GO.ID': 'GO:0046861', 'Term': 'glyoxysomal membrane', 'list': '1', 'Total': '4', 'Pvalue': '0.00224703233274848', 'FDR': '0.119373592677263', 'Gene': 'AT4G39850(PXA1)'},
+                                            
+                                            {'Category': 'BP', 'GO.ID': 'GO:0042391', 'Term': 'regulation of membrane potential', 'list': '1', 'Total': '6', 'Pvalue': '0.00357271605045673', 'FDR': '0.147581785373115', 'Gene': 'AT4G22200(AKT2)'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable15').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">Catergory： 富集到的GO Term所处的分类；</p>
+
+<p class="paragraph">GO.ID： 富集到的GO Term；</p>
+
+<p class="paragraph">Term： 富集到的GO Term的描述；</p>
+
+<p class="paragraph">list： 差异甲基化相关基因中富集到该Term的基因数目；</p>
+
+<p class="paragraph">Total： 所有基因中富集到该Term的基因数目；</p>
+
+<p class="paragraph">Pvalue： 富集显著性P值；</p>
+
+<p class="paragraph">FDR： 对Pvalue做多重矫正后得到的矫正后P值。</p>
+
+<p class="paragraph">对差异表达的基因的GO富集分析结果，按照分子功能MF、生物过程BP 和细胞组分CC 进行GO 分类，挑选每个GO 分类中挑选p-value最小即富集最显著的前10 个GO term条目进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image28.png">
+                                        <b class="imgname col-12">图 24 GO富集分析柱状图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为Go term，纵坐标为每个term富集的-log10（p-value）。</p>
+
+<p class="paragraph">根据GO富集结果，通过Rich factor、FDR值和富集到此GO Term 上的基因个数来衡量富集的程度。其中，Rich factor 指该GO Term 中富集到的差异基因个数与注释到的基因个数的比值。Rich factor越大，表示富集的程度越大。FDR一般取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20 个GO Term 条目进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image32.png">
+                                        <b class="imgname col-12">图25 GO富集分析气泡图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">富集分析结果会分别给出GO三个 ontology（细胞组分、子功能生物过程）的有向无环图，在这个图中，越接近根结点的 GO term越概括，往下分支的 GO term为注释到更细层级的 term。 程序默认把显著性最高前10个GO term设置为方形，其他的GO term为圆形。颜色越深，代表该GO term越显著，颜色由浅到深为无色-浅黄-深黄-红色，见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image33.png">
+                                        <b class="imgname col-12">图26 Gene Ontology DAG富集图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">每个节点代表一个 GO 术语，分支代表包含关系，从上至下所定义的功能范围越来越小，方框代表富集程度 top10 的 GO 术语，颜色越深代表富集程度越高。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part12_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part12_ch1">12.1 &nbsp;DMR区域基因KEGG富集分析</a>
+                        
+                    
+                        <a class="nav-link " href="#part12_ch2">12.2 &nbsp;DMR区域Promoter相关基因KEGG富集分析</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id12">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">KEGG富集分析</h1>
+                    </div>
+                    
+                    
+                    <div id="part12_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">12.1 &nbsp;DMR区域基因KEGG富集分析</h2>
+                        
+                        
+<p class="paragraph">基于DMR在基因组上的分布，对 gene body 区域 ( 从TSS到TES ) 与DMR有重叠的基因进行功能富集分析。</p>
+
+<p class="paragraph">我们统计各个KEGG Pathway 不同层级上包含的差异表达基因数目，进而确定差异表达基因主要参与的代谢途径和信号通路。以整个基因组为背景，采用超几何分布计算差异基因显著富集的通路。详见05_Enrichment\xx_vs_xx\KEGG_enrichment.xls，xx表示不同的分组。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表15 KEGG富集分析部分（示例）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable16"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable16').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['PathwayID', 'Pathway', 'Level1', 'Level2', 'list_number', 'total_number', 'Pvalue', 'FDR', 'Gene', 'URL'],
+                                            columns: [
+                                            
+                                            {field:"PathwayID",title:"PathwayID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pathway",title:"Pathway",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Level1",title:"Level1",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Level2",title:"Level2",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"list_number",title:"list_number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"total_number",title:"total_number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pvalue",title:"Pvalue",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"FDR",title:"FDR",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Gene",title:"Gene",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"URL",title:"URL",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'PathwayID': 'ko00561', 'Pathway': 'Glycerolipid metabolism', 'Level1': 'Metabolism', 'Level2': 'Lipid metabolism', 'list_number': '1', 'total_number': '62', 'Pvalue': '0.0398597384119294', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map00561/K00901%09%23FFFFFF,red/'},
+                                            
+                                            {'PathwayID': 'ko04070', 'Pathway': 'Phosphatidylinositol signaling system', 'Level1': 'Environmental Information Processing', 'Level2': 'Signal transduction', 'list_number': '1', 'total_number': '77', 'Pvalue': '0.0493016031614336', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map04070/K00901%09%23FFFFFF,red/'},
+                                            
+                                            {'PathwayID': 'ko00564', 'Pathway': 'Glycerophospholipid metabolism', 'Level1': 'Metabolism', 'Level2': 'Lipid metabolism', 'list_number': '1', 'total_number': '97', 'Pvalue': '0.0617702857375347', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map00564/K00901%09%23FFFFFF,red/'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable16').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">PathwayID： 通路ID；</p>
+
+<p class="paragraph">Pathway： 通路名称；</p>
+
+<p class="paragraph">Up/Down_number： 富集到该条通路下的上/下调基因数量；</p>
+
+<p class="paragraph">DEG_number： 富集到该条通路下的差异基因总数；</p>
+
+<p class="paragraph">total_number： 该条通路下的基因总数；</p>
+
+<p class="paragraph">Up/Down_gene： 富集到该条通路下的上/下调基因ID（名称）。</p>
+
+<p class="paragraph">根据差异表达的基因的KEGG富集分析结果，挑选p-value最小即富集最显著的前20 个Pathway进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image34.png">
+                                        <b class="imgname col-12">图27 KEGG Pathway 富集结果柱状图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为pathway名称，纵坐标为每个pathway富集的-log10（p-value）。</p>
+
+<p class="paragraph">根据KEGG富集结果，通过Rich factor、FDR值和富集到此pathway上的基因个数来衡量富集的程度。其中，Rich factor 指该pathway中富集到的差异基因个数与注释到的基因个数的比值。Rich factor越大，表示富集的程度越大。FDR一般取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20 条KEGG pathway进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image35.png">
+                                        <b class="imgname col-12">图28 KEGG 富集分析（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">纵坐标为KEGG Pathway条目；横坐标为Rich factor，图中圆点的大小表示注释到该通路的差异基因的多少，颜色表示该通路的FDR值。图中展示的是结果里最显著的20个通路。</p>
+
+                        
+                    </div>
+                    
+                    <div id="part12_ch2" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">12.2 &nbsp;DMR区域Promoter相关基因KEGG富集分析</h2>
+                        
+                        
+<p class="paragraph">基于DMR在基因组上的分布，和基因promoter区域（转录起始位点上游2K）与DMR有重叠的基因进行功能富集分析。</p>
+
+<p class="paragraph">我们统计各个KEGG Pathway 不同层级上包含的差异表达基因数目，进而确定差异表达基因主要参与的代谢途径和信号通路。以整个基因组为背景，采用超几何分布计算差异基因显著富集的通路，详见06_Enrichment_promoter\xx_vs_xx/KEGG_enrichment.xls，xx表示不同的分组。</p>
+
+                            <div class="row" component_type="table">
+                                <div class="col-xl-10 col-lg-10 col-12 offset-xl-1 offset-lg-1">
+                                    <b class="tablename col-12">表16 KEGG富集分析部分（示例）</b>
+                                    <div id="reportTableDiv">
+                                    <table id="reportTable17"></table>
+                                    </div>
+                                    <script type="text/javascript">
+                                        $('#reportTable17').bootstrapTable({
+                                            height: 300,
+                                            pagination: true,
+                                            pageSize: 10,
+                                            pageNumber: 1,
+                                            showColumns: true,
+                                            showExport: true,
+                                            exportDataType: 'basic',
+                                            exportTypes: ['csv', 'xls', 'doc', 'txt'],
+                                            search: true,
+                                            tableTitle: '',
+                                            optionalParams: {
+                                                fileName: '',
+                                            },
+                                            titleContent: ['PathwayID', 'Pathway', 'Level1', 'Level2', 'list_number', 'total_number', 'Pvalue', 'FDR', 'Gene', 'URL'],
+                                            columns: [
+                                            
+                                            {field:"PathwayID",title:"PathwayID",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pathway",title:"Pathway",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Level1",title:"Level1",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Level2",title:"Level2",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"list_number",title:"list_number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"total_number",title:"total_number",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Pvalue",title:"Pvalue",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"FDR",title:"FDR",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"Gene",title:"Gene",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            {field:"URL",title:"URL",align:"center",valign:"middle",sortable:"true"},
+                                            
+                                            ],
+                                            data: [
+                                            
+                                            {'PathwayID': 'ko00561', 'Pathway': 'Glycerolipid metabolism', 'Level1': 'Metabolism', 'Level2': 'Lipid metabolism', 'list_number': '1', 'total_number': '62', 'Pvalue': '0.0398597384119294', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map00561/K00901%09%23FFFFFF,red/'},
+                                            
+                                            {'PathwayID': 'ko04070', 'Pathway': 'Phosphatidylinositol signaling system', 'Level1': 'Environmental Information Processing', 'Level2': 'Signal transduction', 'list_number': '1', 'total_number': '77', 'Pvalue': '0.0493016031614336', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map04070/K00901%09%23FFFFFF,red/'},
+                                            
+                                            {'PathwayID': 'ko00564', 'Pathway': 'Glycerophospholipid metabolism', 'Level1': 'Metabolism', 'Level2': 'Lipid metabolism', 'list_number': '1', 'total_number': '97', 'Pvalue': '0.0617702857375347', 'FDR': '0.0617702857375347', 'Gene': 'AT2G18730(DGK3)', 'URL': 'http://www.kegg.jp/kegg-bin/show_pathway?map00564/K00901%09%23FFFFFF,red/'},
+                                            
+                                            ],
+                                            ellipsis: false,
+                                            formatLoadingMessage: function () {
+                                                return "请稍等，正在加载中...";
+                                            },
+                                            onSearch: function (text) {
+                                            },
+                                            onPageChange: function (size, number) {
+
+                                            },
+                                            formatNoMatches: function() {
+                                                return '暂无相关内容！';
+                                            }
+                                        });
+                                        $(window).resize(function () {
+                                            $('#reportTable17').bootstrapTable('resetView');
+                                        });
+                                    </script>
+                                </div>
+                            </div>
+<p class="paragraph">PathwayID： 通路ID；</p>
+
+<p class="paragraph">Pathway： 通路名称；</p>
+
+<p class="paragraph">Up/Down_number： 富集到该条通路下的上/下调基因数量；</p>
+
+<p class="paragraph">DEG_number： 富集到该条通路下的差异基因总数；</p>
+
+<p class="paragraph">total_number： 该条通路下的基因总数；</p>
+
+<p class="paragraph">Up/Down_gene： 富集到该条通路下的上/下调基因ID（名称）。</p>
+
+<p class="paragraph">根据差异表达的基因的KEGG富集分析结果，挑选p-value最小即富集最显著的前20 个Pathway进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image36.png">
+                                        <b class="imgname col-12">图29 KEGG Pathway 富集结果柱状图（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">横坐标为pathway名称，纵坐标为每个pathway富集的-log10（p-value）。</p>
+
+<p class="paragraph">根据KEGG富集结果，通过Rich factor、FDR值和富集到此pathway上的基因个数来衡量富集的程度。其中，Rich factor 指该pathway中富集到的差异基因个数与注释到的基因个数的比值。Rich factor越大，表示富集的程度越大。FDR一般取值范围为0-1，越接近于零，表示富集越显著。挑选FDR值最小的即富集最显著的前20 条KEGG pathway进行展示，结果见下图。</p>
+
+                            <div component_type="img">
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-6 offset-xl-3 offset-lg-3 offset-3">
+                                        <img class="img-fluid" alt="" src=".//picture/image37.png">
+                                        <b class="imgname col-12">图30 KEGG 富集分析（示例）</b>
+                                        <p class="tablenote col-12">
+                                        
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+<p class="paragraph">纵坐标为KEGG Pathway条目；横坐标为Rich factor，图中圆点的大小表示注释到该通路的差异基因的多少，颜色表示该通路的FDR值。图中展示的是结果里最显著的20个通路。</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div id="part13_tab_pane" class="tab-pane bg-gray d-print-block">
+                <div class="catalog fixed-column bg-white d-print-none catalog-id1">
+                    <!-- <a href="http://www.personalbio.cn" target="_blank" class="tab-content-a"><img src="static/icon/logo.png" link="www.personalbio.cn"></a> -->
+                    <nav class="nav-pills scrollspy nav-pills-top nav-pills-one">
+                    
+                        <a class="nav-link active-color" href="#part13_ch1">13.1 &nbsp;Reference</a>
+                        
+                    
+                    </nav>
+                </div>
+                <div class="content bg-white content-id13">
+                    <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                        <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                    </div>
+                    <div class="partSeg row text-center d-none d-print-block" style="margin-top: 40%">
+                        <h1 class="display-4 font-weight-bold">Reference</h1>
+                    </div>
+                    
+                    
+                    <div id="part13_ch1" class="mar-bot-80">
+                        
+                        <div class="col-12 border-bottom mb-5 d-none d-print-block" style="page-break-before: always;">
+                            <img src="static/icon/logo.png" class="col-2 offset-10 mb-2"/>
+                        </div>
+                        
+                        <h2 class="chapter-title base-item1">13.1 &nbsp;Reference</h2>
+                        
+                        
+<p class="paragraph">[1] Langmead B, Trapnell C, Pop M, Salzberg SL. Ultrafast and</p>
+
+<p class="paragraph">memory-efficient alignment of short DNA sequences to the human genome.</p>
+
+<p class="paragraph">Genome Biology 10:R25.</p>
+
+<p class="paragraph">[2] Langmead B, Salzberg S. Fast gapped-read alignment with Bowtie 2.</p>
+
+<p class="paragraph">Nature Methods. 2012, 9:357-359.</p>
+
+<p class="paragraph">[3] Krueger F, Andrews SR. Bismark: a flexible aligner and methylation</p>
+
+<p class="paragraph">caller for Bisulfite-Seq applications. Bioinformatics. 2011 Jun</p>
+
+<p class="paragraph">1;27(11):1571-2.</p>
+
+<p class="paragraph">[4] Wang L, Wang S, Li W. RSeQC: quality control of RNA-seq</p>
+
+<p class="paragraph">experiments. Bioinformatics. 2012 Aug 15;28(16):2184-5.</p>
+
+<p class="paragraph">[5] Helga Thorvaldsdóttir, James T. Robinson, Jill P. Mesirov.</p>
+
+<p class="paragraph">Integrative Genomics Viewer (IGV): high-performance genomics data</p>
+
+<p class="paragraph">visualization and exploration. Briefings in Bioinformatics 2012.</p>
+
+<p class="paragraph">[6] James T. Robinson, Helga Thorvaldsdóttir, Wendy Winckler, Mitchell</p>
+
+<p class="paragraph">Guttman, Eric S. Lander, Gad Getz, Jill P. Mesirov. Integrative Genomics</p>
+
+<p class="paragraph">Viewer. Nature Biotechnology. 2011. 29, 24--26 ()</p>
+
+<p class="paragraph">[7] Krzywinski, M. et al. Circos: an Information Aesthetic for</p>
+
+<p class="paragraph">Comparative Genomics. Genome Res. 2009. 19:1639-1645</p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+        <div class="carousel-img-zoom">
+            <img src="./result/img/1.png" alt="">
+        </div>
+        <script src="static/js/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,26 @@
+#pipe_switch T运行 F不运行
+1_BUSCO=T
+2_RNA=T
+3_RepeatSequence=T
+4_Augustus=T
+5_Exonerate=T
+6_SNAP=T
+7_Glimmer=T
+8_GeneMark=T
+10_evm=T
+anno=T
+
+#weight EVM权重
+GeneMark.hmm=5
+Augustus=4
+snap=3
+GlimmerHMM=1
+exonerate=5
+
+#busco DB 
+buscoDB=
+
+#根据微生物目名查找，修改路径(分析单的微生物名)
+
+#近源物种的蛋白序列
+exonerate_ref=all.faa

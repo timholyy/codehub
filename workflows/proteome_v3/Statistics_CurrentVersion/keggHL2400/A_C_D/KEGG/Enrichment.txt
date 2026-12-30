@@ -1,0 +1,106 @@
+Pathway_Hierarchy1	Pathway_Hierarchy2	Map_ID	Map_Name	Test	TestAll	Ref	RefAll	Test_per	Ref_per	Over_Under	p.value	FDR	richFactor
+Metabolism	Lipid metabolism	hsa00564	Glycerophospholipid metabolism	11	33	52	4163	33.333333	1.249099	over	5.94607701363903e-14	6.24338086432099e-12	0.211538461538462
+Organismal Systems	Digestive system	hsa04975	Fat digestion and absorption	6	33	13	4163	18.181818	0.312275	over	2.53729257480656e-10	1.33207860177345e-08	0.461538461538462
+Metabolism	Lipid metabolism	hsa01040	Biosynthesis of unsaturated fatty acids	8	33	74	4163	24.242424	1.777564	over	6.59799492982422e-08	2.30929822543848e-06	0.108108108108108
+Human Diseases	Cancer: overview	hsa05231	Choline metabolism in cancer	4	33	11	4163	12.121212	0.264233	over	1.03909986731089e-06	2.27622828825125e-05	0.363636363636364
+Metabolism	Lipid metabolism	hsa00600	Sphingolipid metabolism	5	33	25	4163	15.151515	0.600528	over	1.08391823250059e-06	2.27622828825125e-05	0.2
+Organismal Systems	Endocrine system	hsa04923	Regulation of lipolysis in adipocytes	4	33	14	4163	12.121212	0.336296	over	3.09949762730157e-06	5.42412084777774e-05	0.285714285714286
+Environmental Information Processing	Signal transduction	hsa04071	Sphingolipid signaling pathway	4	33	15	4163	12.121212	0.360317	over	4.20301904158825e-06	6.30452856238237e-05	0.266666666666667
+Organismal Systems	Endocrine system	hsa04912	GnRH signaling pathway	3	33	6	4163	9.090909	0.144127	over	8.93479605000477e-06	0.000104239287250056	0.5
+Human Diseases	Infectious disease: parasitic	hsa05140	Leishmaniasis	3	33	6	4163	9.090909	0.144127	over	8.93479605000477e-06	0.000104239287250056	0.5
+Organismal Systems	Nervous system	hsa04723	Retrograde endocannabinoid signaling	4	33	19	4163	12.121212	0.456402	over	1.16707647179479e-05	0.000122543029538452	0.210526315789474
+Organismal Systems	Immune system	hsa04666	Fc gamma R-mediated phagocytosis	3	33	8	4163	9.090909	0.192169	over	2.47477010725373e-05	0.000236228055692401	0.375
+Cellular Processes	Cell growth and death	hsa04217	Necroptosis	3	33	10	4163	9.090909	0.240211	over	5.24592292033263e-05	0.000459018255529105	0.3
+Metabolism	Lipid metabolism	hsa00591	Linoleic acid metabolism	4	33	28	4163	12.121212	0.672592	over	5.86260493104432e-05	0.000473518090584349	0.142857142857143
+Environmental Information Processing	Signal transduction	hsa04072	Phospholipase D signaling pathway	3	33	11	4163	9.090909	0.264233	over	7.1741777704332e-05	0.00053806333278249	0.272727272727273
+Human Diseases	Infectious disease: parasitic	hsa05146	Amoebiasis	3	33	13	4163	9.090909	0.312275	over	0.000123012863881183	0.000861090047168278	0.230769230769231
+Human Diseases	Infectious disease: bacterial	hsa05130	Pathogenic Escherichia coli infection	2	33	3	4163	6.060606	0.072063	over	0.000181934171508871	0.00106128266713508	0.666666666666667
+Metabolism	Glycan biosynthesis and metabolism	hsa00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	2	33	3	4163	6.060606	0.072063	over	0.000181934171508871	0.00106128266713508	0.666666666666667
+Cellular Processes	Transport and catabolism	hsa04136	Autophagy - other	2	33	3	4163	6.060606	0.072063	over	0.000181934171508871	0.00106128266713508	0.666666666666667
+Metabolism	Lipid metabolism	hsa00561	Glycerolipid metabolism	4	33	38	4163	12.121212	0.912803	over	0.000199868831667416	0.0011045382802673	0.105263157894737
+Organismal Systems	Digestive system	hsa04977	Vitamin digestion and absorption	4	33	39	4163	12.121212	0.936824	over	0.000221470375391186	0.00116271947080373	0.102564102564103
+Human Diseases	Endocrine and metabolic disease	hsa04931	Insulin resistance	3	33	19	4163	9.090909	0.456402	over	0.000403466311189242	0.00201733155594621	0.157894736842105
+Organismal Systems	Nervous system	hsa04722	Neurotrophin signaling pathway	2	33	5	4163	6.060606	0.120106	over	0.000600442045526451	0.00274114846870771	0.4
+Human Diseases	Infectious disease: viral	hsa05167	Kaposi sarcoma-associated herpesvirus infection	2	33	5	4163	6.060606	0.120106	over	0.000600442045526451	0.00274114846870771	0.4
+Organismal Systems	Environmental adaptation	hsa04714	Thermogenesis	3	33	23	4163	9.090909	0.552486	over	0.000721622287246308	0.0031570975067026	0.130434782608696
+Cellular Processes	Transport and catabolism	hsa04140	Autophagy - animal	2	33	6	4163	6.060606	0.144127	over	0.000896195670264672	0.00376402181511162	0.333333333333333
+Organismal Systems	Endocrine system	hsa04920	Adipocytokine signaling pathway	2	33	7	4163	6.060606	0.168148	over	0.00124845339141066	0.00504183100377384	0.285714285714286
+Human Diseases	Cancer: overview	hsa05200	Pathways in cancer	3	33	31	4163	9.090909	0.744655	over	0.00175411400030655	0.00682155444563659	0.0967741935483871
+Organismal Systems	Nervous system	hsa04730	Long-term depression	2	33	9	4163	6.060606	0.21619	over	0.00211905081435628	0.00767242536232447	0.222222222222222
+Human Diseases	Endocrine and metabolic disease	hsa04933	AGE-RAGE signaling pathway in diabetic complications	2	33	9	4163	6.060606	0.21619	over	0.00211905081435628	0.00767242536232447	0.222222222222222
+Organismal Systems	Digestive system	hsa04979	Cholesterol metabolism	2	33	10	4163	6.060606	0.240211	over	0.00263569871064452	0.00922494548725583	0.2
+Cellular Processes	Cellular community - eukaryotes	hsa04540	Gap junction	2	33	11	4163	6.060606	0.264233	over	0.00320546691796456	0.0105179383245712	0.181818181818182
+Organismal Systems	Immune system	hsa04664	Fc epsilon RI signaling pathway	2	33	11	4163	6.060606	0.264233	over	0.00320546691796456	0.0105179383245712	0.181818181818182
+Organismal Systems	Endocrine system	hsa04921	Oxytocin signaling pathway	2	33	12	4163	6.060606	0.288254	over	0.0038275324913274	0.0121785124724054	0.166666666666667
+Organismal Systems	Immune system	hsa04611	Platelet activation	2	33	14	4163	6.060606	0.336296	over	0.00522530901537881	0.016136983723964	0.142857142857143
+Organismal Systems	Circulatory system	hsa04270	Vascular smooth muscle contraction	2	33	16	4163	6.060606	0.384338	over	0.0068226237797777	0.0204678713393331	0.125
+Metabolism	Lipid metabolism	hsa00061	Fatty acid biosynthesis	3	33	58	4163	9.090909	1.393226	over	0.0104125970519346	0.0303700747348094	0.0517241379310345
+Organismal Systems	Endocrine system	hsa04925	Aldosterone synthesis and secretion	2	33	22	4163	6.060606	0.528465	over	0.0127498433289152	0.0361819878252998	0.0909090909090909
+Organismal Systems	Endocrine system	hsa04913	Ovarian steroidogenesis	2	33	24	4163	6.060606	0.576507	over	0.0150840356229321	0.0407876841418665	0.0833333333333333
+Human Diseases	Drug resistance: antineoplastic	hsa01521	EGFR tyrosine kinase inhibitor resistance	1	33	2	4163	3.030303	0.048042	over	0.0157930040425004	0.0407876841418665	0.5
+Human Diseases	Cancer: specific types	hsa05212	Pancreatic cancer	1	33	2	4163	3.030303	0.048042	over	0.0157930040425004	0.0407876841418665	0.5
+Environmental Information Processing	Signal transduction	hsa04024	cAMP signaling pathway	2	33	25	4163	6.060606	0.600528	over	0.0163150736567466	0.0407876841418665	0.08
+Metabolism	Lipid metabolism	hsa00565	Ether lipid metabolism	2	33	25	4163	6.060606	0.600528	over	0.0163150736567466	0.0407876841418665	0.08
+Environmental Information Processing	Signal transduction	hsa04070	Phosphatidylinositol signaling system	2	33	29	4163	6.060606	0.696613	over	0.0216491702007285	0.0528642528157323	0.0689655172413793
+Environmental Information Processing	Signal transduction	hsa04064	NF-kappa B signaling pathway	1	33	3	4163	3.030303	0.072063	over	0.0235985389779955	0.0538662302758592	0.333333333333333
+Organismal Systems	Immune system	hsa04658	Th1 and Th2 cell differentiation	1	33	3	4163	3.030303	0.072063	over	0.0235985389779955	0.0538662302758592	0.333333333333333
+Human Diseases	Immune disease	hsa05322	Systemic lupus erythematosus	1	33	3	4163	3.030303	0.072063	over	0.0235985389779955	0.0538662302758592	0.333333333333333
+Organismal Systems	Sensory system	hsa04750	Inflammatory mediator regulation of TRP channels	2	33	35	4163	6.060606	0.84074	over	0.0308059148881988	0.0598386052798496	0.0571428571428571
+Environmental Information Processing	Signal transduction	hsa04012	ErbB signaling pathway	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Organismal Systems	Immune system	hsa04650	Natural killer cell mediated cytotoxicity	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Organismal Systems	Immune system	hsa04659	Th17 cell differentiation	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Organismal Systems	Immune system	hsa04660	T cell receptor signaling pathway	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Organismal Systems	Immune system	hsa04662	B cell receptor signaling pathway	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Organismal Systems	Endocrine system	hsa04935	Growth hormone synthesis, secretion and action	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Human Diseases	Cancer: specific types	hsa05214	Glioma	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Human Diseases	Cancer: overview	hsa05235	PD-L1 expression and PD-1 checkpoint pathway in cancer	1	33	4	4163	3.030303	0.096085	over	0.0313440313370641	0.0598386052798496	0.25
+Environmental Information Processing	Signal transduction	hsa04010	MAPK signaling pathway	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Environmental Information Processing	Signal transduction	hsa04015	Rap1 signaling pathway	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Organismal Systems	Immune system	hsa04062	Chemokine signaling pathway	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Human Diseases	Infectious disease: viral	hsa05170	Human immunodeficiency virus 1 infection	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Cellular Processes	Cell motility	hsa04810	Regulation of actin cytoskeleton	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Human Diseases	Infectious disease: bacterial	hsa05132	Salmonella infection	1	33	5	4163	3.030303	0.120106	over	0.0390299286599493	0.0671826640867979	0.2
+Organismal Systems	Nervous system	hsa04726	Serotonergic synapse	2	33	42	4163	6.060606	1.008888	over	0.0430761102349316	0.072370535731147	0.0476190476190476
+Environmental Information Processing	Signal transduction	hsa04370	VEGF signaling pathway	1	33	6	4163	3.030303	0.144127	over	0.046656675257886	0.072370535731147	0.166666666666667
+Organismal Systems	Endocrine system	hsa04916	Melanogenesis	1	33	6	4163	3.030303	0.144127	over	0.046656675257886	0.072370535731147	0.166666666666667
+Organismal Systems	Endocrine system	hsa04926	Relaxin signaling pathway	1	33	6	4163	3.030303	0.144127	over	0.046656675257886	0.072370535731147	0.166666666666667
+Human Diseases	Infectious disease: viral	hsa05163	Human cytomegalovirus infection	1	33	6	4163	3.030303	0.144127	over	0.046656675257886	0.072370535731147	0.166666666666667
+Human Diseases	Cancer: specific types	hsa05223	Non-small cell lung cancer	1	33	6	4163	3.030303	0.144127	over	0.046656675257886	0.072370535731147	0.166666666666667
+Metabolism	Lipid metabolism	hsa00592	alpha-Linolenic acid metabolism	2	33	44	4163	6.060606	1.05693	over	0.0468685374258857	0.072370535731147	0.0454545454545455
+Environmental Information Processing	Signal transduction	hsa04014	Ras signaling pathway	1	33	7	4163	3.030303	0.168148	over	0.0542247122356319	0.0801914758414274	0.142857142857143
+Organismal Systems	Nervous system	hsa04720	Long-term potentiation	1	33	7	4163	3.030303	0.168148	over	0.0542247122356319	0.0801914758414274	0.142857142857143
+Human Diseases	Neurodegenerative disease	hsa05017	Spinocerebellar ataxia	1	33	7	4163	3.030303	0.168148	over	0.0542247122356319	0.0801914758414274	0.142857142857143
+Organismal Systems	Nervous system	hsa04724	Glutamatergic synapse	1	33	8	4163	3.030303	0.192169	over	0.0617344775138378	0.0864282685193729	0.125
+Organismal Systems	Endocrine system	hsa04915	Estrogen signaling pathway	1	33	8	4163	3.030303	0.192169	over	0.0617344775138378	0.0864282685193729	0.125
+Organismal Systems	Excretory system	hsa04961	Endocrine and other factor-regulated calcium reabsorption	1	33	8	4163	3.030303	0.192169	over	0.0617344775138378	0.0864282685193729	0.125
+Human Diseases	Infectious disease: parasitic	hsa05143	African trypanosomiasis	1	33	8	4163	3.030303	0.192169	over	0.0617344775138378	0.0864282685193729	0.125
+Environmental Information Processing	Signal transduction	hsa04371	Apelin signaling pathway	1	33	9	4163	3.030303	0.21619	over	0.0691864058512732	0.0908071576797961	0.111111111111111
+Organismal Systems	Environmental adaptation	hsa04713	Circadian entrainment	1	33	9	4163	3.030303	0.21619	over	0.0691864058512732	0.0908071576797961	0.111111111111111
+Organismal Systems	Endocrine system	hsa04929	GnRH secretion	1	33	9	4163	3.030303	0.21619	over	0.0691864058512732	0.0908071576797961	0.111111111111111
+Human Diseases	Infectious disease: bacterial	hsa05110	Vibrio cholerae infection	1	33	9	4163	3.030303	0.21619	over	0.0691864058512732	0.0908071576797961	0.111111111111111
+Human Diseases	Infectious disease: bacterial	hsa05152	Tuberculosis	1	33	9	4163	3.030303	0.21619	over	0.0691864058512732	0.0908071576797961	0.111111111111111
+Organismal Systems	Circulatory system	hsa04261	Adrenergic signaling in cardiomyocytes	1	33	10	4163	3.030303	0.240211	over	0.0765809288668983	0.0980609455002966	0.1
+Organismal Systems	Endocrine system	hsa04928	Parathyroid hormone synthesis, secretion and action	1	33	10	4163	3.030303	0.240211	over	0.0765809288668983	0.0980609455002966	0.1
+Environmental Information Processing	Signal transduction	hsa04020	Calcium signaling pathway	1	33	11	4163	3.030303	0.264233	over	0.0839184750617917	0.103663998605743	0.0909090909090909
+Organismal Systems	Immune system	hsa04625	C-type lectin receptor signaling pathway	1	33	11	4163	3.030303	0.264233	over	0.0839184750617917	0.103663998605743	0.0909090909090909
+Organismal Systems	Endocrine system	hsa04919	Thyroid hormone signaling pathway	1	33	11	4163	3.030303	0.264233	over	0.0839184750617917	0.103663998605743	0.0909090909090909
+Organismal Systems	Nervous system	hsa04725	Cholinergic synapse	1	33	12	4163	3.030303	0.288254	over	0.091199469840925	0.108817549242013	0.0833333333333333
+Organismal Systems	Nervous system	hsa04728	Dopaminergic synapse	1	33	12	4163	3.030303	0.288254	over	0.091199469840925	0.108817549242013	0.0833333333333333
+Organismal Systems	Endocrine system	hsa04911	Insulin secretion	1	33	12	4163	3.030303	0.288254	over	0.091199469840925	0.108817549242013	0.0833333333333333
+Organismal Systems	Digestive system	hsa04971	Gastric acid secretion	1	33	14	4163	3.030303	0.336296	over	0.105593491420903	0.121838643947195	0.0714285714285714
+Human Diseases	Infectious disease: bacterial	hsa05131	Shigellosis	1	33	14	4163	3.030303	0.336296	over	0.105593491420903	0.121838643947195	0.0714285714285714
+Human Diseases	Cancer: specific types	hsa05225	Hepatocellular carcinoma	1	33	14	4163	3.030303	0.336296	over	0.105593491420903	0.121838643947195	0.0714285714285714
+Environmental Information Processing	Signal transduction	hsa04066	HIF-1 signaling pathway	1	33	15	4163	3.030303	0.360317	over	0.112707353745104	0.127250238099311	0.0666666666666667
+Organismal Systems	Digestive system	hsa04972	Pancreatic secretion	1	33	15	4163	3.030303	0.360317	over	0.112707353745104	0.127250238099311	0.0666666666666667
+Metabolism	Lipid metabolism	hsa00590	Arachidonic acid metabolism	2	33	75	4163	6.060606	1.801585	over	0.118314793877335	0.132160142097023	0.0266666666666667
+Organismal Systems	Digestive system	hsa04970	Salivary secretion	1	33	17	4163	3.030303	0.408359	over	0.126770847659958	0.140115147413638	0.0588235294117647
+Organismal Systems	Endocrine system	hsa04918	Thyroid hormone synthesis	1	33	21	4163	3.030303	0.504444	over	0.154252295981048	0.166974134824845	0.0476190476190476
+Human Diseases	Neurodegenerative disease	hsa05012	Parkinson disease	1	33	21	4163	3.030303	0.504444	over	0.154252295981048	0.166974134824845	0.0476190476190476
+Organismal Systems	Digestive system	hsa04973	Carbohydrate digestion and absorption	1	33	27	4163	3.030303	0.648571	over	0.193908270537038	0.207758861289684	0.037037037037037
+Cellular Processes	Cell growth and death	hsa04216	Ferroptosis	1	33	29	4163	3.030303	0.696613	over	0.206721663602172	0.219250249275031	0.0344827586206897
+Metabolism	Carbohydrate metabolism	hsa00562	Inositol phosphate metabolism	1	33	47	4163	3.030303	1.128994	over	0.313495744603925	0.329170531834122	0.0212765957446809
+Metabolism	Amino acid metabolism	hsa00260	Glycine, serine and threonine metabolism	1	33	50	4163	3.030303	1.201057	over	0.329879790343593	0.342944336495815	0.02
+Environmental Information Processing	Signaling molecules and interaction	hsa04080	Neuroactive ligand-receptor interaction	1	33	52	4163	3.030303	1.249099	over	0.340591154484015	0.350608541380603	0.0192307692307692
+Metabolism	Lipid metabolism	hsa00100	Steroid biosynthesis	1	33	58	4163	3.030303	1.393226	over	0.37173856501287	0.378956789576227	0.0172413793103448
+Organismal Systems	Digestive system	hsa04976	Bile secretion	1	33	97	4163	3.030303	2.33005	over	0.542078781478032	0.547291077453782	0.0103092783505155
+Metabolism	Global and overview maps	hsa01100	Metabolic pathways	20	33	2764	4163	60.606061	66.394427	under	0.814824526402933	0.814824526402933	0.00723589001447178

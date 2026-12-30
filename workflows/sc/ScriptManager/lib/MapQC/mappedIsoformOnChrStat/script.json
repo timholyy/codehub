@@ -1,0 +1,30 @@
+{
+    "main": {
+        "category": "MapQC", 
+        "dependency": {}, 
+        "description": "stat isoform number and reference gene/transcript number on chromosome.", 
+        "name": "mappedIsoformOnChrStat", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "samtools": "samtools"
+            }, 
+            "240": {
+                "samtools": "samtools"
+            }, 
+            "yz1": {
+                "samtools": "samtools"
+            }, 
+            "yz2": {
+                "samtools": "samtools"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

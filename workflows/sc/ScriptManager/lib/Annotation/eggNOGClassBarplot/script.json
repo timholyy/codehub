@@ -1,0 +1,28 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {}, 
+        "description": "plot sequence(eg. isoform, unigene) number in each eggNOG class.", 
+        "name": "eggNOGClassBarplot", 
+        "package": {
+            "r": [
+                "ggplot2"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "rScript", 
+        "tag": [
+            "plot", 
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

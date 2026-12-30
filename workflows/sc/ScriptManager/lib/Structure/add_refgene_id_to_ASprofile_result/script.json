@@ -1,0 +1,22 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "add reference gene id and name from gtf to ASprofile result.", 
+        "name": "add_refgene_id_to_ASprofile_result", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,14 @@
+表头	定义	描述
+EG.PrecursorId	肽段序列	Precursor ID号，即肽段的氨基酸序列
+modification 	肽段上氨基酸发生的修饰类别及位置	例如：C15(Carbamidomethyl)表示该肽段的第15位的半胱氨酸上存在碘代乙酰化修饰
+charge	电荷	肽段带电荷的多少，一般情况下带1,2,3个电荷比较常见
+Missed.Cleavages	漏切位点个数	表示该肽段在酶切过程中发生漏切的个数，一般允许2个漏切位点
+PEP.IsProteotypic	True or False	Tells you whether a given peptide was proteotypic within the context of all provided FASTA files.
+PEP.IsProteinGroupSpecific 	True or False	True or False.是否为唯一肽段
+PG.ProteinGroups	蛋白质组 	所属蛋白质组
+PG.ProteinAccessions	蛋白质登录号	所属蛋白质登录号
+PG.Genes	基因名称	基因名称
+PG.ProteinDescriptions	蛋白描述	基于蛋白质序列的数据库中的蛋白质功能描述
+PG.ProteinNames	蛋白名称	肽段所在蛋白质组的蛋白名称
+PG.Cscore 	得分 	A high score indicates high quality identifications 
+X.raw.EG.TotalQuantity (Settings)	肽段序列的定量值	“X”为样本数据名称；“X”为QC时，该值为QC样本的肽段定量值

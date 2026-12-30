@@ -1,0 +1,25 @@
+{
+    "main": {
+        "category": "Annotation", 
+        "dependency": {
+            "Annotation-eggNOG_mapper_stat": "*"
+        }, 
+        "description": "eggNOG annotation .", 
+        "name": "eggnog_mapper_stat", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "shenl", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "NGS", 
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

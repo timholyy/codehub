@@ -1,0 +1,26 @@
+{
+    "main": {
+        "category": "PerlPackage", 
+        "dependency": {
+            "Tools-Quick_Bsub": "*", 
+            "Tools-Quick_Qsub": "*"
+        }, 
+        "description": "tools for auto processes, execute command and print log.", 
+        "name": "Command_or_log", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {},
+            "yz3": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "auto process tool"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "main": {
+        "category": "Structure", 
+        "dependency": {}, 
+        "description": "use SpliceGrapher to do AS analysis for isoform.", 
+        "name": "run_SpliceGrapher", 
+        "package": {}, 
+        "pathInEnv": {
+            "201": {
+                "parafly": "/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly", 
+                "samtools": "samtools", 
+                "specified_python": "/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin"
+            }, 
+            "240": {
+                "parafly": "/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly", 
+                "samtools": "samtools", 
+                "specified_python": "/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin"
+            }, 
+            "yz1": {
+                "parafly": "/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly", 
+                "samtools": "samtools", 
+                "specified_python": "/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin"
+            }, 
+            "yz2": {
+                "parafly": "/PERSONALBIO/Publicsoftware/Trinity/trinityrnaseq_r20140717/trinity-plugins/parafly/bin/ParaFly", 
+                "samtools": "samtools", 
+                "specified_python": "/PERSONALBIO/Work/Transcriptome/Datum/software/Python/bin"
+            }
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [
+            "TGS"
+        ], 
+        "updateDescription": "", 
+        "version": "v1.0.1"
+    }
+}

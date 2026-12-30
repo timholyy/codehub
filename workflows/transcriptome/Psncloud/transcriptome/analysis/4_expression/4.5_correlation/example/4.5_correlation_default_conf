@@ -1,0 +1,22 @@
+
+# input and output
+indir <- "input/"
+outdir <- "output/"
+exp <- "fpkm.xls"
+map <- "map.tsv"
+# params
+## scale
+### c("none", "log10")
+scale <- "none"
+
+## clustering_distance
+### c("euclidean", "maximum", "manhattan", "canberra", "binary", "minkowski")
+clustering_distance <- "euclidean"
+
+## clustering_method
+### c("ward.D", "ward.D2", "single", "complete", "average", "mcquitty", "median", "centroid", "none")
+clustering_method <- "average"
+
+##cor_method
+###c("pearson","kendall","spearman")
+cor_method <- "pearson"

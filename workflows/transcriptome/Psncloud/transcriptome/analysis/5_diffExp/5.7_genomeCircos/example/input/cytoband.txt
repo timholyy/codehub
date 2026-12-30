@@ -1,0 +1,14 @@
+1	0	1521383	start	gpos25
+1	1521383	30427671	end	stalk
+2	0	984914	start	gpos25
+2	984914	19698289	end	stalk
+3	0	1172991	start	gpos25
+3	1172991	23459830	end	stalk
+4	0	929252	start	gpos25
+4	929252	18585056	end	stalk
+5	0	1348775	start	gpos25
+5	1348775	26975502	end	stalk
+Mt	0	18346	start	gpos25
+Mt	18346	366924	end	stalk
+Pt	0	7723	start	gpos25
+Pt	7723	154478	end	stalk

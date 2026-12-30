@@ -1,0 +1,155 @@
+{
+    "Filter": {
+        "CPU": "6",
+        "Name": "Filter",
+        "mem":"10G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/Filter.%j.e",
+        "bsubstdout": "Sbatch_LOG/Filter.%j.o",
+        "queue": "Batch3"
+    },
+    "DMR_Analysis1": {
+        "CPU": "4",
+        "Name": "DMR_Analysis1",
+        "mem":"20G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/DMR_Analysis1.%j.e",
+        "bsubstdout": "Sbatch_LOG/DMR_Analysis1.%j.o",
+        "queue": "Batch3"
+    },
+    "gene_and_promoter_DMR": {
+        "CPU": "1",
+        "Name": "gene_and_promoter_DMR",
+        "mem":"8G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/gene_and_promoter_DMR.%j.e",
+        "bsubstdout": "Sbatch_LOG/gene_and_promoter_DMR.%j.o",
+        "queue": "Batch3"
+    },
+    "Enrichment_gene_and_promoter": {
+        "CPU": "2",
+        "Name": "Enrichment_gene",
+        "mem":"8G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/Enrichment_gene_and_promoter.%j.e",
+        "bsubstdout": "Sbatch_LOG/Enrichment_gene_and_promoter.%j.o",
+        "queue": "Batch3"
+    },
+    "bs_conversion_rate": {
+        "CPU": "8",
+        "Name": "bs_conversion_rate",
+        "mem":"100G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/bs_conversion_rate.%j.e",
+        "bsubstdout": "Sbatch_LOG/bs_conversion_rate.%j.o",
+        "queue": "Batch3"
+    },
+    "bs_conversion_rate_statistic": {
+        "CPU": "1",
+        "Name": "bs_conversion_rate_statistic",
+        "mem":"4G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/bs_conversion_rate_statistic.%j.e",
+        "bsubstdout": "Sbatch_LOG/bs_conversion_rate_statistic.%j.o",
+        "queue": "Batch3"
+    },
+    "call_methylation": {
+        "CPU": "4",
+        "Name": "call_methylation",
+        "mem":"80G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/call_methylation.%j.e",
+        "bsubstdout": "Sbatch_LOG/call_methylation.%j.o",
+        "queue": "Batch3"
+    },
+    "chrMethylation": {
+        "CPU": "2",
+        "Name": "chrMethylation",
+        "mem":"80G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/chrMethylation.%j.e",
+        "bsubstdout": "Sbatch_LOG/chrMethylation.%j.o",
+        "queue": "Batch3"
+    },
+    "cor": {
+        "CPU": "2",
+        "Name": "cor",
+        "mem":"80G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/cor.%j.e",
+        "bsubstdout": "Sbatch_LOG/cor.%j.o",
+        "queue": "Batch3"
+    },
+    "circos": {
+        "CPU": "2",
+        "Name": "circos",
+        "mem":"8G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/circos.%j.e",
+        "bsubstdout": "Sbatch_LOG/circos.%j.o",
+        "queue": "Batch3"
+    },
+    "cytosine_coverage": {
+        "CPU": "2",
+        "Name": "cytosine_coverage",
+        "mem":"20G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/cytosine_coverage.%j.e",
+        "bsubstdout": "Sbatch_LOG/cytosine_coverage.%j.o",
+        "queue": "Batch3"
+    },
+    "deduplicate": {
+        "CPU": "4",
+        "Name": "deduplicate",
+        "mem":"30G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/deduplicate.%j.e",
+        "bsubstdout": "Sbatch_LOG/deduplicate.%j.o",
+        "queue": "Batch3"
+    },
+    "genome_coverage": {
+        "CPU": "2",
+        "Name": "genome_coverage",
+        "R": "span[hosts=1]",
+        "mem":"30G",
+        "bsubstderr": "Sbatch_LOG/genome_coverage.%j.e",
+        "bsubstdout": "Sbatch_LOG/genome_coverage.%j.o",
+        "queue": "Batch3"
+    },
+    "genomic_region_methyl_stat1": {
+        "CPU": "2",
+        "Name": "genomic_region_methyl_stat1",
+        "R": "span[hosts=1]",
+        "mem":"100G",
+        "bsubstderr": "Sbatch_LOG/genomic_region_methyl_stat1.%j.e",
+        "bsubstdout": "Sbatch_LOG/genomic_region_methyl_stat1.%j.o",
+        "queue": "Batch3"
+    },
+    "genomic_region_methyl_stat2": {
+        "CPU": "1",
+        "Name": "genomic_region_methyl_stat2",
+        "mem":"8G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/genomic_region_methyl_stat2.%j.e",
+        "bsubstdout": "Sbatch_LOG/genomic_region_methyl_stat2.%j.o",
+        "queue": "Batch3"
+    },
+    "map_genome": {
+        "CPU": "4",
+        "Name": "map_genome",
+        "mem":"100G",
+        "R": "span[hosts=1]",
+        "bsubstderr": "Sbatch_LOG/map_genome.%j.e",
+        "bsubstdout": "Sbatch_LOG/map_genome.%j.o",
+        "queue": "Batch3"
+    },
+    "sort": {
+        "CPU": "4",
+        "Name": "sort",
+        "R": "span[hosts=1]",
+        "mem":"40G",
+        "bsubstderr": "Sbatch_LOG/sort.%j.e",
+        "bsubstdout": "Sbatch_LOG/sort.%j.o",
+        "queue": "Batch3"
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "plot_data": {
+        "A_vs_B": {
+            // 所有节点信息
+            "nodes": [
+              { "id": "AT3G15980", "group": "up" },
+              { "id": "MEMB12", "group": "down" },
+              { "id": "MAD2", "group": "up" },
+              { "id": "ATSMC3", "group": "up" },
+              { "id": "MCM7", "group": "down" },
+              { "id": "SDH1-2", "group": "down" },
+              { "id": "NAD7", "group": "down" },
+              { "id": "AT1G05600", "group": "up" },
+              { "id": "AT3G53690", "group": "up" },
+              { "id": "AT2G25920", "group": "down" },
+              { "id": "AT3G18900", "group": "down" }
+            ],
+            // 节点连线信息 value为Score值
+            "links": [
+              { "source": "AT3G15980", "target": "MEMB12", "value": 0.953 },
+              { "source": "MAD2", "target": "ATSMC3", "value": 0.952 },
+              { "source": "MAD2", "target": "MCM7", "value": 0.958 },
+              { "source": "SDH1-2", "target": "NAD7", "value": 0.977 },
+              { "source": "AT1G05600", "target": "AT3G53690", "value": 0.97 }
+            ] 
+        },
+        "A_vs_C": {
+            // 所有节点信息
+            "nodes": [
+              { "id": "AT3G15980", "group": "up" },
+              { "id": "MEMB12", "group": "down" },
+              { "id": "MAD2", "group": "up" },
+              { "id": "ATSMC3", "group": "up" },
+              { "id": "MCM7", "group": "down" },
+              { "id": "SDH1-2", "group": "down" },
+              { "id": "NAD7", "group": "down" },
+              { "id": "AT1G05600", "group": "up" },
+              { "id": "AT3G53690", "group": "up" },
+              { "id": "AT2G25920", "group": "down" },
+              { "id": "AT3G18900", "group": "down" }
+            ],
+            // 节点连线信息 value为Score值
+            "links": [
+              { "source": "AT3G15980", "target": "MEMB12", "value": 0.953 },
+              { "source": "MAD2", "target": "ATSMC3", "value": 0.952 },
+              { "source": "MAD2", "target": "MCM7", "value": 0.958 },
+              { "source": "SDH1-2", "target": "NAD7", "value": 0.977 },
+              { "source": "AT1G05600", "target": "AT3G53690", "value": 0.97 }
+            ] 
+        },
+        "B_vs_C": {
+            // 所有节点信息
+            "nodes": [
+              { "id": "AT3G15980", "group": "up" },
+              { "id": "MEMB12", "group": "down" },
+              { "id": "MAD2", "group": "up" },
+              { "id": "ATSMC3", "group": "up" },
+              { "id": "MCM7", "group": "down" },
+              { "id": "SDH1-2", "group": "down" },
+              { "id": "NAD7", "group": "down" },
+              { "id": "AT1G05600", "group": "up" },
+              { "id": "AT3G53690", "group": "up" },
+              { "id": "AT2G25920", "group": "down" },
+              { "id": "AT3G18900", "group": "down" }
+            ],
+            // 节点连线信息 value为Score值
+            "links": [
+              { "source": "AT3G15980", "target": "MEMB12", "value": 0.953 },
+              { "source": "MAD2", "target": "ATSMC3", "value": 0.952 },
+              { "source": "MAD2", "target": "MCM7", "value": 0.958 },
+              { "source": "SDH1-2", "target": "NAD7", "value": 0.977 },
+              { "source": "AT1G05600", "target": "AT3G53690", "value": 0.97 }
+            ] 
+        }
+    }
+}

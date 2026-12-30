@@ -1,0 +1,42 @@
+编号	物种中文名称	物种英文名称	物种拉丁名	来源	版本信息	参考基因组链接	默认	enrichmentOrg	参考基因组三期路径
+1	人	human	Homo sapiens	Ensembl	GRCh38.p13	http://asia.ensembl.org/Homo_sapiens/Info/Index	yes	hsa	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Human_38.104/
+2	小鼠	mouse	Mus musculus	Ensembl	GRCm39	https://asia.ensembl.org/Mus_musculus/Info/Index	yes	mmu	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Mus_103/
+3	大鼠	Rat	Rattus norvegicus	Ensembl	Rnor_6.0	http://www.ensembl.org/Rattus_norvegicus/Info/Annotatio	yes	rno	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Rat_ensembl_104/
+4	拟南芥	Arabidopsis	Arabidopsis thaliana	Ensembl	TAIR10	http://plants.ensembl.org/Arabidopsis_thaliana/Info/Index	yes	ath	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Arabidopsis_thaliana_102.11/
+5	猕猴桃	Kiwi	Actinidia chinensis	kiwifruitgenome	Hongyang_v3.0	http://kiwifruitgenome.org/organism/5	yes	plant	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Actinidia_chinensis_Hongyang_v3.0_kiwifruitGenomeDatabase
+6	猕猴桃	Kiwi	Actinidia chinensis	whiteflygenomics	Red5	ftp://www.whiteflygenomics.org/pub/kiwifruit/A_chinensis/Red5/v1.0/	no	plant	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Actinidia_chinensis_Red5_kiwifruitGenomeDatabase
+7	佛山白纹伊蚊	Aedes albopictus	Aedes albopictus	VectorBase	None	https://vectorbase.org/vectorbase/app/record/dataset/TMPTX_aalbFoshan	yes	aalb	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Aedes_albopictus_Foshan
+8	FPA白纹伊蚊	Aedes albopictus	Aedes albopictus	VectorBase	None	https://vectorbase.org/vectorbase/app/record/dataset/TMPTX_aalbFPA	yes	aalb	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Aedes_albopictus_FPA
+9	白纹伊蚊	Aedes albopictus	Aedes albopictus	NCBI	GCF_006496715.1	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/496/715/GCF_006496715.1_Aalbo_primary.1	yes	aalb	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Aedes_albopictus
+10	野鸭	Mallard	Anas platyrhynchos	Ensembl	ASM874695v1	https://asia.ensembl.org/Anas_platyrhynchos	yes	apla	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Anas_platyrhynchos_100.1
+11	野鸭	Mallard	Anas platyrhynchos	NCBI	GCF_015476345.1_ZJU1.0	https://www.ncbi.nlm.nih.gov/genome/2793?genome_assembly_id=426073	yes	apla	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Anas_platyrhynchos_NCBI
+12	冈比亚按蚊	Anopheles gambiae	Anopheles gambiae	Ensembl	AgamP4	http://metazoa.ensembl.org/Anopheles_gambiae	yes	aga	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Anopheles_gambiae
+13	鸿雁	Swan goose	Anser cygnoides	Ensembl	GooseV1.0	https://asia.ensembl.org/Anser_cygnoides	yes	acyg	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Anser_cygnoides_105
+14	鸿雁	Swan goose	Anser cygnoides	NCBI	GCF_000971095.1	https://www.ncbi.nlm.nih.gov/assembly/GCA_000971095.1	no	acyg	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Anser_cygnoides_NCBI
+15	蜜蜂	bee	Apis Cerana	NCBI	GCF_001442555.1_ACSNU-2.0_genomic.fa	https://www.ncbi.nlm.nih.gov/genome/?term=Apis+cerana	yes	ame	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Apis_Cerana
+16	拟南芥	Arabidopsis thaliana	Arabidopsis thaliana	Ensembl	TAIR10	http://plants.ensembl.org/Arabidopsis_thaliana	yes	ath	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Arabidopsis_thaliana_102.11
+17	牛	cow	Bos taurus	Ensembl	ARS-UCD1.2	https://asia.ensembl.org/Bos_taurus	yes	bta	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Bos_taurus_101
+18	甘蓝	Brassica oleracea	Brassica oleracea	Ensembl	BOL	http://plants.ensembl.org/Brassica_oleracea	yes	boe	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Brassica_oleracea_105
+19	狗	dog	Canis lupus familiaris	Ensembl	ROS_Cfam_1.0	https://asia.ensembl.org/Canis_lupus_familiaris	yes	cfa	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Canis_lupus_familiaris
+20	山羊	Goat	Capra hircus	Ensembl	ARS1	https://asia.ensembl.org/Capra_hircus	yes	chx	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Capra_hircus_101
+21	金鱼	Goldfish	Carassius auratus	Ensembl	ASM336829v1	https://asia.ensembl.org/Carassius_auratus	yes	animal	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Carassius_auratus_104
+22	致倦库蚊	Culex quinquefasciatus	Culex quinquefasciatus	Ensembl	CpipJ2	http://metazoa.ensembl.org/Culex_quinquefasciatus	yes	cqu	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Culex_quinquefasciatus
+23	鲤鱼	Common carp	Cyprinus carpio	Ensembl	common_carp_genome	https://asia.ensembl.org/Cyprinus_carpio	yes	ccar	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Cyprinus_carpio_100
+24	斑马鱼	Zebrafish	Danio rerio	Ensembl	GRCz11	https://asia.ensembl.org/Danio_rerio	yes	dre	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Danio_rerio_100
+25	尖孢镰刀菌FO2	Fusarium oxysporum	Fusarium oxysporum	Ensembl	FO2	http://fungi.ensembl.org/Fusarium_oxysporum	yes	fox	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Fusarium_oxysporum_F02
+26	鸡	Chicken	Gallus gallus	Ensembl	GRCg6a	https://asia.ensembl.org/Gallus_gallus	yes	gga	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Gallus_gallus_105.6
+27	向日葵	sunflower	Helianthus annuus	Ensembl	HanXRQr2.0-SUNRISE	http://plants.ensembl.org/Helianthus_annuus	yes	han	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Helianthus_annuus_104.1
+28	大麦	Hordeum vulgare GoldenPromise	Hordeum vulgare GoldenPromise	Ensembl	GPv1	http://plants.ensembl.org/Hordeum_vulgare_goldenpromise	no	plant	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Hordeum_vulgare_GoldenPromise
+29	香菇	mushroom	Lentinula edodes str. G408PP-4	Ensembl	Lened_assembly01	http://fungi.ensembl.org/Lentinula_edodes_gca_002003045	yes	fungi	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Lentinula_edodes_G408PP-4
+30	稻瘟病菌	Magnaporthe oryzae	Magnaporthe oryzae	Ensembl	MG8	http://fungi.ensembl.org/Magnaporthe_oryzae	yes	fungi	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Magnaporthe_oryzae_ensembl_50
+31	仓鼠	Golden Hamster	Mesocricetus auratus	Ensembl	MesAur1.0	https://asia.ensembl.org/Mesocricetus_auratus	yes	animal	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Mesocricetus_auratus
+32	黄鳝	Swamp eel	Monopterus albus	Ensembl	M_albus_1.0	https://asia.ensembl.org/Monopterus_albus	yes	malb	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Monopterus_albus_1.0
+33	睡莲	Nymphaea colorata	Nymphaea colorata	Ensembl	ASM883128v1	http://plants.ensembl.org/Nymphaea_colorata	yes	plant	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Monopterus_albus_1.0
+34	兔子	Rabbit	Oryctolagus cuniculus	Ensembl	OryCun2.0	https://asia.ensembl.org/Oryctolagus_cuniculus	yes	ocu	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Oryctolagus_cuniculus_104
+35	菜豆	bean	Phaseolus vulgaris	Ensembl	PhaVulg1_0	http://plants.ensembl.org/Phaseolus_vulgaris	yes	pvu	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Phaseolus_vulgaris_50
+36	毛果杨	Populus trichocarpa	Populus trichocarpa	Ensembl	Pop_tri_v3	http://plants.ensembl.org/Populus_trichocarpa	yes	pop	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Populus_trichocarpa_101
+37	鲑鱼	Brown trout	Salmo trutta	Ensembl	fSalTru1.1	https://asia.ensembl.org/Salmo_trutta	yes	animal	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Salmo_trutta_104
+38	猪	pig	Sus scrofa	Ensembl	Sscrofa11.1	https://asia.ensembl.org/Sus_scrofa	yes	ssc	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Sus_scrofa_101
+39	赤拟谷盗	red flour beetle	Tribolium castaneum	Ensembl	Tcas5.2	http://metazoa.ensembl.org/Tribolium_castaneum	yes	tca	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Tribolium_castaneum_50
+40	葡萄	grape	Vitis vinifera	Ensembl	12X	http://plants.ensembl.org/Vitis_vinifera	yes	vvi	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Vitis_vinifera_51
+41	玉米	maize	Zea mays	Ensembl	Zm-B73-REFERENCE-NAM-5.0	http://plants.ensembl.org/Zea_mays	yes	zma	/Business/psn_company/Work/Transcriptome/Datum/Public/Database/genome/Zea_mays_51

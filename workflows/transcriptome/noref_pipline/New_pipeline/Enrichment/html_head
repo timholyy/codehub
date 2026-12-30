@@ -1,0 +1,68 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<title>CK-VS-TSG</title>
+<style type="text/css">
+body {background-color: #fff;}
+table {background-color: #000; border-collapse: collapse; border: solid #000 1px; margin: 0 0 50px 0;}
+tr {background-color: #fff;}
+th, td {border: solid #000 1px;}
+</style>
+<script type="text/javascript">
+<!--
+function reSize2() {
+	try {
+		parent.document.getElementsByTagName("iframe")[0].style.height = document.body.scrollHeight + 10;
+		parent.parent.document.getElementsByTagName("iframe")[0].style.height = parent.document.body.scrollHeight;
+	} catch(e) {}
+}
+
+var preRow = null;
+var preColor = null;
+function colorRow(trObj) {
+	if (preRow != null) {
+		preRow.style.backgroundColor = preColor;
+	}
+	preRow = trObj;
+	preColor = trObj.style.backgroundColor;
+	trObj.style.backgroundColor = "#ff0";
+}
+
+function diffColor(tables) {
+	var color = ["#fff", "#efefef"];
+	for (var i = 0; i < tables.length; i++) {
+		var trObj = tables[i].getElementsByTagName("tr");
+		for (var j = 1; j < trObj.length; j++) {
+			trObj[j].style.backgroundColor = color[j % color.length];
+		}
+	}
+}
+
+function showPer(tableObj) {
+	trObj = tableObj.getElementsByTagName("tr");
+	if (trObj.length < 2) {
+		return;
+	}
+	var sum1 = trObj[0].cells[2].innerHTML.replace(/^.*\(([\d]+)\).*$/, "$1");
+	var sum2 = 0;
+	if (trObj[0].cells.length > 4) {
+		sum2 = trObj[0].cells[3].innerHTML.replace(/^.*\(([\d]+)\).*$/, "$1");
+	}
+	trObj[0].cells[2].innerHTML = "DEGs with pathway annotation (" + sum1 + ")";
+	if (trObj[0].cells.length > 4) {
+		trObj[0].cells[3].innerHTML = "All genes with pathway annotation (" + sum2 + ")";
+	}
+	for (var i = 1; i < trObj.length; i++) {
+		trObj[i].cells[2].innerHTML += " (" + (Math.round(trObj[i].cells[2].innerHTML * 10000 / sum1) / 100) + "%)";
+		if (trObj[0].cells.length > 4) {
+			trObj[i].cells[3].innerHTML += " (" + (Math.round(trObj[i].cells[3].innerHTML * 10000 / sum2) / 100) + "%)";
+		}
+	}
+}
+
+window.onload = function() {
+	setTimeout("reSize2()", 1);
+}
+//-->
+</script>
+</head><body>

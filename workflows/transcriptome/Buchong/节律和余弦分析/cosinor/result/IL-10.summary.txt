@@ -1,0 +1,2 @@
+Presence of rhythmicity (p-value) for H	Presence of rhythmicity (p-value) for L	H mesor estimate	L mesor estimate	Mesor difference estimate	P-value for mesor difference	H amplitude estimate	L amplitude estimate	Amplitude difference estimate	P-value for amplitude difference	H peak time hours	L peak time hours	Phase difference estimate	P-value for difference in phase	Shared period estimate
+ 0.3328699	 0.5404967	 9.4965833	 7.7297500	-1.7668333	 0.5957312	 3.3268904	 1.9907885	-1.3361018	 0.7765465	14.3420846	11.1400542	-3.2020304	 0.6671155	24.0000000

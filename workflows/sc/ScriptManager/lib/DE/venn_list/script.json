@@ -1,0 +1,23 @@
+{
+    "main": {
+        "category": "DE", 
+        "dependency": {}, 
+        "description": "", 
+        "name": "venn_list", 
+        "package": {
+		"r":["VennDiagram",
+		"data.table"]
+		}, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "wanglp", 
+        "scriptType": "rScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}

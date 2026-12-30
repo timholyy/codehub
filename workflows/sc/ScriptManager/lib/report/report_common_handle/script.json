@@ -1,0 +1,27 @@
+{
+    "main": {
+        "category": "report", 
+        "dependency": {
+            "Tools-write_excel": "*"
+        }, 
+        "description": "copy file and handle image and table in analysis result according to a config, and generate a report.", 
+        "name": "report_common_handle", 
+        "package": {
+            "perl": [
+                "IniHash", 
+                "JSON"
+            ]
+        }, 
+        "pathInEnv": {
+            "201": {}, 
+            "240": {}, 
+            "yz1": {}, 
+            "yz2": {}
+        }, 
+        "provider": "jianj", 
+        "scriptType": "perlScript", 
+        "tag": [], 
+        "updateDescription": "", 
+        "version": "v1.0.0"
+    }
+}
